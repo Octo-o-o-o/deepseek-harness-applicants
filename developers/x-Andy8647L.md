@@ -1,24 +1,24 @@
 # Andy8647
 
-## Profile
+## 档案
 
 - X: @Andy8647L
 - GitHub: [Andy8647](https://github.com/Andy8647)
-- Developer ID: `x:Andy8647L`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:Andy8647L`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GitHub ID: Andy8647 代表作：https://t.co/382ieqyXxe 等一系列pi生态插件
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Andy8647/pi-starline](https://github.com/Andy8647/pi-starline) | 0 | 2026-07-27 | 2026-07-30 | TypeScript | fork | A Starship-inspired statusline and Opencode-style TUI for Pi |
+| [Andy8647/pi-starline](https://github.com/Andy8647/pi-starline) | 0 | 2026-07-27 | 2026-07-30 | TypeScript | Fork | A Starship-inspired statusline and Opencode-style TUI for Pi |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

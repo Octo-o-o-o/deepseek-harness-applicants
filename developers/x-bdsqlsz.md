@@ -1,24 +1,24 @@
 # 青龙圣者
 
-## Profile
+## 档案
 
 - X: @bdsqlsz
 - GitHub: [sdbds](https://github.com/sdbds)
-- Developer ID: `x:bdsqlsz`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:bdsqlsz`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi github id:sdbds https://t.co/ykDPgv4K76
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Mikubill/sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) | 17852 | 2023-02-12 | 2024-08-12 | Python | non_owner_link | WebUI extension for ControlNet |
+| [Mikubill/sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) | 17852 | 2023-02-12 | 2024-08-12 | Python | 非作者链接 | WebUI extension for ControlNet |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

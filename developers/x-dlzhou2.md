@@ -1,24 +1,24 @@
 # Bylant
 
-## Profile
+## 档案
 
 - X: @dlzhou2
-- GitHub: Not confirmed
-- Developer ID: `x:dlzhou2`
-- Intent: `strong_application` (high)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:dlzhou2`
+- 意图: 强报名（置信度 高）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 报名 https://t.co/xhhuaNPZkt
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [zhoudongliang-lut/agent-runtime](https://github.com/zhoudongliang-lut/agent-runtime) | 1 | 2026-03-15 | 2026-03-15 | Python | unknown | Lightweight Agent Runtime built on Claude Agent SDK |
+| [zhoudongliang-lut/agent-runtime](https://github.com/zhoudongliang-lut/agent-runtime) | 1 | 2026-03-15 | 2026-03-15 | Python | 未知 | Lightweight Agent Runtime built on Claude Agent SDK |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

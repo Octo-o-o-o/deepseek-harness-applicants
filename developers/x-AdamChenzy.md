@@ -1,24 +1,24 @@
 # Zhengyi Chen
 
-## Profile
+## 档案
 
 - X: @AdamChenzy
 - GitHub: [Kant-Righteous](https://github.com/Kant-Righteous)
-- Developer ID: `x:AdamChenzy`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:AdamChenzy`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 感谢大佬，非常有兴趣参加内测 ID: Kant-Righteous 代表作：https://t.co/VJisgdUczh
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Kant-Righteous/KeyChat](https://github.com/Kant-Righteous/KeyChat) | 1 | 2026-06-18 | 2026-07-26 | Dart | likely_owner | A local-first BYOK AI chat client for Android and iOS. |
+| [Kant-Righteous/KeyChat](https://github.com/Kant-Righteous/KeyChat) | 1 | 2026-06-18 | 2026-07-26 | Dart | 疑似作者 | A local-first BYOK AI chat client for Android and iOS. |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

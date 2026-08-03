@@ -1,24 +1,24 @@
 # Xieisabug
 
-## Profile
+## 档案
 
 - X: @xieisabug
-- GitHub: Not confirmed
-- Developer ID: `x:xieisabug`
-- Intent: `strong_application` (high)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:xieisabug`
+- 意图: 强报名（置信度 高）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 鲸子来报名了 我也做了一个自用的agent项目：https://t.co/duHHFoGVep
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [xieisabug/AIPP](https://github.com/xieisabug/AIPP) | 2 | 2025-09-20 | 2026-07-20 | Rust | unknown | The AI chat app I imagine |
+| [xieisabug/AIPP](https://github.com/xieisabug/AIPP) | 2 | 2025-09-20 | 2026-07-20 | Rust | 未知 | The AI chat app I imagine |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

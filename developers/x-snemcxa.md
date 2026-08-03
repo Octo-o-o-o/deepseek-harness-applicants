@@ -1,24 +1,24 @@
 # Snemc
 
-## Profile
+## 档案
 
 - X: @snemcxa
 - GitHub: [jswysnemc](https://github.com/jswysnemc)
-- Developer ID: `x:snemcxa`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:snemcxa`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi https://github.com/jswysnemc/sai 这是我的 harness作品,我很想尝试DeepSeek的harness
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [jswysnemc/sai](https://github.com/jswysnemc/sai) | 7 | 2026-07-20 | 2026-08-02 | Rust | likely_owner | Command-line AI assistant |
+| [jswysnemc/sai](https://github.com/jswysnemc/sai) | 7 | 2026-07-20 | 2026-08-02 | Rust | 疑似作者 | Command-line AI assistant |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

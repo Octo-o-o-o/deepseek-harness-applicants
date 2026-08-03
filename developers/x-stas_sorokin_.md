@@ -1,22 +1,22 @@
 # Stanislav Sorokin
 
-## Profile
+## 档案
 
 - X: @stas_sorokin_
-- GitHub: Not confirmed
-- Developer ID: `x:stas_sorokin_`
-- Intent: `interest_only` (medium)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:stas_sorokin_`
+- 意图: 仅兴趣（置信度 中）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi Where does a harness draw its test oracle: tool return, or the artifact users receive? Beta tasks need a destination-level assertion after each action; otherwise a successful API call masks a wrong state. Practical receipt: https://t.co/LtPNWOu70H
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

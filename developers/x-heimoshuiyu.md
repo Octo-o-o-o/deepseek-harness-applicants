@@ -1,24 +1,24 @@
 # 黑墨水鱼
 
-## Profile
+## 档案
 
 - X: @heimoshuiyu
 - GitHub: [heimoshuiyu](https://github.com/heimoshuiyu)
-- Developer ID: `x:heimoshuiyu`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:heimoshuiyu`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi id: heimoshuiyu 我 fork 了 opencode，也在帮忙测试 opencode v2 https://t.co/H65UsWcPp7
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [heimoshuiyu/opencode](https://github.com/heimoshuiyu/opencode) | 5 | 2025-12-17 | 2026-08-02 | TypeScript | fork | The open source coding agent. |
+| [heimoshuiyu/opencode](https://github.com/heimoshuiyu/opencode) | 5 | 2025-12-17 | 2026-08-02 | TypeScript | Fork | The open source coding agent. |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

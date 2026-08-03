@@ -1,25 +1,25 @@
 # Julian C
 
-## Profile
+## 档案
 
 - X: @ilihziac
 - GitHub: [pzyyll](https://github.com/pzyyll)
-- Developer ID: `x:ilihziac`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:ilihziac`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 不是 Agent 开发者，但是是 pi 的深度使用者，经常自己开发扩展，看看 DeepSeek 怎么个事。 github: https://github.com/pzyyll 相关作品: https://github.com/balaenis/pi-toolset https://github.com/balaenis/pi-x-ide
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [balaenis/pi-toolset](https://github.com/balaenis/pi-toolset) | 9 | 2026-06-21 | 2026-08-02 | TypeScript | org_repo_submitter | A monorepo of Pi extension packages. Each package under `packages/` is independently versioned and r |
-| [balaenis/pi-x-ide](https://github.com/balaenis/pi-x-ide) | 10 | 2026-06-09 | 2026-08-02 | TypeScript | org_repo_submitter | Pi extension package for IDE selection context integration. |
+| [balaenis/pi-toolset](https://github.com/balaenis/pi-toolset) | 9 | 2026-06-21 | 2026-08-02 | TypeScript | 组织仓库提交者 | A monorepo of Pi extension packages. Each package under `packages/` is independently versioned and r |
+| [balaenis/pi-x-ide](https://github.com/balaenis/pi-x-ide) | 10 | 2026-06-09 | 2026-08-02 | TypeScript | 组织仓库提交者 | Pi extension package for IDE selection context integration. |
 
-## Notes
+## 备注
 
 - github_username filled offline from explicit reply/profile text patterns.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

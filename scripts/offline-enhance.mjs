@@ -15,6 +15,15 @@ import {
   readdirSync,
 } from "fs";
 import { join } from "path";
+import {
+  label,
+  INTENT_LABELS,
+  IDENTITY_LABELS,
+  IDENTITY_BASIS_LABELS,
+  ROLE_LABELS,
+  RELEVANCE_LABELS,
+  CONFIDENCE_LABELS,
+} from "./lib/labels.mjs";
 
 const SNAPSHOT = "2026-08-03-manual";
 const BOTS = new Set(["grok"]);
@@ -400,7 +409,7 @@ Snapshot: \`${SNAPSHOT}\`
 
 ## 仅附录有（前 50）
 
-| repo | 附录 X | 附录 stars |
+| 仓库 | 附录 X | 附录 Stars |
 |------|--------|----------:|
 ${onlyReport
   .slice(0, 50)
@@ -542,7 +551,7 @@ Snapshot: \`${SNAPSHOT}\`
 
 完整：\`exports/anomaly-shared-repos.csv\`
 
-| repo | n | applicants | stars |
+| 仓库 | 人数 | 报名者 | Stars |
 |------|--:|-----------|------:|
 ${shared
   .slice(0, 40)
@@ -601,14 +610,22 @@ for (const [cat, list] of Object.entries(byCat).sort(
   catIndexLines.push(
     `| ${cat} | ${arr.length} | [${fname}](./${fname}) |`
   );
-  let body = `# ${cat}\n\n共 **${arr.length}** 个不重复仓库。\n\n| Project | Stars | Lang | Applicant | Role | Relevance |\n|---|---:|---|---|---|---|\n`;
+  let body = `# ${cat}\n\n共 **${arr.length}** 个不重复仓库。\n\n| 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |\n|---|---:|---|---|---|---|---|---|\n`;
   for (const pr of arr) {
     const stars =
       pr.github_metrics?.status === "ok"
         ? pr.github_metrics.stargazers_count
         : "—";
     const lang = pr.github_metrics?.language || "—";
-    body += `| [${pr.project_name}](${pr.github}) | ${stars} | ${lang} | @${pr.x_username} | ${pr.project_role || "—"} | ${pr.harness_relevance || "—"} |\n`;
+    const created =
+      pr.github_metrics?.status === "ok"
+        ? (pr.github_metrics.created_at || "").slice(0, 10)
+        : "—";
+    const pushed =
+      pr.github_metrics?.status === "ok"
+        ? (pr.github_metrics.pushed_at || "").slice(0, 10)
+        : "—";
+    body += `| [${pr.project_name}](${pr.github}) | ${stars} | ${lang} | @${pr.x_username} | ${label(ROLE_LABELS, pr.project_role)} | ${label(RELEVANCE_LABELS, pr.harness_relevance)} | ${created} | ${pushed} |\n`;
   }
   writeFileSync(join("docs/analysis/by-category", fname), body);
 }
@@ -630,7 +647,7 @@ writeFileSync(
 
 共 **${dnUniq.size}** 个不重复仓库（名称/描述/topics/README 摘要命中关键词）。
 
-| Project | Stars | Applicant | Description |
+| 项目 | Stars | 报名者 | 简介 |
 |---|---:|---|---|
 ${[...dnUniq.values()]
   .sort(
@@ -657,13 +674,13 @@ for (const d of a.applicants) {
   const display = d.name || `@${d.x_username}`;
   const gh = d.github_username
     ? `[${d.github_username}](https://github.com/${d.github_username})`
-    : "Not confirmed";
+    : "未在来源中确认";
   const projects = d.representative_projects || [];
   const projTable =
     projects.length === 0
-      ? "_No representative repository linked._\n"
+      ? "_来源中未关联代表仓库。_\n"
       : [
-          "| Project | Stars | Created | Pushed | Lang | Role | Description |",
+          "| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |",
           "|---|---:|---|---|---|---|---|",
           ...projects.map((pr) => {
             const m = pr.github_metrics;
@@ -674,7 +691,7 @@ for (const d of a.applicants) {
             const pushed =
               m?.status === "ok" ? (m.pushed_at || "").slice(0, 10) : "—";
             const lang = m?.status === "ok" ? m.language || "—" : "—";
-            const role = pr.project_role || "—";
+            const role = label(ROLE_LABELS, pr.project_role);
             const desc = (pr.description || "")
               .replace(/\|/g, "\\|")
               .replace(/\n/g, " ")
@@ -691,24 +708,24 @@ for (const d of a.applicants) {
     join("developers", filename),
     `# ${display}
 
-## Profile
+## 档案
 
 - X: @${d.x_username}
 - GitHub: ${gh}
-- Developer ID: \`${d.developer_id}\`
-- Intent: \`${d.intent}\` (${d.intent_confidence})
-- Identity: \`${d.identity_confidence}\` (${d.identity_basis})
+- 开发者 ID: \`${d.developer_id}\`
+- 意图: ${label(INTENT_LABELS, d.intent)}（置信度 ${label(CONFIDENCE_LABELS, d.intent_confidence)}）
+- 身份: ${label(IDENTITY_LABELS, d.identity_confidence)}（${label(IDENTITY_BASIS_LABELS, d.identity_basis)}）
 
-## Application excerpt
+## 申请摘录
 
 ${excerpt}
-## Representative Projects
+## 代表项目
 
 ${projTable}
-## Notes
+## 备注
 
 ${(d.notes || []).map((n) => `- ${n}`).join("\n") || "- —"}
-- Snapshot: \`${SNAPSHOT}\`
+- 快照: \`${SNAPSHOT}\`
 `
   );
   indexRows.push({
@@ -723,20 +740,20 @@ ${(d.notes || []).map((n) => `- ${n}`).join("\n") || "- —"}
 
 writeFileSync(
   "developers/README.md",
-  `# Developers
+  `# 开发者档案
 
-${a.applicants.length} profiles · snapshot \`${SNAPSHOT}\` · schema 1.3.0
+共 **${a.applicants.length}** 位开发者 · 快照 \`${SNAPSHOT}\` · schema 1.3.0
 
-Canonical: [data/applicants.json](../data/applicants.json)
+权威数据: [data/applicants.json](../data/applicants.json)
 
-| Developer | X | GitHub | Intent | Projects |
+| 开发者 | X | GitHub | 意图 | 项目数 |
 |---|---|---|---|---:|
 ${indexRows
   .map(
     (r) =>
       `| [${r.display}](${r.file}) | @${r.x} | ${
         r.gh === "—" ? "—" : `[${r.gh}](https://github.com/${r.gh})`
-      } | ${r.intent} | ${r.n} |`
+      } | ${label(INTENT_LABELS, r.intent)} | ${r.n} |`
   )
   .join("\n")}
 `

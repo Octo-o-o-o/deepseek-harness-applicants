@@ -1,24 +1,24 @@
 # shinjiyu
 
-## Profile
+## 档案
 
 - X: @matou_shinji_2
 - GitHub: [shinjiyu](https://github.com/shinjiyu)
-- Developer ID: `x:matou_shinji_2`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:matou_shinji_2`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 报名：https://t.co/gdSknyxR9o id: shinjiyu
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [shinjiyu/amadues](https://github.com/shinjiyu/amadues) | 2 | 2026-05-22 | 2026-07-30 | TypeScript | likely_owner | **Language:** 中文（本页）· English |
+| [shinjiyu/amadues](https://github.com/shinjiyu/amadues) | 2 | 2026-05-22 | 2026-07-30 | TypeScript | 疑似作者 | **Language:** 中文（本页）· English |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

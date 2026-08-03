@@ -1,24 +1,24 @@
 # 王帅
 
-## Profile
+## 档案
 
 - X: @ShuaiWang50019
-- GitHub: Not confirmed
-- Developer ID: `x:ShuaiWang50019`
-- Intent: `strong_application` (high)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:ShuaiWang50019`
+- 意图: 强报名（置信度 高）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 来报名了，谢谢https://t.co/a6dO9b2E3x
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [JACKWang19559/trae-funasr-watch](https://github.com/JACKWang19559/trae-funasr-watch) | 0 | 2026-07-28 | 2026-07-29 | Python | unknown | Trae 视频理解插件：yt-dlp 下载 + ffmpeg 抽帧 + FunASR 本地转写（SenseVoice |
+| [JACKWang19559/trae-funasr-watch](https://github.com/JACKWang19559/trae-funasr-watch) | 0 | 2026-07-28 | 2026-07-29 | Python | 未知 | Trae 视频理解插件：yt-dlp 下载 + ffmpeg 抽帧 + FunASR 本地转写（SenseVoice |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

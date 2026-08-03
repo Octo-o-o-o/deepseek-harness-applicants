@@ -1,25 +1,25 @@
 # Yu Jin (Kingfish404)
 
-## Profile
+## 档案
 
 - X: @kingfish404
 - GitHub: [50](https://github.com/50)
-- Developer ID: `x:kingfish404`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:kingfish404`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi @frostming90 Kingfish404 Superscalar OoO RISC-V CPU, marchid: 50 (0x32). ：https://t.co/u43aHzPAi9 Yet another SAM webui + CLIP：https://t.co/DFjgDqwtBt
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Kingfish404/raptor-chip](https://github.com/Kingfish404/raptor-chip) | 18 | 2023-10-16 | 2026-08-01 | C | non_owner_link | Superscalar OoO RISC-V CPU, marchid: 50 (0x32). |
-| [Kingfish404/segment-anything-webui](https://github.com/Kingfish404/segment-anything-webui) | 273 | 2023-04-09 | 2026-01-22 | TypeScript | non_owner_link | Yet another SAM webui + CLIP |
+| [Kingfish404/raptor-chip](https://github.com/Kingfish404/raptor-chip) | 18 | 2023-10-16 | 2026-08-01 | C | 非作者链接 | Superscalar OoO RISC-V CPU, marchid: 50 (0x32). |
+| [Kingfish404/segment-anything-webui](https://github.com/Kingfish404/segment-anything-webui) | 273 | 2023-04-09 | 2026-01-22 | TypeScript | 非作者链接 | Yet another SAM webui + CLIP |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

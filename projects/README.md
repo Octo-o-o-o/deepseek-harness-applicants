@@ -1,13 +1,13 @@
-# Projects Index
+# 项目索引
 
-Projects are evidence attached to developer records, not the primary entity of this archive. The canonical relationship is:
+项目是挂在开发者记录下的证据，不是本档案的主要实体。权威关系是：
 
 ```text
 applicants.json -> applicants[] -> representative_projects[]
 ```
 
-`data/projects.json` is a convenience index for reverse searches such as “which developers submitted projects categorized as `skills`?”. Its `author` field contains an event-local `developer_id` based on the recorded respondent; it does not certify repository ownership.
+`data/projects.json` 是方便反查的索引（例如“哪些开发者提交了 `skills` 分类的项目”）。它的 `author` 字段是活动内 `developer_id`，基于记录的回复者，**不**证明仓库所有权。
 
-The index also separates narrative-only mentions under `unlinked_project_mentions`. Those entries are useful context but must not be treated as confirmed applicant relationships.
+索引还把仅出现在叙事中的提及单独放在 `unlinked_project_mentions`。这些条目是上下文参考，不能当作已确认的报名关系。
 
-See [data-schema.md](../docs/data-schema.md) for field definitions and [methodology.md](../docs/methodology.md) for the extraction boundaries.
+字段定义见 [docs/data-schema.md](../docs/data-schema.md)，抽取边界见 [docs/methodology.md](../docs/methodology.md)。

@@ -1,24 +1,24 @@
 # 宇宙的山峰
 
-## Profile
+## 档案
 
 - X: @backsouthday
 - GitHub: [UniversePeak](https://github.com/UniversePeak)
-- Developer ID: `x:backsouthday`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:backsouthday`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 申请 DeepSeek Agent Harness 内测。 GitHub ID：UniversePeak 项目：https://t.co/XhSVvelcIb 项目是一个支持多阶段 Agent Loop、工具调用、上下文压缩和持续更新的开源 Skill。希望参与内测，并提供真实场景反馈与适配支持，谢谢！
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [UniversePeak/Supervisor.skill](https://github.com/UniversePeak/Supervisor.skill) | 41 | 2026-04-04 | 2026-04-05 | Python | likely_owner | 导师skill，让导师再次伟大！Make Supervisor Great Again！Inspired by colleague- |
+| [UniversePeak/Supervisor.skill](https://github.com/UniversePeak/Supervisor.skill) | 41 | 2026-04-04 | 2026-04-05 | Python | 疑似作者 | 导师skill，让导师再次伟大！Make Supervisor Great Again！Inspired by colleague- |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

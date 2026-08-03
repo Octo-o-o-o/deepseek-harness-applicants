@@ -2,63 +2,63 @@
 
 共 **58** 个不重复仓库。
 
-| Project | Stars | Lang | Applicant | Role | Relevance |
-|---|---:|---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 36013 | TypeScript | @JinjingLiang | org_repo_submitter | high |
-| [camel-ai/camel](https://github.com/camel-ai/camel) | 17530 | Python | @Puzhen_h0 | org_repo | high |
-| [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 6705 | TypeScript | @JackChen_x | org_repo | high |
-| [crisxuan/bestjavaer](https://github.com/crisxuan/bestjavaer) | 6615 | JavaScript | @criscxuan | unknown | high |
-| [phodal/auto-dev](https://github.com/phodal/auto-dev) | 4521 | Kotlin | @phodal_huang | likely_owner | high |
-| [metatool-ai/metamcp](https://github.com/metatool-ai/metamcp) | 2575 | TypeScript | @0xeddiezhu | org_repo_submitter | high |
-| [Team-Commonly/commonly](https://github.com/Team-Commonly/commonly) | 1283 | TypeScript | @sam_commonly | org_repo | high |
-| [ChesterRa/cccc](https://github.com/ChesterRa/cccc) | 1065 | Python | @waterbang1 | likely_owner | high |
-| [proxysoul/Empryo](https://github.com/proxysoul/Empryo) | 893 | TypeScript | @BniWael | likely_owner | high |
-| [runesleo/claude-code-workflow](https://github.com/runesleo/claude-code-workflow) | 709 | Shell | @runes_leo | likely_owner | high |
-| [mco-org/squad](https://github.com/mco-org/squad) | 618 | Rust | @t20000622yy | org_repo | high |
-| [mco-org/mco](https://github.com/mco-org/mco) | 471 | Python | @t20000622yy | org_repo | high |
-| [solo-agent/solo](https://github.com/solo-agent/solo) | 468 | Go | @Fredalx | org_repo | high |
-| [tt-a1i/hive](https://github.com/tt-a1i/hive) | 448 | TypeScript | @t20000622yy | unknown | high |
-| [Tingly-Dev/tingly-box](https://github.com/Tingly-Dev/tingly-box) | 334 | Go | @FFengIll | likely_owner | high |
-| [zgiai/zgi](https://github.com/zgiai/zgi) | 310 | Go | @xishu_ai | org_repo | high |
-| [tommy0103/obelisk](https://github.com/tommy0103/obelisk) | 278 | JavaScript | @QuantumTransf | likely_owner | high |
-| [citarreikee/visible_manus](https://github.com/citarreikee/visible_manus) | 111 | TypeScript | @citarreikee | unknown | high |
-| [firstintent/ccteam](https://github.com/firstintent/ccteam) | 106 | Rust | @firstintentdev | likely_owner | high |
-| [xz1220/open-dynamic-workflows](https://github.com/xz1220/open-dynamic-workflows) | 93 | TypeScript | @DanielsCabin | likely_owner | high |
-| [2921323707/CPA_Orbit](https://github.com/2921323707/CPA_Orbit) | 87 | Go | @lv_chen2006 | likely_owner | medium |
-| [YuanpingSong/ultracodex](https://github.com/YuanpingSong/ultracodex) | 62 | TypeScript | @maximus_v0 | likely_owner | high |
-| [wangjc683/galley](https://github.com/wangjc683/galley) | 60 | Python | @wangjc683 | likely_owner | high |
-| [majiayu000/harness](https://github.com/majiayu000/harness) | 52 | Rust | @mylifcc | likely_owner | high |
-| [ZhenHuangLab/collaborating-with-claude-code](https://github.com/ZhenHuangLab/collaborating-with-claude-code) | 39 | Python | @ZhenVictorHuang | likely_owner | high |
-| [kelvinschen/acpus](https://github.com/kelvinschen/acpus) | 35 | TypeScript | @chekecen | likely_owner | high |
-| [Dqz00116/opencode-solo](https://github.com/Dqz00116/opencode-solo) | 31 | — | @QingzeDeng1 | likely_owner | high |
-| [hawkingrei/agenthub](https://github.com/hawkingrei/agenthub) | 31 | Rust | @suohawking | unknown | high |
-| [ZhenHuangLab/collaborating-with-gemini-cli](https://github.com/ZhenHuangLab/collaborating-with-gemini-cli) | 30 | Python | @ZhenVictorHuang | likely_owner | high |
-| [vorojar/AgentClaw](https://github.com/vorojar/AgentClaw) | 29 | TypeScript | @ponyinhouse | likely_owner | high |
-| [submerge12/agent-orchestration-harness](https://github.com/submerge12/agent-orchestration-harness) | 21 | JavaScript | @IPhone_89757 | likely_owner | high |
-| [uisee-ai/zaofu](https://github.com/uisee-ai/zaofu) | 19 | Python | @LLins_s | org_repo | high |
-| [its-ahoh/codey](https://github.com/its-ahoh/codey) | 14 | TypeScript | @itsAhOh | likely_owner | high |
-| [alib8b8/llm-box](https://github.com/alib8b8/llm-box) | 10 | Go | @BitMetaverseDAO | unknown | high |
-| [termlnk/termlnk](https://github.com/termlnk/termlnk) | 10 | TypeScript | @telanflow | likely_owner | high |
-| [Mchicao/swarms-harness](https://github.com/Mchicao/swarms-harness) | 6 | Rust | @Bolmercl | likely_owner | high |
-| [Keith-CY/melix](https://github.com/Keith-CY/melix) | 6 | Swift | @CHEN_YU_bio | likely_owner | high |
-| [trynhexagon/tide](https://github.com/trynhexagon/tide) | 5 | JavaScript | @tryncharles | likely_owner | high |
-| [Florious95/team-agent](https://github.com/Florious95/team-agent) | 4 | Rust | @Florious95 | likely_owner | high |
-| [indiekitai/codex-orchestrator](https://github.com/indiekitai/codex-orchestrator) | 4 | Go | @indiekitai | likely_owner | high |
-| [Moeblack/hiven_bees](https://github.com/Moeblack/hiven_bees) | 4 | Elixir | @Moebl4ck | likely_owner | high |
-| [opensquad-ai/opensquad](https://github.com/opensquad-ai/opensquad) | 4 | Python | @OpenSquadAI | likely_owner | high |
-| [ladydd/token-overload](https://github.com/ladydd/token-overload) | 3 | Python | @ddlady342982 | likely_owner | high |
-| [xin-yi33/RxyCode](https://github.com/xin-yi33/RxyCode) | 3 | Python | @runxny2 | likely_owner | high |
-| [trynhexagon/hermes-console](https://github.com/trynhexagon/hermes-console) | 3 | JavaScript | @tryncharles | likely_owner | high |
-| [cubeplexai/cubeplex](https://github.com/cubeplexai/cubeplex) | 3 | Python | @xfgong | likely_owner | high |
-| [0fuk/OpenACCP](https://github.com/0fuk/OpenACCP) | 2 | Python | @0hfuk | likely_owner | high |
-| [dlxeva/FlowGrid](https://github.com/dlxeva/FlowGrid) | 2 | Python | @dlxeva | likely_owner | high |
-| [reny1cao/open-fleet](https://github.com/reny1cao/open-fleet) | 1 | TypeScript | @renyi_cao | likely_owner | high |
-| [ImitationGameLabs/kallipai](https://github.com/ImitationGameLabs/kallipai) | 1 | Rust | @SimplexForce | org_repo | high |
-| [skyloevil/codex-sdd](https://github.com/skyloevil/codex-sdd) | 1 | TypeScript | @skyloevil | likely_owner | high |
-| [GodOnlyKn0w/mnema](https://github.com/GodOnlyKn0w/mnema) | 1 | Rust | @soul_ka58882 | likely_owner | high |
-| [DrDexter6000/windows-agent-orchestrator](https://github.com/DrDexter6000/windows-agent-orchestrator) | 0 | JavaScript | @DexterDr1999 | likely_owner | high |
-| [plhys/VeryAgent](https://github.com/plhys/VeryAgent) | 0 | TypeScript | @EvanL7415 | likely_owner | high |
-| [striveh/emergeos](https://github.com/striveh/emergeos) | 0 | Java | @huangqingxi | unknown | high |
-| [gray0128/Multi-agent-decision-making](https://github.com/gray0128/Multi-agent-decision-making) | 0 | TypeScript | @IfiflyL95010 | likely_owner | high |
-| [Sinnzen/multi-agent-orchestrator](https://github.com/Sinnzen/multi-agent-orchestrator) | 0 | Python | @JulienWong | likely_owner | high |
-| [XaoticLabs/grimoire](https://github.com/XaoticLabs/grimoire) | 0 | Rust | @SomeFatGeek | non_owner_link | high |
+| 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
+|---|---:|---|---|---|---|---|---|
+| [stablyai/orca](https://github.com/stablyai/orca) | 36013 | TypeScript | @JinjingLiang | 组织仓库提交者 | 高 | 2026-03-17 | 2026-08-03 |
+| [camel-ai/camel](https://github.com/camel-ai/camel) | 17530 | Python | @Puzhen_h0 | 组织仓库 | 高 | 2023-03-17 | 2026-07-31 |
+| [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 6705 | TypeScript | @JackChen_x | 组织仓库 | 高 | 2026-03-31 | 2026-08-02 |
+| [crisxuan/bestjavaer](https://github.com/crisxuan/bestjavaer) | 6615 | JavaScript | @criscxuan | 未知 | 高 | 2020-06-03 | 2026-07-28 |
+| [phodal/auto-dev](https://github.com/phodal/auto-dev) | 4521 | Kotlin | @phodal_huang | 疑似作者 | 高 | 2023-04-14 | 2026-06-24 |
+| [metatool-ai/metamcp](https://github.com/metatool-ai/metamcp) | 2575 | TypeScript | @0xeddiezhu | 组织仓库提交者 | 高 | 2025-01-22 | 2026-06-22 |
+| [Team-Commonly/commonly](https://github.com/Team-Commonly/commonly) | 1283 | TypeScript | @sam_commonly | 组织仓库 | 高 | 2025-02-03 | 2026-08-02 |
+| [ChesterRa/cccc](https://github.com/ChesterRa/cccc) | 1065 | Python | @waterbang1 | 疑似作者 | 高 | 2025-08-15 | 2026-08-03 |
+| [proxysoul/Empryo](https://github.com/proxysoul/Empryo) | 893 | TypeScript | @BniWael | 疑似作者 | 高 | 2026-03-01 | 2026-07-29 |
+| [runesleo/claude-code-workflow](https://github.com/runesleo/claude-code-workflow) | 709 | Shell | @runes_leo | 疑似作者 | 高 | 2026-03-03 | 2026-07-26 |
+| [mco-org/squad](https://github.com/mco-org/squad) | 618 | Rust | @t20000622yy | 组织仓库 | 高 | 2026-03-21 | 2026-05-26 |
+| [mco-org/mco](https://github.com/mco-org/mco) | 471 | Python | @t20000622yy | 组织仓库 | 高 | 2026-02-26 | 2026-07-29 |
+| [solo-agent/solo](https://github.com/solo-agent/solo) | 468 | Go | @Fredalx | 组织仓库 | 高 | 2026-06-12 | 2026-08-02 |
+| [tt-a1i/hive](https://github.com/tt-a1i/hive) | 448 | TypeScript | @t20000622yy | 未知 | 高 | 2026-04-19 | 2026-06-18 |
+| [Tingly-Dev/tingly-box](https://github.com/Tingly-Dev/tingly-box) | 334 | Go | @FFengIll | 疑似作者 | 高 | 2025-11-21 | 2026-08-03 |
+| [zgiai/zgi](https://github.com/zgiai/zgi) | 310 | Go | @xishu_ai | 组织仓库 | 高 | 2024-08-18 | 2026-08-02 |
+| [tommy0103/obelisk](https://github.com/tommy0103/obelisk) | 278 | JavaScript | @QuantumTransf | 疑似作者 | 高 | 2026-05-29 | 2026-08-02 |
+| [citarreikee/visible_manus](https://github.com/citarreikee/visible_manus) | 111 | TypeScript | @citarreikee | 未知 | 高 | 2026-01-07 | 2026-01-07 |
+| [firstintent/ccteam](https://github.com/firstintent/ccteam) | 106 | Rust | @firstintentdev | 疑似作者 | 高 | 2026-05-04 | 2026-08-03 |
+| [xz1220/open-dynamic-workflows](https://github.com/xz1220/open-dynamic-workflows) | 93 | TypeScript | @DanielsCabin | 疑似作者 | 高 | 2026-05-22 | 2026-07-16 |
+| [2921323707/CPA_Orbit](https://github.com/2921323707/CPA_Orbit) | 87 | Go | @lv_chen2006 | 疑似作者 | 中 | 2026-07-18 | 2026-08-02 |
+| [YuanpingSong/ultracodex](https://github.com/YuanpingSong/ultracodex) | 62 | TypeScript | @maximus_v0 | 疑似作者 | 高 | 2026-07-03 | 2026-07-30 |
+| [wangjc683/galley](https://github.com/wangjc683/galley) | 60 | Python | @wangjc683 | 疑似作者 | 高 | 2026-05-07 | 2026-08-03 |
+| [majiayu000/harness](https://github.com/majiayu000/harness) | 52 | Rust | @mylifcc | 疑似作者 | 高 | 2026-03-02 | 2026-08-02 |
+| [ZhenHuangLab/collaborating-with-claude-code](https://github.com/ZhenHuangLab/collaborating-with-claude-code) | 39 | Python | @ZhenVictorHuang | 疑似作者 | 高 | 2026-01-11 | 2026-02-15 |
+| [kelvinschen/acpus](https://github.com/kelvinschen/acpus) | 35 | TypeScript | @chekecen | 疑似作者 | 高 | 2026-06-01 | 2026-08-03 |
+| [Dqz00116/opencode-solo](https://github.com/Dqz00116/opencode-solo) | 31 | — | @QingzeDeng1 | 疑似作者 | 高 | 2026-07-04 | 2026-07-08 |
+| [hawkingrei/agenthub](https://github.com/hawkingrei/agenthub) | 31 | Rust | @suohawking | 未知 | 高 | 2026-02-04 | 2026-08-03 |
+| [ZhenHuangLab/collaborating-with-gemini-cli](https://github.com/ZhenHuangLab/collaborating-with-gemini-cli) | 30 | Python | @ZhenVictorHuang | 疑似作者 | 高 | 2026-01-17 | 2026-01-17 |
+| [vorojar/AgentClaw](https://github.com/vorojar/AgentClaw) | 29 | TypeScript | @ponyinhouse | 疑似作者 | 高 | 2026-02-23 | 2026-06-20 |
+| [submerge12/agent-orchestration-harness](https://github.com/submerge12/agent-orchestration-harness) | 21 | JavaScript | @IPhone_89757 | 疑似作者 | 高 | 2026-07-06 | 2026-07-20 |
+| [uisee-ai/zaofu](https://github.com/uisee-ai/zaofu) | 19 | Python | @LLins_s | 组织仓库 | 高 | 2026-07-14 | 2026-08-02 |
+| [its-ahoh/codey](https://github.com/its-ahoh/codey) | 14 | TypeScript | @itsAhOh | 疑似作者 | 高 | 2026-02-20 | 2026-08-03 |
+| [alib8b8/llm-box](https://github.com/alib8b8/llm-box) | 10 | Go | @BitMetaverseDAO | 未知 | 高 | 2022-10-16 | 2026-08-01 |
+| [termlnk/termlnk](https://github.com/termlnk/termlnk) | 10 | TypeScript | @telanflow | 疑似作者 | 高 | 2026-03-28 | 2026-08-02 |
+| [Mchicao/swarms-harness](https://github.com/Mchicao/swarms-harness) | 6 | Rust | @Bolmercl | 疑似作者 | 高 | 2026-06-26 | 2026-08-03 |
+| [Keith-CY/melix](https://github.com/Keith-CY/melix) | 6 | Swift | @CHEN_YU_bio | 疑似作者 | 高 | 2026-03-26 | 2026-08-03 |
+| [trynhexagon/tide](https://github.com/trynhexagon/tide) | 5 | JavaScript | @tryncharles | 疑似作者 | 高 | 2026-06-01 | 2026-07-20 |
+| [Florious95/team-agent](https://github.com/Florious95/team-agent) | 4 | Rust | @Florious95 | 疑似作者 | 高 | 2026-05-17 | 2026-08-01 |
+| [indiekitai/codex-orchestrator](https://github.com/indiekitai/codex-orchestrator) | 4 | Go | @indiekitai | 疑似作者 | 高 | 2026-06-09 | 2026-07-17 |
+| [Moeblack/hiven_bees](https://github.com/Moeblack/hiven_bees) | 4 | Elixir | @Moebl4ck | 疑似作者 | 高 | 2026-04-21 | 2026-04-21 |
+| [opensquad-ai/opensquad](https://github.com/opensquad-ai/opensquad) | 4 | Python | @OpenSquadAI | 疑似作者 | 高 | 2026-06-29 | 2026-08-03 |
+| [ladydd/token-overload](https://github.com/ladydd/token-overload) | 3 | Python | @ddlady342982 | 疑似作者 | 高 | 2026-04-30 | 2026-05-31 |
+| [xin-yi33/RxyCode](https://github.com/xin-yi33/RxyCode) | 3 | Python | @runxny2 | 疑似作者 | 高 | 2026-07-02 | 2026-08-02 |
+| [trynhexagon/hermes-console](https://github.com/trynhexagon/hermes-console) | 3 | JavaScript | @tryncharles | 疑似作者 | 高 | 2026-05-13 | 2026-07-11 |
+| [cubeplexai/cubeplex](https://github.com/cubeplexai/cubeplex) | 3 | Python | @xfgong | 疑似作者 | 高 | 2026-03-04 | 2026-08-03 |
+| [0fuk/OpenACCP](https://github.com/0fuk/OpenACCP) | 2 | Python | @0hfuk | 疑似作者 | 高 | 2026-06-03 | 2026-06-20 |
+| [dlxeva/FlowGrid](https://github.com/dlxeva/FlowGrid) | 2 | Python | @dlxeva | 疑似作者 | 高 | 2026-07-02 | 2026-07-22 |
+| [reny1cao/open-fleet](https://github.com/reny1cao/open-fleet) | 1 | TypeScript | @renyi_cao | 疑似作者 | 高 | 2026-03-21 | 2026-04-12 |
+| [ImitationGameLabs/kallipai](https://github.com/ImitationGameLabs/kallipai) | 1 | Rust | @SimplexForce | 组织仓库 | 高 | 2026-05-22 | 2026-08-01 |
+| [skyloevil/codex-sdd](https://github.com/skyloevil/codex-sdd) | 1 | TypeScript | @skyloevil | 疑似作者 | 高 | 2026-07-04 | 2026-07-04 |
+| [GodOnlyKn0w/mnema](https://github.com/GodOnlyKn0w/mnema) | 1 | Rust | @soul_ka58882 | 疑似作者 | 高 | 2026-07-13 | 2026-08-01 |
+| [DrDexter6000/windows-agent-orchestrator](https://github.com/DrDexter6000/windows-agent-orchestrator) | 0 | JavaScript | @DexterDr1999 | 疑似作者 | 高 | 2026-06-29 | 2026-08-02 |
+| [plhys/VeryAgent](https://github.com/plhys/VeryAgent) | 0 | TypeScript | @EvanL7415 | 疑似作者 | 高 | 2026-07-13 | 2026-08-01 |
+| [striveh/emergeos](https://github.com/striveh/emergeos) | 0 | Java | @huangqingxi | 未知 | 高 | 2026-08-01 | 2026-08-01 |
+| [gray0128/Multi-agent-decision-making](https://github.com/gray0128/Multi-agent-decision-making) | 0 | TypeScript | @IfiflyL95010 | 疑似作者 | 高 | 2026-07-19 | 2026-07-27 |
+| [Sinnzen/multi-agent-orchestrator](https://github.com/Sinnzen/multi-agent-orchestrator) | 0 | Python | @JulienWong | 疑似作者 | 高 | 2026-04-26 | 2026-08-02 |
+| [XaoticLabs/grimoire](https://github.com/XaoticLabs/grimoire) | 0 | Rust | @SomeFatGeek | 非作者链接 | 高 | 2026-04-04 | 2026-06-28 |

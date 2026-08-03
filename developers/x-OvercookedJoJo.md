@@ -1,24 +1,24 @@
 # Johnna Liu
 
-## Profile
+## 档案
 
 - X: @OvercookedJoJo
 - GitHub: [JohnnaJLiu](https://github.com/JohnnaJLiu)
-- Developer ID: `x:OvercookedJoJo`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:OvercookedJoJo`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > id: JohnnaJLiu https://github.com/SponsioLabs/Sponsio
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [SponsioLabs/Sponsio](https://github.com/SponsioLabs/Sponsio) | 467 | 2026-04-04 | 2026-07-31 | Python | org_repo_submitter | Deterministic safety solutions for probabilistic AI agents |
+| [SponsioLabs/Sponsio](https://github.com/SponsioLabs/Sponsio) | 467 | 2026-04-04 | 2026-07-31 | Python | 组织仓库提交者 | Deterministic safety solutions for probabilistic AI agents |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

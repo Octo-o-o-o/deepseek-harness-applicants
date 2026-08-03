@@ -1,24 +1,24 @@
 # hahayo
 
-## Profile
+## 档案
 
 - X: @hahayo666
 - GitHub: [Yhx888](https://github.com/Yhx888)
-- Developer ID: `x:hahayo666`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:hahayo666`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GitHub ID: Yhx888 Open-source Representative Work: 📷https://t.co/Nu4uJnc9Rk LocoVLA is a reproducibility-first, 58-lesson open-source course totally built by agent. I'd love to test DeepSeek Harness on real tasks and give reproducible feedback. Thanks!
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Yhx888/LocoVLA](https://github.com/Yhx888/LocoVLA) | 6 | 2026-07-24 | 2026-07-25 | Python | likely_owner | LocoVLA - Learn robot control, RL and VLA on a wheeled biped (Upkie + MuJoCo). 58-lesson open course |
+| [Yhx888/LocoVLA](https://github.com/Yhx888/LocoVLA) | 6 | 2026-07-24 | 2026-07-25 | Python | 疑似作者 | LocoVLA - Learn robot control, RL and VLA on a wheeled biped (Upkie + MuJoCo). 58-lesson open course |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,41 +1,40 @@
-# Contributing
+# 贡献指南
 
-Thank you for helping maintain the archive. Contributions should improve traceability and readability without changing the developer-first model.
+感谢你帮助维护这份档案。贡献的目标是提升可追溯性和可读性，同时**不改变“开发者为中心”的数据模型**。
 
-## Data Rules
+## 数据规则
 
-1. Treat `data/applicants.json` as the canonical dataset. A developer is the top-level record; projects belong inside `representative_projects`.
-2. Preserve the exact X handle from the supplied source. Merge records only when the source gives the same handle; do not guess that two aliases are the same person.
-3. Fill `github_username` only when the source explicitly maps the X identity to that GitHub identity. A repository owner is not proof of authorship.
-4. Use `null` for unknown facts and `unverified` for a source-listed item that could not be confirmed in the source report. Do not silently delete uncertainty.
-5. Mutable metrics (stars, forks, language, push times) belong only under `github_metrics` with a `captured_at` timestamp. Never present them as live without re-running the snapshot scripts.
-6. Every new fact needs a `source` reference containing the local document, section, and line (or another stable local reference).
+1. `data/applicants.json` 是权威数据集。开发者是顶层记录，项目放在 `representative_projects` 内。
+2. 严格保留来源中的 X 账号原文；只有来源给出相同账号时才合并记录，**不要猜测两个别名是同一个人**。
+3. 只有来源显式把 X 身份映射到 GitHub 身份时才填写 `github_username`。仓库 owner 不是作者证明。
+4. 未知事实用 `null`，来源提到但无法确认的用 `unverified`。不要悄悄删除不确定性。
+5. 可变指标（Stars、Fork、语言、push 时间）只放在 `github_metrics` 里并带 `captured_at`。未经重新快照，不得把它们当作实时值展示。
+6. 每条新事实都需要 `source` 引用（本地文档、章节、行号或其他稳定引用）。
 
-## Recommended Workflow
+## 推荐工作流
 
-1. Prefer updating sources (`raw-data/x/replies.json` or the frozen Markdown) then regenerating:
+1. 优先更新来源层（`raw-data/x/replies.json` 或冻结的 Markdown），然后重新生成：
 
    ```sh
-   npm run build            # records + developer pages
-   npm run enrich           # base GitHub metrics for uncached repos (needs `gh`)
-   npm run enrich:deep      # deep GitHub fields (no git clone)
-   npm run offline          # completion + confidence + finalize
-   npm run prep-showcase    # showcase package
-   npm run check            # validate + tests
+   npm run build            # 记录 + 开发者页
+   npm run enrich           # 未缓存仓库的 GitHub 基础指标（需要 `gh`）
+   npm run enrich:deep      # 深度 GitHub 字段（不 clone）
+   npm run offline          # 补全 + 置信度 + 定稿
+   npm run prep-showcase    # 展示包
+   npm run check            # 校验 + 测试
    ```
 
-   The whole chain is also available as `npm run refresh`. With the current
-   snapshot the GitHub steps are cache-aware and make zero API calls.
+   整条链也可用 `npm run refresh` 一条命令完成。当前快照下 GitHub 步骤有缓存保护，不会产生 API 调用。
 
-2. Or edit `data/applicants.json` first, then the matching file under `developers/` and the auxiliary `data/projects.json`.
-3. Run validation and tests before committing:
+2. 或者先改 `data/applicants.json`，再同步修改 `developers/` 下对应页面和辅助的 `data/projects.json`。
+3. 提交前必须跑校验和测试：
 
    ```sh
    npm run check
    ```
 
-4. Explain any count change and include the source citation.
+4. 任何数量变化都要在提交说明中解释，并附来源引用。
 
-## Scope
+## 范围
 
-This repository is a static community archive. It is not a scraper, crawler, bot, data-collection service, or DeepSeek product. Do not add network-fetching code or silently refresh external metrics. Future data refreshes should be proposed as a separate, reviewed change with an identified source snapshot.
+本仓库是静态社区档案，不是爬虫、抓取服务、数据收集服务或 DeepSeek 产品。不要添加联网抓取代码，也不要悄悄刷新外部指标。未来的数据刷新应作为独立的、经过评审的变更提交，并注明来源快照。

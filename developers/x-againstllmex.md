@@ -1,25 +1,25 @@
 # against llm mediocrity
 
-## Profile
+## 档案
 
 - X: @againstllmex
 - GitHub: [wxy2ab](https://github.com/wxy2ab)
-- Developer ID: `x:againstllmex`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:againstllmex`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi github id：wxy2ab project 1:https://t.co/7P5tTqQpEi project 2:https://t.co/gDlvGY6vxw sgar的hardness是基于对抗llm平庸的理论，和几千项受控实验开发的。 比如，为什么 plan-stage（多step）-audit-replan 迭代 优于plan-step1-audit-replan-迭代 https://t.co/U4DAEa06zW
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [wxy2ab/sgar](https://github.com/wxy2ab/sgar) | 4 | 2026-06-26 | 2026-08-02 | Python | likely_owner | SGAR is an embedded, long-running coding agent that you can drop into your project, making it self-i |
-| [wxy2ab/against-llm-mediocrity](https://github.com/wxy2ab/against-llm-mediocrity) | 2 | 2026-06-03 | 2026-08-01 | TypeScript | likely_owner | Against LLM Mediocrity is dedicated to resisting LLM autoregressive mediocrity and improving edge pe |
+| [wxy2ab/sgar](https://github.com/wxy2ab/sgar) | 4 | 2026-06-26 | 2026-08-02 | Python | 疑似作者 | SGAR is an embedded, long-running coding agent that you can drop into your project, making it self-i |
+| [wxy2ab/against-llm-mediocrity](https://github.com/wxy2ab/against-llm-mediocrity) | 2 | 2026-06-03 | 2026-08-01 | TypeScript | 疑似作者 | Against LLM Mediocrity is dedicated to resisting LLM autoregressive mediocrity and improving edge pe |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # 陈硕
 
-## Profile
+## 档案
 
 - X: @ChenshuoAI
 - GitHub: [agentdev88](https://github.com/agentdev88)
-- Developer ID: `x:ChenshuoAI`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:ChenshuoAI`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 我对 Agent Harness 很感兴趣，想参加 DeepSeek Harness 内测。GitHub id：agentdev88，代表作：https://t.co/4LED0dzQ6w
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [agentdev88/agent-harness-core](https://github.com/agentdev88/agent-harness-core) | — | — | — | — | likely_owner |  |
+| [agentdev88/agent-harness-core](https://github.com/agentdev88/agent-harness-core) | — | — | — | — | 疑似作者 |  |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

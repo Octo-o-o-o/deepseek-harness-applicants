@@ -1,24 +1,24 @@
 # Diwakar Ray Yadav
 
-## Profile
+## 档案
 
 - X: @Norwakar
 - GitHub: [Diwak4r](https://github.com/Diwak4r)
-- Developer ID: `x:Norwakar`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:Norwakar`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi Hi! I'd love to join the DeepSeek Harness beta. GitHub: @Diwak4r Representative project: Agent Cowork — https://t.co/6JEYKTbelm I'm happy to test agent workflows, report issues, and provide feedback. Looking forward to it!
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Diwak4r/agent-coworker](https://github.com/Diwak4r/agent-coworker) | 0 | 2026-03-09 | 2026-07-08 | — | fork | Terminal-first coworker agent (Bun + OpenTUI) |
+| [Diwak4r/agent-coworker](https://github.com/Diwak4r/agent-coworker) | 0 | 2026-03-09 | 2026-07-08 | — | Fork | Terminal-first coworker agent (Bun + OpenTUI) |
 
-## Notes
+## 备注
 
 - github_username filled offline from explicit reply/profile text patterns.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

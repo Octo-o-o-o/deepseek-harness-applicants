@@ -1,24 +1,24 @@
 # ikun11451
 
-## Profile
+## 档案
 
 - X: @ikun11451ikun
 - GitHub: [ikun-1145141](https://github.com/ikun-1145141)
-- Developer ID: `x:ikun11451ikun`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:ikun11451ikun`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > GitHub ID： ikun-1145141 https://github.com/MoFox-Studio/Neo-MoFox
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [MoFox-Studio/Neo-MoFox](https://github.com/MoFox-Studio/Neo-MoFox) | 86 | 2026-01-28 | 2026-08-02 | Python | org_repo_submitter | 一个全新重构的 AI 聊天机器人框架，它的目标不仅仅是回答问题， |
+| [MoFox-Studio/Neo-MoFox](https://github.com/MoFox-Studio/Neo-MoFox) | 86 | 2026-01-28 | 2026-08-02 | Python | 组织仓库提交者 | 一个全新重构的 AI 聊天机器人框架，它的目标不仅仅是回答问题， |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

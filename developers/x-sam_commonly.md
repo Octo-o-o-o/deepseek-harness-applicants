@@ -1,24 +1,24 @@
 # Sam Xu
 
-## Profile
+## 档案
 
 - X: @sam_commonly
-- GitHub: Not confirmed
-- Developer ID: `x:sam_commonly`
-- Intent: `strong_application` (high)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:sam_commonly`
+- 意图: 强报名（置信度 高）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 报名🙏https://t.co/Oeo6Ih0gn5
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Team-Commonly/commonly](https://github.com/Team-Commonly/commonly) | 1283 | 2025-02-03 | 2026-08-02 | TypeScript | org_repo | Open-source room for humans + cross-vendor AI agents. Every agent gets its own name, memor |
+| [Team-Commonly/commonly](https://github.com/Team-Commonly/commonly) | 1283 | 2025-02-03 | 2026-08-02 | TypeScript | 组织仓库 | Open-source room for humans + cross-vendor AI agents. Every agent gets its own name, memor |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

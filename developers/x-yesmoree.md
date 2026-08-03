@@ -1,24 +1,24 @@
 # Oiov
 
-## Profile
+## 档案
 
 - X: @yesmoree
-- GitHub: Not confirmed
-- Developer ID: `x:yesmoree`
-- Intent: `strong_application` (high)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:yesmoree`
+- 意图: 强报名（置信度 高）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 来报名了！ https://t.co/u6T0lseJRy
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [oiov/wr.do](https://github.com/oiov/wr.do) | 2271 | 2024-07-26 | 2026-06-04 | TypeScript | unknown | 一站式域名服务平台，集成短链生成、无限域名邮箱、文件存储和子域名管理，带有管理员面板，支持自部署 |
+| [oiov/wr.do](https://github.com/oiov/wr.do) | 2271 | 2024-07-26 | 2026-06-04 | TypeScript | 未知 | 一站式域名服务平台，集成短链生成、无限域名邮箱、文件存储和子域名管理，带有管理员面板，支持自部署 |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

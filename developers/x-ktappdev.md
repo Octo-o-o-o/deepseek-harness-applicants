@@ -1,24 +1,24 @@
 # Ken Taylor
 
-## Profile
+## 档案
 
 - X: @ktappdev
 - GitHub: [ktappdev](https://github.com/ktappdev)
-- Developer ID: `x:ktappdev`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:ktappdev`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi Github ID: ktappdev Project: https://t.co/NOaP7uthKe
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [ktappdev/contexting](https://github.com/ktappdev/contexting) | 0 | 2026-03-01 | 2026-07-13 | Go | likely_owner | A fast, deterministic codebase indexer that maps natural-language queries to project files |
+| [ktappdev/contexting](https://github.com/ktappdev/contexting) | 0 | 2026-03-01 | 2026-07-13 | Go | 疑似作者 | A fast, deterministic codebase indexer that maps natural-language queries to project files |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # Chengjie Fu
 
-## Profile
+## 档案
 
 - X: @Chengjie_Fu
 - GitHub: [JieNEUer](https://github.com/JieNEUer)
-- Developer ID: `x:Chengjie_Fu`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:Chengjie_Fu`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi Github ID: JieNEUer Representative open-source work: https://t.co/zZQAKtTiUM ActionLens offers a low-intrusion governance plane for agent harnesses, ensuring tool-call safety, recovery, and auditability through uncertainty fencing, idempotency, and immutable evidence chai
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [JieNEUer/ActionLens](https://github.com/JieNEUer/ActionLens) | 2 | 2026-06-21 | 2026-07-31 | Python | likely_owner | ActionLens — the tool-governance layer for AI agents. Framework-agnostic, one decorator, one depende |
+| [JieNEUer/ActionLens](https://github.com/JieNEUer/ActionLens) | 2 | 2026-06-21 | 2026-07-31 | Python | 疑似作者 | ActionLens — the tool-governance layer for AI agents. Framework-agnostic, one decorator, one depende |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # xiaoyu
 
-## Profile
+## 档案
 
 - X: @zhongxingyuyes
 - GitHub: [KunAgent](https://github.com/KunAgent)
-- Developer ID: `x:zhongxingyuyes`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:zhongxingyuyes`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > https://github.com/KunAgent/Kun
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [KunAgent/Kun](https://github.com/KunAgent/Kun) | 5615 | 2026-05-21 | 2026-08-02 | TypeScript | likely_owner | Local-first AI agent workspace for coding, writing, design, research, and automation --- o |
+| [KunAgent/Kun](https://github.com/KunAgent/Kun) | 5615 | 2026-05-21 | 2026-08-02 | TypeScript | 疑似作者 | Local-first AI agent workspace for coding, writing, design, research, and automation --- o |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

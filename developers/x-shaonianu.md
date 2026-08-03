@@ -1,22 +1,22 @@
 # 少年游
 
-## Profile
+## 档案
 
 - X: @shaonianu
 - GitHub: [shaonianu-ab](https://github.com/shaonianu-ab)
-- Developer ID: `x:shaonianu`
-- Intent: `profile_only` (medium)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:shaonianu`
+- 意图: 仅主页（置信度 中）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 您好，非 GitHub 大项目作者，但有多个开源小项目，均 vibecoding by codex。真诚希望获得内测。感谢。 GitHub id：shaonianu-ab
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

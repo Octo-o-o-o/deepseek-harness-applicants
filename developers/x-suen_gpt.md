@@ -1,24 +1,24 @@
 # CreatAlpha
 
-## Profile
+## 档案
 
 - X: @suen_gpt
-- GitHub: Not confirmed
-- Developer ID: `x:suen_gpt`
-- Intent: `strong_application` (high)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:suen_gpt`
+- 意图: 强报名（置信度 高）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi https://t.co/5uaSLD5aVB 携带个人丑作来报名，希望参加 deepseek 内测，谢谢！
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [SUNRNEHUI/agent-reliability-harness](https://github.com/SUNRNEHUI/agent-reliability-harness) | 2 | 2026-04-23 | 2026-08-02 | Python | unknown | Policy-driven execution harness for reliable, cost-aware AI coding agents — proportional routing, bo |
+| [SUNRNEHUI/agent-reliability-harness](https://github.com/SUNRNEHUI/agent-reliability-harness) | 2 | 2026-04-23 | 2026-08-02 | Python | 未知 | Policy-driven execution harness for reliable, cost-aware AI coding agents — proportional routing, bo |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

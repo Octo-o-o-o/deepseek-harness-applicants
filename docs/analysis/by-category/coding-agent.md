@@ -2,117 +2,117 @@
 
 共 **112** 个不重复仓库。
 
-| Project | Stars | Lang | Applicant | Role | Relevance |
-|---|---:|---|---|---|---|
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 83268 | TypeScript | @JoyLi629 | org_repo | high |
-| [santifer/career-ops](https://github.com/santifer/career-ops) | 62573 | JavaScript | @luochenkafei | unknown | high |
-| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 29298 | Go | @qinhaoxian70186 | self_reported_contributor | high |
-| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 26530 | TypeScript | @HeyangBaikal | org_repo | high |
-| [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | 23713 | TypeScript | @trevin | likely_owner | high |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 21376 | TypeScript | @o0x80t | likely_owner | high |
-| [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 14720 | TypeScript | @Puzhen_h0 | org_repo | high |
-| [DerekYRC/mini-spring](https://github.com/DerekYRC/mini-spring) | 6371 | Java | @PlanB4Freedom | likely_owner | medium |
-| [oiov/wr.do](https://github.com/oiov/wr.do) | 2271 | TypeScript | @yesmoree | unknown | medium |
-| [DeadWaveWave/opencove](https://github.com/DeadWaveWave/opencove) | 1550 | TypeScript | @DeadWaveWave | likely_owner | high |
-| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | 1466 | TypeScript | @kenryu42 | likely_owner | high |
-| [Vizards/deepseek-v4-for-copilot](https://github.com/Vizards/deepseek-v4-for-copilot) | 1272 | TypeScript | @Philomilan | likely_owner | high |
-| [weiesky/cc-viewer](https://github.com/weiesky/cc-viewer) | 1056 | JavaScript | @weiesky | likely_owner | medium |
-| [usewhale/whale](https://github.com/usewhale/whale) | 965 | Go | @shayne_snape | org_repo | high |
-| [vinhnx/VTCode](https://github.com/vinhnx/VTCode) | 783 | Rust | @vinhnx | likely_owner | high |
-| [KylinMountain/TradingAgents-AShare](https://github.com/KylinMountain/TradingAgents-AShare) | 745 | Python | @Benda95787 | likely_owner | high |
-| [loocor/codmate](https://github.com/loocor/codmate) | 668 | Swift | @umatedotai | unknown | high |
-| [AntigmaLabs/ante-preview](https://github.com/AntigmaLabs/ante-preview) | 584 | Rust | @NoCommas | likely_owner | high |
-| [huangruiteng/loopx](https://github.com/huangruiteng/loopx) | 518 | Python | @huangruiteng | likely_owner | high |
-| [echoVic/orca-agent](https://github.com/echoVic/orca-agent) | 497 | Rust | @echo_vic | non_owner_link | high |
-| [Ancienttwo/repo-harness](https://github.com/Ancienttwo/repo-harness) | 401 | TypeScript | @0xAncientTwo | likely_owner | high |
-| [addsumtech/slides_maker](https://github.com/addsumtech/slides_maker) | 351 | Python | @xiaomanotes | org_repo | high |
-| [sigcli/sigcli](https://github.com/sigcli/sigcli) | 277 | TypeScript | @JiweiYuan | org_repo_submitter | high |
-| [aqua5230/usage](https://github.com/aqua5230/usage) | 276 | Python | @lollapalooza88 | likely_owner | high |
-| [Peiiii/nextclaw](https://github.com/Peiiii/nextclaw) | 248 | TypeScript | @XiaotiaoWang | likely_owner | high |
-| [shixin-guo/picot](https://github.com/shixin-guo/picot) | 215 | JavaScript | @gzponline | fork | high |
-| [jianglin-code/android-virtualcamera](https://github.com/jianglin-code/android-virtualcamera) | 172 | C++ | @jingln25937416 | likely_owner | medium |
-| [yologdev/yoagent](https://github.com/yologdev/yoagent) | 172 | Rust | @yuanhao | unknown | high |
-| [Zhenyu98/codex-chatgpt-bridge](https://github.com/Zhenyu98/codex-chatgpt-bridge) | 161 | PowerShell | @EchoNoteAI | likely_owner | high |
-| [huiliyi37/Tianshu-Tui](https://github.com/huiliyi37/Tianshu-Tui) | 158 | TypeScript | @Misiak_yc | likely_owner | high |
-| [Lianues/Lim-Code](https://github.com/Lianues/Lim-Code) | 149 | TypeScript | @Moebl4ck | non_owner_link | high |
-| [zqiren/Orbital](https://github.com/zqiren/Orbital) | 125 | Python | @keane42443 | likely_owner | high |
-| [EYHN/kwwk](https://github.com/EYHN/kwwk) | 122 | Swift | @EEEEYHN | likely_owner | high |
-| [minghinmatthewlam/openbench](https://github.com/minghinmatthewlam/openbench) | 117 | Python | @mattlam_ | likely_owner | high |
-| [TabbyML/pochi](https://github.com/TabbyML/pochi) | 116 | TypeScript | @exunl | org_repo | high |
-| [thinkany-ai/dscode](https://github.com/thinkany-ai/dscode) | 110 | TypeScript | @idoubicc | likely_owner | high |
-| [Dimon94/dverity](https://github.com/Dimon94/dverity) | 110 | JavaScript | @Scott__D | likely_owner | high |
-| [Menfre01/waveloom](https://github.com/Menfre01/waveloom) | 105 | Go | @menfrexu | likely_owner | high |
-| [Sma1lboy/kobe](https://github.com/Sma1lboy/kobe) | 93 | TypeScript | @Sma1lboy | unknown | high |
-| [zhuzhaoyun/Molio](https://github.com/zhuzhaoyun/Molio) | 90 | TypeScript | @yosn883271 | likely_owner | high |
-| [PzMNo1/PzMCiphertool](https://github.com/PzMNo1/PzMCiphertool) | 74 | JavaScript | @VanLaw1661942 | likely_owner | high |
-| [lloydzhou/bash-agent](https://github.com/lloydzhou/bash-agent) | 72 | C | @lloydzhou1210 | likely_owner | high |
-| [DaviRain-Su/hyper-grok-build](https://github.com/DaviRain-Su/hyper-grok-build) | 57 | Rust | @DaviRainivaa | fork | high |
-| [ZacharyZhang-NY/Kigi-CLI](https://github.com/ZacharyZhang-NY/Kigi-CLI) | 54 | Rust | @Zachary_haha | unknown | high |
-| [modelzen/feishu-codex-bridge](https://github.com/modelzen/feishu-codex-bridge) | 48 | TypeScript | @Sixerpig | org_repo_submitter | high |
-| [lwmxiaobei/xbcode](https://github.com/lwmxiaobei/xbcode) | 47 | TypeScript | @linxiaobei888 | likely_owner | high |
-| [gantrol/AgentController](https://github.com/gantrol/AgentController) | 34 | C# | @gantrols | likely_owner | high |
-| [CodingThrust/problem-reductions](https://github.com/CodingThrust/problem-reductions) | 34 | Rust | @GiggleLiu | org_repo_submitter | high |
-| [ccwbb78/mimo-code-Multimodal-integration](https://github.com/ccwbb78/mimo-code-Multimodal-integration) | 34 | TypeScript | @Gracefeejt | likely_owner | high |
-| [linxule/kimi-plugin-cc](https://github.com/linxule/kimi-plugin-cc) | 28 | TypeScript | @LinXule | likely_owner | high |
-| [xaixapi/xai](https://github.com/xaixapi/xai) | 26 | — | @xaixagent | likely_owner | high |
-| [147228/whitelabel-claude](https://github.com/147228/whitelabel-claude) | 22 | JavaScript | @BingnanX | likely_owner | high |
-| [yuanlang12/Kite](https://github.com/yuanlang12/Kite) | 19 | TypeScript | @yuanlang01 | unknown | medium |
-| [BCS1037/codian](https://github.com/BCS1037/codian) | 18 | TypeScript | @bcs1037 | unknown | high |
-| [felixzhang-glitch/codeClaw](https://github.com/felixzhang-glitch/codeClaw) | 18 | Python | @nr8_sw | likely_owner | high |
-| [zhangle1/AiAgent](https://github.com/zhangle1/AiAgent) | 13 | C# | @LZhangle398892 | likely_owner | high |
-| [taxueseek/kimix](https://github.com/taxueseek/kimix) | 12 | Rust | @TaXue2025 | unknown | high |
-| [zwrong/pi-discuss-mode](https://github.com/zwrong/pi-discuss-mode) | 11 | TypeScript | @Vinen77 | likely_owner | high |
-| [geminixiang/mikan](https://github.com/geminixiang/mikan) | 7 | TypeScript | @geminixiang | likely_owner | high |
-| [Bald0Wang/whale-cli](https://github.com/Bald0Wang/whale-cli) | 7 | HTML | @wangyiming34110 | likely_owner | high |
-| [heimoshuiyu/opencode](https://github.com/heimoshuiyu/opencode) | 5 | TypeScript | @heimoshuiyu | fork | high |
-| [lznauy/NekoCode](https://github.com/lznauy/NekoCode) | 5 | Go | @inaho22369528 | self_reported_contributor | high |
-| [ChisaAlter/ChisaCode](https://github.com/ChisaAlter/ChisaCode) | 4 | TypeScript | @a114477652 | likely_owner | high |
-| [wxy2ab/sgar](https://github.com/wxy2ab/sgar) | 4 | Python | @againstllmex | likely_owner | high |
-| [Yorha9e/oh-my-kimi-code](https://github.com/Yorha9e/oh-my-kimi-code) | 4 | TypeScript | @ChiwenHu24260 | likely_owner | high |
-| [hxs996-beep/deepAct](https://github.com/hxs996-beep/deepAct) | 4 | Go | @exchanghz | likely_owner | high |
-| [GrayCodeAI/hawk](https://github.com/GrayCodeAI/hawk) | 4 | Go | @Lakshman2302 | org_repo_submitter | high |
-| [XiaomingX/mimofan](https://github.com/XiaomingX/mimofan) | 4 | Rust | @seclink | likely_owner | high |
-| [ayusrjn/lambda-agent](https://github.com/ayusrjn/lambda-agent) | 3 | Python | @ayusrjn | likely_owner | high |
-| [codeAnqiang-ma/ocr-deepseek-proxy](https://github.com/codeAnqiang-ma/ocr-deepseek-proxy) | 3 | JavaScript | @mishitrxio | unknown | medium |
-| [TTTPOB/jcli](https://github.com/TTTPOB/jcli) | 3 | Python | @tttpob | likely_owner | high |
-| [drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-100pct-Abliterated-Dual-DGX-Sparks](https://github.com/drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-100pct-Abliterated-Dual-DGX-Sparks) | 3 | Python | @u1tra_instinct | likely_owner | high |
-| [shin4/mio](https://github.com/shin4/mio) | 3 | TypeScript | @Yunyaolong | likely_owner | high |
-| [Mashiro2000/We0Code](https://github.com/Mashiro2000/We0Code) | 2 | Python | @amashiro2233 | likely_owner | high |
-| [yuanchenglu/oh-my-deepseek-harness](https://github.com/yuanchenglu/oh-my-deepseek-harness) | 2 | Python | @bluth111 | unknown | high |
-| [SUNRNEHUI/agent-reliability-harness](https://github.com/SUNRNEHUI/agent-reliability-harness) | 2 | Python | @suen_gpt | unknown | high |
-| [tuxi/code-agent](https://github.com/tuxi/code-agent) | 2 | Go | @thebitcode | likely_owner | high |
-| [Lancetwang/friday](https://github.com/Lancetwang/friday) | 2 | Python | @zaizwk | likely_owner | high |
-| [xyanrch1024/Codis](https://github.com/xyanrch1024/Codis) | 1 | C++ | @cheng30324609 | unknown | high |
-| [llmrust/llmrust](https://github.com/llmrust/llmrust) | 1 | Rust | @gousenxs | likely_owner | high |
-| [karhuzin-lgtm/claude-budget-guard](https://github.com/karhuzin-lgtm/claude-budget-guard) | 1 | Python | @karhuzin | likely_owner | high |
-| [karhuzin-lgtm/crosscheck](https://github.com/karhuzin-lgtm/crosscheck) | 1 | Python | @karhuzin | likely_owner | high |
-| [KomorebiLabs/Klaude-Code](https://github.com/KomorebiLabs/Klaude-Code) | 1 | TypeScript | @KomorebiK52928 | unknown | high |
-| [octyean/lystar-agent](https://github.com/octyean/lystar-agent) | 1 | TypeScript | @LiteasyYean | unknown | high |
-| [shiyuanecho/Seegent](https://github.com/shiyuanecho/Seegent) | 1 | HTML | @MeXminder | likely_owner | high |
-| [nolotus/nolo-cli](https://github.com/nolotus/nolo-cli) | 1 | TypeScript | @nolotus2 | likely_owner | high |
-| [oines/astral-code](https://github.com/oines/astral-code) | 1 | Rust | @oines_ | likely_owner | high |
-| [HaoyueQin/DeepSeek-Reasonix](https://github.com/HaoyueQin/DeepSeek-Reasonix) | 1 | Go | @QiLan61064 | fork | high |
-| [yysf1949/deepwhale](https://github.com/yysf1949/deepwhale) | 1 | TypeScript | @Study_Python | likely_owner | high |
-| [Viking602/azem](https://github.com/Viking602/azem) | 1 | Go | @Viking2333 | unknown | high |
-| [VIONWILLIAMS/agent-os-harness](https://github.com/VIONWILLIAMS/agent-os-harness) | 1 | TypeScript | @vw_acc | likely_owner | high |
-| [zkwasm/concord-agent](https://github.com/zkwasm/concord-agent) | 0 | JavaScript | @agentemergence | likely_owner | high |
-| [249469326i-lang/api-monitor](https://github.com/249469326i-lang/api-monitor) | 0 | Python | @AOTEMAN921 | likely_owner | medium |
-| [CisaSettle/bluffking](https://github.com/CisaSettle/bluffking) | 0 | Rust | @BluffKingAI | likely_owner | medium |
-| [yuanchenglu/deepcode](https://github.com/yuanchenglu/deepcode) | 0 | TypeScript | @bluth111 | unknown | high |
-| [yuanchenglu/deepseek_runtime](https://github.com/yuanchenglu/deepseek_runtime) | 0 | Python | @bluth111 | fork | high |
-| [praxstack/agent-org](https://github.com/praxstack/agent-org) | 0 | Shell | @ByteByByteSrSDE | likely_owner | high |
-| [ishowshao/tinker](https://github.com/ishowshao/tinker) | 0 | TypeScript | @ByteNeon | likely_owner | high |
-| [Charleyli925/PageRoot](https://github.com/Charleyli925/PageRoot) | 0 | JavaScript | @Charley_lzx | likely_owner | high |
-| [naklitechie/ntkit](https://github.com/naklitechie/ntkit) | 0 | — | @chirag | likely_owner | high |
-| [seek-hope/pi-ex](https://github.com/seek-hope/pi-ex) | 0 | TypeScript | @guangye73789 | fork | high |
-| [JackWPP/fox-say](https://github.com/JackWPP/fox-say) | 0 | Python | @JackWan85570022 | likely_owner | medium |
-| [jenningsloy318/super-dev-plugin](https://github.com/jenningsloy318/super-dev-plugin) | 0 | JavaScript | @KyleLBY | likely_owner | high |
-| [jenningsloy318/pi-super-dev](https://github.com/jenningsloy318/pi-super-dev) | 0 | TypeScript | @KyleLBY | likely_owner | high |
-| [leisc/cli-chat](https://github.com/leisc/cli-chat) | 0 | Python | @LouisSu5825349 | likely_owner | high |
-| [green-dalii/pi-shift-router](https://github.com/green-dalii/pi-shift-router) | 0 | TypeScript | @myGreenerDalii | likely_owner | high |
-| [xuex991/issue-path-router](https://github.com/xuex991/issue-path-router) | 0 | Python | @ootR77013489 | likely_owner | high |
-| [quark-zju/opencode](https://github.com/quark-zju/opencode) | 0 | TypeScript | @Quark_zju | fork | high |
-| [leosongwei/Trilobite](https://github.com/leosongwei/Trilobite) | 0 | Python | @SaladTea | unknown | high |
-| [TongDucThanhNam/eragear-code-copilot](https://github.com/TongDucThanhNam/eragear-code-copilot) | 0 | TypeScript | @tongducthanhnam | likely_owner | high |
-| [uset82/thedelegator](https://github.com/uset82/thedelegator) | 0 | JavaScript | @uset82 | likely_owner | high |
-| [iannil/codecoder](https://github.com/iannil/codecoder) | 0 | Rust | @Zhurongx | unknown | high |
+| 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
+|---|---:|---|---|---|---|---|---|
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 83268 | TypeScript | @JoyLi629 | 组织仓库 | 高 | 2026-04-28 | 2026-08-03 |
+| [santifer/career-ops](https://github.com/santifer/career-ops) | 62573 | JavaScript | @luochenkafei | 未知 | 高 | 2026-04-04 | 2026-08-03 |
+| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 29298 | Go | @qinhaoxian70186 | 自称贡献者 | 高 | 2026-04-21 | 2026-08-03 |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 26530 | TypeScript | @HeyangBaikal | 组织仓库 | 高 | 2025-06-26 | 2026-08-03 |
+| [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | 23713 | TypeScript | @trevin | 疑似作者 | 高 | 2025-10-09 | 2026-08-02 |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 21376 | TypeScript | @o0x80t | 疑似作者 | 高 | 2025-12-31 | 2026-08-03 |
+| [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 14720 | TypeScript | @Puzhen_h0 | 组织仓库 | 高 | 2025-07-29 | 2026-08-01 |
+| [DerekYRC/mini-spring](https://github.com/DerekYRC/mini-spring) | 6371 | Java | @PlanB4Freedom | 疑似作者 | 中 | 2020-11-17 | 2026-07-03 |
+| [oiov/wr.do](https://github.com/oiov/wr.do) | 2271 | TypeScript | @yesmoree | 未知 | 中 | 2024-07-26 | 2026-06-04 |
+| [DeadWaveWave/opencove](https://github.com/DeadWaveWave/opencove) | 1550 | TypeScript | @DeadWaveWave | 疑似作者 | 高 | 2026-03-09 | 2026-08-01 |
+| [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | 1466 | TypeScript | @kenryu42 | 疑似作者 | 高 | 2025-12-25 | 2026-07-31 |
+| [Vizards/deepseek-v4-for-copilot](https://github.com/Vizards/deepseek-v4-for-copilot) | 1272 | TypeScript | @Philomilan | 疑似作者 | 高 | 2026-04-24 | 2026-07-29 |
+| [weiesky/cc-viewer](https://github.com/weiesky/cc-viewer) | 1056 | JavaScript | @weiesky | 疑似作者 | 中 | 2026-02-17 | 2026-08-02 |
+| [usewhale/whale](https://github.com/usewhale/whale) | 965 | Go | @shayne_snape | 组织仓库 | 高 | 2026-05-06 | 2026-07-18 |
+| [vinhnx/VTCode](https://github.com/vinhnx/VTCode) | 783 | Rust | @vinhnx | 疑似作者 | 高 | 2025-08-29 | 2026-08-03 |
+| [KylinMountain/TradingAgents-AShare](https://github.com/KylinMountain/TradingAgents-AShare) | 745 | Python | @Benda95787 | 疑似作者 | 高 | 2026-03-02 | 2026-08-01 |
+| [loocor/codmate](https://github.com/loocor/codmate) | 668 | Swift | @umatedotai | 未知 | 高 | 2025-10-17 | 2026-03-31 |
+| [AntigmaLabs/ante-preview](https://github.com/AntigmaLabs/ante-preview) | 584 | Rust | @NoCommas | 疑似作者 | 高 | 2025-12-23 | 2026-08-01 |
+| [huangruiteng/loopx](https://github.com/huangruiteng/loopx) | 518 | Python | @huangruiteng | 疑似作者 | 高 | 2026-05-31 | 2026-08-02 |
+| [echoVic/orca-agent](https://github.com/echoVic/orca-agent) | 497 | Rust | @echo_vic | 非作者链接 | 高 | 2026-06-05 | 2026-08-03 |
+| [Ancienttwo/repo-harness](https://github.com/Ancienttwo/repo-harness) | 401 | TypeScript | @0xAncientTwo | 疑似作者 | 高 | 2026-03-19 | 2026-08-03 |
+| [addsumtech/slides_maker](https://github.com/addsumtech/slides_maker) | 351 | Python | @xiaomanotes | 组织仓库 | 高 | 2026-06-14 | 2026-08-03 |
+| [sigcli/sigcli](https://github.com/sigcli/sigcli) | 277 | TypeScript | @JiweiYuan | 组织仓库提交者 | 高 | 2026-04-18 | 2026-08-03 |
+| [aqua5230/usage](https://github.com/aqua5230/usage) | 276 | Python | @lollapalooza88 | 疑似作者 | 高 | 2026-05-17 | 2026-08-02 |
+| [Peiiii/nextclaw](https://github.com/Peiiii/nextclaw) | 248 | TypeScript | @XiaotiaoWang | 疑似作者 | 高 | 2026-02-10 | 2026-08-02 |
+| [shixin-guo/picot](https://github.com/shixin-guo/picot) | 215 | JavaScript | @gzponline | Fork | 高 | 2026-05-21 | 2026-08-03 |
+| [jianglin-code/android-virtualcamera](https://github.com/jianglin-code/android-virtualcamera) | 172 | C++ | @jingln25937416 | 疑似作者 | 中 | 2021-08-23 | 2024-12-01 |
+| [yologdev/yoagent](https://github.com/yologdev/yoagent) | 172 | Rust | @yuanhao | 未知 | 高 | 2026-02-16 | 2026-07-29 |
+| [Zhenyu98/codex-chatgpt-bridge](https://github.com/Zhenyu98/codex-chatgpt-bridge) | 161 | PowerShell | @EchoNoteAI | 疑似作者 | 高 | 2026-06-22 | 2026-07-30 |
+| [huiliyi37/Tianshu-Tui](https://github.com/huiliyi37/Tianshu-Tui) | 158 | TypeScript | @Misiak_yc | 疑似作者 | 高 | 2026-06-09 | 2026-08-02 |
+| [Lianues/Lim-Code](https://github.com/Lianues/Lim-Code) | 149 | TypeScript | @Moebl4ck | 非作者链接 | 高 | 2025-12-18 | 2026-05-31 |
+| [zqiren/Orbital](https://github.com/zqiren/Orbital) | 125 | Python | @keane42443 | 疑似作者 | 高 | 2026-03-07 | 2026-08-02 |
+| [EYHN/kwwk](https://github.com/EYHN/kwwk) | 122 | Swift | @EEEEYHN | 疑似作者 | 高 | 2026-04-17 | 2026-08-03 |
+| [minghinmatthewlam/openbench](https://github.com/minghinmatthewlam/openbench) | 117 | Python | @mattlam_ | 疑似作者 | 高 | 2026-06-19 | 2026-08-03 |
+| [TabbyML/pochi](https://github.com/TabbyML/pochi) | 116 | TypeScript | @exunl | 组织仓库 | 高 | 2025-08-20 | 2026-08-03 |
+| [thinkany-ai/dscode](https://github.com/thinkany-ai/dscode) | 110 | TypeScript | @idoubicc | 疑似作者 | 高 | 2026-07-31 | 2026-08-03 |
+| [Dimon94/dverity](https://github.com/Dimon94/dverity) | 110 | JavaScript | @Scott__D | 疑似作者 | 高 | 2025-09-17 | 2026-07-20 |
+| [Menfre01/waveloom](https://github.com/Menfre01/waveloom) | 105 | Go | @menfrexu | 疑似作者 | 高 | 2026-06-24 | 2026-08-03 |
+| [Sma1lboy/kobe](https://github.com/Sma1lboy/kobe) | 93 | TypeScript | @Sma1lboy | 未知 | 高 | 2026-05-09 | 2026-08-02 |
+| [zhuzhaoyun/Molio](https://github.com/zhuzhaoyun/Molio) | 90 | TypeScript | @yosn883271 | 疑似作者 | 高 | 2026-06-04 | 2026-08-03 |
+| [PzMNo1/PzMCiphertool](https://github.com/PzMNo1/PzMCiphertool) | 74 | JavaScript | @VanLaw1661942 | 疑似作者 | 高 | 2025-02-17 | 2026-07-24 |
+| [lloydzhou/bash-agent](https://github.com/lloydzhou/bash-agent) | 72 | C | @lloydzhou1210 | 疑似作者 | 高 | 2026-04-10 | 2026-08-02 |
+| [DaviRain-Su/hyper-grok-build](https://github.com/DaviRain-Su/hyper-grok-build) | 57 | Rust | @DaviRainivaa | Fork | 高 | 2026-07-20 | 2026-08-02 |
+| [ZacharyZhang-NY/Kigi-CLI](https://github.com/ZacharyZhang-NY/Kigi-CLI) | 54 | Rust | @Zachary_haha | 未知 | 高 | 2026-07-17 | 2026-07-27 |
+| [modelzen/feishu-codex-bridge](https://github.com/modelzen/feishu-codex-bridge) | 48 | TypeScript | @Sixerpig | 组织仓库提交者 | 高 | 2026-05-29 | 2026-07-31 |
+| [lwmxiaobei/xbcode](https://github.com/lwmxiaobei/xbcode) | 47 | TypeScript | @linxiaobei888 | 疑似作者 | 高 | 2026-03-26 | 2026-07-31 |
+| [gantrol/AgentController](https://github.com/gantrol/AgentController) | 34 | C# | @gantrols | 疑似作者 | 高 | 2026-07-17 | 2026-07-29 |
+| [CodingThrust/problem-reductions](https://github.com/CodingThrust/problem-reductions) | 34 | Rust | @GiggleLiu | 组织仓库提交者 | 高 | 2026-01-09 | 2026-08-02 |
+| [ccwbb78/mimo-code-Multimodal-integration](https://github.com/ccwbb78/mimo-code-Multimodal-integration) | 34 | TypeScript | @Gracefeejt | 疑似作者 | 高 | 2026-06-13 | 2026-06-23 |
+| [linxule/kimi-plugin-cc](https://github.com/linxule/kimi-plugin-cc) | 28 | TypeScript | @LinXule | 疑似作者 | 高 | 2026-04-15 | 2026-08-01 |
+| [xaixapi/xai](https://github.com/xaixapi/xai) | 26 | — | @xaixagent | 疑似作者 | 高 | 2025-06-29 | 2026-01-10 |
+| [147228/whitelabel-claude](https://github.com/147228/whitelabel-claude) | 22 | JavaScript | @BingnanX | 疑似作者 | 高 | 2026-04-01 | 2026-04-01 |
+| [yuanlang12/Kite](https://github.com/yuanlang12/Kite) | 19 | TypeScript | @yuanlang01 | 未知 | 中 | 2026-03-21 | 2026-05-22 |
+| [BCS1037/codian](https://github.com/BCS1037/codian) | 18 | TypeScript | @bcs1037 | 未知 | 高 | 2026-07-23 | 2026-07-30 |
+| [felixzhang-glitch/codeClaw](https://github.com/felixzhang-glitch/codeClaw) | 18 | Python | @nr8_sw | 疑似作者 | 高 | 2026-02-22 | 2026-08-01 |
+| [zhangle1/AiAgent](https://github.com/zhangle1/AiAgent) | 13 | C# | @LZhangle398892 | 疑似作者 | 高 | 2026-07-22 | 2026-08-03 |
+| [taxueseek/kimix](https://github.com/taxueseek/kimix) | 12 | Rust | @TaXue2025 | 未知 | 高 | 2026-07-25 | 2026-08-01 |
+| [zwrong/pi-discuss-mode](https://github.com/zwrong/pi-discuss-mode) | 11 | TypeScript | @Vinen77 | 疑似作者 | 高 | 2026-07-01 | 2026-07-23 |
+| [geminixiang/mikan](https://github.com/geminixiang/mikan) | 7 | TypeScript | @geminixiang | 疑似作者 | 高 | 2026-03-11 | 2026-08-02 |
+| [Bald0Wang/whale-cli](https://github.com/Bald0Wang/whale-cli) | 7 | HTML | @wangyiming34110 | 疑似作者 | 高 | 2026-07-16 | 2026-07-29 |
+| [heimoshuiyu/opencode](https://github.com/heimoshuiyu/opencode) | 5 | TypeScript | @heimoshuiyu | Fork | 高 | 2025-12-17 | 2026-08-02 |
+| [lznauy/NekoCode](https://github.com/lznauy/NekoCode) | 5 | Go | @inaho22369528 | 自称贡献者 | 高 | 2026-04-24 | 2026-08-01 |
+| [ChisaAlter/ChisaCode](https://github.com/ChisaAlter/ChisaCode) | 4 | TypeScript | @a114477652 | 疑似作者 | 高 | 2026-05-31 | 2026-08-03 |
+| [wxy2ab/sgar](https://github.com/wxy2ab/sgar) | 4 | Python | @againstllmex | 疑似作者 | 高 | 2026-06-26 | 2026-08-02 |
+| [Yorha9e/oh-my-kimi-code](https://github.com/Yorha9e/oh-my-kimi-code) | 4 | TypeScript | @ChiwenHu24260 | 疑似作者 | 高 | 2026-07-22 | 2026-08-02 |
+| [hxs996-beep/deepAct](https://github.com/hxs996-beep/deepAct) | 4 | Go | @exchanghz | 疑似作者 | 高 | 2026-05-31 | 2026-08-01 |
+| [GrayCodeAI/hawk](https://github.com/GrayCodeAI/hawk) | 4 | Go | @Lakshman2302 | 组织仓库提交者 | 高 | 2026-04-30 | 2026-08-03 |
+| [XiaomingX/mimofan](https://github.com/XiaomingX/mimofan) | 4 | Rust | @seclink | 疑似作者 | 高 | 2026-06-25 | 2026-08-03 |
+| [ayusrjn/lambda-agent](https://github.com/ayusrjn/lambda-agent) | 3 | Python | @ayusrjn | 疑似作者 | 高 | 2026-04-08 | 2026-07-28 |
+| [codeAnqiang-ma/ocr-deepseek-proxy](https://github.com/codeAnqiang-ma/ocr-deepseek-proxy) | 3 | JavaScript | @mishitrxio | 未知 | 中 | 2026-07-04 | 2026-07-04 |
+| [TTTPOB/jcli](https://github.com/TTTPOB/jcli) | 3 | Python | @tttpob | 疑似作者 | 高 | 2026-04-07 | 2026-08-02 |
+| [drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-100pct-Abliterated-Dual-DGX-Sparks](https://github.com/drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-100pct-Abliterated-Dual-DGX-Sparks) | 3 | Python | @u1tra_instinct | 疑似作者 | 高 | 2026-07-26 | 2026-07-26 |
+| [shin4/mio](https://github.com/shin4/mio) | 3 | TypeScript | @Yunyaolong | 疑似作者 | 高 | 2026-06-03 | 2026-06-28 |
+| [Mashiro2000/We0Code](https://github.com/Mashiro2000/We0Code) | 2 | Python | @amashiro2233 | 疑似作者 | 高 | 2026-06-09 | 2026-06-26 |
+| [yuanchenglu/oh-my-deepseek-harness](https://github.com/yuanchenglu/oh-my-deepseek-harness) | 2 | Python | @bluth111 | 未知 | 高 | 2026-07-15 | 2026-07-30 |
+| [SUNRNEHUI/agent-reliability-harness](https://github.com/SUNRNEHUI/agent-reliability-harness) | 2 | Python | @suen_gpt | 未知 | 高 | 2026-04-23 | 2026-08-02 |
+| [tuxi/code-agent](https://github.com/tuxi/code-agent) | 2 | Go | @thebitcode | 疑似作者 | 高 | 2026-06-14 | 2026-08-02 |
+| [Lancetwang/friday](https://github.com/Lancetwang/friday) | 2 | Python | @zaizwk | 疑似作者 | 高 | 2026-06-25 | 2026-08-02 |
+| [xyanrch1024/Codis](https://github.com/xyanrch1024/Codis) | 1 | C++ | @cheng30324609 | 未知 | 高 | 2026-06-23 | 2026-06-30 |
+| [llmrust/llmrust](https://github.com/llmrust/llmrust) | 1 | Rust | @gousenxs | 疑似作者 | 高 | 2026-06-01 | 2026-08-03 |
+| [karhuzin-lgtm/claude-budget-guard](https://github.com/karhuzin-lgtm/claude-budget-guard) | 1 | Python | @karhuzin | 疑似作者 | 高 | 2026-07-23 | 2026-07-24 |
+| [karhuzin-lgtm/crosscheck](https://github.com/karhuzin-lgtm/crosscheck) | 1 | Python | @karhuzin | 疑似作者 | 高 | 2026-07-23 | 2026-07-24 |
+| [KomorebiLabs/Klaude-Code](https://github.com/KomorebiLabs/Klaude-Code) | 1 | TypeScript | @KomorebiK52928 | 未知 | 高 | 2026-07-30 | 2026-08-03 |
+| [octyean/lystar-agent](https://github.com/octyean/lystar-agent) | 1 | TypeScript | @LiteasyYean | 未知 | 高 | 2026-07-25 | 2026-08-02 |
+| [shiyuanecho/Seegent](https://github.com/shiyuanecho/Seegent) | 1 | HTML | @MeXminder | 疑似作者 | 高 | 2026-06-26 | 2026-07-17 |
+| [nolotus/nolo-cli](https://github.com/nolotus/nolo-cli) | 1 | TypeScript | @nolotus2 | 疑似作者 | 高 | 2026-06-12 | 2026-08-03 |
+| [oines/astral-code](https://github.com/oines/astral-code) | 1 | Rust | @oines_ | 疑似作者 | 高 | 2026-06-09 | 2026-07-31 |
+| [HaoyueQin/DeepSeek-Reasonix](https://github.com/HaoyueQin/DeepSeek-Reasonix) | 1 | Go | @QiLan61064 | Fork | 高 | 2026-07-01 | 2026-08-03 |
+| [yysf1949/deepwhale](https://github.com/yysf1949/deepwhale) | 1 | TypeScript | @Study_Python | 疑似作者 | 高 | 2026-06-02 | 2026-06-15 |
+| [Viking602/azem](https://github.com/Viking602/azem) | 1 | Go | @Viking2333 | 未知 | 高 | 2026-07-18 | 2026-08-02 |
+| [VIONWILLIAMS/agent-os-harness](https://github.com/VIONWILLIAMS/agent-os-harness) | 1 | TypeScript | @vw_acc | 疑似作者 | 高 | 2026-08-01 | 2026-08-01 |
+| [zkwasm/concord-agent](https://github.com/zkwasm/concord-agent) | 0 | JavaScript | @agentemergence | 疑似作者 | 高 | 2026-06-28 | 2026-07-23 |
+| [249469326i-lang/api-monitor](https://github.com/249469326i-lang/api-monitor) | 0 | Python | @AOTEMAN921 | 疑似作者 | 中 | 2026-07-20 | 2026-08-01 |
+| [CisaSettle/bluffking](https://github.com/CisaSettle/bluffking) | 0 | Rust | @BluffKingAI | 疑似作者 | 中 | 2026-07-01 | 2026-08-01 |
+| [yuanchenglu/deepcode](https://github.com/yuanchenglu/deepcode) | 0 | TypeScript | @bluth111 | 未知 | 高 | 2026-07-21 | 2026-07-30 |
+| [yuanchenglu/deepseek_runtime](https://github.com/yuanchenglu/deepseek_runtime) | 0 | Python | @bluth111 | Fork | 高 | 2026-07-27 | 2026-07-29 |
+| [praxstack/agent-org](https://github.com/praxstack/agent-org) | 0 | Shell | @ByteByByteSrSDE | 疑似作者 | 高 | 2026-06-16 | 2026-07-03 |
+| [ishowshao/tinker](https://github.com/ishowshao/tinker) | 0 | TypeScript | @ByteNeon | 疑似作者 | 高 | 2026-07-06 | 2026-08-02 |
+| [Charleyli925/PageRoot](https://github.com/Charleyli925/PageRoot) | 0 | JavaScript | @Charley_lzx | 疑似作者 | 高 | 2026-07-20 | 2026-08-03 |
+| [naklitechie/ntkit](https://github.com/naklitechie/ntkit) | 0 | — | @chirag | 疑似作者 | 高 | 2026-06-22 | 2026-08-02 |
+| [seek-hope/pi-ex](https://github.com/seek-hope/pi-ex) | 0 | TypeScript | @guangye73789 | Fork | 高 | 2026-07-27 | 2026-08-03 |
+| [JackWPP/fox-say](https://github.com/JackWPP/fox-say) | 0 | Python | @JackWan85570022 | 疑似作者 | 中 | 2026-05-10 | 2026-07-11 |
+| [jenningsloy318/super-dev-plugin](https://github.com/jenningsloy318/super-dev-plugin) | 0 | JavaScript | @KyleLBY | 疑似作者 | 高 | 2026-05-06 | 2026-08-03 |
+| [jenningsloy318/pi-super-dev](https://github.com/jenningsloy318/pi-super-dev) | 0 | TypeScript | @KyleLBY | 疑似作者 | 高 | 2026-07-05 | 2026-08-03 |
+| [leisc/cli-chat](https://github.com/leisc/cli-chat) | 0 | Python | @LouisSu5825349 | 疑似作者 | 高 | 2025-12-04 | 2025-12-04 |
+| [green-dalii/pi-shift-router](https://github.com/green-dalii/pi-shift-router) | 0 | TypeScript | @myGreenerDalii | 疑似作者 | 高 | 2026-07-23 | 2026-08-01 |
+| [xuex991/issue-path-router](https://github.com/xuex991/issue-path-router) | 0 | Python | @ootR77013489 | 疑似作者 | 高 | 2026-08-02 | 2026-08-02 |
+| [quark-zju/opencode](https://github.com/quark-zju/opencode) | 0 | TypeScript | @Quark_zju | Fork | 高 | 2026-07-20 | 2026-08-02 |
+| [leosongwei/Trilobite](https://github.com/leosongwei/Trilobite) | 0 | Python | @SaladTea | 未知 | 高 | 2026-07-22 | 2026-08-03 |
+| [TongDucThanhNam/eragear-code-copilot](https://github.com/TongDucThanhNam/eragear-code-copilot) | 0 | TypeScript | @tongducthanhnam | 疑似作者 | 高 | 2026-01-27 | 2026-06-19 |
+| [uset82/thedelegator](https://github.com/uset82/thedelegator) | 0 | JavaScript | @uset82 | 疑似作者 | 高 | 2026-08-01 | 2026-08-02 |
+| [iannil/codecoder](https://github.com/iannil/codecoder) | 0 | Rust | @Zhurongx | 未知 | 高 | 2026-07-23 | 2026-08-03 |

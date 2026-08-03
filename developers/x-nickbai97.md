@@ -1,24 +1,24 @@
 # nickbai.eth
 
-## Profile
+## 档案
 
 - X: @nickbai97
 - GitHub: [coo1white](https://github.com/coo1white)
-- Developer ID: `x:nickbai97`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:nickbai97`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GitHub: coo1white cool-workflow — Agent Workflow SDK for inspectable multi-agent orchestration (plan→dispatch→verify→commit→report). CLI+MCP, verifier-gated. Claude Code/Codex plugin. https://t.co/QGBOsnv1PP Would love to join the beta.
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [coo1white/cool-workflow](https://github.com/coo1white/cool-workflow) | 2 | 2026-06-06 | 2026-07-29 | JavaScript | likely_owner | Get a saved, cited report from your AI agent |
+| [coo1white/cool-workflow](https://github.com/coo1white/cool-workflow) | 2 | 2026-06-06 | 2026-07-29 | JavaScript | 疑似作者 | Get a saved, cited report from your AI agent |
 
-## Notes
+## 备注
 
 - github_username filled offline from explicit reply/profile text patterns.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

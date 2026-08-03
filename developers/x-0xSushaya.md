@@ -1,24 +1,24 @@
 # sushaya
 
-## Profile
+## 档案
 
 - X: @0xSushaya
 - GitHub: [xammen](https://github.com/xammen)
-- Developer ID: `x:0xSushaya`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:0xSushaya`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi hey , githubID: xammen https://t.co/DvosSCm7aY
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [xammen/BetterTrumpet](https://github.com/xammen/BetterTrumpet) | 144 | 2025-12-28 | 2026-07-29 | C# | fork | <p align="center"> <code>♬⋆.˚ ✩°｡⋆⸜ 🎺 ⸝⋆｡°✩ ˚.⋆♬</code> |
+| [xammen/BetterTrumpet](https://github.com/xammen/BetterTrumpet) | 144 | 2025-12-28 | 2026-07-29 | C# | Fork | <p align="center"> <code>♬⋆.˚ ✩°｡⋆⸜ 🎺 ⸝⋆｡°✩ ˚.⋆♬</code> |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

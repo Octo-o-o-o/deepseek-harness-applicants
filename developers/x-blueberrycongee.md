@@ -1,24 +1,24 @@
 # Blueberrycongee
 
-## Profile
+## 档案
 
 - X: @blueberrycongee
-- GitHub: Not confirmed
-- Developer ID: `x:blueberrycongee`
-- Intent: `strong_application` (high)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:blueberrycongee`
+- 意图: 强报名（置信度 高）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi https://t.co/pzkzexlwf3 报名一下 https://t.co/NRd5uO68GV
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 24 | 2026-04-06 | 2026-08-02 | Go | unknown | Open-source BYOK AI coding agent with a desktop app, scriptable CLI, and built-in multi-ag |
+| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 24 | 2026-04-06 | 2026-08-02 | Go | 未知 | Open-source BYOK AI coding agent with a desktop app, scriptable CLI, and built-in multi-ag |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,22 +1,22 @@
 # Steven Cheng
 
-## Profile
+## 档案
 
 - X: @stevencheng
-- GitHub: Not confirmed
-- Developer ID: `x:stevencheng`
-- Intent: `noise_or_comment` (low)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:stevencheng`
+- 意图: 灌水/评论（置信度 低）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 已私信，GitHub ID 附上。
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

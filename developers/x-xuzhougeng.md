@@ -1,24 +1,24 @@
 # ZhouGeng Xu
 
-## Profile
+## 档案
 
 - X: @xuzhougeng
 - GitHub: [xuzhougeng](https://github.com/xuzhougeng)
-- Developer ID: `x:xuzhougeng`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:xuzhougeng`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > 开源代表作: wisp-science https://github.com/xuzhougeng/wisp-science
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [xuzhougeng/wisp-science](https://github.com/xuzhougeng/wisp-science) | 834 | 2026-07-01 | 2026-08-03 | HTML | likely_owner | Open-source, local-first desktop AI research workbench for scientific computing with Python/R, MCP b |
+| [xuzhougeng/wisp-science](https://github.com/xuzhougeng/wisp-science) | 834 | 2026-07-01 | 2026-08-03 | HTML | 疑似作者 | Open-source, local-first desktop AI research workbench for scientific computing with Python/R, MCP b |
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,22 +1,22 @@
 # akou
 
-## Profile
+## 档案
 
 - X: @owmio39659
 - GitHub: [hikariming](https://github.com/hikariming)
-- Developer ID: `x:owmio39659`
-- Intent: `profile_only` (medium)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:owmio39659`
+- 意图: 仅主页（置信度 中）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > https://github.com/hikariming
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - The source lists a personal GitHub profile rather than a linked representative repository.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

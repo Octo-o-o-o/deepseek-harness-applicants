@@ -1,24 +1,24 @@
 # Felirami
 
-## Profile
+## 档案
 
 - X: @Felirami
 - GitHub: [felirami](https://github.com/felirami)
-- Developer ID: `x:Felirami`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:Felirami`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > GitHub: @felirami https://github.com/arcabotai/clawfix
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [arcabotai/clawfix](https://github.com/arcabotai/clawfix) | 6 | 2026-02-22 | 2026-08-02 | JavaScript | non_owner_link | Open-source diagnostics and safe repair tooling for OpenClaw operators. |
+| [arcabotai/clawfix](https://github.com/arcabotai/clawfix) | 6 | 2026-02-22 | 2026-08-02 | JavaScript | 非作者链接 | Open-source diagnostics and safe repair tooling for OpenClaw operators. |
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # VION WILLIAMS
 
-## Profile
+## 档案
 
 - X: @vw_acc
 - GitHub: [VIONWILLIAMS](https://github.com/VIONWILLIAMS)
-- Developer ID: `x:vw_acc`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:vw_acc`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi https://github.com/VIONWILLIAMS/agent-os-harness Agent OS Harness 是一个 DeepSeek thinking-aware、effect-gated、evidence-producing 的本地 Coding Agent 内核，重点解决多轮工具状态正确性、副作用边界和隐私友好的执行追踪。
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [VIONWILLIAMS/agent-os-harness](https://github.com/VIONWILLIAMS/agent-os-harness) | 1 | 2026-08-01 | 2026-08-01 | TypeScript | likely_owner | A small, DeepSeek-native, evidence-first coding agent harness extracted from Agent OS. |
+| [VIONWILLIAMS/agent-os-harness](https://github.com/VIONWILLIAMS/agent-os-harness) | 1 | 2026-08-01 | 2026-08-01 | TypeScript | 疑似作者 | A small, DeepSeek-native, evidence-first coding agent harness extracted from Agent OS. |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # Chao Li
 
-## Profile
+## 档案
 
 - X: @ChaoL23553
 - GitHub: [chnlich](https://github.com/chnlich)
-- Developer ID: `x:ChaoL23553`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:ChaoL23553`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GitHub id: chnlich project: https://t.co/8bbmbfEqw5 CharlieBot: self-hosted multi-agent harness. Memory is a git store, and each role gets only its slice; the rest is fetched on demand. Prompts and methodology live as separate skills.
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [chnlich/charlie-bot](https://github.com/chnlich/charlie-bot) | 3 | 2026-02-16 | 2026-08-03 | Python | likely_owner | Personal assistant based on agents (claude code / codex / opencode) to do the daily work |
+| [chnlich/charlie-bot](https://github.com/chnlich/charlie-bot) | 3 | 2026-02-16 | 2026-08-03 | Python | 疑似作者 | Personal assistant based on agents (claude code / codex / opencode) to do the daily work |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

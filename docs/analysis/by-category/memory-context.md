@@ -2,62 +2,62 @@
 
 共 **57** 个不重复仓库。
 
-| Project | Stars | Lang | Applicant | Role | Relevance |
-|---|---:|---|---|---|---|
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 88004 | Python | @skyloevil | org_repo | high |
-| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 46528 | Python | @marco_theorys | likely_owner | high |
-| [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38498 | Python | @huang_zhiguo | org_repo | high |
-| [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | 3480 | Python | @Yangtze_Seventh | likely_owner | high |
-| [strukto-ai/mirage](https://github.com/strukto-ai/mirage) | 3377 | TypeScript | @zechengzh | org_repo_submitter | high |
-| [VectifyAI/OpenKB](https://github.com/VectifyAI/OpenKB) | 3241 | Python | @Benda95787 | org_repo_submitter | high |
-| [XiaoMi/xiaomi-miloco](https://github.com/XiaoMi/xiaomi-miloco) | 3184 | Python | @kisonlee | org_repo | high |
-| [lioensky/VCPToolBox](https://github.com/lioensky/VCPToolBox) | 2226 | JavaScript | @Lionskyeons | likely_owner | high |
-| [GCWing/BitFun](https://github.com/GCWing/BitFun) | 1397 | Rust | @bowen628 | non_owner_link | high |
-| [via007/bilibili-rag](https://github.com/via007/bilibili-rag) | 1277 | Python | @viahe2 | likely_owner | high |
-| [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | 1174 | TypeScript | @xiaomabosn | org_repo_submitter | high |
-| [shenseanchen/waku-agent](https://github.com/shenseanchen/waku-agent) | 789 | Python | @ShenSeanChen | likely_owner | high |
-| [vibesurf-ai/VibeSurf](https://github.com/vibesurf-ai/VibeSurf) | 482 | Python | @warmshao | org_repo | high |
-| [green-dalii/obsidian-llm-wiki](https://github.com/green-dalii/obsidian-llm-wiki) | 399 | TypeScript | @myGreenerDalii | likely_owner | high |
-| [mkurman/zorai](https://github.com/mkurman/zorai) | 319 | Rust | @mkurman88 | likely_owner | high |
-| [however-yir/knowledgeops-agent](https://github.com/however-yir/knowledgeops-agent) | 185 | Java | @however8292 | likely_owner | high |
-| [mainline-org/mainline](https://github.com/mainline-org/mainline) | 180 | Go | @huoru_tarnish | likely_owner | high |
-| [Ariestar/sivtr](https://github.com/Ariestar/sivtr) | 128 | Rust | @Wolllfwo | likely_owner | high |
-| [xingranya/GitHub-Stars-AI-Tools](https://github.com/xingranya/GitHub-Stars-AI-Tools) | 83 | TypeScript | @xingranya | likely_owner | medium |
-| [dazuiba/handoff](https://github.com/dazuiba/handoff) | 79 | Python | @dazuiba | likely_owner | high |
-| [zhengyunhui123-dev/PMBrain](https://github.com/zhengyunhui123-dev/PMBrain) | 41 | TypeScript | @zheng_yunh2429 | fork | high |
-| [Cometline/cometline](https://github.com/Cometline/cometline) | 31 | Go | @0xtomlord1122 | org_repo_submitter | high |
-| [AttemorySystem/attemory](https://github.com/AttemorySystem/attemory) | 24 | C++ | @langs_fang | likely_owner | high |
-| [byewind1/openbrep](https://github.com/byewind1/openbrep) | 23 | Python | @zhiren1264561 | unknown | high |
-| [crabbuild/trail](https://github.com/crabbuild/trail) | 20 | Rust | @haipingfu | org_repo_submitter | high |
-| [whyiyhw/seek](https://github.com/whyiyhw/seek) | 18 | Go | @YumBom32649 | likely_owner | high |
-| [qyiun666/MemHop](https://github.com/qyiun666/MemHop) | 16 | Go | @X1ao_Qx | unknown | high |
-| [sjtutim/ai_writing_master](https://github.com/sjtutim/ai_writing_master) | 16 | Vue | @xuhuayong | unknown | medium |
-| [wyc-dev/MATS](https://github.com/wyc-dev/MATS) | 11 | TypeScript | @yc_msg | likely_owner | high |
-| [balaenis/pi-x-ide](https://github.com/balaenis/pi-x-ide) | 10 | TypeScript | @ilihziac | org_repo_submitter | high |
-| [jswysnemc/sai](https://github.com/jswysnemc/sai) | 7 | Rust | @snemcxa | likely_owner | high |
-| [yuanchenglu/llm-harness-agent](https://github.com/yuanchenglu/llm-harness-agent) | 6 | HTML | @bluth111 | unknown | high |
-| [gusibi/molibot](https://github.com/gusibi/molibot) | 6 | HTML | @gusibix | unknown | high |
-| [cezaryt5/ciri](https://github.com/cezaryt5/ciri) | 5 | Go | @ceazeryt67 | likely_owner | high |
-| [Chasen-Liao/SuperMew](https://github.com/Chasen-Liao/SuperMew) | 3 | Python | @chasen_liao | fork | high |
-| [PhantomButler/Sebastian](https://github.com/PhantomButler/Sebastian) | 2 | Python | @JaxtonWzo | likely_owner | high |
-| [open-vera/OpenVera](https://github.com/open-vera/OpenVera) | 2 | TypeScript | @M5ZmsO35fOZRcRY | likely_owner | high |
-| [samelabs/kungfu](https://github.com/samelabs/kungfu) | 1 | Go | @ainotebook | likely_owner | high |
-| [shelby-protocol/memory-forge](https://github.com/shelby-protocol/memory-forge) | 1 | TypeScript | @BruceLe47647639 | org_repo | high |
-| [mchenziyi/ai-software-company](https://github.com/mchenziyi/ai-software-company) | 1 | Python | @ChenY99251 | likely_owner | high |
-| [dascard/nanobot](https://github.com/dascard/nanobot) | 1 | Python | @dascard242793 | likely_owner | high |
-| [1480735780/Hybrid-RAG](https://github.com/1480735780/Hybrid-RAG) | 1 | Python | @Eason8769872260 | likely_owner | medium |
-| [hanyo-ai/taus](https://github.com/hanyo-ai/taus) | 1 | Python | @kartboop | org_repo | high |
-| [lora-sys/ai-engineering-harness](https://github.com/lora-sys/ai-engineering-harness) | 1 | Shell | @lorasys_ | likely_owner | high |
-| [maijiaosu/kizuna](https://github.com/maijiaosu/kizuna) | 1 | Python | @Maijiaoliusu | likely_owner | high |
-| [MMMarcinho/aizo](https://github.com/MMMarcinho/aizo) | 1 | Rust | @MarcoFang11 | likely_owner | high |
-| [wowyuarm/Loom](https://github.com/wowyuarm/Loom) | 1 | TypeScript | @wowyuarm | likely_owner | high |
-| [yangliangyl/project-handoff-memory](https://github.com/yangliangyl/project-handoff-memory) | 1 | Python | @yanglia01183455 | likely_owner | high |
-| [TuanVibeCode/longctx](https://github.com/TuanVibeCode/longctx) | 0 | Python | @JiaMiXingTuan | likely_owner | high |
-| [ktappdev/contexting](https://github.com/ktappdev/contexting) | 0 | Go | @ktappdev | likely_owner | high |
-| [yule1048596-art/math-harness](https://github.com/yule1048596-art/math-harness) | 0 | Python | @LeYu315859 | likely_owner | high |
-| [NeoCh3n/Mu](https://github.com/NeoCh3n/Mu) | 0 | Swift | @N3o_Chan | likely_owner | high |
-| [novvoo/mastery](https://github.com/novvoo/mastery) | 0 | JavaScript | @Nupvss | likely_owner | high |
-| [Rand01ph/issue-loop](https://github.com/Rand01ph/issue-loop) | 0 | Python | @Rand01ph | unknown | high |
-| [ohtokaah-sys/knowledge-base](https://github.com/ohtokaah-sys/knowledge-base) | 0 | Python | @yang5944 | likely_owner | high |
-| [zhuangbiaowei/smart_brain](https://github.com/zhuangbiaowei/smart_brain) | 0 | Ruby | @zhuangbiaowei | unknown | high |
-| [zhuangbiaowei/smart_rag](https://github.com/zhuangbiaowei/smart_rag) | 0 | Ruby | @zhuangbiaowei | unknown | high |
+| 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
+|---|---:|---|---|---|---|---|---|
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 88004 | Python | @skyloevil | 组织仓库 | 高 | 2023-02-09 | 2026-08-03 |
+| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 46528 | Python | @marco_theorys | 疑似作者 | 高 | 2026-02-01 | 2026-08-03 |
+| [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38498 | Python | @huang_zhiguo | 组织仓库 | 高 | 2023-03-31 | 2025-11-10 |
+| [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | 3480 | Python | @Yangtze_Seventh | 疑似作者 | 高 | 2026-05-21 | 2026-08-03 |
+| [strukto-ai/mirage](https://github.com/strukto-ai/mirage) | 3377 | TypeScript | @zechengzh | 组织仓库提交者 | 高 | 2026-05-06 | 2026-08-03 |
+| [VectifyAI/OpenKB](https://github.com/VectifyAI/OpenKB) | 3241 | Python | @Benda95787 | 组织仓库提交者 | 高 | 2026-04-04 | 2026-07-22 |
+| [XiaoMi/xiaomi-miloco](https://github.com/XiaoMi/xiaomi-miloco) | 3184 | Python | @kisonlee | 组织仓库 | 高 | 2025-11-06 | 2026-08-03 |
+| [lioensky/VCPToolBox](https://github.com/lioensky/VCPToolBox) | 2226 | JavaScript | @Lionskyeons | 疑似作者 | 高 | 2025-05-12 | 2026-08-02 |
+| [GCWing/BitFun](https://github.com/GCWing/BitFun) | 1397 | Rust | @bowen628 | 非作者链接 | 高 | 2026-02-02 | 2026-08-03 |
+| [via007/bilibili-rag](https://github.com/via007/bilibili-rag) | 1277 | Python | @viahe2 | 疑似作者 | 高 | 2026-01-25 | 2026-08-01 |
+| [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | 1174 | TypeScript | @xiaomabosn | 组织仓库提交者 | 高 | 2026-03-08 | 2026-08-03 |
+| [shenseanchen/waku-agent](https://github.com/shenseanchen/waku-agent) | 789 | Python | @ShenSeanChen | 疑似作者 | 高 | 2026-07-10 | 2026-08-01 |
+| [vibesurf-ai/VibeSurf](https://github.com/vibesurf-ai/VibeSurf) | 482 | Python | @warmshao | 组织仓库 | 高 | 2025-08-31 | 2026-02-14 |
+| [green-dalii/obsidian-llm-wiki](https://github.com/green-dalii/obsidian-llm-wiki) | 399 | TypeScript | @myGreenerDalii | 疑似作者 | 高 | 2026-04-26 | 2026-08-03 |
+| [mkurman/zorai](https://github.com/mkurman/zorai) | 319 | Rust | @mkurman88 | 疑似作者 | 高 | 2026-03-10 | 2026-07-22 |
+| [however-yir/knowledgeops-agent](https://github.com/however-yir/knowledgeops-agent) | 185 | Java | @however8292 | 疑似作者 | 高 | 2026-03-30 | 2026-08-02 |
+| [mainline-org/mainline](https://github.com/mainline-org/mainline) | 180 | Go | @huoru_tarnish | 疑似作者 | 高 | 2026-04-25 | 2026-07-27 |
+| [Ariestar/sivtr](https://github.com/Ariestar/sivtr) | 128 | Rust | @Wolllfwo | 疑似作者 | 高 | 2026-04-20 | 2026-08-01 |
+| [xingranya/GitHub-Stars-AI-Tools](https://github.com/xingranya/GitHub-Stars-AI-Tools) | 83 | TypeScript | @xingranya | 疑似作者 | 中 | 2026-07-04 | 2026-07-15 |
+| [dazuiba/handoff](https://github.com/dazuiba/handoff) | 79 | Python | @dazuiba | 疑似作者 | 高 | 2026-06-05 | 2026-08-02 |
+| [zhengyunhui123-dev/PMBrain](https://github.com/zhengyunhui123-dev/PMBrain) | 41 | TypeScript | @zheng_yunh2429 | Fork | 高 | 2026-05-29 | 2026-08-03 |
+| [Cometline/cometline](https://github.com/Cometline/cometline) | 31 | Go | @0xtomlord1122 | 组织仓库提交者 | 高 | 2026-06-14 | 2026-08-03 |
+| [AttemorySystem/attemory](https://github.com/AttemorySystem/attemory) | 24 | C++ | @langs_fang | 疑似作者 | 高 | 2026-06-15 | 2026-07-09 |
+| [byewind1/openbrep](https://github.com/byewind1/openbrep) | 23 | Python | @zhiren1264561 | 未知 | 高 | 2026-02-06 | 2026-08-02 |
+| [crabbuild/trail](https://github.com/crabbuild/trail) | 20 | Rust | @haipingfu | 组织仓库提交者 | 高 | 2026-06-25 | 2026-07-29 |
+| [whyiyhw/seek](https://github.com/whyiyhw/seek) | 18 | Go | @YumBom32649 | 疑似作者 | 高 | 2026-05-22 | 2026-07-31 |
+| [qyiun666/MemHop](https://github.com/qyiun666/MemHop) | 16 | Go | @X1ao_Qx | 未知 | 高 | 2026-05-19 | 2026-07-27 |
+| [sjtutim/ai_writing_master](https://github.com/sjtutim/ai_writing_master) | 16 | Vue | @xuhuayong | 未知 | 中 | 2026-01-02 | 2026-01-07 |
+| [wyc-dev/MATS](https://github.com/wyc-dev/MATS) | 11 | TypeScript | @yc_msg | 疑似作者 | 高 | 2026-06-15 | 2026-07-31 |
+| [balaenis/pi-x-ide](https://github.com/balaenis/pi-x-ide) | 10 | TypeScript | @ilihziac | 组织仓库提交者 | 高 | 2026-06-09 | 2026-08-02 |
+| [jswysnemc/sai](https://github.com/jswysnemc/sai) | 7 | Rust | @snemcxa | 疑似作者 | 高 | 2026-07-20 | 2026-08-02 |
+| [yuanchenglu/llm-harness-agent](https://github.com/yuanchenglu/llm-harness-agent) | 6 | HTML | @bluth111 | 未知 | 高 | 2026-05-27 | 2026-07-27 |
+| [gusibi/molibot](https://github.com/gusibi/molibot) | 6 | HTML | @gusibix | 未知 | 高 | 2026-02-25 | 2026-08-03 |
+| [cezaryt5/ciri](https://github.com/cezaryt5/ciri) | 5 | Go | @ceazeryt67 | 疑似作者 | 高 | 2026-06-18 | 2026-06-27 |
+| [Chasen-Liao/SuperMew](https://github.com/Chasen-Liao/SuperMew) | 3 | Python | @chasen_liao | Fork | 高 | 2026-03-19 | 2026-05-29 |
+| [PhantomButler/Sebastian](https://github.com/PhantomButler/Sebastian) | 2 | Python | @JaxtonWzo | 疑似作者 | 高 | 2026-04-01 | 2026-05-12 |
+| [open-vera/OpenVera](https://github.com/open-vera/OpenVera) | 2 | TypeScript | @M5ZmsO35fOZRcRY | 疑似作者 | 高 | 2026-04-28 | 2026-07-28 |
+| [samelabs/kungfu](https://github.com/samelabs/kungfu) | 1 | Go | @ainotebook | 疑似作者 | 高 | 2026-02-14 | 2026-08-02 |
+| [shelby-protocol/memory-forge](https://github.com/shelby-protocol/memory-forge) | 1 | TypeScript | @BruceLe47647639 | 组织仓库 | 高 | 2026-06-26 | 2026-06-30 |
+| [mchenziyi/ai-software-company](https://github.com/mchenziyi/ai-software-company) | 1 | Python | @ChenY99251 | 疑似作者 | 高 | 2026-07-02 | 2026-07-06 |
+| [dascard/nanobot](https://github.com/dascard/nanobot) | 1 | Python | @dascard242793 | 疑似作者 | 高 | 2026-04-06 | 2026-08-03 |
+| [1480735780/Hybrid-RAG](https://github.com/1480735780/Hybrid-RAG) | 1 | Python | @Eason8769872260 | 疑似作者 | 中 | 2026-05-20 | 2026-06-04 |
+| [hanyo-ai/taus](https://github.com/hanyo-ai/taus) | 1 | Python | @kartboop | 组织仓库 | 高 | 2026-07-23 | 2026-08-01 |
+| [lora-sys/ai-engineering-harness](https://github.com/lora-sys/ai-engineering-harness) | 1 | Shell | @lorasys_ | 疑似作者 | 高 | 2026-07-11 | 2026-08-02 |
+| [maijiaosu/kizuna](https://github.com/maijiaosu/kizuna) | 1 | Python | @Maijiaoliusu | 疑似作者 | 高 | 2026-06-25 | 2026-06-25 |
+| [MMMarcinho/aizo](https://github.com/MMMarcinho/aizo) | 1 | Rust | @MarcoFang11 | 疑似作者 | 高 | 2026-05-03 | 2026-06-29 |
+| [wowyuarm/Loom](https://github.com/wowyuarm/Loom) | 1 | TypeScript | @wowyuarm | 疑似作者 | 高 | 2026-07-19 | 2026-08-02 |
+| [yangliangyl/project-handoff-memory](https://github.com/yangliangyl/project-handoff-memory) | 1 | Python | @yanglia01183455 | 疑似作者 | 高 | 2026-07-06 | 2026-07-13 |
+| [TuanVibeCode/longctx](https://github.com/TuanVibeCode/longctx) | 0 | Python | @JiaMiXingTuan | 疑似作者 | 高 | 2026-07-26 | 2026-07-26 |
+| [ktappdev/contexting](https://github.com/ktappdev/contexting) | 0 | Go | @ktappdev | 疑似作者 | 高 | 2026-03-01 | 2026-07-13 |
+| [yule1048596-art/math-harness](https://github.com/yule1048596-art/math-harness) | 0 | Python | @LeYu315859 | 疑似作者 | 高 | 2026-07-30 | 2026-08-03 |
+| [NeoCh3n/Mu](https://github.com/NeoCh3n/Mu) | 0 | Swift | @N3o_Chan | 疑似作者 | 高 | 2026-07-29 | 2026-08-02 |
+| [novvoo/mastery](https://github.com/novvoo/mastery) | 0 | JavaScript | @Nupvss | 疑似作者 | 高 | 2026-05-28 | 2026-07-24 |
+| [Rand01ph/issue-loop](https://github.com/Rand01ph/issue-loop) | 0 | Python | @Rand01ph | 未知 | 高 | 2026-07-01 | 2026-07-06 |
+| [ohtokaah-sys/knowledge-base](https://github.com/ohtokaah-sys/knowledge-base) | 0 | Python | @yang5944 | 疑似作者 | 高 | 2026-07-15 | 2026-08-01 |
+| [zhuangbiaowei/smart_brain](https://github.com/zhuangbiaowei/smart_brain) | 0 | Ruby | @zhuangbiaowei | 未知 | 高 | 2026-02-22 | 2026-03-08 |
+| [zhuangbiaowei/smart_rag](https://github.com/zhuangbiaowei/smart_rag) | 0 | Ruby | @zhuangbiaowei | 未知 | 高 | 2026-01-07 | 2026-03-07 |

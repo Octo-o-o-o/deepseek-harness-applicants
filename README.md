@@ -1,130 +1,140 @@
-# DeepSeek Harness Early Access Applicants Archive
+# DeepSeek Harness 内测报名者档案库
 
-> **This is a community-maintained archive. It is not affiliated with DeepSeek.**
+> **这是社区维护的非官方档案，与 DeepSeek 无关。**
 
-Source repository: <https://github.com/Octo-o-o-o/deepseek-harness-applicants>
+仓库地址：<https://github.com/Octo-o-o-o/deepseek-harness-applicants>
 
 [![validate](https://github.com/Octo-o-o-o/deepseek-harness-applicants/actions/workflows/validate.yml/badge.svg)](https://github.com/Octo-o-o-o/deepseek-harness-applicants/actions/workflows/validate.yml)
 
-This repository records developer profiles from the DeepSeek Harness Early Access recruitment event. The event asked developers working on open-source Agent Harness projects to reply with an X identity, a GitHub ID, and a representative open-source work.
+这个仓库记录了 DeepSeek Harness 内测招募活动中报名者的公开信息。招募帖要求报名者在 X 上回复：**X 身份、GitHub ID、代表性开源项目**。我们把整场活动整理成一个可检索、可审计、可复现的结构化档案，供以下人群使用：
 
-The archive is deliberately **developer-centric**:
+- **报名者本人**：在 `developers/` 里找到自己的页面，确认档案是否准确；
+- **Harness 生态开发者**：通过排行榜、赛道索引、开发者档案，快速找到想学习、想交流、想合作的项目；
+- **研究者 / 数据分析**：直接使用 `data/` 下的规范化 JSON 和 `exports/` 下的 CSV。
+
+档案是**开发者为中心**的：
 
 ```text
-Developer
-├── X profile
-├── GitHub profile (when explicitly identified in the source)
-├── Background
-└── Representative projects
+开发者
+├── X 身份
+├── GitHub 身份（仅当来源中显式给出）
+├── 背景
+└── 代表项目
 ```
 
-Projects are evidence attached to a developer record. They are not the primary entities, and a repository owner is not automatically treated as the person who replied.
+项目是挂在开发者记录下的证据，**不是**主实体；仓库 owner 不会自动被视为报名者本人。
 
-## Background
+## 数据规模（快照 `2026-08-03-manual`）
 
-The source event produced a wide snapshot of the Agent Harness ecosystem: coding agents, orchestration runtimes, skills, memory layers, desktop clients, research tools, and adjacent projects. This repository turns the available local research notes into a stable, reviewable archive that people and AI systems can read without reconstructing relationships from prose.
+| 层 | 来源 | 数量 |
+|----|------|-----:|
+| X 回复 | X API Recent Search 一次 + 离线 `t.co` 展开 | **1081** |
+| 开发者 | 规范化后的报名者 | **769** |
+| 项目（行 / 不重复 URL） | 回复与报告中的链接 | **726 / 712** |
+| 显式 GitHub 账号 | 仅当正文明确写出 | **608** |
+| GitHub 指标 | `gh` REST 快照 | **718** 行正常 · **8** 行 404 |
 
-## Data Scope (snapshot `2026-08-03-manual`)
+**计数口径**：“项目行”指每条开发者→项目挂接记录（726）；“不重复 URL”指不同仓库（712）。指标按挂接行统计（718 行正常），等价于 704 个有有效快照的不重复仓库。所有数字以 `data/applicants.json` → `dataset.normalized_counts` 为准，不要用文档里的文字数字做机器判断。
 
-| Layer | Source | Scale (this snapshot) |
-|-------|--------|----------------------:|
-| X replies | X API Recent Search once + offline `t.co` expand | **1081** |
-| Developers | Normalized applicants | **769** |
-| Projects (rows / unique URLs) | Linked from replies + reports | **726 / 712** |
-| Explicit GitHub username | Only when text states it | **608** |
-| GitHub metrics | `gh` REST snapshot | **718** rows ok · **8** 404 |
+## 项目排行榜（快速入口）
 
-Prefer `data/applicants.json` → `dataset.normalized_counts` over prose numbers.
+榜单按 GitHub Stars 排序，标注**上线时间**和**最后更新时间**（均为快照时点，非实时）：
 
-**Counting semantics:** "project rows" counts every developer→project attachment
-(726); "unique URLs" counts distinct repositories (712). "Metrics ok" is counted
-per attachment row (718), which equals 704 unique repositories with a live
-snapshot. All counts are derived from `data/applicants.json` /
-`data/projects.json`, never from prose.
+- 完整榜单：[总榜 Top 40 + 18 个分赛道 Top 10](docs/analysis/leaderboards.md)
+- 赛道索引：[按赛道浏览全部项目](docs/analysis/by-category/README.md)
+- DeepSeek-native：[与 DeepSeek 相关的项目（启发式）](docs/analysis/deepseek-native.md)
+- 表格下载：[`exports/leaderboards.csv`](exports/leaderboards.csv)（全量 704 个仓库，含时间列）
 
-GitHub metrics are **point-in-time** (`captured_at`). This archive does **not** auto-refresh. Re-running full X conversation search costs real API credits (~$0.005/post).
+### 总榜 Top 10（快照）
 
-### Offline rebuild (no X API; GitHub metadata via `gh` only, no clone)
+| # | 项目 | Stars | 语言 | 赛道 | 报名者 | 上线时间 | 最后更新 |
+| ---: | --- | ---: | --- | --- | --- | --- | --- |
+| 1 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 88004 | Python | memory-context | [@skyloevil](https://x.com/skyloevil) | 2023-02-09 | 2026-08-03 |
+| 2 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 83268 | TypeScript | coding-agent | [@JoyLi629](https://x.com/JoyLi629) | 2026-04-28 | 2026-08-03 |
+| 3 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 81142 | TypeScript | agent-workspace | [@lobehub](https://x.com/lobehub) | 2023-05-21 | 2026-08-03 |
+| 4 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 79024 | Python | agent-harness | [@taohe669360](https://x.com/taohe669360) | 2025-05-07 | 2026-08-03 |
+| 5 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 77233 | TypeScript | developer-tools | [@YuxiangLin_Lum](https://x.com/YuxiangLin_Lum) | 2026-03-15 | 2026-07-30 |
+| 6 | [santifer/career-ops](https://github.com/santifer/career-ops) | 62573 | JavaScript | coding-agent | [@luochenkafei](https://x.com/luochenkafei) | 2026-04-04 | 2026-08-03 |
+| 7 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 46528 | Python | memory-context | [@marco_theorys](https://x.com/marco_theorys) | 2026-02-01 | 2026-08-03 |
+| 8 | [Hmbown/CodeWhale](https://github.com/Hmbown/CodeWhale) | 40383 | Rust | agent-harness | [@BELLOSHEHU14718](https://x.com/BELLOSHEHU14718) | 2026-01-19 | 2026-08-03 |
+| 9 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38498 | Python | memory-context | [@huang_zhiguo](https://x.com/huang_zhiguo) | 2023-03-31 | 2025-11-10 |
+| 10 | [stablyai/orca](https://github.com/stablyai/orca) | 36013 | TypeScript | agent-orchestration | [@JinjingLiang](https://x.com/JinjingLiang) | 2026-03-17 | 2026-08-03 |
+
+> 高星不等于高相关：个别项目与 Agent Harness 关联较弱（见[异常清单](docs/analysis/anomalies.md)）。Stars 是快照时点的数字，不代表实时状态。
+
+## 如何浏览（按角色）
+
+**我是报名者** → [开发者目录](developers/README.md)，按 X 用户名找到自己的页面（`developers/x-<你的用户名>.md`）。页面包含：档案、申请摘录、代表项目（Stars/上线/最后更新/语言/角色）、备注。GitHub 身份标注为“未确认”时，表示来源里没有显式给出，需要你补充说明。
+
+**我想找项目学习** → 三条路径：
+1. [总榜 / 赛道榜](docs/analysis/leaderboards.md)：先看 Stars，再看“上线时间 / 最后更新”判断项目活跃度；
+2. [赛道索引](docs/analysis/by-category/README.md)：按 agent-harness、coding-agent、skills、memory-context 等 18 个赛道筛选；
+3. [生态分析报告](docs/analysis/ecosystem-report.md)：了解整个报名生态的分布与趋势。
+
+**我想做数据分析** → `data/applicants.json`（权威）、`data/projects.json`（反查索引）、`exports/*.csv`（表格/BI）、[数据格式说明](docs/data-schema.md)。
+
+## 离线重建（不重新调用 X API）
 
 ```sh
-npm run build            # Layer 0 → Layer 1 → developer pages
-npm run enrich           # base GitHub metrics, only for repos missing from the snapshot
-npm run enrich:deep      # languages / README excerpt / release / fork (no git clone)
-npm run offline          # completion + confidence fields + finalize (no network)
-npm run prep-showcase    # showcase JSON package
-npm run validate         # cross-layer consistency checks
-npm test                 # archive regression tests
+npm run build            # 原始数据 → 规范化档案 → 开发者页
+npm run enrich           # GitHub 基础指标（仅拉取快照中缺失的仓库）
+npm run enrich:deep      # 语言 / README 摘要 / Release / Fork（不 clone 代码）
+npm run offline          # 补全 + 置信度 + 定稿（离线）
+npm run prep-showcase    # 生成网页展示用的 JSON 包
+npm run check            # 校验 + 测试
 ```
 
-There is also a single-command `npm run refresh` that runs the whole chain in
-order. The GitHub enrichment steps are cache-aware: with the current snapshot
-they make zero API calls. Full details per script: [scripts/README.md](scripts/README.md).
+也可以一条命令跑完：`npm run refresh`。当前快照下 GitHub 步骤有缓存保护，**不会产生任何 API 调用**。每个脚本的职责见 [scripts/README.md](scripts/README.md)。
 
-## How To Use
+**注意**：X 全量回复的抓取需要 API 额度（约 $0.005/条），不要随意重跑；现有 1081 条回复已冻结在 `raw-data/x/replies.json`。
 
-1. **Canonical data:** `data/applicants.json`
-2. **Tables / BI:** `exports/*.csv`
-3. **Human reading:** `developers/` and `docs/analysis/`
-4. **AI analysis:** upload the repo and require the assistant to treat `null` / `unverified` / missing GitHub id as unknown — never invent identity from repo owner alone.
+## 数据模型速览
 
-## Schema At A Glance
+`data/applicants.json` 包含 `dataset`、`applicants`、`unresolved_submissions`。每位开发者有 `developer_id`、`x_username`、可选的 GitHub 身份、`background`、`representative_projects`、`notes` 和 `source`（来源证明）。`data/projects.json` 是辅助反查索引，`developer_id` 指回报名者记录，**不**断言仓库所有权。
 
-`data/applicants.json` is an object with `dataset`, `applicants`, and `unresolved_submissions`. Each item in `applicants` has `developer_id`, `x_username`, optional identity fields, `background`, `representative_projects`, `notes`, and `source`. `data/projects.json` contains the secondary `projects` index and `unlinked_project_mentions`; its `developer_id` points back to the applicant record rather than asserting repository ownership.
+关键约定：
 
-## Quick Navigation
+- `null` = 来源中没有该信息；
+- `unverified` / `unresolved` = 来源提到了但无法确认；
+- `github_username` 只在来源显式给出时填写，**仓库 owner 绝不冒充报名者身份**；
+- 可变指标（Stars、Fork、最后 push）只放在 `github_metrics` 里，并带 `captured_at` 时间戳。
 
-**Data**
+## 已知缺口（诚实保留）
 
-- [Applicants (canonical)](data/applicants.json)
-- [Projects index](data/projects.json)
-- [Developer profiles](developers/README.md)
-- [CSV exports](exports/README.md)
+- **111** 位报名者有项目但没有显式 GitHub ID（见[待确认清单](docs/analysis/review-queues.md)；owner 提示仅供参考，不能当身份）；
+- **130** 位报名者没有代表项目（仅表态 / 仅主页 / 未贴链接）；
+- **8** 个仓库 404（可能私有或被删除）；**8** 个项目暂无法安全归类（宁可留空，不硬猜）；
+- 17 个项目没有可用描述；Stars 等指标是快照值，不自动刷新；
+- X 回复覆盖率为尽力而为（内置搜索每页最多 10 条），不保证 100% 全量。
 
-**Showcase (for UI)**
-
-- [Showcase data package](showcase/README.md)
-- [Showcase readiness notes](docs/SHOWCASE-READY.md)
-
-**Analysis (offline)**
-
-- [Ecosystem report (中文)](docs/analysis/ecosystem-report.md)
-- [Leaderboards](docs/analysis/leaderboards.md)
-- [Review queues](docs/analysis/review-queues.md)
-- [Analysis index](docs/analysis/README.md)
-
-**Standards**
-
-- [Data schema](docs/data-schema.md)
-- [Archive standard](docs/archive-standard.md)
-- [Methodology](docs/methodology.md)
-- [X API scheme B](docs/x-api-scheme-B.md)
-- [Credentials / rate limits](docs/credentials-decision.md)
-- [Contributing](CONTRIBUTING.md)
-
-## Repository Layout
+## 仓库结构
 
 ```text
-data/applicants.json       Canonical developer-first records
-data/projects.json         Auxiliary project index
-developers/                One page per developer
-exports/                   CSV for spreadsheets
-docs/analysis/             Ecosystem report, leaderboards, review queues
-raw-data/x/                Frozen reply dump + crawl state
-raw-data/github/           GitHub metrics snapshot
-scripts/                   Build / enrich / offline finalize
+data/applicants.json       权威开发者档案
+data/projects.json         项目反查索引
+developers/                每位开发者一个页面
+docs/analysis/             生态报告、排行榜、待确认清单、赛道索引
+exports/                   表格 / BI 用 CSV（含 leaderboards.csv）
+raw-data/x/                冻结的 X 回复与抓取状态
+raw-data/github/           GitHub 指标快照
+scripts/                   构建 / 补全 / 定稿 / 校验脚本
+showcase/data/             网页展示用 JSON 包
+site/                      Cloudflare Pages 静态站（人类浏览）
 ```
 
-## Status
+## 网页展示站
 
-Point-in-time community archive — **not** an official DeepSeek directory and **not** a live catalog.
+面向人类访客的轻量静态站在 [`site/`](site/)（排行榜、赛道、项目 / 开发者检索、深浅色跟随系统）。
 
-Known residual gaps (intentional / honest):
+| 项 | 说明 |
+|----|------|
+| 本地预览 | `npx serve site -p 4173` |
+| 数据 | `site/data/*`（由 `npm run prep-showcase` 或 `npm run site:sync` 从 `showcase/data` 同步） |
+| 档案更新日期（页内展示） | **2026 年 8 月 3 日 11:30（北京时间）** |
+| Cloudflare Pages | Build output directory = `site`；Build command 可留空。详见 [site/README.md](site/README.md) |
 
-- **111** applicants have projects but no *explicit* GitHub id in text (see review queue; owner ≠ identity).
-- **130** have no representative project row (cheers / profile-only / no link).
-- **8** GitHub 404 repos; **8** projects still `unclassified`.
-- Stars/language/`pushed_at` are snapshot values only.
+AI / 研究用途仍以本仓库 `data/`、`docs/`、`exports/` 为准；网站只是展示层。
 
-## License
+## 许可
 
-Unless a source file states otherwise, the repository content is provided under the [MIT License](LICENSE). See the source notes before redistributing the original research reports.
+除个别文件另有说明外，仓库内容采用 [MIT License](LICENSE)。对外分发前请先阅读原始调研报告的来源说明（[sources/README.md](sources/README.md)）。

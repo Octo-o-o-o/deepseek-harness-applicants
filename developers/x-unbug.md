@@ -1,22 +1,22 @@
 # unbug
 
-## Profile
+## 档案
 
 - X: @unbug
 - GitHub: [unbug](https://github.com/unbug)
-- Developer ID: `x:unbug`
-- Intent: `profile_only` (medium)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:unbug`
+- 意图: 仅主页（置信度 中）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi ID：unbug；项目：https://t.co/SXu7OtJSMB
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

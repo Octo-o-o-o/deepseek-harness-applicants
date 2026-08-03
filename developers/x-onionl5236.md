@@ -1,24 +1,24 @@
 # XL
 
-## Profile
+## 档案
 
 - X: @onionl5236
 - GitHub: [Onion-L](https://github.com/Onion-L)
-- Developer ID: `x:onionl5236`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:onionl5236`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > github id: Onion-L https://github.com/Onion-L/carrent
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Onion-L/carrent](https://github.com/Onion-L/carrent) | 0 | 2026-04-22 | 2026-08-03 | TypeScript | likely_owner |  |
+| [Onion-L/carrent](https://github.com/Onion-L/carrent) | 0 | 2026-04-22 | 2026-08-03 | TypeScript | 疑似作者 |  |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

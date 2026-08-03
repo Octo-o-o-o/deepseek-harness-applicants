@@ -1,24 +1,24 @@
 # Yang zheng Ze
 
-## Profile
+## 档案
 
 - X: @soul_ka58882
 - GitHub: [GodOnlyKn0w](https://github.com/GodOnlyKn0w)
-- Developer ID: `x:soul_ka58882`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:soul_ka58882`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 希望能得到内测的机会！ Github id : GodOnlyKn0w https://t.co/NewGE66d5c
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [GodOnlyKn0w/mnema](https://github.com/GodOnlyKn0w/mnema) | 1 | 2026-07-13 | 2026-08-01 | Rust | likely_owner | Append-only semantic topology for durable human and multi-agent work — structure over sessions, coor |
+| [GodOnlyKn0w/mnema](https://github.com/GodOnlyKn0w/mnema) | 1 | 2026-07-13 | 2026-08-01 | Rust | 疑似作者 | Append-only semantic topology for durable human and multi-agent work — structure over sessions, coor |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

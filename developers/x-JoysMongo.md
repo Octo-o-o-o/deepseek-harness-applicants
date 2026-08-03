@@ -1,22 +1,22 @@
 # Mine Joys
 
-## Profile
+## 档案
 
 - X: @JoysMongo
-- GitHub: Not confirmed
-- Developer ID: `x:JoysMongo`
-- Intent: `interest_only` (medium)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:JoysMongo`
+- 意图: 仅兴趣（置信度 中）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 申请测试，每天5B用量，嵌入式，EE，CAD，前后端都在用
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

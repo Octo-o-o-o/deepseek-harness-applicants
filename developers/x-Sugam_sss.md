@@ -1,24 +1,24 @@
 # Sugam
 
-## Profile
+## 档案
 
 - X: @Sugam_sss
 - GitHub: [Sugamsss](https://github.com/Sugamsss)
-- Developer ID: `x:Sugam_sss`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:Sugam_sss`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GitHub id: Sugamsss Project link: https://t.co/hyVrSO8QT1 What it is: A complete agentic harness built for android (model agnostic, tools and skills support, Advanced Multi agent support, Spaces, and a lot more, and everything has a unique different take on it)!
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Sugamsss/agent-teams-android](https://github.com/Sugamsss/agent-teams-android) | — | — | — | — | likely_owner |  |
+| [Sugamsss/agent-teams-android](https://github.com/Sugamsss/agent-teams-android) | — | — | — | — | 疑似作者 |  |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

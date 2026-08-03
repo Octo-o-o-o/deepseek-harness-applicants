@@ -1,24 +1,24 @@
 # Niyaz
 
-## Profile
+## 档案
 
 - X: @garipovnyandex
 - GitHub: [NiiyazG](https://github.com/NiiyazG)
-- Developer ID: `x:garipovnyandex`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:garipovnyandex`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi Hi! I’d like to join the DeepSeek Harness beta testing. GitHub ID: NiiyazG (https://t.co/FoYZjmvMn8) Example work: https://t.co/usm8Mo3Yn2 I actively develop multiple open-source skills for the Hermes agent and maintain many public repositories. garipovn@gmail.com tgrm @N
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [NiiyazG/triz](https://github.com/NiiyazG/triz) | 4 | 2026-07-11 | 2026-07-11 | Python | likely_owner | 🧠 TRIZ для AI — 40 приёмов Альтшуллера, ИКР, вепольный анализ, АРИЗ. Системный поиск решений через  |
+| [NiiyazG/triz](https://github.com/NiiyazG/triz) | 4 | 2026-07-11 | 2026-07-11 | Python | 疑似作者 | 🧠 TRIZ для AI — 40 приёмов Альтшуллера, ИКР, вепольный анализ, АРИЗ. Системный поиск решений через  |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # lizikk
 
-## Profile
+## 档案
 
 - X: @lizikk_zhu
 - GitHub: [CSZHK](https://github.com/CSZHK)
-- Developer ID: `x:lizikk_zhu`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:lizikk_zhu`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 报名！GitHub id: CSZHK 代表作：goal-conditions — Claude Code /goal 条件模板 skill，4-piece recipe + 6 patterns + 8 NEVER rules + 11-check linter，让 evaluator 只读 transcript 也能准确判定的防御式条件写法（MIT，TypeScript，带 CI） https://t.co/0569ytgFcf
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [CSZHK/goal-conditions](https://github.com/CSZHK/goal-conditions) | 1 | 2026-05-12 | 2026-05-12 | TypeScript | likely_owner | Defensive /goal condition templates for Claude Code · 4-piece recipe · 6 patterns · 8 N |
+| [CSZHK/goal-conditions](https://github.com/CSZHK/goal-conditions) | 1 | 2026-05-12 | 2026-05-12 | TypeScript | 疑似作者 | Defensive /goal condition templates for Claude Code · 4-piece recipe · 6 patterns · 8 N |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

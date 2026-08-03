@@ -1,22 +1,22 @@
 # 507
 
-## Profile
+## 档案
 
 - X: @ssdiwu
 - GitHub: [ssdiwu](https://github.com/ssdiwu)
-- Developer ID: `x:ssdiwu`
-- Intent: `profile_only` (medium)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:ssdiwu`
+- 意图: 仅主页（置信度 中）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi https://t.co/eglAlnCzkt 报名！本人做了比较多的 Pi 拓展（工作流、集成功能、可观察性等），希望能够参与内测
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

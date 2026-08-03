@@ -6,7 +6,7 @@ Snapshot: `2026-08-03-manual`
 
 完整：`exports/anomaly-shared-repos.csv`
 
-| repo | n | applicants | stars |
+| 仓库 | 人数 | 报名者 | Stars |
 |------|--:|-----------|------:|
 | hmbown/codewhale | 3 | @BELLOSHEHU14718 @LYu7828 @nightt5879 | 40383 |
 | netease-youdao/lobsterai | 3 | @fun000001 @Hanna1name @tg2dyo | 5750 |

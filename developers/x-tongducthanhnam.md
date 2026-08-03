@@ -1,24 +1,24 @@
 # Thanh Nam
 
-## Profile
+## 档案
 
 - X: @tongducthanhnam
 - GitHub: [TongDucThanhNam](https://github.com/TongDucThanhNam)
-- Developer ID: `x:tongducthanhnam`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:tongducthanhnam`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi Github Id: TongDucThanhNam https://t.co/hVp4OcMKeA
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [TongDucThanhNam/eragear-code-copilot](https://github.com/TongDucThanhNam/eragear-code-copilot) | 0 | 2026-01-27 | 2026-06-19 | TypeScript | likely_owner | Eragear Code Copilot is a desktop-first AI coding assistant built around |
+| [TongDucThanhNam/eragear-code-copilot](https://github.com/TongDucThanhNam/eragear-code-copilot) | 0 | 2026-01-27 | 2026-06-19 | TypeScript | 疑似作者 | Eragear Code Copilot is a desktop-first AI coding assistant built around |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

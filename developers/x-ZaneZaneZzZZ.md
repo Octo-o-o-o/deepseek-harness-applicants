@@ -1,24 +1,24 @@
 # Zane
 
-## Profile
+## 档案
 
 - X: @ZaneZaneZzZZ
 - GitHub: [Zane456](https://github.com/Zane456)
-- Developer ID: `x:ZaneZaneZzZZ`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:ZaneZaneZzZZ`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GitHub ID： Zane456 Project：https://t.co/uqueXqsToG This project is made for hardware engineering, A harness and multi Agent are designed
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Zane456/PCB-Agent-Teams](https://github.com/Zane456/PCB-Agent-Teams) | 27 | 2026-06-27 | 2026-07-27 | Python | likely_owner | A multi-agent KiCad PCB design workspace: 9 skills driving a Phase 0-5 pipeline from topology discus |
+| [Zane456/PCB-Agent-Teams](https://github.com/Zane456/PCB-Agent-Teams) | 27 | 2026-06-27 | 2026-07-27 | Python | 疑似作者 | A multi-agent KiCad PCB design workspace: 9 skills driving a Phase 0-5 pipeline from topology discus |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

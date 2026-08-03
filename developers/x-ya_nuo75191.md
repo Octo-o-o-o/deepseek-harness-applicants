@@ -1,24 +1,24 @@
 # 诺亚
 
-## Profile
+## 档案
 
 - X: @ya_nuo75191
 - GitHub: [DarkNoah](https://github.com/DarkNoah)
-- Developer ID: `x:ya_nuo75191`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:ya_nuo75191`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi id: DarkNoah github: https://t.co/SWBXjIwXQW aime-chat: 跨平台桌面cowork工具, 主要用户日常办公可代码开发
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [DarkNoah/aime-chat](https://github.com/DarkNoah/aime-chat) | 40 | 2025-11-14 | 2026-07-31 | TypeScript | likely_owner | A cross-platform AI desktop chat cowork app supporting 10+ LLM providers, RAG knowledge ba |
+| [DarkNoah/aime-chat](https://github.com/DarkNoah/aime-chat) | 40 | 2025-11-14 | 2026-07-31 | TypeScript | 疑似作者 | A cross-platform AI desktop chat cowork app supporting 10+ LLM providers, RAG knowledge ba |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

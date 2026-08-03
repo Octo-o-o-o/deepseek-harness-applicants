@@ -1,24 +1,24 @@
 # Quanyi Ma 🦀
 
-## Profile
+## 档案
 
 - X: @genedna
 - GitHub: [genedna](https://github.com/genedna)
-- Developer ID: `x:genedna`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:genedna`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GItHub：genedna ，开源项目：libra ，AI Native Version Control System https://t.co/gtytsbUnFN
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [libra-tools/libra](https://github.com/libra-tools/libra) | 80 | 2025-09-12 | 2026-08-02 | Rust | org_repo | Libra is evolving into an AI agent--native version control tools |
+| [libra-tools/libra](https://github.com/libra-tools/libra) | 80 | 2025-09-12 | 2026-08-02 | Rust | 组织仓库 | Libra is evolving into an AI agent--native version control tools |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,22 +1,22 @@
 # 小刘
 
-## Profile
+## 档案
 
 - X: @liulinboyi
-- GitHub: Not confirmed
-- Developer ID: `x:liulinboyi`
-- Intent: `unknown` (low)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:liulinboyi`
+- 意图: 未知（置信度 低）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 _No reply text stored._
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

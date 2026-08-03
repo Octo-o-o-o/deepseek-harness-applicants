@@ -11,6 +11,7 @@
     "enhance": "node scripts/offline-enhance.mjs",
     "finalize": "node scripts/offline-finalize.mjs",
     "prep-showcase": "node scripts/prep-showcase.mjs",
+    "site:sync": "node scripts/sync-site-data.mjs",
     "validate": "node scripts/validate-archive.mjs",
     "test": "node --test tests/archive.test.mjs",
     "check": "npm run validate && npm test",

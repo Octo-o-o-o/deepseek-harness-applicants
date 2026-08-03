@@ -1,22 +1,22 @@
 # AarynLu
 
-## Profile
+## 档案
 
 - X: @AruNi_Lu
 - GitHub: [AruNi-01](https://github.com/AruNi-01)
-- Developer ID: `x:AruNi_Lu`
-- Intent: `profile_only` (medium)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:AruNi_Lu`
+- 意图: 仅主页（置信度 中）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 期待！！ Github ID: AruNi-01 项目：https://t.co/47qHNcpcwR - Atmosphere for Agentic Builders
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

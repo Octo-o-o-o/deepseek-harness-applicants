@@ -1,22 +1,22 @@
 # jeremy
 
-## Profile
+## 档案
 
 - X: @jeremydcizy
 - GitHub: [faysonmike](https://github.com/faysonmike)
-- Developer ID: `x:jeremydcizy`
-- Intent: `profile_only` (medium)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:jeremydcizy`
+- 意图: 仅主页（置信度 中）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi https://t.co/mCOMzQqVQz githubid：faysonmike 重度agent使用用户，使用过openhands,zed,warp,opencode,codex等，非常期待内测使用deepseek harness🧐
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # 七仔
 
-## Profile
+## 档案
 
 - X: @Yangtze_Seventh
 - GitHub: [EverMind-AI](https://github.com/EverMind-AI)
-- Developer ID: `x:Yangtze_Seventh`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:Yangtze_Seventh`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 带着我们的 Raven 前来膜拜啦，带有记忆、深度交叉检索以及自进化的Agent Harness！ https://github.com/EverMind-AI/Raven
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | 3480 | 2026-05-21 | 2026-08-03 | Python | likely_owner | The memory-first, self-improving agent harness built on EverOS, with MiroThinker-powered deep resear |
+| [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | 3480 | 2026-05-21 | 2026-08-03 | Python | 疑似作者 | The memory-first, self-improving agent harness built on EverOS, with MiroThinker-powered deep resear |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

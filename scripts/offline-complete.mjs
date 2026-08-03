@@ -231,13 +231,13 @@ ${notes}
 
 writeFileSync(
   "developers/README.md",
-  `# Developers
+  `# 开发者档案
 
-${a.applicants.length} developer profiles (snapshot \`${SNAPSHOT_ID}\`, offline-completed).
+共 **${a.applicants.length}** 位开发者（快照 \`${SNAPSHOT_ID}\`，离线补全完成）。
 
-Canonical data: [data/applicants.json](../data/applicants.json).
+权威数据: [data/applicants.json](../data/applicants.json)。
 
-| Developer | X | GitHub | Projects |
+| 开发者 | X | GitHub | 项目数 |
 |---|---|---|---:|
 ${indexRows
   .map(

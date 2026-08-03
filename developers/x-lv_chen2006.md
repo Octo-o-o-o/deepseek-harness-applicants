@@ -1,24 +1,24 @@
 # ほしのきおく
 
-## Profile
+## 档案
 
 - X: @lv_chen2006
 - GitHub: [2921323707](https://github.com/2921323707)
-- Developer ID: `x:lv_chen2006`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:lv_chen2006`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > GitHub ID：2921323707 https://github.com/2921323707/CPA_Orbit
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [2921323707/CPA_Orbit](https://github.com/2921323707/CPA_Orbit) | 87 | 2026-07-18 | 2026-08-02 | Go | likely_owner | From K12 price radar to CPA proxy operations: a local-first console for offers, subscriptions, quota |
+| [2921323707/CPA_Orbit](https://github.com/2921323707/CPA_Orbit) | 87 | 2026-07-18 | 2026-08-02 | Go | 疑似作者 | From K12 price radar to CPA proxy operations: a local-first console for offers, subscriptions, quota |
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

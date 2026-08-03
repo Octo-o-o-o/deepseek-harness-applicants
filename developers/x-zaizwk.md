@@ -1,24 +1,24 @@
 # zaizwk
 
-## Profile
+## 档案
 
 - X: @zaizwk
 - GitHub: [Lancetwang](https://github.com/Lancetwang)
-- Developer ID: `x:zaizwk`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:zaizwk`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > GitHub ID：Lancetwang https://github.com/Lancetwang/friday
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Lancetwang/friday](https://github.com/Lancetwang/friday) | 2 | 2026-06-25 | 2026-08-02 | Python | likely_owner | Friday, a personal CLI agent built on agent-core-runtime. |
+| [Lancetwang/friday](https://github.com/Lancetwang/friday) | 2 | 2026-06-25 | 2026-08-02 | Python | 疑似作者 | Friday, a personal CLI agent built on agent-core-runtime. |
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # 团长🎙️Tuan
 
-## Profile
+## 档案
 
 - X: @JiaMiXingTuan
 - GitHub: [TuanVibeCode](https://github.com/TuanVibeCode)
-- Developer ID: `x:JiaMiXingTuan`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:JiaMiXingTuan`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi https://github.com/TuanVibeCode/longctx
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [TuanVibeCode/longctx](https://github.com/TuanVibeCode/longctx) | 0 | 2026-07-26 | 2026-07-26 | Python | likely_owner | Longctx 是一个专为本地大语言模型设计的超长上下文优化引擎，通过 |
+| [TuanVibeCode/longctx](https://github.com/TuanVibeCode/longctx) | 0 | 2026-07-26 | 2026-07-26 | Python | 疑似作者 | Longctx 是一个专为本地大语言模型设计的超长上下文优化引擎，通过 |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

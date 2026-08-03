@@ -1,24 +1,24 @@
 # Shaun
 
-## Profile
+## 档案
 
 - X: @AOTEMAN921
 - GitHub: [249469326i-lang](https://github.com/249469326i-lang)
-- Developer ID: `x:AOTEMAN921`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:AOTEMAN921`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > https://github.com/249469326i-lang/api-monitor
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [249469326i-lang/api-monitor](https://github.com/249469326i-lang/api-monitor) | 0 | 2026-07-20 | 2026-08-01 | Python | likely_owner | Windows 桌面端 API 供应商监控工具：定时测速、故障切换、托盘常驻、DPAPI 密钥加密（单文件 exe，下载即用） |
+| [249469326i-lang/api-monitor](https://github.com/249469326i-lang/api-monitor) | 0 | 2026-07-20 | 2026-08-01 | Python | 疑似作者 | Windows 桌面端 API 供应商监控工具：定时测速、故障切换、托盘常驻、DPAPI 密钥加密（单文件 exe，下载即用） |
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

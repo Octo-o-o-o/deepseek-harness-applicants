@@ -1,24 +1,24 @@
 # BT.Wood 🤖
 
-## Profile
+## 档案
 
 - X: @btspoony
 - GitHub: [btspoony](https://github.com/btspoony)
-- Developer ID: `x:btspoony`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:btspoony`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 报名报名，虽然不是啥高star数的代表作 id: btspoony https://t.co/xgNMUaL09v
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [btspoony/mstar-harness](https://github.com/btspoony/mstar-harness) | 10 | 2026-03-06 | 2026-07-28 | TypeScript | likely_owner | A Skill-driven Harness/Loop Engineering Framework |
+| [btspoony/mstar-harness](https://github.com/btspoony/mstar-harness) | 10 | 2026-03-06 | 2026-07-28 | TypeScript | 疑似作者 | A Skill-driven Harness/Loop Engineering Framework |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

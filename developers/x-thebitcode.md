@@ -1,24 +1,24 @@
 # Ivan
 
-## Profile
+## 档案
 
 - X: @thebitcode
 - GitHub: [tuxi](https://github.com/tuxi)
-- Developer ID: `x:thebitcode`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:thebitcode`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 报名！GitHub id：tuxi 代表作：https://t.co/p3eDrwwKBq —— Go 写的 Claude Code 风格 coding agent runtime，统一 agent loop + 策略门控执行 + Skills + MCP + 子 Agent + 记忆+ 会话持久化，另有 macOS/iOS 原生客户端 AgentKit。 非常想体验 DeepSeek Harness 的内测 🙏
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [tuxi/code-agent](https://github.com/tuxi/code-agent) | 2 | 2026-06-14 | 2026-08-02 | Go | likely_owner | CodeAgent is a lightweight Claude Code–style coding agent written in Go. |
+| [tuxi/code-agent](https://github.com/tuxi/code-agent) | 2 | 2026-06-14 | 2026-08-02 | Go | 疑似作者 | CodeAgent is a lightweight Claude Code–style coding agent written in Go. |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # GoFly
 
-## Profile
+## 档案
 
 - X: @GoGoFly23
 - GitHub: [Cai-aa](https://github.com/Cai-aa)
-- Developer ID: `x:GoGoFly23`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:GoGoFly23`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > GitHub ID：Cai-aa https://github.com/Cai-aa/CAE-Agent-Hub
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Cai-aa/CAE-Agent-Hub](https://github.com/Cai-aa/CAE-Agent-Hub) | 667 | 2026-04-27 | 2026-08-02 | Python | likely_owner | **Language:** English 中文 |
+| [Cai-aa/CAE-Agent-Hub](https://github.com/Cai-aa/CAE-Agent-Hub) | 667 | 2026-04-27 | 2026-08-02 | Python | 疑似作者 | **Language:** English 中文 |
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

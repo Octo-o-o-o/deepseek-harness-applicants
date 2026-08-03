@@ -1,22 +1,22 @@
 # Peng Qian
 
-## Profile
+## 档案
 
 - X: @qtalen
 - GitHub: [qtalen](https://github.com/qtalen)
-- Developer ID: `x:qtalen`
-- Intent: `profile_only` (medium)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:qtalen`
+- 意图: 仅主页（置信度 中）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > id: qtalen
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

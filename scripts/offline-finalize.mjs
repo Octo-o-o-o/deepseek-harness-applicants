@@ -393,19 +393,19 @@ for (const c of Object.keys(byCatTop)) {
 
 let leaderboardMd = `# 项目榜单（snapshot \`${SNAPSHOT}\`）
 
-按 GitHub stars 排序；同一仓库 URL 只保留一条。指标为 snapshot 时点，非实时。
+按 GitHub Stars 排序；同一仓库 URL 只保留一条。指标为快照时点，非实时。
 
 ## 总榜 Top 40
 
 ${mdTable(topStars, [
   { key: "rank", label: "#", align: "right" },
-  { key: "project", label: "Project" },
+  { key: "project", label: "项目" },
   { key: "stars", label: "Stars", align: "right" },
-  { key: "lang", label: "Lang" },
-  { key: "category", label: "Category" },
-  { key: "x", label: "Applicant X" },
-  { key: "created", label: "Created" },
-  { key: "pushed", label: "Pushed" },
+  { key: "lang", label: "语言" },
+  { key: "category", label: "赛道" },
+  { key: "x", label: "报名者" },
+  { key: "created", label: "上线时间" },
+  { key: "pushed", label: "最后更新" },
 ])}
 
 ## DeepSeek-native 相关（启发式）
@@ -420,10 +420,10 @@ ${mdTable(
   })),
   [
     { key: "rank", label: "#", align: "right" },
-    { key: "project", label: "Project" },
+    { key: "project", label: "项目" },
     { key: "stars", label: "Stars", align: "right" },
-    { key: "x", label: "X" },
-    { key: "desc", label: "Description" },
+    { key: "x", label: "报名者" },
+    { key: "desc", label: "简介" },
   ]
 )}
 
@@ -435,25 +435,60 @@ for (const [cat, list] of Object.entries(byCatTop).sort(
   (x, y) => y[1].length - x[1].length
 )) {
   if (!list.length) continue;
-  leaderboardMd += `\n### ${cat} (${(catHist[cat] || 0)} projects)\n\n`;
+  leaderboardMd += `\n### ${cat}（${catHist[cat] || 0} 个项目）\n\n`;
   leaderboardMd +=
     mdTable(
       list.map((p, i) => ({
         rank: i + 1,
         project: `[${p.project_name}](${p.github})`,
         stars: p.github_metrics?.stargazers_count ?? "—",
+        lang: p.github_metrics?.language || "—",
         x: `@${p.x_username}`,
+        created: (p.github_metrics?.created_at || "").slice(0, 10),
+        pushed: (p.github_metrics?.pushed_at || "").slice(0, 10),
       })),
       [
         { key: "rank", label: "#", align: "right" },
-        { key: "project", label: "Project" },
+        { key: "project", label: "项目" },
         { key: "stars", label: "Stars", align: "right" },
-        { key: "x", label: "X" },
+        { key: "lang", label: "语言" },
+        { key: "x", label: "报名者" },
+        { key: "created", label: "上线时间" },
+        { key: "pushed", label: "最后更新" },
       ]
     ) + "\n";
 }
 
 writeFileSync("docs/analysis/leaderboards.md", leaderboardMd);
+
+// ---------- leaderboards CSV (full, for BI) ----------
+const leaderboardRows = topByStars(uniqueProjects, 100000).map((p, i) => ({
+  rank: i + 1,
+  project: p.project_name,
+  stars: p.github_metrics?.stargazers_count ?? "",
+  category: p.category || "unclassified",
+  language: p.github_metrics?.language || "",
+  created_at: (p.github_metrics?.created_at || "").slice(0, 10),
+  pushed_at: (p.github_metrics?.pushed_at || "").slice(0, 10),
+  x_username: p.x_username || "",
+  project_role: p.project_role || "",
+  deepseek_native: p.deepseek_native ? "1" : "",
+}));
+writeFileSync(
+  "exports/leaderboards.csv",
+  toCsv(leaderboardRows, [
+    "rank",
+    "project",
+    "stars",
+    "category",
+    "language",
+    "created_at",
+    "pushed_at",
+    "x_username",
+    "project_role",
+    "deepseek_native",
+  ])
+);
 
 // ---------- 7. Ecosystem analysis (CN) ----------
 const multi = a.applicants
@@ -604,8 +639,8 @@ ${mdTable(
   })),
   [
     { key: "x", label: "X" },
-    { key: "projects", label: "Projects" },
-    { key: "owners", label: "Owner hints" },
+    { key: "projects", label: "项目" },
+    { key: "owners", label: "仓库 owner 提示" },
   ]
 )}
 
@@ -624,9 +659,9 @@ ${mdTable(
     url: r.github,
   })),
   [
-    { key: "project", label: "Project" },
+    { key: "project", label: "项目" },
     { key: "x", label: "X" },
-    { key: "url", label: "URL" },
+    { key: "url", label: "链接" },
   ]
 )}
 `;
@@ -683,16 +718,17 @@ CSV 导出在仓库根目录 [\`exports/\`](../../exports/)。
 // ---------- 11. exports README ----------
 writeFileSync(
   "exports/README.md",
-  `# Exports
+  `# 导出文件
 
-Offline CSV exports for spreadsheet / BI tools. Snapshot: \`${SNAPSHOT}\`.
+供表格 / BI 工具使用的离线 CSV。快照: \`${SNAPSHOT}\`。
 
-| File | Rows (approx) | Description |
-|------|---------------|-------------|
-| applicants.csv | ${appRows.length} | One row per developer |
-| projects.csv | ${projRows.length} | One row per unique repo URL |
-| review-missing-github-id.csv | ${needGhId.length} | Has projects, no explicit GH id |
-| review-no-project.csv | ${noProject.length} | No representative project |
+| 文件 | 行数（约） | 说明 |
+|------|-----------:|------|
+| applicants.csv | ${appRows.length} | 每位开发者一行 |
+| projects.csv | ${projRows.length} | 每个不重复仓库一行 |
+| leaderboards.csv | ${leaderboardRows.length} | 全量榜单（Stars 排序，含时间列） |
+| review-missing-github-id.csv | ${needGhId.length} | 有项目但无显式 GitHub ID |
+| review-no-project.csv | ${noProject.length} | 无代表项目 |
 | review-github-404.csv | ${metrics404.length} | GitHub API 404 |
 `
 );

@@ -1,24 +1,24 @@
 # Vijeet Shah
 
-## Profile
+## 档案
 
 - X: @vijeetshah_
 - GitHub: [Loopxo](https://github.com/Loopxo)
-- Developer ID: `x:vijeetshah_`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:vijeetshah_`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > https://github.com/Loopxo/echoai
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Loopxo/echoai](https://github.com/Loopxo/echoai) | 5 | 2025-08-16 | 2026-08-02 | TypeScript | likely_owner | The most intelligent AI terminal with autonomous agents, multi-provider support, and advan |
+| [Loopxo/echoai](https://github.com/Loopxo/echoai) | 5 | 2025-08-16 | 2026-08-02 | TypeScript | 疑似作者 | The most intelligent AI terminal with autonomous agents, multi-provider support, and advan |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

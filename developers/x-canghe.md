@@ -1,22 +1,22 @@
 # 苍何
 
-## Profile
+## 档案
 
 - X: @canghe
 - GitHub: [freestylefly](https://github.com/freestylefly)
-- Developer ID: `x:canghe`
-- Intent: `profile_only` (medium)
-- Identity: `explicit` (appendix_profile_table)
+- 开发者 ID: `x:canghe`
+- 意图: 仅主页（置信度 中）
+- 身份: 显式（附录档案表）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 报名：https://t.co/jncH4nSuxo
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - The source lists a personal GitHub profile rather than a linked representative repository.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

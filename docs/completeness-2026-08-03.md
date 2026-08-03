@@ -1,39 +1,37 @@
-# Completeness — snapshot `2026-08-03-manual`
+# 完整度报告 — 快照 `2026-08-03-manual`
 
-## Pipeline
+## 流水线
 
-1. Frozen research Markdown (appendix baseline)
-2. X API Recent Search **once** → 1081 replies (`raw-data/x/`)
-3. Offline `t.co` expand (no X credits)
-4. `gh` metrics snapshot
-5. `offline-complete` + `offline-finalize`
+1. 冻结的研究 Markdown（附录基线）
+2. X API Recent Search **一次** → 1081 条回复（`raw-data/x/`）
+3. 离线 `t.co` 展开（不消耗 X 额度）
+4. `gh` 指标快照
+5. `offline-complete` + `offline-finalize` 定稿
 
-## Counts
+## 数量
 
-| Metric | Value |
+| 指标 | 数量 |
 |--------|------:|
-| X replies raw | 1081 |
-| Developers | 769 |
-| With projects | 639 |
-| Project rows | 726 |
-| Unique repo URLs | 712 |
-| Explicit `github_username` | 608 |
-| Metrics ok (rows) | 718 |
-| Metrics 404 | 8 |
-| DeepSeek-native (heuristic, unique) | 121 |
-| Review: missing GH id (has project) | 111 |
-| Review: no project | 130 |
-| Developer pages | 769 (0 orphan) |
-| Bad project→developer links | 0 |
+| X 原始回复 | 1081 |
+| 开发者 | 769 |
+| 有项目 | 639 |
+| 项目行 | 726 |
+| 不重复仓库 URL | 712 |
+| 显式 `github_username` | 608 |
+| 指标正常（行） | 718 |
+| 指标 404 | 8 |
+| DeepSeek-native（启发式，不重复） | 121 |
+| 待确认：有项目但缺 GH id | 111 |
+| 待确认：无项目 | 130 |
+| 开发者页面 | 769（0 孤儿页） |
+| 错误项目→开发者链接 | 0 |
 
-Counting semantics: project rows = developer→project attachments; unique repo
-URLs = distinct repositories; metrics ok is counted per attachment row (718/726),
-which corresponds to 704 unique repositories with a live snapshot.
+计数口径：项目行 = 开发者→项目挂接记录；不重复 URL = 不同仓库；指标正常按挂接行统计（718/726），等价于 704 个有有效快照的不重复仓库。
 
-## Consistency
+## 一致性
 
-See `docs/analysis/consistency-check.json`.
+见 `docs/analysis/consistency-check.json`。
 
-## Cost
+## 成本
 
-One full Recent Search of ~1081 posts can exhaust ~$5 at ~$0.005/post-read. Do not re-crawl without budget. Offline finalize does not call X.
+完整跑一次 Recent Search（约 1081 条）约消耗 $5（$0.005/条）。没有预算不要重抓。离线定稿不调用 X。

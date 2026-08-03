@@ -2,89 +2,89 @@
 
 共 **84** 个不重复仓库。
 
-| Project | Stars | Lang | Applicant | Role | Relevance |
-|---|---:|---|---|---|---|
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 79024 | Python | @z2631966523 | org_repo_submitter | high |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 8611 | HTML | @t20000622yy | unknown | high |
-| [op7418/CodePilot](https://github.com/op7418/CodePilot) | 6325 | TypeScript | @op7418 | likely_owner | high |
-| [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) | 3469 | Rust | @JayTL00 | unknown | high |
-| [jihe520/MathModelAgent](https://github.com/jihe520/MathModelAgent) | 3126 | Python | @EqbymCi | unknown | high |
-| [clacky-ai/openclacky](https://github.com/clacky-ai/openclacky) | 1159 | Ruby | @LDstartupnotes | likely_owner | high |
-| [nevertoday/zhongguo-traditional-colors](https://github.com/nevertoday/zhongguo-traditional-colors) | 1141 | HTML | @xiaoxiaodong01 | unknown | high |
-| [CreminiAI/skillpack](https://github.com/CreminiAI/skillpack) | 1124 | TypeScript | @hijava | org_repo | high |
-| [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | 961 | TypeScript | @leochenpm | unknown | high |
-| [eunomia-bpf/agentsight](https://github.com/eunomia-bpf/agentsight) | 555 | C | @yunwei37 | likely_owner | high |
-| [GitHubxsy/nanoAgent](https://github.com/GitHubxsy/nanoAgent) | 491 | Python | @yanyanwen541 | fork | high |
-| [ZMGID/kivio](https://github.com/ZMGID/kivio) | 467 | Rust | @zhmng68778209 | likely_owner | high |
-| [mc3545dada/mspm0-skill](https://github.com/mc3545dada/mspm0-skill) | 345 | Python | @mc3545dada | likely_owner | high |
-| [Narwhal-Lab/MagicSkills](https://github.com/Narwhal-Lab/MagicSkills) | 310 | Python | @Palind120288 | org_repo | high |
-| [michaelpersonal/goal-forge](https://github.com/michaelpersonal/goal-forge) | 212 | Python | @Michaelzsguo | unknown | high |
-| [DerekYRC/mini-claude-code](https://github.com/DerekYRC/mini-claude-code) | 169 | Java | @PlanB4Freedom | likely_owner | high |
-| [devos-ing/omni-skills](https://github.com/devos-ing/omni-skills) | 161 | TypeScript | @roylee0x | org_repo | high |
-| [nexus-research-lab/nexus](https://github.com/nexus-research-lab/nexus) | 136 | Go | @leemysw | likely_owner | high |
-| [niki914/agentic-nexus](https://github.com/niki914/agentic-nexus) | 91 | Kotlin | @DangHouman | likely_owner | high |
-| [crabbuild/compass](https://github.com/crabbuild/compass) | 85 | Rust | @haipingfu | org_repo_submitter | high |
-| [marswaveai/skills](https://github.com/marswaveai/skills) | 75 | HTML | @zhrichard196220 | org_repo | high |
-| [SpaceZephyr/cowrite](https://github.com/SpaceZephyr/cowrite) | 47 | TypeScript | @zephyr_kongge | likely_owner | high |
-| [wenflow-org/wenflow](https://github.com/wenflow-org/wenflow) | 44 | TypeScript | @w9640434 | likely_owner | high |
-| [levi-qiao/octopus-skill](https://github.com/levi-qiao/octopus-skill) | 42 | Shell | @leviqiao | likely_owner | high |
-| [UniversePeak/Supervisor.skill](https://github.com/UniversePeak/Supervisor.skill) | 41 | Python | @backsouthday | likely_owner | high |
-| [Pretend-to/mio-chat-backend](https://github.com/Pretend-to/mio-chat-backend) | 36 | JavaScript | @rebirth_krumio | likely_owner | high |
-| [stone16/harness-engineering-skills](https://github.com/stone16/harness-engineering-skills) | 31 | Shell | @stometaverse | likely_owner | high |
-| [CS-Faith/reasonix-portakit](https://github.com/CS-Faith/reasonix-portakit) | 29 | PowerShell | @chnshn47371448 | likely_owner | high |
-| [DLYZZT/pi-desktop](https://github.com/DLYZZT/pi-desktop) | 27 | TypeScript | @dlyzzt | unknown | high |
-| [Zane456/PCB-Agent-Teams](https://github.com/Zane456/PCB-Agent-Teams) | 27 | Python | @ZaneZaneZzZZ | likely_owner | high |
-| [cosmtrek/jeju](https://github.com/cosmtrek/jeju) | 26 | Go | @cosmtrek | unknown | high |
-| [liyafly/epub-handbook](https://github.com/liyafly/epub-handbook) | 22 | Python | @Liyafly_ | likely_owner | high |
-| [alexwwang/aristotle](https://github.com/alexwwang/aristotle) | 17 | TypeScript | @G0tfr13dL31bn1z | likely_owner | high |
-| [Moeblack/AnimaImagineSkill](https://github.com/Moeblack/AnimaImagineSkill) | 17 | Python | @Moebl4ck | likely_owner | high |
-| [fffonion/yahu](https://github.com/fffonion/yahu) | 15 | TypeScript | @fffonion | likely_owner | high |
-| [soulomoon/orchestrator-skill](https://github.com/soulomoon/orchestrator-skill) | 15 | — | @patpaterish | likely_owner | high |
-| [linkerdog/rara](https://github.com/linkerdog/rara) | 14 | Rust | @suohawking | org_repo | high |
-| [chuancyzhang/deepseek-cowork](https://github.com/chuancyzhang/deepseek-cowork) | 13 | Python | @chuancyzha12cz | likely_owner | high |
-| [HA7CH/ai-native-company](https://github.com/HA7CH/ai-native-company) | 13 | TypeScript | @Lawted2 | likely_owner | high |
-| [btspoony/mstar-harness](https://github.com/btspoony/mstar-harness) | 10 | TypeScript | @btspoony | likely_owner | high |
-| [LiKPO4/kimix](https://github.com/LiKPO4/kimix) | 10 | TypeScript | @lgg421542639434 | unknown | high |
-| [nullskymc/Aurevoy](https://github.com/nullskymc/Aurevoy) | 9 | TypeScript | @skymc123 | likely_owner | high |
-| [koaks-ai/koaks](https://github.com/koaks-ai/koaks) | 7 | Kotlin | @gmjneko | org_repo | high |
-| [deku0818/Lumi](https://github.com/deku0818/Lumi) | 6 | Python | @0818yohaaaa | likely_owner | high |
-| [NeryaAI/Nerya](https://github.com/NeryaAI/Nerya) | 6 | Python | @RickEACC | org_repo | high |
-| [skyloevil/OpenSkald](https://github.com/skyloevil/OpenSkald) | 6 | Python | @skyloevil | likely_owner | high |
-| [sorryhyun/yaar](https://github.com/sorryhyun/yaar) | 6 | TypeScript | @sorryhyun96 | likely_owner | high |
-| [clubmatto/vetrina](https://github.com/clubmatto/vetrina) | 5 | Go | @ClubMatto | org_repo_submitter | high |
-| [ccjjfdyqlhy/DSN-exp](https://github.com/ccjjfdyqlhy/DSN-exp) | 5 | Python | @JefferyDar15495 | likely_owner | high |
-| [seajelly-dev/seajelly](https://github.com/seajelly-dev/seajelly) | 5 | TypeScript | @shepherdwitty | likely_owner | high |
-| [hareonna-hina/XHAUS_FINAL](https://github.com/hareonna-hina/XHAUS_FINAL) | 5 | Python | @XIngxingSon | non_owner_link | high |
-| [chukong-creator/agent-os-skill](https://github.com/chukong-creator/agent-os-skill) | 4 | Python | @eph_chaofan | likely_owner | high |
-| [NiiyazG/triz](https://github.com/NiiyazG/triz) | 4 | Python | @garipovnyandex | likely_owner | high |
-| [skillsgo/skillsgo](https://github.com/skillsgo/skillsgo) | 4 | Dart | @HeyChengdu | likely_owner | high |
-| [xi-studio/Genesis_ds](https://github.com/xi-studio/Genesis_ds) | 4 | Python | @Jacki5h | likely_owner | high |
-| [arishana1969/linger-skill](https://github.com/arishana1969/linger-skill) | 3 | TypeScript | @ARI_SHANA | unknown | high |
-| [FriendsHL/skillforge](https://github.com/FriendsHL/skillforge) | 3 | Java | @Huanglin5106 | likely_owner | high |
-| [kakahu2015/linux-ops](https://github.com/kakahu2015/linux-ops) | 3 | Shell | @keytrans2025 | likely_owner | high |
-| [yandu-app/skills-fs](https://github.com/yandu-app/skills-fs) | 3 | Go | @sonnnnnnnnnnnna | likely_owner | high |
-| [linxuhao/SkillFlow](https://github.com/linxuhao/SkillFlow) | 3 | Python | @xhlink | unknown | high |
-| [Alyosha28/AnalystCollective](https://github.com/Alyosha28/AnalystCollective) | 2 | Python | @finalwhit76 | likely_owner | high |
-| [ZzjNoMercy/PuddingClaw](https://github.com/ZzjNoMercy/PuddingClaw) | 2 | Python | @PuddingZYN | non_owner_link | high |
-| [linxuhao/AItelier](https://github.com/linxuhao/AItelier) | 2 | Python | @xhlink | unknown | high |
-| [mchenziyi/agent-builder-skill](https://github.com/mchenziyi/agent-builder-skill) | 1 | — | @ChenY99251 | likely_owner | high |
-| [DrDexter6000/talking-cli](https://github.com/DrDexter6000/talking-cli) | 1 | TypeScript | @DexterDr1999 | likely_owner | high |
-| [FoxRick/Collie](https://github.com/FoxRick/Collie) | 1 | Python | @FoxRick01 | likely_owner | high |
-| [gordonlu/zhongshu](https://github.com/gordonlu/zhongshu) | 1 | Rust | @gordonl75165499 | likely_owner | high |
-| [Jindequan/AIBrain](https://github.com/Jindequan/AIBrain) | 1 | Elixir | @Liu__Zan | likely_owner | high |
-| [sherlockGH-coder/DCode](https://github.com/sherlockGH-coder/DCode) | 1 | TypeScript | @MingTian685474 | likely_owner | high |
-| [Roarpeng/GraphFlow](https://github.com/Roarpeng/GraphFlow) | 1 | TypeScript | @PengRoar | likely_owner | high |
-| [qq1018408006/Hermes_Memos](https://github.com/qq1018408006/Hermes_Memos) | 1 | Python | @rigoushaonv | likely_owner | high |
-| [travisennis/cake](https://github.com/travisennis/cake) | 1 | Rust | @travisennis | likely_owner | high |
-| [chugenice/chuge-prompt-skill](https://github.com/chugenice/chuge-prompt-skill) | 1 | — | @UBQDHdYKB065819 | likely_owner | high |
-| [wxt2rr/Anima](https://github.com/wxt2rr/Anima) | 1 | Python | @wangxt0223 | likely_owner | high |
-| [zhuangbiaowei/smart_bot](https://github.com/zhuangbiaowei/smart_bot) | 1 | C | @zhuangbiaowei | unknown | high |
-| [2045max/octclaw](https://github.com/2045max/octclaw) | 0 | Shell | @2045max | likely_owner | high |
-| [yuanc3816-wq/deepseek-vision](https://github.com/yuanc3816-wq/deepseek-vision) | 0 | JavaScript | @ChenY85816 | likely_owner | high |
-| [pakco77/mishu.skill](https://github.com/pakco77/mishu.skill) | 0 | Python | @CPakco33362 | unknown | high |
-| [wangwu-30/AOS](https://github.com/wangwu-30/AOS) | 0 | Python | @henton64946609 | unknown | high |
-| [WY-74/Walnut](https://github.com/WY-74/Walnut) | 0 | Python | @hFeZ5uhIY7Rmnar | likely_owner | high |
-| [XiaoWeiKIN/RepoFoundryAI](https://github.com/XiaoWeiKIN/RepoFoundryAI) | 0 | Python | @hisoks_a | likely_owner | high |
-| [kangqiang1996-bot/picture-book-generator](https://github.com/kangqiang1996-bot/picture-book-generator) | 0 | — | @kenliiiiii | unknown | high |
-| [lawRossi/Broca](https://github.com/lawRossi/Broca) | 0 | Python | @lawluoxi | likely_owner | high |
-| [xiaoshuangLi/aibo](https://github.com/xiaoshuangLi/aibo) | 0 | TypeScript | @Xiaoshuang1993 | likely_owner | high |
+| 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
+|---|---:|---|---|---|---|---|---|
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 79024 | Python | @z2631966523 | 组织仓库提交者 | 高 | 2025-05-07 | 2026-08-03 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 8611 | HTML | @t20000622yy | 未知 | 高 | 2026-04-15 | 2026-08-03 |
+| [op7418/CodePilot](https://github.com/op7418/CodePilot) | 6325 | TypeScript | @op7418 | 疑似作者 | 高 | 2026-02-06 | 2026-08-02 |
+| [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) | 3469 | Rust | @JayTL00 | 未知 | 高 | 2026-03-02 | 2026-07-14 |
+| [jihe520/MathModelAgent](https://github.com/jihe520/MathModelAgent) | 3126 | Python | @EqbymCi | 未知 | 高 | 2025-01-30 | 2026-07-20 |
+| [clacky-ai/openclacky](https://github.com/clacky-ai/openclacky) | 1159 | Ruby | @LDstartupnotes | 疑似作者 | 高 | 2025-12-30 | 2026-08-03 |
+| [nevertoday/zhongguo-traditional-colors](https://github.com/nevertoday/zhongguo-traditional-colors) | 1141 | HTML | @xiaoxiaodong01 | 未知 | 高 | 2026-06-03 | 2026-07-07 |
+| [CreminiAI/skillpack](https://github.com/CreminiAI/skillpack) | 1124 | TypeScript | @hijava | 组织仓库 | 高 | 2026-03-15 | 2026-07-29 |
+| [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) | 961 | TypeScript | @leochenpm | 未知 | 高 | 2026-04-29 | 2026-07-29 |
+| [eunomia-bpf/agentsight](https://github.com/eunomia-bpf/agentsight) | 555 | C | @yunwei37 | 疑似作者 | 高 | 2025-07-07 | 2026-08-01 |
+| [GitHubxsy/nanoAgent](https://github.com/GitHubxsy/nanoAgent) | 491 | Python | @yanyanwen541 | Fork | 高 | 2026-03-13 | 2026-07-24 |
+| [ZMGID/kivio](https://github.com/ZMGID/kivio) | 467 | Rust | @zhmng68778209 | 疑似作者 | 高 | 2025-12-17 | 2026-08-02 |
+| [mc3545dada/mspm0-skill](https://github.com/mc3545dada/mspm0-skill) | 345 | Python | @mc3545dada | 疑似作者 | 高 | 2026-05-11 | 2026-07-28 |
+| [Narwhal-Lab/MagicSkills](https://github.com/Narwhal-Lab/MagicSkills) | 310 | Python | @Palind120288 | 组织仓库 | 高 | 2025-12-29 | 2026-04-08 |
+| [michaelpersonal/goal-forge](https://github.com/michaelpersonal/goal-forge) | 212 | Python | @Michaelzsguo | 未知 | 高 | 2026-05-01 | 2026-07-15 |
+| [DerekYRC/mini-claude-code](https://github.com/DerekYRC/mini-claude-code) | 169 | Java | @PlanB4Freedom | 疑似作者 | 高 | 2026-06-13 | 2026-07-07 |
+| [devos-ing/omni-skills](https://github.com/devos-ing/omni-skills) | 161 | TypeScript | @roylee0x | 组织仓库 | 高 | 2026-05-06 | 2026-07-26 |
+| [nexus-research-lab/nexus](https://github.com/nexus-research-lab/nexus) | 136 | Go | @leemysw | 疑似作者 | 高 | 2026-03-06 | 2026-08-03 |
+| [niki914/agentic-nexus](https://github.com/niki914/agentic-nexus) | 91 | Kotlin | @DangHouman | 疑似作者 | 高 | 2026-06-05 | 2026-08-02 |
+| [crabbuild/compass](https://github.com/crabbuild/compass) | 85 | Rust | @haipingfu | 组织仓库提交者 | 高 | 2026-07-22 | 2026-08-03 |
+| [marswaveai/skills](https://github.com/marswaveai/skills) | 75 | HTML | @zhrichard196220 | 组织仓库 | 高 | 2026-01-21 | 2026-07-31 |
+| [SpaceZephyr/cowrite](https://github.com/SpaceZephyr/cowrite) | 47 | TypeScript | @zephyr_kongge | 疑似作者 | 高 | 2026-07-17 | 2026-08-02 |
+| [wenflow-org/wenflow](https://github.com/wenflow-org/wenflow) | 44 | TypeScript | @w9640434 | 疑似作者 | 高 | 2026-04-12 | 2026-08-01 |
+| [levi-qiao/octopus-skill](https://github.com/levi-qiao/octopus-skill) | 42 | Shell | @leviqiao | 疑似作者 | 高 | 2026-07-19 | 2026-08-02 |
+| [UniversePeak/Supervisor.skill](https://github.com/UniversePeak/Supervisor.skill) | 41 | Python | @backsouthday | 疑似作者 | 高 | 2026-04-04 | 2026-04-05 |
+| [Pretend-to/mio-chat-backend](https://github.com/Pretend-to/mio-chat-backend) | 36 | JavaScript | @rebirth_krumio | 疑似作者 | 高 | 2024-01-30 | 2026-08-01 |
+| [stone16/harness-engineering-skills](https://github.com/stone16/harness-engineering-skills) | 31 | Shell | @stometaverse | 疑似作者 | 高 | 2026-03-11 | 2026-07-16 |
+| [CS-Faith/reasonix-portakit](https://github.com/CS-Faith/reasonix-portakit) | 29 | PowerShell | @chnshn47371448 | 疑似作者 | 高 | 2026-06-08 | 2026-07-16 |
+| [DLYZZT/pi-desktop](https://github.com/DLYZZT/pi-desktop) | 27 | TypeScript | @dlyzzt | 未知 | 高 | 2026-07-12 | 2026-07-20 |
+| [Zane456/PCB-Agent-Teams](https://github.com/Zane456/PCB-Agent-Teams) | 27 | Python | @ZaneZaneZzZZ | 疑似作者 | 高 | 2026-06-27 | 2026-07-27 |
+| [cosmtrek/jeju](https://github.com/cosmtrek/jeju) | 26 | Go | @cosmtrek | 未知 | 高 | 2026-05-26 | 2026-07-31 |
+| [liyafly/epub-handbook](https://github.com/liyafly/epub-handbook) | 22 | Python | @Liyafly_ | 疑似作者 | 高 | 2026-05-18 | 2026-07-26 |
+| [alexwwang/aristotle](https://github.com/alexwwang/aristotle) | 17 | TypeScript | @G0tfr13dL31bn1z | 疑似作者 | 高 | 2026-04-04 | 2026-07-02 |
+| [Moeblack/AnimaImagineSkill](https://github.com/Moeblack/AnimaImagineSkill) | 17 | Python | @Moebl4ck | 疑似作者 | 高 | 2026-04-16 | 2026-05-15 |
+| [fffonion/yahu](https://github.com/fffonion/yahu) | 15 | TypeScript | @fffonion | 疑似作者 | 高 | 2026-06-09 | 2026-08-01 |
+| [soulomoon/orchestrator-skill](https://github.com/soulomoon/orchestrator-skill) | 15 | — | @patpaterish | 疑似作者 | 高 | 2026-03-13 | 2026-06-04 |
+| [linkerdog/rara](https://github.com/linkerdog/rara) | 14 | Rust | @suohawking | 组织仓库 | 高 | 2026-04-09 | 2026-08-03 |
+| [chuancyzhang/deepseek-cowork](https://github.com/chuancyzhang/deepseek-cowork) | 13 | Python | @chuancyzha12cz | 疑似作者 | 高 | 2026-01-20 | 2026-08-02 |
+| [HA7CH/ai-native-company](https://github.com/HA7CH/ai-native-company) | 13 | TypeScript | @Lawted2 | 疑似作者 | 高 | 2026-07-23 | 2026-07-28 |
+| [btspoony/mstar-harness](https://github.com/btspoony/mstar-harness) | 10 | TypeScript | @btspoony | 疑似作者 | 高 | 2026-03-06 | 2026-07-28 |
+| [LiKPO4/kimix](https://github.com/LiKPO4/kimix) | 10 | TypeScript | @lgg421542639434 | 未知 | 高 | 2026-05-08 | 2026-08-02 |
+| [nullskymc/Aurevoy](https://github.com/nullskymc/Aurevoy) | 9 | TypeScript | @skymc123 | 疑似作者 | 高 | 2026-06-07 | 2026-07-31 |
+| [koaks-ai/koaks](https://github.com/koaks-ai/koaks) | 7 | Kotlin | @gmjneko | 组织仓库 | 高 | 2025-07-15 | 2026-07-30 |
+| [deku0818/Lumi](https://github.com/deku0818/Lumi) | 6 | Python | @0818yohaaaa | 疑似作者 | 高 | 2026-02-28 | 2026-07-31 |
+| [NeryaAI/Nerya](https://github.com/NeryaAI/Nerya) | 6 | Python | @RickEACC | 组织仓库 | 高 | 2026-05-01 | 2026-07-29 |
+| [skyloevil/OpenSkald](https://github.com/skyloevil/OpenSkald) | 6 | Python | @skyloevil | 疑似作者 | 高 | 2026-06-02 | 2026-07-30 |
+| [sorryhyun/yaar](https://github.com/sorryhyun/yaar) | 6 | TypeScript | @sorryhyun96 | 疑似作者 | 高 | 2026-01-28 | 2026-08-03 |
+| [clubmatto/vetrina](https://github.com/clubmatto/vetrina) | 5 | Go | @ClubMatto | 组织仓库提交者 | 高 | 2026-02-20 | 2026-08-03 |
+| [ccjjfdyqlhy/DSN-exp](https://github.com/ccjjfdyqlhy/DSN-exp) | 5 | Python | @JefferyDar15495 | 疑似作者 | 高 | 2026-02-14 | 2026-08-02 |
+| [seajelly-dev/seajelly](https://github.com/seajelly-dev/seajelly) | 5 | TypeScript | @shepherdwitty | 疑似作者 | 高 | 2026-03-07 | 2026-05-30 |
+| [hareonna-hina/XHAUS_FINAL](https://github.com/hareonna-hina/XHAUS_FINAL) | 5 | Python | @XIngxingSon | 非作者链接 | 高 | 2026-07-14 | 2026-07-27 |
+| [chukong-creator/agent-os-skill](https://github.com/chukong-creator/agent-os-skill) | 4 | Python | @eph_chaofan | 疑似作者 | 高 | 2026-07-19 | 2026-07-26 |
+| [NiiyazG/triz](https://github.com/NiiyazG/triz) | 4 | Python | @garipovnyandex | 疑似作者 | 高 | 2026-07-11 | 2026-07-11 |
+| [skillsgo/skillsgo](https://github.com/skillsgo/skillsgo) | 4 | Dart | @HeyChengdu | 疑似作者 | 高 | 2026-07-21 | 2026-08-02 |
+| [xi-studio/Genesis_ds](https://github.com/xi-studio/Genesis_ds) | 4 | Python | @Jacki5h | 疑似作者 | 高 | 2026-05-29 | 2026-07-10 |
+| [arishana1969/linger-skill](https://github.com/arishana1969/linger-skill) | 3 | TypeScript | @ARI_SHANA | 未知 | 高 | 2026-07-13 | 2026-07-14 |
+| [FriendsHL/skillforge](https://github.com/FriendsHL/skillforge) | 3 | Java | @Huanglin5106 | 疑似作者 | 高 | 2026-04-02 | 2026-08-03 |
+| [kakahu2015/linux-ops](https://github.com/kakahu2015/linux-ops) | 3 | Shell | @keytrans2025 | 疑似作者 | 高 | 2026-03-25 | 2026-07-16 |
+| [yandu-app/skills-fs](https://github.com/yandu-app/skills-fs) | 3 | Go | @sonnnnnnnnnnnna | 疑似作者 | 高 | 2026-05-13 | 2026-07-25 |
+| [linxuhao/SkillFlow](https://github.com/linxuhao/SkillFlow) | 3 | Python | @xhlink | 未知 | 高 | 2026-05-21 | 2026-07-29 |
+| [Alyosha28/AnalystCollective](https://github.com/Alyosha28/AnalystCollective) | 2 | Python | @finalwhit76 | 疑似作者 | 高 | 2026-06-27 | 2026-07-21 |
+| [ZzjNoMercy/PuddingClaw](https://github.com/ZzjNoMercy/PuddingClaw) | 2 | Python | @PuddingZYN | 非作者链接 | 高 | 2026-06-16 | 2026-08-02 |
+| [linxuhao/AItelier](https://github.com/linxuhao/AItelier) | 2 | Python | @xhlink | 未知 | 高 | 2026-04-04 | 2026-07-29 |
+| [mchenziyi/agent-builder-skill](https://github.com/mchenziyi/agent-builder-skill) | 1 | — | @ChenY99251 | 疑似作者 | 高 | 2026-06-26 | 2026-06-26 |
+| [DrDexter6000/talking-cli](https://github.com/DrDexter6000/talking-cli) | 1 | TypeScript | @DexterDr1999 | 疑似作者 | 高 | 2026-04-18 | 2026-05-03 |
+| [FoxRick/Collie](https://github.com/FoxRick/Collie) | 1 | Python | @FoxRick01 | 疑似作者 | 高 | 2026-08-01 | 2026-08-03 |
+| [gordonlu/zhongshu](https://github.com/gordonlu/zhongshu) | 1 | Rust | @gordonl75165499 | 疑似作者 | 高 | 2026-06-09 | 2026-07-27 |
+| [Jindequan/AIBrain](https://github.com/Jindequan/AIBrain) | 1 | Elixir | @Liu__Zan | 疑似作者 | 高 | 2026-06-01 | 2026-06-01 |
+| [sherlockGH-coder/DCode](https://github.com/sherlockGH-coder/DCode) | 1 | TypeScript | @MingTian685474 | 疑似作者 | 高 | 2026-07-20 | 2026-08-01 |
+| [Roarpeng/GraphFlow](https://github.com/Roarpeng/GraphFlow) | 1 | TypeScript | @PengRoar | 疑似作者 | 高 | 2026-05-27 | 2026-08-03 |
+| [qq1018408006/Hermes_Memos](https://github.com/qq1018408006/Hermes_Memos) | 1 | Python | @rigoushaonv | 疑似作者 | 高 | 2026-07-15 | 2026-07-27 |
+| [travisennis/cake](https://github.com/travisennis/cake) | 1 | Rust | @travisennis | 疑似作者 | 高 | 2024-04-26 | 2026-08-02 |
+| [chugenice/chuge-prompt-skill](https://github.com/chugenice/chuge-prompt-skill) | 1 | — | @UBQDHdYKB065819 | 疑似作者 | 高 | 2026-07-22 | 2026-07-22 |
+| [wxt2rr/Anima](https://github.com/wxt2rr/Anima) | 1 | Python | @wangxt0223 | 疑似作者 | 高 | 2026-01-22 | 2026-04-23 |
+| [zhuangbiaowei/smart_bot](https://github.com/zhuangbiaowei/smart_bot) | 1 | C | @zhuangbiaowei | 未知 | 高 | 2026-02-04 | 2026-02-24 |
+| [2045max/octclaw](https://github.com/2045max/octclaw) | 0 | Shell | @2045max | 疑似作者 | 高 | 2026-03-12 | 2026-04-01 |
+| [yuanc3816-wq/deepseek-vision](https://github.com/yuanc3816-wq/deepseek-vision) | 0 | JavaScript | @ChenY85816 | 疑似作者 | 高 | 2026-06-20 | 2026-06-20 |
+| [pakco77/mishu.skill](https://github.com/pakco77/mishu.skill) | 0 | Python | @CPakco33362 | 未知 | 高 | 2026-07-06 | 2026-07-31 |
+| [wangwu-30/AOS](https://github.com/wangwu-30/AOS) | 0 | Python | @henton64946609 | 未知 | 高 | 2026-03-12 | 2026-03-14 |
+| [WY-74/Walnut](https://github.com/WY-74/Walnut) | 0 | Python | @hFeZ5uhIY7Rmnar | 疑似作者 | 高 | 2026-05-20 | 2026-08-02 |
+| [XiaoWeiKIN/RepoFoundryAI](https://github.com/XiaoWeiKIN/RepoFoundryAI) | 0 | Python | @hisoks_a | 疑似作者 | 高 | 2026-07-28 | 2026-08-02 |
+| [kangqiang1996-bot/picture-book-generator](https://github.com/kangqiang1996-bot/picture-book-generator) | 0 | — | @kenliiiiii | 未知 | 高 | 2026-08-01 | 2026-08-01 |
+| [lawRossi/Broca](https://github.com/lawRossi/Broca) | 0 | Python | @lawluoxi | 疑似作者 | 高 | 2026-01-23 | 2026-08-01 |
+| [xiaoshuangLi/aibo](https://github.com/xiaoshuangLi/aibo) | 0 | TypeScript | @Xiaoshuang1993 | 疑似作者 | 高 | 2026-02-11 | 2026-07-17 |

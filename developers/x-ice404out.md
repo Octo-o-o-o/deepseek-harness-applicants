@@ -1,24 +1,24 @@
 # ice404out
 
-## Profile
+## 档案
 
 - X: @ice404out
 - GitHub: [iceout](https://github.com/iceout)
-- Developer ID: `x:ice404out`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:ice404out`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > 报名参加，https://github.com/iceout/aidd-plugin
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [iceout/aidd-plugin](https://github.com/iceout/aidd-plugin) | 0 | 2026-02-12 | 2026-03-09 | Python | likely_owner | AI-Driven Development |
+| [iceout/aidd-plugin](https://github.com/iceout/aidd-plugin) | 0 | 2026-02-12 | 2026-03-09 | Python | 疑似作者 | AI-Driven Development |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

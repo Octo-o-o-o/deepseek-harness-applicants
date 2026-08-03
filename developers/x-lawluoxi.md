@@ -1,24 +1,24 @@
 # luoxi
 
-## Profile
+## 档案
 
 - X: @lawluoxi
 - GitHub: [lawRossi](https://github.com/lawRossi)
-- Developer ID: `x:lawluoxi`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:lawluoxi`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 希望参加内测，GitHub id: lawRossi 开源项目：https://t.co/l5jfAkAeHq 一个支持多端UI的agent harness
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [lawRossi/Broca](https://github.com/lawRossi/Broca) | 0 | 2026-01-23 | 2026-08-01 | Python | likely_owner | <div align="center"> |
+| [lawRossi/Broca](https://github.com/lawRossi/Broca) | 0 | 2026-01-23 | 2026-08-01 | Python | 疑似作者 | <div align="center"> |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

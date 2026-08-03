@@ -1,24 +1,24 @@
 # Mariusz Kurman
 
-## Profile
+## 档案
 
 - X: @mkurman88
 - GitHub: [mkurman](https://github.com/mkurman)
-- Developer ID: `x:mkurman88`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:mkurman88`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi Here it is: https://github.com/mkurman/zorai
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [mkurman/zorai](https://github.com/mkurman/zorai) | 319 | 2026-03-10 | 2026-07-22 | Rust | likely_owner | Zorai is a persistent, multi-agent, auditable, learning execution platform where the daemon owns wor |
+| [mkurman/zorai](https://github.com/mkurman/zorai) | 319 | 2026-03-10 | 2026-07-22 | Rust | 疑似作者 | Zorai is a persistent, multi-agent, auditable, learning execution platform where the daemon owns wor |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

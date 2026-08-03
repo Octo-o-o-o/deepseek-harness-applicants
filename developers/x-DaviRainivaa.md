@@ -1,24 +1,24 @@
 # DaviRain
 
-## Profile
+## 档案
 
 - X: @DaviRainivaa
 - GitHub: [DaviRain-Su](https://github.com/DaviRain-Su)
-- Developer ID: `x:DaviRainivaa`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:DaviRainivaa`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GitHub ID：DaviRain-Su 最近做的一些小工作 https://t.co/BuqWUbcOtR
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [DaviRain-Su/hyper-grok-build](https://github.com/DaviRain-Su/hyper-grok-build) | 57 | 2026-07-20 | 2026-08-02 | Rust | fork | Hyper — unofficial multi-provider community build of Grok Build: a Rust terminal AI coding agent (TU |
+| [DaviRain-Su/hyper-grok-build](https://github.com/DaviRain-Su/hyper-grok-build) | 57 | 2026-07-20 | 2026-08-02 | Rust | Fork | Hyper — unofficial multi-provider community build of Grok Build: a Rust terminal AI coding agent (TU |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

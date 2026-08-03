@@ -2,7 +2,7 @@
 
 共 **121** 个不重复仓库（名称/描述/topics/README 摘要命中关键词）。
 
-| Project | Stars | Applicant | Description |
+| 项目 | Stars | 报名者 | 简介 |
 |---|---:|---|---|
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 88004 | @skyloevil | A high-throughput and memory-efficient inference and serving engine for LLMs |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 83268 | @JoyLi629 | 🎨 The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent bec |

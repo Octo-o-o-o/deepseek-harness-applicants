@@ -1,24 +1,24 @@
 # sss
 
-## Profile
+## 档案
 
 - X: @sleepinginsum
 - GitHub: [sleepinginsummer](https://github.com/sleepinginsummer)
-- Developer ID: `x:sleepinginsum`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:sleepinginsum`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > GitHub ID：sleepinginsummer https://github.com/sleepinginsummer/agent-browser-cli
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [sleepinginsummer/agent-browser-cli](https://github.com/sleepinginsummer/agent-browser-cli) | 559 | 2026-05-09 | 2026-08-02 | Rust | likely_owner | 使用 agent-browser-cli 进行浏览器感知与控制。适用于标签页扫描/切换 |
+| [sleepinginsummer/agent-browser-cli](https://github.com/sleepinginsummer/agent-browser-cli) | 559 | 2026-05-09 | 2026-08-02 | Rust | 疑似作者 | 使用 agent-browser-cli 进行浏览器感知与控制。适用于标签页扫描/切换 |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

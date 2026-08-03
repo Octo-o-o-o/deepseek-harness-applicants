@@ -1,12 +1,12 @@
-# Source Notes
+# 来源说明
 
-The two Markdown reports in the repository root are the frozen inputs for the initial normalization:
+仓库根目录的两份 Markdown 报告是初始规范化的冻结输入：
 
 - [`deepseek-harness-内测回复开发者调研报告_utf8.md`](../deepseek-harness-内测回复开发者调研报告_utf8.md)
 - [`deepseek-harness-团建现场深度解说.md`](../deepseek-harness-团建现场深度解说.md)
 
-They are retained as supplied so that every JSON record can point back to a local document and section. The reports themselves contain historical research notes and, in places, GitHub API snapshot fields. The normalized data intentionally omits mutable metrics such as stars and forks.
+它们按原样保留，让每条 JSON 记录都能指回本地文档和章节。报告本身包含历史调研笔记，部分位置带有 GitHub API 快照字段；规范化数据刻意不包含 Stars、Fork 这类可变指标。
 
-The reports identify the recruitment post as Tianyi Cui’s X post and provide its URL. That URL is provenance from the local source, not evidence of a network lookup performed while building this repository.
+报告标明招募帖是田渊栋（Tianyi Cui）的 X 帖并提供 URL。该 URL 是本地来源的出处信息，不代表构建本仓库时做过联网查询。
 
-When correcting a record, cite the source filename, section, and line or quote a stable local passage. Do not replace the frozen inputs with a silently refreshed copy.
+修正记录时，请引用来源文件名、章节和行号，或引用一段稳定的本地原文。不要用静默刷新的副本替换冻结输入。

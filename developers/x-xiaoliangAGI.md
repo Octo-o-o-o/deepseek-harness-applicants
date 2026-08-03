@@ -1,22 +1,22 @@
 # 小亮
 
-## Profile
+## 档案
 
 - X: @xiaoliangAGI
 - GitHub: [kejixiaoliang](https://github.com/kejixiaoliang)
-- Developer ID: `x:xiaoliangAGI`
-- Intent: `profile_only` (medium)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:xiaoliangAGI`
+- 意图: 仅主页（置信度 中）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > Github id：kejixiaoliang https://github.com/kejixiaoliang
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,25 +1,25 @@
 # linxzh
 
-## Profile
+## 档案
 
 - X: @linxzh
 - GitHub: [l0o0](https://github.com/l0o0)
-- Developer ID: `x:linxzh`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:linxzh`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 报告了，虽然还不是真正的 agent harness 开发者，但我一直关注这块，希望能给国内学生用上好用的科研效率工具。 github id： l0o0 https://t.co/WSKjEY4Gx3 https://t.co/EsFmjXVBb5
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [l0o0/jasminum](https://github.com/l0o0/jasminum) | 7115 | 2020-06-16 | 2026-06-03 | TypeScript | likely_owner | A Zotero add-on to retrive CNKI meta data. 一个简单的Zotero 插件，用于识别中 |
-| [l0o0/translators_CN](https://github.com/l0o0/translators_CN) | 4698 | 2019-11-21 | 2026-07-10 | JavaScript | likely_owner | Zotero translator中文网页抓取翻译器🎉This is Zotero translators for Chinese Sit |
+| [l0o0/jasminum](https://github.com/l0o0/jasminum) | 7115 | 2020-06-16 | 2026-06-03 | TypeScript | 疑似作者 | A Zotero add-on to retrive CNKI meta data. 一个简单的Zotero 插件，用于识别中 |
+| [l0o0/translators_CN](https://github.com/l0o0/translators_CN) | 4698 | 2019-11-21 | 2026-07-10 | JavaScript | 疑似作者 | Zotero translator中文网页抓取翻译器🎉This is Zotero translators for Chinese Sit |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

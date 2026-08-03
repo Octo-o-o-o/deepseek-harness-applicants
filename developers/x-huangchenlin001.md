@@ -1,24 +1,24 @@
 # huangchenlin
 
-## Profile
+## 档案
 
 - X: @huangchenlin001
 - GitHub: [quantumtool](https://github.com/quantumtool)
-- Developer ID: `x:huangchenlin001`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:huangchenlin001`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GitHub ID: quantumtool，代表作：数学结构化证明项目：Veridion，cooding agent：MiniCode
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [quantumtool/Veridion](https://github.com/quantumtool/Veridion) | 0 | 2026-07-11 | 2026-07-12 | Python | likely_owner | Version 0.2.0 — semantic subgoal DAG and cross-route verified lemma sharing |
+| [quantumtool/Veridion](https://github.com/quantumtool/Veridion) | 0 | 2026-07-11 | 2026-07-12 | Python | 疑似作者 | Version 0.2.0 — semantic subgoal DAG and cross-route verified lemma sharing |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

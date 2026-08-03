@@ -1,7 +1,7 @@
 {
   "snapshot_id": "2026-08-03-manual",
-  "prepared_at": "2026-08-03T06:33:28.636Z",
-  "disclaimer": "Community archive, not affiliated with DeepSeek. Metrics are point-in-time snapshots.",
+  "prepared_at": "2026-08-03T06:55:57.358Z",
+  "disclaimer": "社区维护档案，与 DeepSeek 无关。指标为快照时点数据，非实时。",
   "totals": {
     "replies_raw": 1081,
     "developers": 769,

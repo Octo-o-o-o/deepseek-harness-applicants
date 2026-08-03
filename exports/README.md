@@ -1,11 +1,12 @@
-# Exports
+# 导出文件
 
-Offline CSV exports for spreadsheet / BI tools. Snapshot: `2026-08-03-manual`.
+供表格 / BI 工具使用的离线 CSV。快照: `2026-08-03-manual`。
 
-| File | Rows (approx) | Description |
-|------|---------------|-------------|
-| applicants.csv | 769 | One row per developer |
-| projects.csv | 712 | One row per unique repo URL |
-| review-missing-github-id.csv | 111 | Has projects, no explicit GH id |
-| review-no-project.csv | 130 | No representative project |
+| 文件 | 行数（约） | 说明 |
+|------|-----------:|------|
+| applicants.csv | 769 | 每位开发者一行 |
+| projects.csv | 712 | 每个不重复仓库一行 |
+| leaderboards.csv | 704 | 全量榜单（Stars 排序，含时间列） |
+| review-missing-github-id.csv | 111 | 有项目但无显式 GitHub ID |
+| review-no-project.csv | 130 | 无代表项目 |
 | review-github-404.csv | 8 | GitHub API 404 |

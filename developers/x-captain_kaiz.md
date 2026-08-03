@@ -1,22 +1,22 @@
 # 舰长-凯
 
-## Profile
+## 档案
 
 - X: @captain_kaiz
-- GitHub: Not confirmed
-- Developer ID: `x:captain_kaiz`
-- Intent: `interest_only` (medium)
-- Identity: `unconfirmed` (x_only)
+- GitHub: 未在来源中确认
+- 开发者 ID: `x:captain_kaiz`
+- 意图: 仅兴趣（置信度 中）
+- 身份: 未确认（仅 X）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 正式版早点发布啊！自娱自乐捣鼓了个 Rust 的 Agent SDK 就不凑内测得热闹了。
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

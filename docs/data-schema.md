@@ -1,109 +1,107 @@
-# Data Schema
+# 数据格式说明
 
-`schema_version` is currently `1.3.0`. JSON is the canonical representation; Markdown pages are a presentation layer generated from the same records.
+当前 `schema_version` 为 `1.3.0`。JSON 是权威格式；Markdown 页面只是由同一份记录渲染出来的展示层。
 
-## Version notes
+## 版本说明
 
-- **1.1+** `github_metrics` snapshot (stars, dates, language, description).
-- **1.2** reply merge + offline pages.
-- **1.3** intent/identity confidence; project role/relevance; deep GitHub metadata **without clone** (`languages_top`, `readme_excerpt`, `latest_release`, `owner_type`, `fork`, …) via `gh api` only.
+- **1.1+** 增加 `github_metrics` 快照（Stars、日期、语言、描述）。
+- **1.2** 合并回复数据与离线页面。
+- **1.3** 增加意图/身份置信度、项目角色/相关性；通过 `gh api` 增加深度 GitHub 元数据（**不 clone**）：`languages_top`、`readme_excerpt`、`latest_release`、`owner_type`、`fork` 等。
 
 ## `data/applicants.json`
 
-The root object contains `dataset`, `applicants`, and `unresolved_submissions`.
+根对象包含 `dataset`、`applicants`、`unresolved_submissions`。
 
-### Applicant record
+### 开发者记录
 
-| Field | Type | Meaning |
+| 字段 | 类型 | 含义 |
 |---|---|---|
-| `developer_id` | string | Stable event-local identifier. The initial archive uses `x:<handle>`. |
-| `x_username` | string | X handle exactly as recorded, without `@`. |
-| `github_username` | string or `null` | Filled only for an explicit source mapping. |
-| `github_profile_url` | string or `null` | Profile URL corresponding to an explicit GitHub mapping. |
-| `name` | string or `null` | Name stated in the source. |
-| `bio` | string or `null` | Bio stated in the personal-profile table. |
-| `background` | string or `null` | Short source-derived context, not an external biography. |
-| `representative_projects` | array | Projects attached to this developer. |
-| `notes` | array | Identity or data-quality notes. |
-| `source` | object | Provenance for the developer record. |
+| `developer_id` | string | 稳定的活动内标识。初始档案使用 `x:<账号>`。 |
+| `x_username` | string | X 账号，按来源原文记录，不带 `@`。 |
+| `github_username` | string 或 null | 仅当来源显式映射时填写。 |
+| `github_profile_url` | string 或 null | 与显式 GitHub 映射对应的主页 URL。 |
+| `name` | string 或 null | 来源中给出的名字。 |
+| `bio` | string 或 null | 个人主页表格中给出的简介。 |
+| `background` | string 或 null | 来源中的简短背景，不是外部传记。 |
+| `representative_projects` | array | 挂在这位开发者下的项目。 |
+| `notes` | array | 身份或数据质量说明。 |
+| `source` | object | 开发者记录的来源证明。 |
 
-Each `representative_projects` item contains `name`, `github_url`, `description`, `category`, and `source`. An item may also contain `status: "unverified"` when the source explicitly marks the repository as unresolved.
+每个 `representative_projects` 条目包含 `name`、`github_url`、`description`、`category`、`source`。当来源显式标记仓库未解决时，条目还可能带 `status: "unverified"`。
 
-Optional `github_metrics` (schema ≥ 1.1.0):
+可选的 `github_metrics`（schema ≥ 1.1.0）：
 
-| Field | Type | Meaning |
+| 字段 | 类型 | 含义 |
 |---|---|---|
-| `status` | string | `ok`, `not_found`, or `error` |
-| `captured_at` | string | ISO timestamp of the GitHub API snapshot |
-| `stargazers_count` | number | Stars at capture time |
-| `forks_count` | number | Forks at capture time |
-| `created_at` | string | Repository creation time (ISO) |
-| `pushed_at` | string | Last push time (ISO) |
-| `updated_at` | string | Last metadata update (ISO) |
-| `language` | string or null | Primary language |
-| `description` | string or null | GitHub-side description |
-| `owner_login` | string | Repository owner login (not proof of applicant identity) |
+| `status` | string | `ok` / `not_found` / `error` |
+| `captured_at` | string | GitHub API 快照的 ISO 时间 |
+| `stargazers_count` | number | 采集时的 Stars |
+| `forks_count` | number | 采集时的 Fork 数 |
+| `created_at` / `pushed_at` / `updated_at` | string | 仓库创建 / 最后推送 / 最后更新（ISO） |
+| `language` | string 或 null | 主语言 |
+| `description` | string 或 null | GitHub 侧描述 |
+| `owner_login` | string | 仓库 owner 登录名（**不是**报名者身份证明） |
 | `topics` | array | GitHub topics |
-| `license` | string or null | SPDX id when present |
-| `homepage` | string or null | Project homepage |
-| `owner_type` | string or null | `User` or `Organization` |
-| `fork` | boolean | Whether the repo is a fork |
-| `parent` | string or null | Parent full_name if fork |
-| `size_kb` | number or null | GitHub-reported repo size (KB), not a local clone |
-| `languages_top` | array or null | `[{language, bytes, pct}, …]` from `/languages` |
-| `latest_release` | object or null | `{tag_name, name, published_at, …}` if any |
-| `readme_excerpt` | string or null | Truncated README text via Contents API (not a git clone) |
-| `watchers_count` / `open_issues_count` | number or null | Extra repo counters |
+| `license` | string 或 null | SPDX id（如有） |
+| `homepage` | string 或 null | 项目主页 |
+| `owner_type` | string 或 null | `User` 或 `Organization` |
+| `fork` | boolean | 是否为 Fork |
+| `parent` | string 或 null | Fork 的父仓库 full_name |
+| `size_kb` | number 或 null | GitHub 报告的仓库大小（KB），非本地 clone |
+| `languages_top` | array 或 null | `[{language, bytes, pct}, …]`，来自 `/languages` |
+| `latest_release` | object 或 null | `{tag_name, name, published_at, …}`（如有） |
+| `readme_excerpt` | string 或 null | 经 Contents API 截断的 README 文本（不 clone） |
+| `watchers_count` / `open_issues_count` | number 或 null | 额外仓库计数 |
 
-### Applicant confidence fields (schema ≥ 1.3.0)
+### 开发者置信度字段（schema ≥ 1.3.0）
 
-| Field | Meaning |
+| 字段 | 含义 |
 |---|---|
 | `intent` | `strong_application` / `application` / `profile_only` / `interest_only` / `noise_or_comment` / `bot` / `unknown` |
 | `intent_confidence` | `high` / `medium` / `low` |
 | `identity_confidence` | `explicit` / `mapped` / `unconfirmed` / `bot` |
-| `identity_basis` | Why identity was filled (e.g. `github_id_in_reply`) |
-| `application_excerpt` | Short reply excerpt |
+| `identity_basis` | 身份填写依据（如 `github_id_in_reply`） |
+| `application_excerpt` | 简短回复摘录 |
 
-### Project role fields (schema ≥ 1.3.0)
+### 项目角色字段（schema ≥ 1.3.0）
 
-| Field | Meaning |
+| 字段 | 含义 |
 |---|---|
 | `project_role` | `likely_owner` / `org_repo` / `org_repo_submitter` / `self_reported_contributor` / `non_owner_link` / `fork` / `unknown` |
 | `harness_relevance` | `high` / `medium` / `low_weak_tie` / `unclear` |
-| `deepseek_native` | Heuristic boolean from name/description/topics/readme |
+| `deepseek_native` | 由名称/描述/topics/README 得出的启发式布尔值 |
 
-### Root-level exceptions
+### 根级例外
 
-`unresolved_submissions` retains source-listed repository URLs that cannot be safely attached to a developer record. These records have `developer_id: null` and `status: "unverified"`.
+`unresolved_submissions` 保留来源列出但无法安全挂到开发者记录上的仓库 URL。这些记录 `developer_id: null`、`status: "unverified"`。
 
 ## `data/projects.json`
 
-This file is an auxiliary reverse index, not the canonical relationship model. The `projects` array contains:
+辅助反查索引，不是权威关系模型。`projects` 数组中的字段：
 
-| Field | Type | Meaning |
+| 字段 | 类型 | 含义 |
 |---|---|---|
-| `project_name` | string | Source repository label, normally `owner/repository`. |
-| `author` | string | Event-local respondent reference, normally the same `developer_id`; it does not assert repository ownership. |
-| `developer_id` | string | Link back to `applicants[].developer_id`. |
-| `github` | string | Source GitHub URL. |
-| `description` | string or `null` | Cleaned source excerpt; `null` means no description was present. |
-| `category` | string | Conservative source-derived category. |
-| `category_confidence` | string | `source_explicit`, `source_keyword`, or `unclassified`. |
-| `source` | object | Local provenance. |
+| `project_name` | string | 来源仓库标签，通常为 `owner/repository` |
+| `author` | string | 活动内报名者引用，通常与 `developer_id` 相同；**不**断言仓库所有权 |
+| `developer_id` | string | 指回 `applicants[].developer_id` |
+| `github` | string | 来源 GitHub URL |
+| `description` | string 或 null | 清洗后的来源摘录；null 表示没有描述 |
+| `category` | string | 保守的来源推导分类 |
+| `category_confidence` | string | `source_explicit` / `source_keyword` / `unclassified` |
+| `source` | object | 本地来源证明 |
 
-`unlinked_project_mentions` contains projects mentioned in narrative sections without an unambiguous respondent mapping. They are intentionally not promoted to developer records.
+`unlinked_project_mentions` 存放叙事中出现但没有明确报名者对应关系的项目，**不**提升为开发者记录。
 
-## Categories
+## 分类
 
-The controlled vocabulary is intentionally broad: `agent-harness`, `agent-orchestration`, `agent-client`, `agent-workspace`, `coding-agent`, `creative-tools`, `developer-tools`, `domain-application`, `education`, `infrastructure`, `memory-context`, `research-evaluation`, `research-tools`, `security-governance`, `skills`, `tooling-automation`, `other`, and `unclassified`.
+受控词表刻意保持宽泛：`agent-harness`、`agent-orchestration`、`agent-client`、`agent-workspace`、`coding-agent`、`creative-tools`、`developer-tools`、`domain-application`、`education`、`infrastructure`、`memory-context`、`research-evaluation`、`research-tools`、`security-governance`、`skills`、`tooling-automation`、`other`、`unclassified`。
 
-Categories are analysis aids, not claims about project ownership or quality. `unclassified` is preferable to an unsupported guess.
+分类是分析辅助，不是对项目所有权或质量的断言。`unclassified` 比瞎猜更可取。
 
-## Nulls And Confidence
+## null 与置信度
 
-- `null` means the local source does not state the value.
-- `unverified` means the local source states an item but also records a verification problem.
-- `unlinked_project_mentions` means the project is present in the source but the developer relationship is not safe to infer.
+- `null` 表示本地来源没有给出该值。
+- `unverified` 表示来源提到该条目但存在验证问题。
+- `unlinked_project_mentions` 表示项目在来源中出现，但无法安全推断与开发者的关系。
 
-AI systems should preserve these distinctions when answering questions.
+AI 系统在回答问题时必须保留这些区分，不要凭空补值。

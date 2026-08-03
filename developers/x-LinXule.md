@@ -1,24 +1,24 @@
 # 徐樂 xule
 
-## Profile
+## 档案
 
 - X: @LinXule
 - GitHub: [linxule](https://github.com/linxule)
-- Developer ID: `x:LinXule`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_profile_url_in_reply)
+- 开发者 ID: `x:LinXule`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub 主页）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 🙏 GitHub: linxule https://github.com/linxule/kimi-plugin-cc
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [linxule/kimi-plugin-cc](https://github.com/linxule/kimi-plugin-cc) | 28 | 2026-04-15 | 2026-08-01 | TypeScript | likely_owner | Claude Code plugin that delegates read-only review, adversarial review, free-form ask, and write-cap |
+| [linxule/kimi-plugin-cc](https://github.com/linxule/kimi-plugin-cc) | 28 | 2026-04-15 | 2026-08-01 | TypeScript | 疑似作者 | Claude Code plugin that delegates read-only review, adversarial review, free-form ask, and write-cap |
 
-## Notes
+## 备注
 
 - github_username filled offline from explicit reply/profile text patterns.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

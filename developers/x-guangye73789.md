@@ -1,24 +1,24 @@
 # Tempest
 
-## Profile
+## 档案
 
 - X: @guangye73789
 - GitHub: [seek-hope](https://github.com/seek-hope)
-- Developer ID: `x:guangye73789`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:guangye73789`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi id: seek-hope https://t.co/tjzSkgHpny
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [seek-hope/pi-ex](https://github.com/seek-hope/pi-ex) | 0 | 2026-07-27 | 2026-08-03 | TypeScript | fork | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| [seek-hope/pi-ex](https://github.com/seek-hope/pi-ex) | 0 | 2026-07-27 | 2026-08-03 | TypeScript | Fork | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

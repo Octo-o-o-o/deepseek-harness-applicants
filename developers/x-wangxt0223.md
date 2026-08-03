@@ -1,24 +1,24 @@
 # leo
 
-## Profile
+## 档案
 
 - X: @wangxt0223
 - GitHub: [wxt2rr](https://github.com/wxt2rr)
-- Developer ID: `x:wangxt0223`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:wangxt0223`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi id: wxt2rr repo: https://t.co/CdjwtbOHW8 Anima 一款优雅的桌面端人工智能助手
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [wxt2rr/Anima](https://github.com/wxt2rr/Anima) | 1 | 2026-01-22 | 2026-04-23 | Python | likely_owner | Anima 一款优雅的桌面端人工智能助手 |
+| [wxt2rr/Anima](https://github.com/wxt2rr/Anima) | 1 | 2026-01-22 | 2026-04-23 | Python | 疑似作者 | Anima 一款优雅的桌面端人工智能助手 |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

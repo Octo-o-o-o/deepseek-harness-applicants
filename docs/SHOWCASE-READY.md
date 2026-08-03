@@ -14,6 +14,7 @@
 |------|------|
 | 权威档案 | `data/applicants.json` |
 | 前端数据包 | `showcase/data/*` |
+| 展示站（CF Pages） | `site/`（运行时读 `site/data/*`） |
 | 分析报告 | `docs/analysis/` |
 | 表格 | `exports/` |
 

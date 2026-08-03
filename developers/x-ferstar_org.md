@@ -1,22 +1,22 @@
 # ferstar
 
-## Profile
+## 档案
 
 - X: @ferstar_org
 - GitHub: [ferstar](https://github.com/ferstar)
-- Developer ID: `x:ferstar_org`
-- Intent: `profile_only` (medium)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:ferstar_org`
+- 意图: 仅主页（置信度 中）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > GitHub ID：ferstar
 
-## Representative Projects
+## 代表项目
 
-_No representative repository linked._
+_来源中未关联代表仓库。_
 
-## Notes
+## 备注
 
 - Discovered/updated from live X reply crawl.
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

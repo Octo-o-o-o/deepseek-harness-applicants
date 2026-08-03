@@ -10,7 +10,7 @@ Snapshot: `2026-08-03-manual`
 
 前 40 条预览：
 
-| X | Projects | Owner hints |
+| X | 项目 | 仓库 owner 提示 |
 | --- | --- | --- |
 | @aiandcloud | tao12345666333/amcp | tao12345666333 |
 | @AILM32442 | heshengtao/super-agent-party | heshengtao |
@@ -61,7 +61,7 @@ Snapshot: `2026-08-03-manual`
 
 ## C. GitHub 404（8）
 
-| Project | X | URL |
+| 项目 | X | 链接 |
 | --- | --- | --- |
 | CVTE-PART-IT/OpenAgent | @BerwinJoule | https://github.com/CVTE-PART-IT/OpenAgent |
 | agentdev88/agent-harness-core | @ChenshuoAI | https://github.com/agentdev88/agent-harness-core |

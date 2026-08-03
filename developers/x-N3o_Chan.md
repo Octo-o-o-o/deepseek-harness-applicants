@@ -1,24 +1,24 @@
 # neochen.eth
 
-## Profile
+## 档案
 
 - X: @N3o_Chan
 - GitHub: [NeoCh3n](https://github.com/NeoCh3n)
-- Developer ID: `x:N3o_Chan`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:N3o_Chan`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi GitHub id：NeoCh3n。来报名了，谢谢：https://t.co/dsLNMQMy1F
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [NeoCh3n/Mu](https://github.com/NeoCh3n/Mu) | 0 | 2026-07-29 | 2026-08-02 | Swift | likely_owner | **Language / 语言： 中文 · English** |
+| [NeoCh3n/Mu](https://github.com/NeoCh3n/Mu) | 0 | 2026-07-29 | 2026-08-02 | Swift | 疑似作者 | **Language / 语言： 中文 · English** |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

@@ -1,24 +1,24 @@
 # openAGIX.ai
 
-## Profile
+## 档案
 
 - X: @SaimrT
 - GitHub: [fenwii](https://github.com/fenwii)
-- Developer ID: `x:SaimrT`
-- Intent: `strong_application` (high)
-- Identity: `explicit` (github_id_in_reply)
+- 开发者 ID: `x:SaimrT`
+- 意图: 强报名（置信度 高）
+- 身份: 显式（回复中的 GitHub ID）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi 报名：DeepOrigo Commercial Outcome Native Engineering Agent 从需求原点、商业模式和SPEC，到可信交付、事故根因、可验证修复、经验学习与有效商业结果。 https://t.co/YyCeWHpnwt
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [fenwii/DeepOrigo](https://github.com/fenwii/DeepOrigo) | 2 | 2026-08-02 | 2026-08-02 | TypeScript | likely_owner | DeepOrigo，Commercial Outcome Native Engineering Agent |
+| [fenwii/DeepOrigo](https://github.com/fenwii/DeepOrigo) | 2 | 2026-08-02 | 2026-08-02 | TypeScript | 疑似作者 | DeepOrigo，Commercial Outcome Native Engineering Agent |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

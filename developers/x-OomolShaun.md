@@ -1,24 +1,24 @@
 # Shaun
 
-## Profile
+## 档案
 
 - X: @OomolShaun
 - GitHub: [alwaysmavs](https://github.com/alwaysmavs)
-- Developer ID: `x:OomolShaun`
-- Intent: `strong_application` (high)
-- Identity: `mapped` (source_mapping)
+- 开发者 ID: `x:OomolShaun`
+- 意图: 强报名（置信度 高）
+- 身份: 来源映射（来源映射）
 
-## Application excerpt
+## 申请摘录
 
 > @tianyi ID： alwaysmavs 项目：https://t.co/VnpIadbVw2 面向 AI Agent 的开源 connector gateway
 
-## Representative Projects
+## 代表项目
 
-| Project | Stars | Created | Pushed | Lang | Role | Description |
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) | 4131 | 2026-06-29 | 2026-08-03 | TypeScript | org_repo | Open-source auth gateway connecting 1000+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, a |
+| [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) | 4131 | 2026-06-29 | 2026-08-03 | TypeScript | 组织仓库 | Open-source auth gateway connecting 1000+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, a |
 
-## Notes
+## 备注
 
 - —
-- Snapshot: `2026-08-03-manual`
+- 快照: `2026-08-03-manual`

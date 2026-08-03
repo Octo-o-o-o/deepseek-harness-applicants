@@ -13,6 +13,7 @@ import {
   writeFileSync,
   mkdirSync,
   existsSync,
+  cpSync,
 } from "fs";
 import { join } from "path";
 import { categorizeCategory } from "./lib/categories.mjs";
@@ -276,7 +277,7 @@ const statsOut = {
   snapshot_id: SNAPSHOT,
   prepared_at: a.dataset.showcase_prepared_at,
   disclaimer:
-    "Community archive, not affiliated with DeepSeek. Metrics are point-in-time snapshots.",
+    "社区维护档案，与 DeepSeek 无关。指标为快照时点数据，非实时。",
   totals: {
     replies_raw: a.dataset.normalized_counts?.x_replies_raw ?? null,
     developers: a.applicants.length,
@@ -432,34 +433,37 @@ writeFileSync(
 
 writeFileSync(
   "showcase/README.md",
-  `# Showcase data package
+  `# 展示数据包
 
-Point-in-time snapshot: \`${SNAPSHOT}\`  
-Prepared: ${a.dataset.showcase_prepared_at}
+时点快照：\`${SNAPSHOT}\`  
+生成时间：${a.dataset.showcase_prepared_at}
 
-## Files for frontend / demo
+## 前端 / 演示用文件
 
-| File | Use |
-|------|-----|
-| [data/stats.json](./data/stats.json) | KPI cards, charts, residual gaps |
-| [data/featured-projects.json](./data/featured-projects.json) | Hero / featured grid (~80) |
-| [data/projects.json](./data/projects.json) | Full project catalog for filters |
-| [data/developers.json](./data/developers.json) | Developer list + excerpts |
+| 文件 | 用途 |
+|------|------|
+| [data/stats.json](./data/stats.json) | KPI 卡片、图表、剩余缺口 |
+| [data/featured-projects.json](./data/featured-projects.json) | Hero / 精选网格（约 80 个） |
+| [data/projects.json](./data/projects.json) | 全量项目目录（筛选用） |
+| [data/developers.json](./data/developers.json) | 开发者列表 + 摘录 |
 
-Canonical source of truth remains \`../data/applicants.json\`. These files are **derived views** for presentation.
+权威数据源仍是 \`../data/applicants.json\`。这些文件是**派生视图**，只用于展示。
 
-## Suggested UI sections
+运行 \`npm run prep-showcase\` 或 \`npm run site:sync\` 会同步到 [\`../site/data/\`](../site/data/)（Cloudflare Pages 静态站）。
 
-1. Hero KPIs from \`stats.totals\`
-2. Category / language charts from \`stats.category_stats\` / \`language_stats\`
-3. Featured projects grid
-4. DeepSeek-native filter (\`deepseek_native: true\`)
-5. Developer directory with intent badge
-6. Footer disclaimer from \`stats.disclaimer\`
+## 展示站区块（已实现于 site/）
 
-## Residual gaps (honest)
+1. Hero KPI（\`stats.totals\`）
+2. 赛道 / 语言图表（\`stats.category_stats\` / \`language_stats\`）
+3. 精选项目网格
+4. DeepSeek-native 筛选（\`deepseek_native: true\`）
+5. 开发者目录（带意图徽章）
+6. 页脚免责声明（\`stats.disclaimer\`）
+7. 档案更新日期（见 \`site/assets/app.js\` 中 \`DISPLAY_UPDATED_AT\`）
 
-See \`stats.residual_gaps\` — do not invent GitHub identities for missing ids.
+## 诚实的剩余缺口
+
+见 \`stats.residual_gaps\`——缺失的 GitHub 身份**不要**编造。
 `
 );
 
@@ -503,4 +507,16 @@ writeFileSync(
 `
 );
 
+// 同步展示站静态数据（Cloudflare Pages 根目录 site/）
+mkdirSync("site/data", { recursive: true });
+for (const f of [
+  "stats.json",
+  "featured-projects.json",
+  "projects.json",
+  "developers.json",
+]) {
+  cpSync(join("showcase/data", f), join("site/data", f));
+}
+
 console.log(JSON.stringify({ stats, showcase: statsOut.totals, residual: statsOut.residual_gaps }, null, 2));
+console.log("site/data synced from showcase/data");
