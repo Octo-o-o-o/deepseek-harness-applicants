@@ -79,6 +79,87 @@ function esc(s) {
 
 /* ---------- 轻量 Markdown 渲染（无依赖、安全） ---------- */
 const MD_SAFE_URL = /^(https?:|mailto:|#|\/)/i;
+const MD_HTML = { imgs: [], links: [], ctx: null };
+
+/** 把 README 中的相对路径解析为 GitHub raw/blob 绝对链接。 */
+function mdResolve(u, kind) {
+  const ctx = MD_HTML.ctx || {};
+  if (!u || MD_SAFE_URL.test(u)) return u;
+  if (/^data:/i.test(u)) return null;
+  const m = ctx.repoUrl ? String(ctx.repoUrl).match(/github\.com\/([^/]+)\/([^/?#]+)/i) : null;
+  if (!m) return null;
+  const owner = m[1];
+  const repo = m[2].replace(/\.git$/i, "");
+  const branch = ctx.defaultBranch || "main";
+  const segs = [];
+  for (const seg of String(u).replace(/^\.\//, "").split("/")) {
+    if (seg === "" || seg === ".") continue;
+    if (seg === "..") segs.pop();
+    else segs.push(seg);
+  }
+  if (!segs.length) return null;
+  const path = segs.join("/");
+  return kind === "img"
+    ? "https://raw.githubusercontent.com/" + owner + "/" + repo + "/" + branch + "/" + path
+    : "https://github.com/" + owner + "/" + repo + "/blob/" + branch + "/" + path;
+}
+
+function decodeEntities(s) {
+  return String(s)
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&#x27;/gi, "'")
+    .replace(/&#x2F;/gi, "/");
+}
+
+/** 把 README 中常见的 HTML 子集转为 Markdown 占位/标记，其余标签剥除。 */
+function safeHtml(s) {
+  let t = String(s == null ? "" : s);
+  const pres = [];
+  t = t.replace(/<pre>[\s\S]*?<\/pre>/gi, m => {
+    pres.push(
+      m.replace(/<\/?pre[^>]*>/gi, "").replace(/<\/?code[^>]*>/gi, "")
+    );
+    return "\u0000P" + (pres.length - 1) + "\u0000";
+  });
+  t = t.replace(/<img\b[^>]*>/gi, m => {
+    const src = (m.match(/src=["']([^"']+)["']/i) || [])[1] || "";
+    const alt = (m.match(/alt=["']([^"']*)["']/i) || [])[1] || "";
+    const url = decodeEntities(src);
+    const resolved = mdResolve(url, "img");
+    if (resolved) {
+      const i = MD_HTML.imgs.length;
+      MD_HTML.imgs.push(
+        '<img src="' + esc(resolved) + '" alt="' + esc(alt) + '" loading="lazy">'
+      );
+      return "\u0000I" + i + "\u0000";
+    }
+    return alt ? "[" + esc(alt) + " ↗]" : "";
+  });
+  t = t.replace(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, (m, href, inner) => {
+    const url = mdResolve(decodeEntities(href), "link");
+    if (url) {
+      const i = MD_HTML.links.length;
+      MD_HTML.links.push(
+        '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + inner + "</a>"
+      );
+      return "\u0000A" + i + "\u0000";
+    }
+    return inner;
+  });
+  t = t.replace(/<br\s*\/?>/gi, "\n");
+  t = t.replace(/<code>([\s\S]*?)<\/code>/gi, (m, c) => "`" + c + "`");
+  t = t.replace(/<(?:strong|b)>([\s\S]*?)<\/(?:strong|b)>/gi, "**$1**");
+  t = t.replace(/<(?:em|i)>([\s\S]*?)<\/(?:em|i)>/gi, "*$1*");
+  t = t.replace(/<(?:del|s)>([\s\S]*?)<\/(?:del|s)>/gi, "~~$1~~");
+  t = t.replace(/<\/(?:p|div|li|tr|h[1-6]|blockquote|details|summary)>/gi, "\n");
+  t = t.replace(/<[^>]+>/g, "");
+  t = t.replace(/\u0000P(\d+)\u0000/g, (m, i) => "```\n" + pres[+i] + "\n```");
+  return t;
+}
 
 function mdInline(s) {
   let t = esc(s);
@@ -89,13 +170,15 @@ function mdInline(s) {
   });
   t = t
     .replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;[^&]*&quot;)?\)/g, (m, alt, url) => {
-      return MD_SAFE_URL.test(url)
-        ? '<a href="' + url + '" target="_blank" rel="noopener">' + (alt || url) + " ↗</a>"
+      const resolved = mdResolve(url, "img");
+      return resolved
+        ? '<img src="' + esc(resolved) + '" alt="' + esc(alt) + '" loading="lazy">'
         : alt || url;
     })
     .replace(/\[([^\]]+)\]\(([^)\s]+)(?:\s+&quot;[^&]*&quot;)?\)/g, (m, txt, url) => {
-      return MD_SAFE_URL.test(url)
-        ? '<a href="' + url + '" target="_blank" rel="noopener">' + txt + "</a>"
+      const resolved = mdResolve(url, "link");
+      return resolved
+        ? '<a href="' + esc(resolved) + '" target="_blank" rel="noopener">' + txt + "</a>"
         : txt;
     })
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
@@ -103,11 +186,24 @@ function mdInline(s) {
     .replace(/~~([^~]+)~~/g, "<del>$1</del>")
     .replace(/(^|[^\w"'>])(https?:\/\/[^\s<]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
   t = t.replace(/\u0000C(\d+)\u0000/g, (m, i) => "<code>" + codeSpans[+i] + "</code>");
+  t = t.replace(/\u0000I(\d+)\u0000/g, (m, i) => MD_HTML.imgs[+i] || "");
+  t = t.replace(/\u0000A(\d+)\u0000/g, (m, i) => MD_HTML.links[+i] || "");
   return t;
 }
 
-function mdRender(src) {
-  const lines = String(src == null ? "" : src).replace(/\r\n/g, "\n").split("\n");
+function mdRender(src, ctx) {
+  MD_HTML.imgs = [];
+  MD_HTML.links = [];
+  MD_HTML.ctx = ctx || null;
+  let text = String(src == null ? "" : src).replace(/\r\n/g, "\n");
+  const fences = [];
+  text = text.replace(/```[\s\S]*?```/g, m => {
+    fences.push(m);
+    return "\u0000F" + (fences.length - 1) + "\u0000";
+  });
+  text = safeHtml(text);
+  text = text.replace(/\u0000F(\d+)\u0000/g, (m, i) => fences[+i]);
+  const lines = text.split("\n");
   const out = [];
   let list = null;
   const flushList = () => {
@@ -849,7 +945,7 @@ function renderProjectDetail(params) {
 
   const readme = p.readme_excerpt
     ? '<div class="detail-sec"><h3>README 摘录 <span class="panel-hint">快照截取</span></h3>' +
-      '<div class="readme-box md-body">' + mdRender(p.readme_excerpt.slice(0, 4000)) + "</div></div>"
+      '<div class="readme-box md-body">' + mdRender(p.readme_excerpt.slice(0, 4000), { repoUrl: p.url, defaultBranch: p.default_branch }) + "</div></div>"
     : "";
 
   const applicant = p.applicant_x

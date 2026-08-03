@@ -1473,7 +1473,15 @@ main { padding-top: var(--nav-h); min-height: 70vh; }
 .md-body table { border-collapse: collapse; margin: 10px 0; font-size: 0.82rem; width: 100%; }
 .md-body th, .md-body td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
 .md-body th { background: var(--surface); color: var(--ink-strong); }
-.md-body img { max-width: 100%; }
+.md-body img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
 
 .applicant-card {
   display: flex;

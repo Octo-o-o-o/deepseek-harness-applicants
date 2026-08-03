@@ -58,6 +58,63 @@ test("mdInline: links", () => {
   assert.ok(auto.includes('<a href="https://example.com/x"'));
 });
 
+test("mdInline: markdown image becomes img", () => {
+  const out = mdInline("![截图](https://example.com/a.png)");
+  assert.ok(out.includes('<img src="https://example.com/a.png" alt="截图" loading="lazy">'));
+});
+
+test("mdRender: html image is rendered", () => {
+  const out = mdRender('<img src="https://example.com/a.png" alt="截图">');
+  assert.ok(out.includes('<img src="https://example.com/a.png" alt="截图" loading="lazy">'), out);
+});
+
+test("mdRender: relative html image resolves to raw.githubusercontent", () => {
+  const out = mdRender('<img src="docs/a.png" alt="图">', { repoUrl: "https://github.com/o/r", defaultBranch: "main" });
+  assert.ok(out.includes('src="https://raw.githubusercontent.com/o/r/main/docs/a.png"'), out);
+});
+
+test("mdRender: relative markdown image resolves with ctx", () => {
+  const out = mdRender("![图](./images/cover.svg)", { repoUrl: "https://github.com/o/r", defaultBranch: "main" });
+  assert.ok(out.includes('src="https://raw.githubusercontent.com/o/r/main/images/cover.svg"'), out);
+});
+
+test("mdRender: relative link resolves to github blob", () => {
+  const out = mdRender("[文档](docs/guide.md)", { repoUrl: "https://github.com/o/r", defaultBranch: "main" });
+  assert.ok(out.includes('href="https://github.com/o/r/blob/main/docs/guide.md"'), out);
+});
+
+test("mdRender: relative path without ctx stays text", () => {
+  const out = mdRender("![图](docs/a.png)");
+  assert.ok(!out.includes("<img"), out);
+  assert.ok(out.includes("图"), out);
+});
+
+test("mdRender: html link is rendered", () => {
+  const out = mdRender('<a href="https://example.com">文档</a>');
+  assert.ok(out.includes('<a href="https://example.com" target="_blank" rel="noopener">文档</a>'), out);
+});
+
+test("mdRender: unsafe html link keeps text only", () => {
+  const out = mdRender('<a href="javascript:alert(1)">点我</a>');
+  assert.ok(!out.includes("javascript:"));
+  assert.ok(out.includes("点我"));
+});
+
+test("mdRender: unknown html tags are stripped", () => {
+  const out = mdRender('<p align="center">居中文本</p>');
+  assert.ok(out.includes("<p>居中文本</p>"), out);
+});
+
+test("mdRender: pre code block is preserved", () => {
+  const out = mdRender("<pre><code>a < b</code></pre>");
+  assert.ok(out.includes("<code>a &lt; b</code>"), out);
+});
+
+test("mdRender: html strong becomes strong", () => {
+  const out = mdRender("<strong>重要</strong>");
+  assert.ok(out.includes("<strong>重要</strong>"), out);
+});
+
 test("mdInline: dangerous links are not emitted", () => {
   const out = mdInline("[x](javascript:alert(1))");
   assert.ok(!out.includes("javascript:"));

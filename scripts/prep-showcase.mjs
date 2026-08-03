@@ -421,6 +421,7 @@ writeFileSync(
           latest_release: p.github_metrics?.latest_release || null,
           owner_type: p.github_metrics?.owner_type || null,
           fork: !!p.github_metrics?.fork,
+          default_branch: p.github_metrics?.default_branch || null,
           readme_excerpt: p.github_metrics?.readme_excerpt || null,
           applicant_x: p.x_username,
           applicant_github: p.github_username,
@@ -485,6 +486,7 @@ writeFileSync(
 |------|------|
 | 权威档案 | \`data/applicants.json\` |
 | 前端数据包 | \`showcase/data/*\` |
+| 展示站（CF Pages） | \`site/\`（运行时读 \`site/data/*\`） |
 | 分析报告 | \`docs/analysis/\` |
 | 表格 | \`exports/\` |
 
