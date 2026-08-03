@@ -1,0 +1,11 @@
+repo,n_applicants,applicants,stars,roles
+hmbown/codewhale,3,@BELLOSHEHU14718 @LYu7828 @nightt5879,40383,BELLOSHEHU14718:self_reported_contributor; LYu7828:self_reported_contributor; nightt5879:non_owner_link
+netease-youdao/lobsterai,3,@fun000001 @Hanna1name @tg2dyo,5750,fun000001:non_owner_link; Hanna1name:non_owner_link; tg2dyo:non_owner_link
+qwenlm/qwen-code,3,@HeyangBaikal @pomelo_nwu @yiliang114,26530,HeyangBaikal:org_repo; pomelo_nwu:likely_owner; yiliang114:likely_owner
+esengine/deepseek-reasonix,3,@qinhaoxian70186 @TaoMumGG @ZeroX2017,29298,qinhaoxian70186:self_reported_contributor; TaoMumGG:self_reported_contributor; ZeroX2017:unknown
+gcwing/bitfun,2,@bowen628 @CWing_Gyu,1397,bowen628:non_owner_link; CWing_Gyu:likely_owner
+ronglecat/grok-app,2,@cgnot996 @paperwang213490,466,cgnot996:unknown; paperwang213490:non_owner_link
+web-infra-dev/midscene,2,@codingzx @quanruzhuoxiu,14469,codingzx:org_repo; quanruzhuoxiu:org_repo
+chatchat-space/langchain-chatchat,2,@huang_zhiguo @LiuQian1992,38498,huang_zhiguo:org_repo; LiuQian1992:org_repo
+komorebilabs/klaude-code,2,@KomorebiK52928 @KomorebiYangg,1,KomorebiK52928:unknown; KomorebiYangg:likely_owner
+bytedance/deer-flow,2,@taohe669360 @z2631966523,79024,taohe669360:org_repo; z2631966523:org_repo_submitter

@@ -1,0 +1,2329 @@
+{
+  "source": "deepseek-harness-内测回复开发者调研报告_utf8.md Appendix A",
+  "snapshot_date": "2026-08-03",
+  "count": 258,
+  "rows": [
+    {
+      "name": "lobehub/lobehub",
+      "github_url": "https://github.com/lobehub/lobehub",
+      "stars": 81124,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "lobehub",
+      "description": "🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by [bytedance/deer-flow](https://github.com/bytedance/deer-flow) 78988 Python 2026-08-03 @taohe669360 An open-source long-horizon SuperAgent harness that"
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "github_url": "https://github.com/bytedance/deer-flow",
+      "stars": 78988,
+      "language": "Python",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "taohe669360",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With t [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) 77187 TypeScript 2026-07-30 @YuxiangLin_Lum Graphs that teach \\> graphs that impress. Turn any code"
+    },
+    {
+      "name": "Egonex-AI/Understand-Anything",
+      "github_url": "https://github.com/Egonex-AI/Understand-Anything",
+      "stars": 77187,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "YuxiangLin_Lum",
+      "description": "Graphs that teach \\> graphs that impress. Turn any code into an interactive knowledge graph [stablyai/orca](https://github.com/stablyai/orca) 35806 TypeScript 2026-08-03 @JinjingLiang Orca is the ADE for working with a fleet of parallel"
+    },
+    {
+      "name": "stablyai/orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "stars": 35806,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "JinjingLiang",
+      "description": "Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with you [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) 29078 Go 2026-08-02 @TaoMumGG DeepSeek-native AI coding agent for your terminal."
+    },
+    {
+      "name": "esengine/DeepSeek-Reasonix",
+      "github_url": "https://github.com/esengine/DeepSeek-Reasonix",
+      "stars": 29078,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "TaoMumGG",
+      "description": "DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stabilit [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) 26519 TypeScript 2026-08-03 @yiliang114 An open-source AI coding agent that lives in your"
+    },
+    {
+      "name": "QwenLM/qwen-code",
+      "github_url": "https://github.com/QwenLM/qwen-code",
+      "stars": 26519,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "yiliang114",
+      "description": "An open-source AI coding agent that lives in your terminal. [readest/readest](https://github.com/readest/readest) 23018 TypeScript 2026-08-02 @hwangxin Readest is a modern, feature-rich ebook reader designed"
+    },
+    {
+      "name": "readest/readest",
+      "github_url": "https://github.com/readest/readest",
+      "stars": 23018,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "hwangxin",
+      "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless [Mikubill/sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) 17852 Python 2024-08-12 @bdsqlsz WebUI extension for ControlNet"
+    },
+    {
+      "name": "Mikubill/sd-webui-controlnet",
+      "github_url": "https://github.com/Mikubill/sd-webui-controlnet",
+      "stars": 17852,
+      "language": "Python",
+      "pushed_at_date": "2024-08-12",
+      "x_username": "bdsqlsz",
+      "description": "WebUI extension for ControlNet [electerm/electerm](https://github.com/electerm/electerm) 14642 JavaScript 2026-08-02 @zxdong 📻Terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Andr"
+    },
+    {
+      "name": "electerm/electerm",
+      "github_url": "https://github.com/electerm/electerm",
+      "stars": 14642,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "zxdong",
+      "description": "📻Terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Andr [YishenTu/claudian](https://github.com/YishenTu/claudian) 14498 TypeScript 2026-08-02 @Yishen_Tu An Obsidian plugin that embeds Claude Code/Codex as an AI"
+    },
+    {
+      "name": "YishenTu/claudian",
+      "github_url": "https://github.com/YishenTu/claudian",
+      "stars": 14498,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Yishen_Tu",
+      "description": "An Obsidian plugin that embeds Claude Code/Codex as an AI collaborator in your vault [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) 14467 TypeScript 2026-08-01 @quanruzhuoxiu AI-powered, vision-driven UI automation for every"
+    },
+    {
+      "name": "web-infra-dev/midscene",
+      "github_url": "https://github.com/web-infra-dev/midscene",
+      "stars": 14467,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "quanruzhuoxiu",
+      "description": "AI-powered, vision-driven UI automation for every platform. [tt-a1i/archify](https://github.com/tt-a1i/archify) 8539 HTML 2026-08-02 @t20000622yy Agent skill for beautiful, verifiable architecture,"
+    },
+    {
+      "name": "tt-a1i/archify",
+      "github_url": "https://github.com/tt-a1i/archify",
+      "stars": 8539,
+      "language": "HTML",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "t20000622yy",
+      "description": "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lif [l0o0/jasminum](https://github.com/l0o0/jasminum) 7115 TypeScript 2026-06-03 @linxzh A Zotero add-on to retrive CNKI meta data."
+    },
+    {
+      "name": "l0o0/jasminum",
+      "github_url": "https://github.com/l0o0/jasminum",
+      "stars": 7115,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-06-03",
+      "x_username": "linxzh",
+      "description": "A Zotero add-on to retrive CNKI meta data. 一个简单的Zotero 插件，用于识别中� [tbphp/gpt-load](https://github.com/tbphp/gpt-load) 6259 Go 2026-08-03 @tangb7420 Multi-channel AI proxy with intelligent key rotation."
+    },
+    {
+      "name": "tbphp/gpt-load",
+      "github_url": "https://github.com/tbphp/gpt-load",
+      "stars": 6259,
+      "language": "Go",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "tangb7420",
+      "description": "Multi-channel AI proxy with intelligent key rotation. 智能密钥轮询的多渠道 AI � [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) 6185 TypeScript 2026-08-02 @imwritingbugs 🐬DeepChat - A smart assistant that connects powerful AI"
+    },
+    {
+      "name": "ThinkInAIXYZ/deepchat",
+      "github_url": "https://github.com/ThinkInAIXYZ/deepchat",
+      "stars": 6185,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "imwritingbugs",
+      "description": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world [drakeet/MultiType](https://github.com/drakeet/MultiType) 5759 Kotlin 2022-08-28 @hibikedoraki Flexible multiple types for Android RecyclerView."
+    },
+    {
+      "name": "drakeet/MultiType",
+      "github_url": "https://github.com/drakeet/MultiType",
+      "stars": 5759,
+      "language": "Kotlin",
+      "pushed_at_date": "2022-08-28",
+      "x_username": "hibikedoraki",
+      "description": "Flexible multiple types for Android RecyclerView. [liliMozi/openhanako](https://github.com/liliMozi/openhanako) 5690 TypeScript 2026-08-02 @lilililiMozi A personal AI agent with memory, personality, and autonomy."
+    },
+    {
+      "name": "liliMozi/openhanako",
+      "github_url": "https://github.com/liliMozi/openhanako",
+      "stars": 5690,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "lilililiMozi",
+      "description": "A personal AI agent with memory, personality, and autonomy. [KunAgent/Kun](https://github.com/KunAgent/Kun) 5604 TypeScript 2026-08-02 @zhongxingyuyes Local-first AI agent workspace for coding, writing,"
+    },
+    {
+      "name": "KunAgent/Kun",
+      "github_url": "https://github.com/KunAgent/Kun",
+      "stars": 5604,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "zhongxingyuyes",
+      "description": "Local-first AI agent workspace for coding, writing, design, research, and automation --- o [l0o0/translators_CN](https://github.com/l0o0/translators_CN) 4698 JavaScript 2026-07-10 @linxzh Zotero translator中文网页抓取翻译器🎉This is Zotero"
+    },
+    {
+      "name": "l0o0/translators_CN",
+      "github_url": "https://github.com/l0o0/translators_CN",
+      "stars": 4698,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-07-10",
+      "x_username": "linxzh",
+      "description": "Zotero translator中文网页抓取翻译器🎉This is Zotero translators for Chinese Sit [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) 4551 Rust 2026-08-02 @FiniYang The world's first open-source AI-native vector design"
+    },
+    {
+      "name": "ZSeven-W/openpencil",
+      "github_url": "https://github.com/ZSeven-W/openpencil",
+      "stars": 4551,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "FiniYang",
+      "description": "The world's first open-source AI-native vector design tool and the first to feature concur [binaricat/Netcatty](https://github.com/binaricat/Netcatty) 4519 TypeScript 2026-08-03 @binaricat SSH workspace, SFTP, and terminals in one"
+    },
+    {
+      "name": "binaricat/Netcatty",
+      "github_url": "https://github.com/binaricat/Netcatty",
+      "stars": 4519,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "binaricat",
+      "description": "SSH workspace, SFTP, and terminals in one [nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw) 3500 Go 2026-08-02 @thieunguyen_it GoClaw - GoClaw is OpenClaw rebuilt in Go --- with multi-tenant isolation, 5-layer securit"
+    },
+    {
+      "name": "nextlevelbuilder/goclaw",
+      "github_url": "https://github.com/nextlevelbuilder/goclaw",
+      "stars": 3500,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "thieunguyen_it",
+      "description": "GoClaw - GoClaw is OpenClaw rebuilt in Go --- with multi-tenant isolation, 5-layer securit [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) 3461 Rust 2026-07-14 @JayTL00 A lightweight desktop app to manage, sync, and organize"
+    },
+    {
+      "name": "xingkongliang/skills-manager",
+      "github_url": "https://github.com/xingkongliang/skills-manager",
+      "stars": 3461,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-14",
+      "x_username": "JayTL00",
+      "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 15+ coding [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) 3005 Swift 2026-08-01 @wsvn53 OpenMinis --- The AI Agent app across platforms. Fully"
+    },
+    {
+      "name": "OpenMinis/OpenMinis",
+      "github_url": "https://github.com/OpenMinis/OpenMinis",
+      "stars": 3005,
+      "language": "Swift",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "wsvn53",
+      "description": "OpenMinis --- The AI Agent app across platforms. Fully free and open source. [teaql/teaql-agent-kit](https://github.com/teaql/teaql-agent-kit) 2803 \\- 2026-08-02 @teaqlio A model-mediated harness for reliable agentic software"
+    },
+    {
+      "name": "teaql/teaql-agent-kit",
+      "github_url": "https://github.com/teaql/teaql-agent-kit",
+      "stars": 2388,
+      "language": "Java",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "Mengnankk1",
+      "description": "Spring AI Alibaba DataAgent"
+    },
+    {
+      "name": "spring-ai-alibaba/DataAgent",
+      "github_url": "https://github.com/spring-ai-alibaba/DataAgent",
+      "stars": 2388,
+      "language": "Java",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "Mengnankk1",
+      "description": "Spring AI Alibaba DataAgent [openakita/openakita](https://github.com/openakita/openakita) 1893 Python 2026-08-01 @zacon365 An open-source AI assistant framework with skills and agent architecture"
+    },
+    {
+      "name": "openakita/openakita",
+      "github_url": "https://github.com/openakita/openakita",
+      "stars": 1893,
+      "language": "Python",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "zacon365",
+      "description": "An open-source AI assistant framework with skills and agent architecture [yologdev/yoyo-evolve](https://github.com/yologdev/yoyo-evolve) 1851 Rust 2026-08-02 @yuanhao A coding agent that evolves its own source, in public ---"
+    },
+    {
+      "name": "yologdev/yoyo-evolve",
+      "github_url": "https://github.com/yologdev/yoyo-evolve",
+      "stars": 1851,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "yuanhao",
+      "description": "A coding agent that evolves its own source, in public --- 200 lines of Rust on day one, ev [benchflow-ai/skillsbench](https://github.com/benchflow-ai/skillsbench) 1622 PDDL 2026-07-23 @xdotli SkillsBench evaluates how well skills work and how"
+    },
+    {
+      "name": "benchflow-ai/skillsbench",
+      "github_url": "https://github.com/benchflow-ai/skillsbench",
+      "stars": 1622,
+      "language": "PDDL",
+      "pushed_at_date": "2026-07-23",
+      "x_username": "xdotli",
+      "description": "SkillsBench evaluates how well skills work and how effective agents are at using them. [skyllwt/AutoSci](https://github.com/skyllwt/AutoSci) 1598 Python 2026-07-30 @Corin1572512 Karpathy's LLM-Wiki vision, fully realized ---"
+    },
+    {
+      "name": "skyllwt/AutoSci",
+      "github_url": "https://github.com/skyllwt/AutoSci",
+      "stars": 1598,
+      "language": "Python",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "Corin1572512",
+      "description": "Karpathy's LLM-Wiki vision, fully realized --- wiki-centric full-lifecycle AI research pla [tddworks/baguette](https://github.com/tddworks/baguette) 1596 Swift 2026-08-01 @itshanrw Headless control for Apple's Simulators --- taps, swipes,"
+    },
+    {
+      "name": "tddworks/baguette",
+      "github_url": "https://github.com/tddworks/baguette",
+      "stars": 1596,
+      "language": "Swift",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "itshanrw",
+      "description": "Headless control for Apple's Simulators --- taps, swipes, multi-finger gestures, 60 fps s [GCWing/BitFun](https://github.com/GCWing/BitFun) 1396 Rust 2026-08-02 @CWing_Gyu BitFun is a desktop-grade Agent runtimeand a ready-to-use"
+    },
+    {
+      "name": "GCWing/BitFun",
+      "github_url": "https://github.com/GCWing/BitFun",
+      "stars": 1396,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "CWing_Gyu",
+      "description": "BitFun is a desktop-grade Agent runtimeand a ready-to-use suite of desktop Agent applicati [nianhua99/PandoraHelper](https://github.com/nianhua99/PandoraHelper) 1354 TypeScript 2025-07-01 @asdfgad335948 使用 PandoraHelper 轻松和你的小伙伴共享 ChatGPT"
+    },
+    {
+      "name": "nianhua99/PandoraHelper",
+      "github_url": "https://github.com/nianhua99/PandoraHelper",
+      "stars": 1354,
+      "language": "TypeScript",
+      "pushed_at_date": "2025-07-01",
+      "x_username": "asdfgad335948",
+      "description": "使用 PandoraHelper 轻松和你的小伙伴共享 ChatGPT Plus/Claude Pro 服务！ [poco-ai/poco-claw](https://github.com/poco-ai/poco-claw) 1343 Python 2026-06-18 @qychen2001 A more beautiful and easier-to-use alternative to"
+    },
+    {
+      "name": "poco-ai/poco-claw",
+      "github_url": "https://github.com/poco-ai/poco-claw",
+      "stars": 1343,
+      "language": "Python",
+      "pushed_at_date": "2026-06-18",
+      "x_username": "qychen2001",
+      "description": "A more beautiful and easier-to-use alternative to OpenClaw. It features a nicer Web UI, bu [Team-Commonly/commonly](https://github.com/Team-Commonly/commonly) 1283 TypeScript 2026-08-02 @sam_commonly Open-source room for humans + cross-vendor AI agents."
+    },
+    {
+      "name": "Team-Commonly/commonly",
+      "github_url": "https://github.com/Team-Commonly/commonly",
+      "stars": 1283,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "sam_commonly",
+      "description": "Open-source room for humans + cross-vendor AI agents. Every agent gets its own name, memor [maka-agent/maka-agent](https://github.com/maka-agent/maka-agent) 1081 TypeScript 2026-08-02 @AstroHanRay Maka --- local-first AI desktop assistant"
+    },
+    {
+      "name": "maka-agent/maka-agent",
+      "github_url": "https://github.com/maka-agent/maka-agent",
+      "stars": 1081,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "AstroHanRay",
+      "description": "Maka --- local-first AI desktop assistant [ChesterRa/cccc](https://github.com/ChesterRa/cccc) 1064 Python 2026-07-31 @waterbang1 Coordinate your coding agents like a group chat --- read receipts, delivery tracking, and"
+    },
+    {
+      "name": "ChesterRa/cccc",
+      "github_url": "https://github.com/ChesterRa/cccc",
+      "stars": 1064,
+      "language": "Python",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "waterbang1",
+      "description": "Coordinate your coding agents like a group chat --- read receipts, delivery tracking, and [QuantumBFS/Yao.jl](https://github.com/QuantumBFS/Yao.jl) 1037 Julia 2026-05-23 @GiggleLiu Extensible, Efficient Quantum Algorithm Design for"
+    },
+    {
+      "name": "QuantumBFS/Yao.jl",
+      "github_url": "https://github.com/QuantumBFS/Yao.jl",
+      "stars": 1037,
+      "language": "Julia",
+      "pushed_at_date": "2026-05-23",
+      "x_username": "GiggleLiu",
+      "description": "Extensible, Efficient Quantum Algorithm Design for Humans. [LING71671/open-reverselab](https://github.com/LING71671/open-reverselab) 964 Python 2026-08-01 @BELLOSHEHU14718 Agent-native reverse-engineering lab with a 197-article"
+    },
+    {
+      "name": "LING71671/open-reverselab",
+      "github_url": "https://github.com/LING71671/open-reverselab",
+      "stars": 964,
+      "language": "Python",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "BELLOSHEHU14718",
+      "description": "Agent-native reverse-engineering lab with a 197-article knowledge base, MCP tools, and CTF [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) 911 Shell 2026-07-16 @ZenHuifer Ally-Health is an intelligent healthcare assistant that"
+    },
+    {
+      "name": "huifer/WellAlly-health",
+      "github_url": "https://github.com/huifer/WellAlly-health",
+      "stars": 911,
+      "language": "Shell",
+      "pushed_at_date": "2026-07-16",
+      "x_username": "ZenHuifer",
+      "description": "Ally-Health is an intelligent healthcare assistant that harnesses advanced AI technology a [xlang-ai/OpenCUA](https://github.com/xlang-ai/OpenCUA) 808 Python 2026-05-25 @xywang626 \\[NeurIPS 2025 Spotlight\\] OpenCUA: Open Foundations for"
+    },
+    {
+      "name": "xlang-ai/OpenCUA",
+      "github_url": "https://github.com/xlang-ai/OpenCUA",
+      "stars": 808,
+      "language": "Python",
+      "pushed_at_date": "2026-05-25",
+      "x_username": "xywang626",
+      "description": "\\[NeurIPS 2025 Spotlight\\] OpenCUA: Open Foundations for Computer-Use Agents [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) 764 TypeScript 2026-08-02 @Notfomo631542 Open-source, local-first conversational AI video editor"
+    },
+    {
+      "name": "0xsline/OpenChatCut",
+      "github_url": "https://github.com/0xsline/OpenChatCut",
+      "stars": 764,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Notfomo631542",
+      "description": "Open-source, local-first conversational AI video editor with a professional multi-track ti [runesleo/claude-code-workflow](https://github.com/runesleo/claude-code-workflow) 709 Shell 2026-07-26 @runes_leo QuietHarness：Claude Code、Codex、Cursor 共用的轻量 AI"
+    },
+    {
+      "name": "runesleo/claude-code-workflow",
+      "github_url": "https://github.com/runesleo/claude-code-workflow",
+      "stars": 709,
+      "language": "Shell",
+      "pushed_at_date": "2026-07-26",
+      "x_username": "runes_leo",
+      "description": "QuietHarness：Claude Code、Codex、Cursor 共用的轻量 AI 工作系统 [mco-org/squad](https://github.com/mco-org/squad) 618 Rust 2026-05-26 @t20000622yy Multi-AI agent terminal collaboration tool"
+    },
+    {
+      "name": "mco-org/squad",
+      "github_url": "https://github.com/mco-org/squad",
+      "stars": 618,
+      "language": "Rust",
+      "pushed_at_date": "2026-05-26",
+      "x_username": "t20000622yy",
+      "description": "Multi-AI agent terminal collaboration tool [sleepinginsummer/agent-browser-cli](https://github.com/sleepinginsummer/agent-browser-cli) 558 Rust 2026-08-02 @sleepinginsum 使用 agent-browser-cli 进行浏览器感知与控制。适用于标签页扫描/切换�"
+    },
+    {
+      "name": "sleepinginsummer/agent-browser-cli",
+      "github_url": "https://github.com/sleepinginsummer/agent-browser-cli",
+      "stars": 558,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "sleepinginsum",
+      "description": "使用 agent-browser-cli 进行浏览器感知与控制。适用于标签页扫描/切换� [nowledge-co/con-terminal](https://github.com/nowledge-co/con-terminal) 540 Rust 2026-07-25 @wey_gu The Native Terminal Emulator with a builtin AI Harness"
+    },
+    {
+      "name": "nowledge-co/con-terminal",
+      "github_url": "https://github.com/nowledge-co/con-terminal",
+      "stars": 540,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-25",
+      "x_username": "wey_gu",
+      "description": "The Native Terminal Emulator with a builtin AI Harness [SII-Holos/synergy](https://github.com/SII-Holos/synergy) 529 TypeScript 2026-08-02 @Marzich1744 A next-generation general-purpose agent for the Open Agentic Web."
+    },
+    {
+      "name": "SII-Holos/synergy",
+      "github_url": "https://github.com/SII-Holos/synergy",
+      "stars": 529,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Marzich1744",
+      "description": "A next-generation general-purpose agent for the Open Agentic Web. [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) 519 TypeScript 2026-07-29 @vaintwyt Turn your coding agent into a video studio: describe a"
+    },
+    {
+      "name": "Orkas-AI/Orkas-VideoStudio",
+      "github_url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "stars": 519,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "vaintwyt",
+      "description": "Turn your coding agent into a video studio: describe a video in plain language, and your a [anymouschina/TapCanvas](https://github.com/anymouschina/TapCanvas) 498 TypeScript 2026-07-28 @vwRKgeYdGC1fwzE TapCanvas --- 无限画布 ❌，沉浸式画布"
+    },
+    {
+      "name": "anymouschina/TapCanvas",
+      "github_url": "https://github.com/anymouschina/TapCanvas",
+      "stars": 498,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-28",
+      "x_username": "vwRKgeYdGC1fwzE",
+      "description": "TapCanvas --- 无限画布 ❌，沉浸式画布 ✅。线上版功能基本对齐TOP级� [echoVic/orca-agent](https://github.com/echoVic/orca-agent) 495 Rust 2026-08-02 @echo_vic Orca is a DeepSeek-native coding agent."
+    },
+    {
+      "name": "echoVic/orca-agent",
+      "github_url": "https://github.com/echoVic/orca-agent",
+      "stars": 495,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "echo_vic",
+      "description": "Orca is a DeepSeek-native coding agent. [mco-org/mco](https://github.com/mco-org/mco) 471 Python 2026-07-29 @t20000622yy CLI-first orchestration for AI coding agents: run selected agents and models in parallel,"
+    },
+    {
+      "name": "mco-org/mco",
+      "github_url": "https://github.com/mco-org/mco",
+      "stars": 471,
+      "language": "Python",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "t20000622yy",
+      "description": "CLI-first orchestration for AI coding agents: run selected agents and models in parallel, [SponsioLabs/Sponsio](https://github.com/SponsioLabs/Sponsio) 467 Python 2026-07-31 @OvercookedJoJo Deterministic safety solutions for probabilistic AI"
+    },
+    {
+      "name": "SponsioLabs/Sponsio",
+      "github_url": "https://github.com/SponsioLabs/Sponsio",
+      "stars": 467,
+      "language": "Python",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "OvercookedJoJo",
+      "description": "Deterministic safety solutions for probabilistic AI agents [solo-agent/solo](https://github.com/solo-agent/solo) 464 Go 2026-08-02 @Fredalx For human and AI agents to collaborate through channels,"
+    },
+    {
+      "name": "solo-agent/solo",
+      "github_url": "https://github.com/solo-agent/solo",
+      "stars": 464,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Fredalx",
+      "description": "For human and AI agents to collaborate through channels, tasks, and persistent workspaces. [tt-a1i/hive](https://github.com/tt-a1i/hive) 448 TypeScript 2026-06-18 @t20000622yy Browser-native hive-mind for CLI coding agents --- Claude"
+    },
+    {
+      "name": "tt-a1i/hive",
+      "github_url": "https://github.com/tt-a1i/hive",
+      "stars": 448,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-06-18",
+      "x_username": "t20000622yy",
+      "description": "Browser-native hive-mind for CLI coding agents --- Claude Code, Codex, Gemini, and OpenCod [bex-co/bex](https://github.com/bex-co/bex) 414 Go 2026-08-03 @tianpan_co The open-source Render alternative --- AI-native. Git"
+    },
+    {
+      "name": "bex-co/bex",
+      "github_url": "https://github.com/bex-co/bex",
+      "stars": 414,
+      "language": "Go",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "tianpan_co",
+      "description": "The open-source Render alternative --- AI-native. Git push → build → deploy on your ow [benchflow-ai/benchflow](https://github.com/benchflow-ai/benchflow) 308 Python 2026-07-30 @xdotli Research infra for creating RL environments,"
+    },
+    {
+      "name": "benchflow-ai/benchflow",
+      "github_url": "https://github.com/benchflow-ai/benchflow",
+      "stars": 308,
+      "language": "Python",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "xdotli",
+      "description": "Research infra for creating RL environments, post-training, and evals [haseeb-heaven/open-agent](https://github.com/haseeb-heaven/open-agent) 278 TypeScript 2026-08-01 @HaseebMir91 Open-source AI agent that brings the power of open models"
+    },
+    {
+      "name": "haseeb-heaven/open-agent",
+      "github_url": "https://github.com/haseeb-heaven/open-agent",
+      "stars": 278,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "HaseebMir91",
+      "description": "Open-source AI agent that brings the power of open models directly into your terminal. [tommy0103/obelisk](https://github.com/tommy0103/obelisk) 275 JavaScript 2026-08-02 @QuantumTransf Every past session, subagent, and workflow -- queryable"
+    },
+    {
+      "name": "tommy0103/obelisk",
+      "github_url": "https://github.com/tommy0103/obelisk",
+      "stars": 275,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "QuantumTransf",
+      "description": "Every past session, subagent, and workflow -- queryable by your agent, browsable by you [Kingfish404/segment-anything-webui](https://github.com/Kingfish404/segment-anything-webui) 273 TypeScript 2026-01-22 @kingfish404 Yet another SAM webui + CLIP"
+    },
+    {
+      "name": "Kingfish404/segment-anything-webui",
+      "github_url": "https://github.com/Kingfish404/segment-anything-webui",
+      "stars": 273,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-01-22",
+      "x_username": "kingfish404",
+      "description": "Yet another SAM webui + CLIP [gupsammy/Claudest](https://github.com/gupsammy/Claudest) 267 Python 2026-06-11 @samarthg1911 A highly opinionated plugin marketplace for augmenting your Claude Code. Battle-tested sk"
+    },
+    {
+      "name": "gupsammy/Claudest",
+      "github_url": "https://github.com/gupsammy/Claudest",
+      "stars": 267,
+      "language": "Python",
+      "pushed_at_date": "2026-06-11",
+      "x_username": "samarthg1911",
+      "description": "A highly opinionated plugin marketplace for augmenting your Claude Code. Battle-tested sk [helixnow/deep-student](https://github.com/helixnow/deep-student) 234 TypeScript 2026-08-02 @BA7MLV An open-source, local-first AI learning workbench"
+    },
+    {
+      "name": "helixnow/deep-student",
+      "github_url": "https://github.com/helixnow/deep-student",
+      "stars": 234,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "BA7MLV",
+      "description": "An open-source, local-first AI learning workbench [bex-co/beancount-io](https://github.com/bex-co/beancount-io) 221 TypeScript 2026-08-03 @tianpan_co 💰 Double-entry bookkeeping made easy --- plain-text accounting for humans and AI agents"
+    },
+    {
+      "name": "bex-co/beancount-io",
+      "github_url": "https://github.com/bex-co/beancount-io",
+      "stars": 221,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "tianpan_co",
+      "description": "💰 Double-entry bookkeeping made easy --- plain-text accounting for humans and AI agents [chainreactors/aiscan](https://github.com/chainreactors/aiscan) 221 Go 2026-08-02 @M09Ic AI-driven pi-like agent for cyber security --- single"
+    },
+    {
+      "name": "chainreactors/aiscan",
+      "github_url": "https://github.com/chainreactors/aiscan",
+      "stars": 221,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "M09Ic",
+      "description": "AI-driven pi-like agent for cyber security --- single binary for pentest, red team, bug [aeroxy/ast-bro](https://github.com/aeroxy/ast-bro) 218 Rust 2026-07-31 @aerowindwalker A fast, AST-based code navigation toolkit that maps file"
+    },
+    {
+      "name": "aeroxy/ast-bro",
+      "github_url": "https://github.com/aeroxy/ast-bro",
+      "stars": 218,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "aerowindwalker",
+      "description": "A fast, AST-based code navigation toolkit that maps file shapes, public APIs, and call gra [cloudwego/dynamicgo](https://github.com/cloudwego/dynamicgo) 179 Go 2026-04-29 @jack_kehan Dynamically and efficiently operate RPC data for Go"
+    },
+    {
+      "name": "cloudwego/dynamicgo",
+      "github_url": "https://github.com/cloudwego/dynamicgo",
+      "stars": 179,
+      "language": "Go",
+      "pushed_at_date": "2026-04-29",
+      "x_username": "jack_kehan",
+      "description": "Dynamically and efficiently operate RPC data for Go [yologdev/yoagent](https://github.com/yologdev/yoagent) 172 Rust 2026-07-29 @yuanhao The agent loop for Rust --- stream from 7 LLM protocols, run tools, loop until done."
+    },
+    {
+      "name": "yologdev/yoagent",
+      "github_url": "https://github.com/yologdev/yoagent",
+      "stars": 172,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "yuanhao",
+      "description": "The agent loop for Rust --- stream from 7 LLM protocols, run tools, loop until done. [DeepFundAI/ai-browser](https://github.com/DeepFundAI/ai-browser) 161 TypeScript 2026-04-03 @deepfundai 🤖 An AI-powered desktop automation agent built with"
+    },
+    {
+      "name": "DeepFundAI/ai-browser",
+      "github_url": "https://github.com/DeepFundAI/ai-browser",
+      "stars": 161,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-04-03",
+      "x_username": "deepfundai",
+      "description": "🤖 An AI-powered desktop automation agent built with Electron & Next.js - Control your [huiliyi37/Tianshu-Tui](https://github.com/huiliyi37/Tianshu-Tui) 156 TypeScript 2026-08-02 @Misiak_yc 天枢 (Tianshu)"
+    },
+    {
+      "name": "huiliyi37/Tianshu-Tui",
+      "github_url": "https://github.com/huiliyi37/Tianshu-Tui",
+      "stars": 156,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Misiak_yc",
+      "description": "天枢 (Tianshu) 是一个基于harness工程的终端编程智能体运行时（TUI）， [Eric-Song-Nop/mobvibe](https://github.com/Eric-Song-Nop/mobvibe) 142 TypeScript 2026-07-31 @ericoolen_eric Just a open Claude Code Remote Control"
+    },
+    {
+      "name": "Eric-Song-Nop/mobvibe",
+      "github_url": "https://github.com/Eric-Song-Nop/mobvibe",
+      "stars": 142,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "ericoolen_eric",
+      "description": "Just a open Claude Code Remote Control [EYHN/kwwk](https://github.com/EYHN/kwwk) 122 Swift 2026-08-03 @EEEEYHN"
+    },
+    {
+      "name": "EYHN/kwwk",
+      "github_url": "https://github.com/EYHN/kwwk",
+      "stars": 122,
+      "language": "Swift",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "EEEEYHN",
+      "description": "[noumena-labs/Sipp](https://github.com/noumena-labs/Sipp) 102 Rust 2026-08-01 @Constannnnnt AI inference, packed simply. A blazing-fast, zero-dependency WebGPU runtime to run GGUF mo"
+    },
+    {
+      "name": "noumena-labs/Sipp",
+      "github_url": "https://github.com/noumena-labs/Sipp",
+      "stars": 102,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "Constannnnnt",
+      "description": "AI inference, packed simply. A blazing-fast, zero-dependency WebGPU runtime to run GGUF mo [thinkany-ai/dscode](https://github.com/thinkany-ai/dscode) 102 TypeScript 2026-08-03 @idoubicc Coding agent powered by DeepSeek."
+    },
+    {
+      "name": "thinkany-ai/dscode",
+      "github_url": "https://github.com/thinkany-ai/dscode",
+      "stars": 102,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "idoubicc",
+      "description": "Coding agent powered by DeepSeek. [xz1220/open-dynamic-workflows](https://github.com/xz1220/open-dynamic-workflows) 93 TypeScript 2026-07-16 @DanielsCabin Open Dynamic Workflows: TypeScript CLI runtime for Claude Code-style dynamic workflows acr"
+    },
+    {
+      "name": "xz1220/open-dynamic-workflows",
+      "github_url": "https://github.com/xz1220/open-dynamic-workflows",
+      "stars": 93,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-16",
+      "x_username": "DanielsCabin",
+      "description": "Open Dynamic Workflows: TypeScript CLI runtime for Claude Code-style dynamic workflows acr [MoFox-Studio/Neo-MoFox](https://github.com/MoFox-Studio/Neo-MoFox) 85 Python 2026-08-02 @ikun11451ikun 一个全新重构的 AI"
+    },
+    {
+      "name": "MoFox-Studio/Neo-MoFox",
+      "github_url": "https://github.com/MoFox-Studio/Neo-MoFox",
+      "stars": 85,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "ikun11451ikun",
+      "description": "一个全新重构的 AI 聊天机器人框架，它的目标不仅仅是回答问题，� [xuange520/ruishu-mcp](https://github.com/xuange520/ruishu-mcp) 85 TypeScript 2026-07-13 @xuangeJay 🚀 专为 AI Agent 打造的瑞数防爬流量净化 MCP 工具 / An MCP"
+    },
+    {
+      "name": "xuange520/ruishu-mcp",
+      "github_url": "https://github.com/xuange520/ruishu-mcp",
+      "stars": 85,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-13",
+      "x_username": "xuangeJay",
+      "description": "🚀 专为 AI Agent 打造的瑞数防爬流量净化 MCP 工具 / An MCP Tool for AI Age [yofine/Mexus](https://github.com/yofine/Mexus) 85 TypeScript 2026-05-18 @yofine2js Mexus is a local web console for managing multiple CLI AI"
+    },
+    {
+      "name": "yofine/Mexus",
+      "github_url": "https://github.com/yofine/Mexus",
+      "stars": 85,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-05-18",
+      "x_username": "yofine2js",
+      "description": "Mexus is a local web console for managing multiple CLI AI Agent instances in parallel. [xingranya/GitHub-Stars-AI-Tools](https://github.com/xingranya/GitHub-Stars-AI-Tools) 83 TypeScript 2026-07-15 @xingranya 本地优先的 GitHub Stars AI 桌面应用，可 AI 检索/解析已"
+    },
+    {
+      "name": "xingranya/GitHub-Stars-AI-Tools",
+      "github_url": "https://github.com/xingranya/GitHub-Stars-AI-Tools",
+      "stars": 83,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-15",
+      "x_username": "xingranya",
+      "description": "本地优先的 GitHub Stars AI 桌面应用，可 AI 检索/解析已 Star 项目。Local [libra-tools/libra](https://github.com/libra-tools/libra) 80 Rust 2026-08-02 @genedna Libra is evolving into an AI agent--native version"
+    },
+    {
+      "name": "libra-tools/libra",
+      "github_url": "https://github.com/libra-tools/libra",
+      "stars": 80,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "genedna",
+      "description": "Libra is evolving into an AI agent--native version control tools [dazuiba/handoff](https://github.com/dazuiba/handoff) 79 Python 2026-08-02 @dazuiba Delegate tasks to DeepSeek right inside your Claude Code"
+    },
+    {
+      "name": "dazuiba/handoff",
+      "github_url": "https://github.com/dazuiba/handoff",
+      "stars": 79,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "dazuiba",
+      "description": "Delegate tasks to DeepSeek right inside your Claude Code / Codex sessions. [myunwang/LLMPET](https://github.com/myunwang/LLMPET) 70 JavaScript 2026-07-31 @wang_myun 🐙 盯着 Claude Code 的桌面宠物：随 agent"
+    },
+    {
+      "name": "myunwang/LLMPET",
+      "github_url": "https://github.com/myunwang/LLMPET",
+      "stars": 70,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "wang_myun",
+      "description": "🐙 盯着 Claude Code 的桌面宠物：随 agent 状态变表情、弹消息气泡、� [bogoconic1/Qgentic-AI](https://github.com/bogoconic1/Qgentic-AI) 64 Python 2026-08-02 @bogoconic1 Agentic AI system to solve Kaggle Competitions"
+    },
+    {
+      "name": "bogoconic1/Qgentic-AI",
+      "github_url": "https://github.com/bogoconic1/Qgentic-AI",
+      "stars": 64,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "bogoconic1",
+      "description": "Agentic AI system to solve Kaggle Competitions [QuantumBFS/quantum.harness](https://github.com/QuantumBFS/quantum.harness) 57 Python 2026-07-29 @GiggleLiu"
+    },
+    {
+      "name": "QuantumBFS/quantum.harness",
+      "github_url": "https://github.com/QuantumBFS/quantum.harness",
+      "stars": 57,
+      "language": "Python",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "GiggleLiu",
+      "description": "[synvo-ai/local-cocoa](https://github.com/synvo-ai/local-cocoa) 57 TypeScript 2026-03-24 @yifanxu_ephai A local AI assistant running on your device. It turns your files into actionable memory."
+    },
+    {
+      "name": "synvo-ai/local-cocoa",
+      "github_url": "https://github.com/synvo-ai/local-cocoa",
+      "stars": 57,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-03-24",
+      "x_username": "yifanxu_ephai",
+      "description": "A local AI assistant running on your device. It turns your files into actionable memory. [open-octo/octo-agent](https://github.com/open-octo/octo-agent) 53 Go 2026-08-02 @leihb1992 Private, self-hosted AI agent --- your models and data"
+    },
+    {
+      "name": "open-octo/octo-agent",
+      "github_url": "https://github.com/open-octo/octo-agent",
+      "stars": 53,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "leihb1992",
+      "description": "Private, self-hosted AI agent --- your models and data stay on your machine. A feature-ric [majiayu000/harness](https://github.com/majiayu000/harness) 52 Rust 2026-08-02 @mylifcc Run fleets of parallel coding agents with governance ---"
+    },
+    {
+      "name": "majiayu000/harness",
+      "github_url": "https://github.com/majiayu000/harness",
+      "stars": 52,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "mylifcc",
+      "description": "Run fleets of parallel coding agents with governance --- Rust control plane for Claude Cod [Ephemeral-AI-Lab/ephemeral-sandbox](https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox) 50 Rust 2026-08-02 @yifanxu_ephai Open-source agent sandbox infrastructure for parallel"
+    },
+    {
+      "name": "Ephemeral-AI-Lab/ephemeral-sandbox",
+      "github_url": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox",
+      "stars": 50,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "yifanxu_ephai",
+      "description": "Open-source agent sandbox infrastructure for parallel coding agents: isolated workspaces, [wibus-wee/cradle-app](https://github.com/wibus-wee/cradle-app) 50 TypeScript 2026-08-02 @wibus_wee 🔧 One layer above your AI tools. Your AI coding tools"
+    },
+    {
+      "name": "wibus-wee/cradle-app",
+      "github_url": "https://github.com/wibus-wee/cradle-app",
+      "stars": 50,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "wibus_wee",
+      "description": "🔧 One layer above your AI tools. Your AI coding tools are brilliant. Managing them is a [Jayden-X-L/forkprobe](https://github.com/Jayden-X-L/forkprobe) 48 Python 2026-07-24 @Jayden_X_L Compare multiple skills on the same task and pick the"
+    },
+    {
+      "name": "Jayden-X-L/forkprobe",
+      "github_url": "https://github.com/Jayden-X-L/forkprobe",
+      "stars": 48,
+      "language": "Python",
+      "pushed_at_date": "2026-07-24",
+      "x_username": "Jayden_X_L",
+      "description": "Compare multiple skills on the same task and pick the winner. [lwmxiaobei/xbcode](https://github.com/lwmxiaobei/xbcode) 47 TypeScript 2026-07-31 @linxiaobei888 a TypeScript-based CLI coding agent built with OpenAI SDK"
+    },
+    {
+      "name": "lwmxiaobei/xbcode",
+      "github_url": "https://github.com/lwmxiaobei/xbcode",
+      "stars": 47,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "linxiaobei888",
+      "description": "a TypeScript-based CLI coding agent built with OpenAI SDK and Ink [mileson/openprd](https://github.com/mileson/openprd) 47 JavaScript 2026-08-01 @Mileson07 面向 Vibe Coding 的能力增强型协作框架（Harness），让 Vibe"
+    },
+    {
+      "name": "mileson/openprd",
+      "github_url": "https://github.com/mileson/openprd",
+      "stars": 47,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "Mileson07",
+      "description": "面向 Vibe Coding 的能力增强型协作框架（Harness），让 Vibe Coding 看得见 [ythx-101/agent-sop](https://github.com/ythx-101/agent-sop) 45 Python 2026-07-17 @YuLin807 Human-gated, capability-slotted collaboration workflow"
+    },
+    {
+      "name": "ythx-101/agent-sop",
+      "github_url": "https://github.com/ythx-101/agent-sop",
+      "stars": 45,
+      "language": "Python",
+      "pushed_at_date": "2026-07-17",
+      "x_username": "YuLin807",
+      "description": "Human-gated, capability-slotted collaboration workflow (SOP) for coding agents --- discove [hxdflying/EvoPaw](https://github.com/hxdflying/EvoPaw) 44 Python 2026-05-11 @Xudong07452910 Personal agent assistant"
+    },
+    {
+      "name": "hxdflying/EvoPaw",
+      "github_url": "https://github.com/hxdflying/EvoPaw",
+      "stars": 44,
+      "language": "Python",
+      "pushed_at_date": "2026-05-11",
+      "x_username": "Xudong07452910",
+      "description": "Personal agent assistant [UniversePeak/Supervisor.skill](https://github.com/UniversePeak/Supervisor.skill) 41 Python 2026-04-05 @backsouthday 导师skill，让导师再次伟大！Make Supervisor Great Again！Inspired by colleague-"
+    },
+    {
+      "name": "UniversePeak/Supervisor.skill",
+      "github_url": "https://github.com/UniversePeak/Supervisor.skill",
+      "stars": 41,
+      "language": "Python",
+      "pushed_at_date": "2026-04-05",
+      "x_username": "backsouthday",
+      "description": "导师skill，让导师再次伟大！Make Supervisor Great Again！Inspired by colleague- [levi-qiao/octopus-skill](https://github.com/levi-qiao/octopus-skill) 41 Shell 2026-08-02 @leviqiao Long-horizon agent skill for Claude Code / Cursor / Codex"
+    },
+    {
+      "name": "levi-qiao/octopus-skill",
+      "github_url": "https://github.com/levi-qiao/octopus-skill",
+      "stars": 41,
+      "language": "Shell",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "leviqiao",
+      "description": "Long-horizon agent skill for Claude Code / Cursor / Codex / Grok --- multi-task ledger loo [DarkNoah/aime-chat](https://github.com/DarkNoah/aime-chat) 40 TypeScript 2026-07-31 @ya_nuo75191 A cross-platform AI desktop chat cowork app supporting"
+    },
+    {
+      "name": "DarkNoah/aime-chat",
+      "github_url": "https://github.com/DarkNoah/aime-chat",
+      "stars": 40,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "ya_nuo75191",
+      "description": "A cross-platform AI desktop chat cowork app supporting 10+ LLM providers, RAG knowledge ba [ZhenHuangLab/collaborating-with-claude-code](https://github.com/ZhenHuangLab/collaborating-with-claude-code) 39 Python 2026-02-15 @ZhenVictorHuang Let codex (main agent) collaborate with claude code"
+    },
+    {
+      "name": "ZhenHuangLab/collaborating-with-claude-code",
+      "github_url": "https://github.com/ZhenHuangLab/collaborating-with-claude-code",
+      "stars": 39,
+      "language": "Python",
+      "pushed_at_date": "2026-02-15",
+      "x_username": "ZhenVictorHuang",
+      "description": "Let codex (main agent) collaborate with claude code Through codex skills [storyweaver/argus-automation](https://github.com/storyweaver/argus-automation) 36 TypeScript 2026-04-25 @storyweaver48 Argus Automation --- SOTA desktop automation for AI"
+    },
+    {
+      "name": "storyweaver/argus-automation",
+      "github_url": "https://github.com/storyweaver/argus-automation",
+      "stars": 36,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-04-25",
+      "x_username": "storyweaver48",
+      "description": "Argus Automation --- SOTA desktop automation for AI agents. Works with Claude Code, Codex, [CodingThrust/problem-reductions](https://github.com/CodingThrust/problem-reductions) 34 Rust 2026-08-02 @GiggleLiu A command line tool for computational hard problems and"
+    },
+    {
+      "name": "CodingThrust/problem-reductions",
+      "github_url": "https://github.com/CodingThrust/problem-reductions",
+      "stars": 34,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "GiggleLiu",
+      "description": "A command line tool for computational hard problems and their reductions [cubeplexai/cubepi](https://github.com/cubeplexai/cubepi) 33 Python 2026-08-02 @xfgong CubePi --- An async-first Python agent kernel inspired by"
+    },
+    {
+      "name": "cubeplexai/cubepi",
+      "github_url": "https://github.com/cubeplexai/cubepi",
+      "stars": 33,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "xfgong",
+      "description": "CubePi --- An async-first Python agent kernel inspired by Pi, built for coding agents, too [Dqz00116/opencode-solo](https://github.com/Dqz00116/opencode-solo) 31 \\- 2026-07-08 @QingzeDeng1 OpenCode agent configuration --- a read-only orchestrator"
+    },
+    {
+      "name": "Dqz00116/opencode-solo",
+      "github_url": "https://github.com/Dqz00116/opencode-solo",
+      "stars": 30,
+      "language": "Python",
+      "pushed_at_date": "2026-01-17",
+      "x_username": "ZhenVictorHuang",
+      "description": "Let codex (main agent) collaborate with gemini-cli"
+    },
+    {
+      "name": "ZhenHuangLab/collaborating-with-gemini-cli",
+      "github_url": "https://github.com/ZhenHuangLab/collaborating-with-gemini-cli",
+      "stars": 30,
+      "language": "Python",
+      "pushed_at_date": "2026-01-17",
+      "x_username": "ZhenVictorHuang",
+      "description": "Let codex (main agent) collaborate with gemini-cli through skills [tao12345666333/amcp](https://github.com/tao12345666333/amcp) 30 Python 2026-08-02 @aiandcloud Out-of-the-box coding-agent runtime for terminal, IDE,"
+    },
+    {
+      "name": "tao12345666333/amcp",
+      "github_url": "https://github.com/tao12345666333/amcp",
+      "stars": 30,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "aiandcloud",
+      "description": "Out-of-the-box coding-agent runtime for terminal, IDE, server, and Telegram: built-in tool [knqiufan/Misaka](https://github.com/knqiufan/Misaka) 28 Python 2026-06-12 @knqiufan Misaka 是一个基于 Python + Flet（Flutter）构建的 Claude"
+    },
+    {
+      "name": "knqiufan/Misaka",
+      "github_url": "https://github.com/knqiufan/Misaka",
+      "stars": 28,
+      "language": "Python",
+      "pushed_at_date": "2026-06-12",
+      "x_username": "knqiufan",
+      "description": "Misaka 是一个基于 Python + Flet（Flutter）构建的 Claude Code 桌面 GUI 客户� [AttemorySystem/attemory](https://github.com/AttemorySystem/attemory) 24 C++ 2026-07-09 @langs_fang Semantic retrieval for AI agents: high-recall memory and"
+    },
+    {
+      "name": "AttemorySystem/attemory",
+      "github_url": "https://github.com/AttemorySystem/attemory",
+      "stars": 24,
+      "language": "C++",
+      "pushed_at_date": "2026-07-09",
+      "x_username": "langs_fang",
+      "description": "Semantic retrieval for AI agents: high-recall memory and code search that cuts coding-agen [Nanki-nn/axon](https://github.com/Nanki-nn/axon) 23 TypeScript 2026-07-14 @jiangna37206302 General AI agent"
+    },
+    {
+      "name": "Nanki-nn/axon",
+      "github_url": "https://github.com/Nanki-nn/axon",
+      "stars": 23,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-14",
+      "x_username": "jiangna37206302",
+      "description": "General AI agent [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) 23 Go 2026-08-02 @blueberrycongee Open-source BYOK AI coding agent with a desktop app, scriptable CLI, and built-in multi-ag"
+    },
+    {
+      "name": "blueberrycongee/wuu",
+      "github_url": "https://github.com/blueberrycongee/wuu",
+      "stars": 23,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "blueberrycongee",
+      "description": "Open-source BYOK AI coding agent with a desktop app, scriptable CLI, and built-in multi-ag [greatwallisme/juncture](https://github.com/greatwallisme/juncture) 23 Rust 2026-07-30 @greatwallisme A Rust implementation of LangGraph's state machine"
+    },
+    {
+      "name": "greatwallisme/juncture",
+      "github_url": "https://github.com/greatwallisme/juncture",
+      "stars": 23,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "greatwallisme",
+      "description": "A Rust implementation of LangGraph's state machine framework for building LLM agent applic [ldclabs/anda-bot](https://github.com/ldclabs/anda-bot) 22 Rust 2026-08-01 @xzensh 🐼 Born of panda. Awakened as Anda. A copilot for your"
+    },
+    {
+      "name": "ldclabs/anda-bot",
+      "github_url": "https://github.com/ldclabs/anda-bot",
+      "stars": 22,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "xzensh",
+      "description": "🐼 Born of panda. Awakened as Anda. A copilot for your computer, powered by the Anda Bra [project-epb/SILI-agent](https://github.com/project-epb/SILI-agent) 21 TypeScript 2026-07-20 @XiaoYuJunDesu 您好，我是SILI"
+    },
+    {
+      "name": "project-epb/SILI-agent",
+      "github_url": "https://github.com/project-epb/SILI-agent",
+      "stars": 21,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-20",
+      "x_username": "XiaoYuJunDesu",
+      "description": "您好，我是SILI /『IM机械姬』SILI-t138-\\[Manura\\]-Invoke-II@LD(A) / 自豪地基于"
+    },
+    {
+      "name": "myc0576/SmartMoney-Cub",
+      "github_url": "https://github.com/myc0576/SmartMoney-Cub",
+      "stars": 19,
+      "language": "Python",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "myc0576",
+      "description": "Read-only AI trading companion harness for decision logging, D1/D3 review, and rule evolut [uisee-ai/zaofu](https://github.com/uisee-ai/zaofu) 19 Python 2026-08-02 @LLins_s An open-source Coding Harness Platform for long-horizon,"
+    },
+    {
+      "name": "uisee-ai/zaofu",
+      "github_url": "https://github.com/uisee-ai/zaofu",
+      "stars": 19,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "LLins_s",
+      "description": "An open-source Coding Harness Platform for long-horizon, multi-agent software delivery. [Kingfish404/raptor-chip](https://github.com/Kingfish404/raptor-chip) 18 C 2026-08-01 @kingfish404 Superscalar OoO RISC-V CPU, marchid: 50 (0x32)."
+    },
+    {
+      "name": "Kingfish404/raptor-chip",
+      "github_url": "https://github.com/Kingfish404/raptor-chip",
+      "stars": 18,
+      "language": "C",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "kingfish404",
+      "description": "Superscalar OoO RISC-V CPU, marchid: 50 (0x32). [TonyWang-hub/mcp-cn-commerce](https://github.com/TonyWang-hub/mcp-cn-commerce) 18 Python 2026-07-27 @zzz_z1995 Chinese e-commerce MCP servers --- let AI agents read merchant business data (Ocean Engine"
+    },
+    {
+      "name": "TonyWang-hub/mcp-cn-commerce",
+      "github_url": "https://github.com/TonyWang-hub/mcp-cn-commerce",
+      "stars": 18,
+      "language": "Python",
+      "pushed_at_date": "2026-07-27",
+      "x_username": "zzz_z1995",
+      "description": "Chinese e-commerce MCP servers --- let AI agents read merchant business data (Ocean Engine [alexwwang/aristotle](https://github.com/alexwwang/aristotle) 17 TypeScript 2026-07-02 @G0tfr13dL31bn1z 🦉 OpenCode skill --- error reflection & 5-Why root-cause"
+    },
+    {
+      "name": "alexwwang/aristotle",
+      "github_url": "https://github.com/alexwwang/aristotle",
+      "stars": 17,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-02",
+      "x_username": "G0tfr13dL31bn1z",
+      "description": "🦉 OpenCode skill --- error reflection & 5-Why root-cause learning agent [rustscript-lang/rustscript](https://github.com/rustscript-lang/rustscript) 17 Rust 2026-07-30 @fffonion RustScript implementation"
+    },
+    {
+      "name": "rustscript-lang/rustscript",
+      "github_url": "https://github.com/rustscript-lang/rustscript",
+      "stars": 17,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "fffonion",
+      "description": "RustScript implementation [sjtutim/ai_writing_master](https://github.com/sjtutim/ai_writing_master) 16 Vue 2026-01-07 @xuhuayong AWM is a TypeScript RAG writing system with Nuxt 3 frontend, Express backend, pgvector sea"
+    },
+    {
+      "name": "sjtutim/ai_writing_master",
+      "github_url": "https://github.com/sjtutim/ai_writing_master",
+      "stars": 16,
+      "language": "Vue",
+      "pushed_at_date": "2026-01-07",
+      "x_username": "xuhuayong",
+      "description": "AWM is a TypeScript RAG writing system with Nuxt 3 frontend, Express backend, pgvector sea [yanhua1010/build-your-own-coding-agent](https://github.com/yanhua1010/build-your-own-coding-agent) 16 JavaScript 2026-08-01 @yanhua1010 从零写出你自己的 coding agent：对照 pi / codex /"
+    },
+    {
+      "name": "yanhua1010/build-your-own-coding-agent",
+      "github_url": "https://github.com/yanhua1010/build-your-own-coding-agent",
+      "stars": 16,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "yanhua1010",
+      "description": "从零写出你自己的 coding agent：对照 pi / codex / grok-build 三个工业级开� [fffonion/yahu](https://github.com/fffonion/yahu) 15 TypeScript 2026-08-01 @fffonion Yet Another Hermes UI"
+    },
+    {
+      "name": "fffonion/yahu",
+      "github_url": "https://github.com/fffonion/yahu",
+      "stars": 15,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "fffonion",
+      "description": "Yet Another Hermes UI [soulomoon/orchestrator-skill](https://github.com/soulomoon/orchestrator-skill) 15 \\- 2026-06-04 @patpaterish"
+    },
+    {
+      "name": "soulomoon/orchestrator-skill",
+      "github_url": "https://github.com/soulomoon/orchestrator-skill",
+      "stars": 14,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "qiang0615974425",
+      "description": "Minimal VS Code extension for PI Coding Agent."
+    },
+    {
+      "name": "JohnnyZ93/pi-agent-studio",
+      "github_url": "https://github.com/JohnnyZ93/pi-agent-studio",
+      "stars": 14,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "qiang0615974425",
+      "description": "Minimal VS Code extension for PI Coding Agent. [abcwyc/pi-agent-desktop](https://github.com/abcwyc/pi-agent-desktop) 14 TypeScript 2026-07-31 @wycai Pi --- A cross-platform AI coding agent, bringing the Claude Code experience to your deskt"
+    },
+    {
+      "name": "abcwyc/pi-agent-desktop",
+      "github_url": "https://github.com/abcwyc/pi-agent-desktop",
+      "stars": 14,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "wycai",
+      "description": "Pi --- A cross-platform AI coding agent, bringing the Claude Code experience to your deskt [daoleno/zen](https://github.com/daoleno/zen) 14 TypeScript 2026-08-02 @dao_leno Your coding agents, wherever you are."
+    },
+    {
+      "name": "daoleno/zen",
+      "github_url": "https://github.com/daoleno/zen",
+      "stars": 14,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "dao_leno",
+      "description": "Your coding agents, wherever you are. [HA7CH/ai-native-company](https://github.com/HA7CH/ai-native-company) 13 TypeScript 2026-07-28 @Lawted2 把你的团队变成 AI native company:一台 Mac mini,一人一个 bot,公司知识全�"
+    },
+    {
+      "name": "HA7CH/ai-native-company",
+      "github_url": "https://github.com/HA7CH/ai-native-company",
+      "stars": 13,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-28",
+      "x_username": "Lawted2",
+      "description": "把你的团队变成 AI native company:一台 Mac mini,一人一个 bot,公司知识全� [qiyuanhuakai/opencode-visualizer-cn](https://github.com/qiyuanhuakai/opencode-visualizer-cn) 13 TypeScript 2026-08-01 @qiyuanhuakai OpenCode Visualizer.An enhanced Chinese-localized"
+    },
+    {
+      "name": "qiyuanhuakai/opencode-visualizer-cn",
+      "github_url": "https://github.com/qiyuanhuakai/opencode-visualizer-cn",
+      "stars": 13,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "qiyuanhuakai",
+      "description": "OpenCode Visualizer.An enhanced Chinese-localized third-party webui/desktop GUI for OpenCo [Kusarok/translator](https://github.com/Kusarok/translator) 11 JavaScript 2026-08-01 @onofearth Natural, meaning-preserving translation and AI chat with"
+    },
+    {
+      "name": "Kusarok/translator",
+      "github_url": "https://github.com/Kusarok/translator",
+      "stars": 11,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "onofearth",
+      "description": "Natural, meaning-preserving translation and AI chat with voice. Bring your own API key - n [Leihb/learn-agent-the-hard-way](https://github.com/Leihb/learn-agent-the-hard-way) 11 Go 2026-08-02 @leihb1992 从 60 行 Go 代码开始，亲手写出一个 agent。Learn Agent the"
+    },
+    {
+      "name": "Leihb/learn-agent-the-hard-way",
+      "github_url": "https://github.com/Leihb/learn-agent-the-hard-way",
+      "stars": 11,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "leihb1992",
+      "description": "从 60 行 Go 代码开始，亲手写出一个 agent。Learn Agent the Hard Way --- 中� [LiKPO4/kimix](https://github.com/LiKPO4/kimix) 10 TypeScript 2026-08-02 @lgg421542639434 一个服务于kimi code的可视化前端界面"
+    },
+    {
+      "name": "LiKPO4/kimix",
+      "github_url": "https://github.com/LiKPO4/kimix",
+      "stars": 10,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "lgg421542639434",
+      "description": "一个服务于kimi code的可视化前端界面 [alib8b8/llm-box](https://github.com/alib8b8/llm-box) 10 Go 2026-08-01 @BitMetaverseDAO Build terminal workflows using natural language. Describe what you want, llm-box generates"
+    },
+    {
+      "name": "alib8b8/llm-box",
+      "github_url": "https://github.com/alib8b8/llm-box",
+      "stars": 10,
+      "language": "Go",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "BitMetaverseDAO",
+      "description": "Build terminal workflows using natural language. Describe what you want, llm-box generates [simple-agent-lab/simple-long-horizon-agent](https://github.com/simple-agent-lab/simple-long-horizon-agent) 10 Python 2026-07-31 @SiyuYeAndy A simple yet effective AI agent for learning,"
+    },
+    {
+      "name": "simple-agent-lab/simple-long-horizon-agent",
+      "github_url": "https://github.com/simple-agent-lab/simple-long-horizon-agent",
+      "stars": 10,
+      "language": "Python",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "SiyuYeAndy",
+      "description": "A simple yet effective AI agent for learning, experimentation, and long horizon work. [termlnk/termlnk](https://github.com/termlnk/termlnk) 10 TypeScript 2026-08-02 @telanflow Termlnk is a modern terminal reimagined with AI agents,"
+    },
+    {
+      "name": "termlnk/termlnk",
+      "github_url": "https://github.com/termlnk/termlnk",
+      "stars": 10,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "telanflow",
+      "description": "Termlnk is a modern terminal reimagined with AI agents, SSH workflows, and a rich extensio [MaloneTalk/DataAgent](https://github.com/MaloneTalk/DataAgent) 9 Java 2026-08-02 @Mengnankk1"
+    },
+    {
+      "name": "MaloneTalk/DataAgent",
+      "github_url": "https://github.com/MaloneTalk/DataAgent",
+      "stars": 9,
+      "language": "Java",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Mengnankk1",
+      "description": "[balaenis/pi-toolset](https://github.com/balaenis/pi-toolset) 9 TypeScript 2026-08-02 @ilihziac"
+    },
+    {
+      "name": "balaenis/pi-toolset",
+      "github_url": "https://github.com/balaenis/pi-toolset",
+      "stars": 9,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "ilihziac",
+      "description": "[balaenis/pi-x-ide](https://github.com/balaenis/pi-x-ide) 9 TypeScript 2026-08-02 @ilihziac Pi extension package for IDE selection context integration."
+    },
+    {
+      "name": "balaenis/pi-x-ide",
+      "github_url": "https://github.com/balaenis/pi-x-ide",
+      "stars": 9,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "ilihziac",
+      "description": "Pi extension package for IDE selection context integration. [diaozxin007/jooj](https://github.com/diaozxin007/jooj) 9 Java 2026-07-29 @xilibean Java-implemented extensible AI Agent runtime --- direct"
+    },
+    {
+      "name": "diaozxin007/jooj",
+      "github_url": "https://github.com/diaozxin007/jooj",
+      "stars": 9,
+      "language": "Java",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "xilibean",
+      "description": "Java-implemented extensible AI Agent runtime --- direct Anthropic protocol connection / Sp [linearuncle/xharness](https://github.com/linearuncle/xharness) 8 TypeScript 2026-08-02 @LinearUncle 🤝 装在你电脑上的 AI 编程搭档（macOS GUI +"
+    },
+    {
+      "name": "linearuncle/xharness",
+      "github_url": "https://github.com/linearuncle/xharness",
+      "stars": 8,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "LinearUncle",
+      "description": "🤝 装在你电脑上的 AI 编程搭档（macOS GUI + CLI）：把项目文件夹丢给 [seastart/aicoder-session-viewer](https://github.com/seastart/aicoder-session-viewer) 8 Rust 2026-06-25 @shushenghong A unified desktop application for browsing session"
+    },
+    {
+      "name": "seastart/aicoder-session-viewer",
+      "github_url": "https://github.com/seastart/aicoder-session-viewer",
+      "stars": 8,
+      "language": "Rust",
+      "pushed_at_date": "2026-06-25",
+      "x_username": "shushenghong",
+      "description": "A unified desktop application for browsing session history / resume session/ export sessio [synvo-ai/mobile-cocoa](https://github.com/synvo-ai/mobile-cocoa) 8 TypeScript 2026-03-05 @yifanxu_ephai"
+    },
+    {
+      "name": "synvo-ai/mobile-cocoa",
+      "github_url": "https://github.com/synvo-ai/mobile-cocoa",
+      "stars": 8,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-03-05",
+      "x_username": "yifanxu_ephai",
+      "description": "[SmartAI/Chamfer](https://github.com/SmartAI/Chamfer) 7 TypeScript 2026-07-25 @minaimax A reliable text/image to CAD Agent harness that supports different MCPs and LLMs"
+    },
+    {
+      "name": "SmartAI/Chamfer",
+      "github_url": "https://github.com/SmartAI/Chamfer",
+      "stars": 7,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-25",
+      "x_username": "minaimax",
+      "description": "A reliable text/image to CAD Agent harness that supports different MCPs and LLMs [greatwallisme/rustnmap](https://github.com/greatwallisme/rustnmap) 7 Rust 2026-04-20 @greatwallisme RustNmap is a modern, high-performance network scanning"
+    },
+    {
+      "name": "greatwallisme/rustnmap",
+      "github_url": "https://github.com/greatwallisme/rustnmap",
+      "stars": 7,
+      "language": "Rust",
+      "pushed_at_date": "2026-04-20",
+      "x_username": "greatwallisme",
+      "description": "RustNmap is a modern, high-performance network scanning tool written in Rust, trying to pr [zhuangbiaowei/smart_prompt](https://github.com/zhuangbiaowei/smart_prompt) 7 Ruby 2026-06-24 @zhuangbiaowei"
+    },
+    {
+      "name": "zhuangbiaowei/smart_prompt",
+      "github_url": "https://github.com/zhuangbiaowei/smart_prompt",
+      "stars": 7,
+      "language": "Ruby",
+      "pushed_at_date": "2026-06-24",
+      "x_username": "zhuangbiaowei",
+      "description": "[Keith-CY/melix](https://github.com/Keith-CY/melix) 6 Swift 2026-08-02 @CHEN_YU_bio Local-first AI runtime for Apple Silicon with CLI and macOS operator workflows for LoRA tr"
+    },
+    {
+      "name": "Keith-CY/melix",
+      "github_url": "https://github.com/Keith-CY/melix",
+      "stars": 6,
+      "language": "Swift",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "CHEN_YU_bio",
+      "description": "Local-first AI runtime for Apple Silicon with CLI and macOS operator workflows for LoRA tr [hututuQQQ/sigma](https://github.com/hututuQQQ/sigma) 6 TypeScript 2026-08-03 @962950733qqco Open-source AI coding agent that survives interruptions,"
+    },
+    {
+      "name": "hututuQQQ/sigma",
+      "github_url": "https://github.com/hututuQQQ/sigma",
+      "stars": 6,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "962950733qqco",
+      "description": "Open-source AI coding agent that survives interruptions, runs in a native sandbox, and pro [liaocaoxuezhe/FigmaX](https://github.com/liaocaoxuezhe/FigmaX) 6 JavaScript 2026-05-24 @liaocaoxuezhe Best practics of figam-use with Codex or ClaudeCode"
+    },
+    {
+      "name": "liaocaoxuezhe/FigmaX",
+      "github_url": "https://github.com/liaocaoxuezhe/FigmaX",
+      "stars": 6,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-05-24",
+      "x_username": "liaocaoxuezhe",
+      "description": "Best practics of figam-use with Codex or ClaudeCode [yuanchenglu/llm-harness-agent](https://github.com/yuanchenglu/llm-harness-agent) 6 HTML 2026-07-27 @bluth111 从零构建的 LLM Agent Harness 实践项目------Agent Loop、Tool Use、Context Engine"
+    },
+    {
+      "name": "yuanchenglu/llm-harness-agent",
+      "github_url": "https://github.com/yuanchenglu/llm-harness-agent",
+      "stars": 6,
+      "language": "HTML",
+      "pushed_at_date": "2026-07-27",
+      "x_username": "bluth111",
+      "description": "从零构建的 LLM Agent Harness 实践项目------Agent Loop、Tool Use、Context Engine [Loopxo/echoai](https://github.com/Loopxo/echoai) 5 TypeScript 2026-08-02 @vijeetshah_ The most intelligent AI terminal with autonomous agents,"
+    },
+    {
+      "name": "Loopxo/echoai",
+      "github_url": "https://github.com/Loopxo/echoai",
+      "stars": 5,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "vijeetshah_",
+      "description": "The most intelligent AI terminal with autonomous agents, multi-provider support, and advan [clubmatto/vetrina](https://github.com/clubmatto/vetrina) 5 Go 2026-08-03 @ClubMatto Club Matto's public monorepo"
+    },
+    {
+      "name": "clubmatto/vetrina",
+      "github_url": "https://github.com/clubmatto/vetrina",
+      "stars": 5,
+      "language": "Go",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "ClubMatto",
+      "description": "Club Matto's public monorepo [openmodu/modu](https://github.com/openmodu/modu) 5 Go 2026-08-02 @yff666 Yet Another Agent Runtime"
+    },
+    {
+      "name": "openmodu/modu",
+      "github_url": "https://github.com/openmodu/modu",
+      "stars": 5,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "yff666",
+      "description": "Yet Another Agent Runtime [trynhexagon/tide](https://github.com/trynhexagon/tide) 5 JavaScript 2026-07-20 @tryncharles 潮汐 · Tide --- a local-first second brain for Lark/Feishu: chat archives → daily bri"
+    },
+    {
+      "name": "trynhexagon/tide",
+      "github_url": "https://github.com/trynhexagon/tide",
+      "stars": 5,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-07-20",
+      "x_username": "tryncharles",
+      "description": "潮汐 · Tide --- a local-first second brain for Lark/Feishu: chat archives → daily bri [wcq-glhf/prex-quant](https://github.com/wcq-glhf/prex-quant) 5 \\- 2026-08-01 @No_tariff3 Hosted quantitative backtest API contract and client"
+    },
+    {
+      "name": "wcq-glhf/prex-quant",
+      "github_url": "https://github.com/wcq-glhf/prex-quant",
+      "stars": 5,
+      "language": "Python",
+      "pushed_at_date": "2026-07-12",
+      "x_username": "poolmoon6",
+      "description": "Evaluate your agents with ease."
+    },
+    {
+      "name": "xiaozhenliu/micro-eval",
+      "github_url": "https://github.com/xiaozhenliu/micro-eval",
+      "stars": 5,
+      "language": "Python",
+      "pushed_at_date": "2026-07-12",
+      "x_username": "poolmoon6",
+      "description": "Evaluate your agents with ease. [zhuangbiaowei/smart_agent](https://github.com/zhuangbiaowei/smart_agent) 5 Ruby 2026-06-23 @zhuangbiaowei"
+    },
+    {
+      "name": "zhuangbiaowei/smart_agent",
+      "github_url": "https://github.com/zhuangbiaowei/smart_agent",
+      "stars": 5,
+      "language": "Ruby",
+      "pushed_at_date": "2026-06-23",
+      "x_username": "zhuangbiaowei",
+      "description": "[ChisaAlter/ChisaCode](https://github.com/ChisaAlter/ChisaCode) 4 TypeScript 2026-08-01 @a114477652"
+    },
+    {
+      "name": "ChisaAlter/ChisaCode",
+      "github_url": "https://github.com/ChisaAlter/ChisaCode",
+      "stars": 4,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "a114477652",
+      "description": "[JameryW/XhsGrowthAgent](https://github.com/JameryW/XhsGrowthAgent) 4 Python 2026-08-02 @JameryWang An AI-powered Xiaohongshu growth engine."
+    },
+    {
+      "name": "JameryW/XhsGrowthAgent",
+      "github_url": "https://github.com/JameryW/XhsGrowthAgent",
+      "stars": 4,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "JameryWang",
+      "description": "An AI-powered Xiaohongshu growth engine. [ZhenHuangLab/pi-xai-search](https://github.com/ZhenHuangLab/pi-xai-search) 4 TypeScript 2026-07-31 @ZhenVictorHuang Model-independent live X search for Pi, powered by xAI's native x_search tool"
+    },
+    {
+      "name": "ZhenHuangLab/pi-xai-search",
+      "github_url": "https://github.com/ZhenHuangLab/pi-xai-search",
+      "stars": 4,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "ZhenVictorHuang",
+      "description": "Model-independent live X search for Pi, powered by xAI's native x_search tool [chukong-creator/agent-os-skill](https://github.com/chukong-creator/agent-os-skill) 4 Python 2026-07-26 @eph_chaofan Governed Codex and Claude Code delivery with Git"
+    },
+    {
+      "name": "chukong-creator/agent-os-skill",
+      "github_url": "https://github.com/chukong-creator/agent-os-skill",
+      "stars": 4,
+      "language": "Python",
+      "pushed_at_date": "2026-07-26",
+      "x_username": "eph_chaofan",
+      "description": "Governed Codex and Claude Code delivery with Git worktrees, evidence, model fallback, revi [nanguoyu/mobileLLM](https://github.com/nanguoyu/mobileLLM) 4 Swift 2026-08-02 @nanhuoyu Open-sourced local LLM app for your iPhone and Mac"
+    },
+    {
+      "name": "nanguoyu/mobileLLM",
+      "github_url": "https://github.com/nanguoyu/mobileLLM",
+      "stars": 4,
+      "language": "Swift",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "nanhuoyu",
+      "description": "Open-sourced local LLM app for your iPhone and Mac [simple-calcate/writerAgent](https://github.com/simple-calcate/writerAgent) 4 TypeScript 2026-07-04 @Fantasy1and521"
+    },
+    {
+      "name": "simple-calcate/writerAgent",
+      "github_url": "https://github.com/simple-calcate/writerAgent",
+      "stars": 4,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-04",
+      "x_username": "Fantasy1and521",
+      "description": "[skillsgo/skillsgo](https://github.com/skillsgo/skillsgo) 4 Dart 2026-08-02 @HeyChengdu Discover, verify, and manage Agent Skills across desktop, CLI, and Hub workflows."
+    },
+    {
+      "name": "skillsgo/skillsgo",
+      "github_url": "https://github.com/skillsgo/skillsgo",
+      "stars": 4,
+      "language": "Dart",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "HeyChengdu",
+      "description": "Discover, verify, and manage Agent Skills across desktop, CLI, and Hub workflows. [FriendsHL/skillforge](https://github.com/FriendsHL/skillforge) 3 Java 2026-08-02 @Huanglin5106 开源生产级 Java Agent Harness：Agent"
+    },
+    {
+      "name": "FriendsHL/skillforge",
+      "github_url": "https://github.com/FriendsHL/skillforge",
+      "stars": 3,
+      "language": "Java",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Huanglin5106",
+      "description": "开源生产级 Java Agent Harness：Agent Loop、Tool/Skill/MCP、上下文与 Memory、� [TTTPOB/jcli](https://github.com/TTTPOB/jcli) 3 Python 2026-08-02 @tttpob"
+    },
+    {
+      "name": "TTTPOB/jcli",
+      "github_url": "https://github.com/TTTPOB/jcli",
+      "stars": 3,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "tttpob",
+      "description": "[WilliamShi666/William-AI-Studio](https://github.com/WilliamShi666/William-AI-Studio) 3 Python 2026-06-11 @williamshi666 An AI Agent/Application platform that has been deployed in the company that I'm working fo"
+    },
+    {
+      "name": "WilliamShi666/William-AI-Studio",
+      "github_url": "https://github.com/WilliamShi666/William-AI-Studio",
+      "stars": 3,
+      "language": "Python",
+      "pushed_at_date": "2026-06-11",
+      "x_username": "williamshi666",
+      "description": "An AI Agent/Application platform that has been deployed in the company that I'm working fo [arcana-core/arcana](https://github.com/arcana-core/arcana) 3 JavaScript 2026-06-11 @james_zhang03 Open-source AI agent harness. Build your AI systems with"
+    },
+    {
+      "name": "arcana-core/arcana",
+      "github_url": "https://github.com/arcana-core/arcana",
+      "stars": 3,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-06-11",
+      "x_username": "james_zhang03",
+      "description": "Open-source AI agent harness. Build your AI systems with full observability. [arishana1969/linger-skill](https://github.com/arishana1969/linger-skill) 3 TypeScript 2026-07-14 @ARI_SHANA File-native sidecar conversation archive and decision"
+    },
+    {
+      "name": "arishana1969/linger-skill",
+      "github_url": "https://github.com/arishana1969/linger-skill",
+      "stars": 3,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-14",
+      "x_username": "ARI_SHANA",
+      "description": "File-native sidecar conversation archive and decision trail for coding agents. [chnlich/charlie-bot](https://github.com/chnlich/charlie-bot) 3 Python 2026-08-03 @ChaoL23553 Personal assistant based on agents (claude code / codex /"
+    },
+    {
+      "name": "chnlich/charlie-bot",
+      "github_url": "https://github.com/chnlich/charlie-bot",
+      "stars": 3,
+      "language": "Python",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "ChaoL23553",
+      "description": "Personal assistant based on agents (claude code / codex / opencode) to do the daily work [cubeplexai/cubeplex](https://github.com/cubeplexai/cubeplex) 3 Python 2026-07-31 @xfgong AI agent workspace for teams"
+    },
+    {
+      "name": "cubeplexai/cubeplex",
+      "github_url": "https://github.com/cubeplexai/cubeplex",
+      "stars": 3,
+      "language": "Python",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "xfgong",
+      "description": "AI agent workspace for teams [his1devil/x-relay](https://github.com/his1devil/x-relay) 3 Swift 2026-07-09 @evilat1"
+    },
+    {
+      "name": "his1devil/x-relay",
+      "github_url": "https://github.com/his1devil/x-relay",
+      "stars": 3,
+      "language": "Swift",
+      "pushed_at_date": "2026-07-09",
+      "x_username": "evilat1",
+      "description": "[trynhexagon/hermes-console](https://github.com/trynhexagon/hermes-console) 3 JavaScript 2026-07-11 @tryncharles Operator console UI for orchestrating multi-agent systems --- the control surface for a pe"
+    },
+    {
+      "name": "trynhexagon/hermes-console",
+      "github_url": "https://github.com/trynhexagon/hermes-console",
+      "stars": 3,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-07-11",
+      "x_username": "tryncharles",
+      "description": "Operator console UI for orchestrating multi-agent systems --- the control surface for a pe [xin-yi33/RxyCode](https://github.com/xin-yi33/RxyCode) 3 Python 2026-08-02 @runxny2 Plan-and-Execute AI Coding Agent with Verification & Safe"
+    },
+    {
+      "name": "xin-yi33/RxyCode",
+      "github_url": "https://github.com/xin-yi33/RxyCode",
+      "stars": 3,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "runxny2",
+      "description": "Plan-and-Execute AI Coding Agent with Verification & Safe Tool Orchestration / 规划-执� [Bcy2020/agent-chronos-arch](https://github.com/Bcy2020/agent-chronos-arch) 2 Python 2026-06-07 @Bcy_cheya An experimental tree-decomposition architecture that uses"
+    },
+    {
+      "name": "Bcy2020/agent-chronos-arch",
+      "github_url": "https://github.com/Bcy2020/agent-chronos-arch",
+      "stars": 2,
+      "language": "Python",
+      "pushed_at_date": "2026-06-07",
+      "x_username": "Bcy_cheya",
+      "description": "An experimental tree-decomposition architecture that uses LLMs to automatically break down [LIHUA919/AI-Researcher](https://github.com/LIHUA919/AI-Researcher) 2 Python 2026-07-31 @Lihua919 Fully-Automated scientific discovery agent framework"
+    },
+    {
+      "name": "LIHUA919/AI-Researcher",
+      "github_url": "https://github.com/LIHUA919/AI-Researcher",
+      "stars": 2,
+      "language": "Python",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "Lihua919",
+      "description": "Fully-Automated scientific discovery agent framework [ZzjNoMercy/PuddingClaw](https://github.com/ZzjNoMercy/PuddingClaw) 2 Python 2026-08-02 @PuddingZYN"
+    },
+    {
+      "name": "ZzjNoMercy/PuddingClaw",
+      "github_url": "https://github.com/ZzjNoMercy/PuddingClaw",
+      "stars": 2,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "PuddingZYN",
+      "description": "[abab996/AI_MIDI](https://github.com/abab996/AI_MIDI) 2 Python 2026-06-20 @baim0O"
+    },
+    {
+      "name": "abab996/AI_MIDI",
+      "github_url": "https://github.com/abab996/AI_MIDI",
+      "stars": 2,
+      "language": "Python",
+      "pushed_at_date": "2026-06-20",
+      "x_username": "baim0O",
+      "description": "[dlxeva/FlowGrid](https://github.com/dlxeva/FlowGrid) 2 Python 2026-07-22 @dlxeva Local-first workflow protocol for non-coding knowledge work, decision tracking, and resuma"
+    },
+    {
+      "name": "dlxeva/FlowGrid",
+      "github_url": "https://github.com/dlxeva/FlowGrid",
+      "stars": 2,
+      "language": "Python",
+      "pushed_at_date": "2026-07-22",
+      "x_username": "dlxeva",
+      "description": "Local-first workflow protocol for non-coding knowledge work, decision tracking, and resuma [fenwii/DeepOrigo](https://github.com/fenwii/DeepOrigo) 2 TypeScript 2026-08-02 @SaimrT DeepOrigo，Commercial Outcome Native Engineering Agent"
+    },
+    {
+      "name": "fenwii/DeepOrigo",
+      "github_url": "https://github.com/fenwii/DeepOrigo",
+      "stars": 2,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "SaimrT",
+      "description": "DeepOrigo，Commercial Outcome Native Engineering Agent [lloydzhou/bash-guard](https://github.com/lloydzhou/bash-guard) 2 Rust 2026-07-17 @lloydzhou1210 A fail-closed Bash safety gate for Claude Code and Codex."
+    },
+    {
+      "name": "lloydzhou/bash-guard",
+      "github_url": "https://github.com/lloydzhou/bash-guard",
+      "stars": 2,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-17",
+      "x_username": "lloydzhou1210",
+      "description": "A fail-closed Bash safety gate for Claude Code and Codex. [xieisabug/AIPP](https://github.com/xieisabug/AIPP) 2 Rust 2026-07-20 @xieisabug The AI chat app I imagine"
+    },
+    {
+      "name": "xieisabug/AIPP",
+      "github_url": "https://github.com/xieisabug/AIPP",
+      "stars": 2,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-20",
+      "x_username": "xieisabug",
+      "description": "The AI chat app I imagine [yuanchenglu/oh-my-deepseek-harness](https://github.com/yuanchenglu/oh-my-deepseek-harness) 2 Python 2026-07-30 @bluth111 适用于Hermes，针对 DeepSeek深度优化的插件"
+    },
+    {
+      "name": "yuanchenglu/oh-my-deepseek-harness",
+      "github_url": "https://github.com/yuanchenglu/oh-my-deepseek-harness",
+      "stars": 2,
+      "language": "Python",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "bluth111",
+      "description": "适用于Hermes，针对 DeepSeek深度优化的插件 [zyblw/zyblw-agent](https://github.com/zyblw/zyblw-agent) 2 Scala 2026-08-02 @weili1996 zio版的智能体应用开发框架"
+    },
+    {
+      "name": "zyblw/zyblw-agent",
+      "github_url": "https://github.com/zyblw/zyblw-agent",
+      "stars": 2,
+      "language": "Scala",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "weili1996",
+      "description": "zio版的智能体应用开发框架 [17sho/pass-vault-v2](https://github.com/17sho/pass-vault-v2) 1 JavaScript 2026-08-02 @HOrrGN4yHHcPlwz Zero-knowledge password vault for Cloudflare D1 and Linux SQLite"
+    },
+    {
+      "name": "17sho/pass-vault-v2",
+      "github_url": "https://github.com/17sho/pass-vault-v2",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "HOrrGN4yHHcPlwz",
+      "description": "Zero-knowledge password vault for Cloudflare D1 and Linux SQLite [CSZHK/goal-conditions](https://github.com/CSZHK/goal-conditions) 1 TypeScript 2026-05-12 @lizikk_zhu Defensive /goal condition templates for Claude Code ·"
+    },
+    {
+      "name": "CSZHK/goal-conditions",
+      "github_url": "https://github.com/CSZHK/goal-conditions",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-05-12",
+      "x_username": "lizikk_zhu",
+      "description": "Defensive /goal condition templates for Claude Code · 4-piece recipe · 6 patterns · 8 N [EchoesSnake/Gongyang_Hypertext](https://github.com/EchoesSnake/Gongyang_Hypertext) 1 JavaScript 2026-06-13 @VoidAIObserver"
+    },
+    {
+      "name": "EchoesSnake/Gongyang_Hypertext",
+      "github_url": "https://github.com/EchoesSnake/Gongyang_Hypertext",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-06-13",
+      "x_username": "VoidAIObserver",
+      "description": "[Kant-Righteous/KeyChat](https://github.com/Kant-Righteous/KeyChat) 1 Dart 2026-07-26 @AdamChenzy A local-first BYOK AI chat client for Android and iOS."
+    },
+    {
+      "name": "Kant-Righteous/KeyChat",
+      "github_url": "https://github.com/Kant-Righteous/KeyChat",
+      "stars": 1,
+      "language": "Dart",
+      "pushed_at_date": "2026-07-26",
+      "x_username": "AdamChenzy",
+      "description": "A local-first BYOK AI chat client for Android and iOS. [KomorebiLabs/Klaude-Code](https://github.com/KomorebiLabs/Klaude-Code) 1 TypeScript 2026-08-02 @KomorebiK52928"
+    },
+    {
+      "name": "KomorebiLabs/Klaude-Code",
+      "github_url": "https://github.com/KomorebiLabs/Klaude-Code",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "KomorebiK52928",
+      "description": "[LSRain0/LLM-Wiki-demo](https://github.com/LSRain0/LLM-Wiki-demo) 1 Python 2026-08-01 @LSRain_shenr"
+    },
+    {
+      "name": "LSRain0/LLM-Wiki-demo",
+      "github_url": "https://github.com/LSRain0/LLM-Wiki-demo",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "LSRain_shenr",
+      "description": "[MoseDien/note-agent](https://github.com/MoseDien/note-agent) 1 Rust 2026-07-23 @ImMob707"
+    },
+    {
+      "name": "MoseDien/note-agent",
+      "github_url": "https://github.com/MoseDien/note-agent",
+      "stars": 1,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-23",
+      "x_username": "ImMob707",
+      "description": "[PengJunchen/go-cli](https://github.com/PengJunchen/go-cli) 1 Go 2026-08-02 @pjcmice A pluggable, lightweight, cross-platform agent framework that prioritizes speed and flexib"
+    },
+    {
+      "name": "PengJunchen/go-cli",
+      "github_url": "https://github.com/PengJunchen/go-cli",
+      "stars": 1,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "pjcmice",
+      "description": "A pluggable, lightweight, cross-platform agent framework that prioritizes speed and flexib [PengJunchen/render-mermaid-markdown](https://github.com/PengJunchen/render-mermaid-markdown) 1 TypeScript 2026-06-04 @pjcmice Render Markdown files with Mermaid flowcharts. Seamlessly"
+    },
+    {
+      "name": "PengJunchen/render-mermaid-markdown",
+      "github_url": "https://github.com/PengJunchen/render-mermaid-markdown",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-06-04",
+      "x_username": "pjcmice",
+      "description": "Render Markdown files with Mermaid flowcharts. Seamlessly integrates with VS Code and npm [Roarpeng/GraphFlow](https://github.com/Roarpeng/GraphFlow) 1 TypeScript 2026-08-03 @PengRoar"
+    },
+    {
+      "name": "Roarpeng/GraphFlow",
+      "github_url": "https://github.com/Roarpeng/GraphFlow",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "PengRoar",
+      "description": "[Setsuna-Agent/setsuna-desktop](https://github.com/Setsuna-Agent/setsuna-desktop) 1 TypeScript 2026-07-30 @ziyilike deepseek/glm/qwen/kimi/claudecode/codex gui"
+    },
+    {
+      "name": "Setsuna-Agent/setsuna-desktop",
+      "github_url": "https://github.com/Setsuna-Agent/setsuna-desktop",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "ziyilike",
+      "description": "deepseek/glm/qwen/kimi/claudecode/codex gui [Techdoll00/aicompass](https://github.com/Techdoll00/aicompass) 1 TypeScript 2026-08-02 @IrPVxuhLl557167 AI-powered bilingual learning search for college students --- built on Morphic, 速学+深"
+    },
+    {
+      "name": "Techdoll00/aicompass",
+      "github_url": "https://github.com/Techdoll00/aicompass",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "IrPVxuhLl557167",
+      "description": "AI-powered bilingual learning search for college students --- built on Morphic, 速学+深 [Winsaney/brainstorming](https://github.com/Winsaney/brainstorming) 1 JavaScript 2026-08-02 @wainsaney1"
+    },
+    {
+      "name": "Winsaney/brainstorming",
+      "github_url": "https://github.com/Winsaney/brainstorming",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "wainsaney1",
+      "description": "[ZNyyyyy-stack/design-canvas-agents](https://github.com/ZNyyyyy-stack/design-canvas-agents) 1 TypeScript 2026-08-02 @Patrickitss Agent-driven UI design workbench on an infinite canvas: local agent runtime with tool-call"
+    },
+    {
+      "name": "ZNyyyyy-stack/design-canvas-agents",
+      "github_url": "https://github.com/ZNyyyyy-stack/design-canvas-agents",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Patrickitss",
+      "description": "Agent-driven UI design workbench on an infinite canvas: local agent runtime with tool-call [ZY-LI-F/pi-workbench](https://github.com/ZY-LI-F/pi-workbench) 1 TypeScript 2026-08-02 @talk292609651 Local-first desktop workbench for earendil-works/pi with"
+    },
+    {
+      "name": "ZY-LI-F/pi-workbench",
+      "github_url": "https://github.com/ZY-LI-F/pi-workbench",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "talk292609651",
+      "description": "Local-first desktop workbench for earendil-works/pi with native chat, model routing, inspe [boonguan/supa-agent](https://github.com/boonguan/supa-agent) 1 Python 2026-08-02 @KacoElvin 一个轻量的 coding agent"
+    },
+    {
+      "name": "boonguan/supa-agent",
+      "github_url": "https://github.com/boonguan/supa-agent",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "KacoElvin",
+      "description": "一个轻量的 coding agent [chugenice/chuge-prompt-skill](https://github.com/chugenice/chuge-prompt-skill) 1 \\- 2026-07-22 @UBQDHdYKB065819"
+    },
+    {
+      "name": "chugenice/chuge-prompt-skill",
+      "github_url": "https://github.com/chugenice/chuge-prompt-skill",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "devcxl",
+      "description": "OpenCode 全流程开发编排插件：覆盖需求、设计、DAG 任务、并行编码�"
+    },
+    {
+      "name": "devcxl/opencode-cabbage",
+      "github_url": "https://github.com/devcxl/opencode-cabbage",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "devcxl",
+      "description": "OpenCode 全流程开发编排插件：覆盖需求、设计、DAG 任务、并行编码� [eli32-vlc/lumen-agent](https://github.com/eli32-vlc/lumen-agent) 1 Go 2026-05-15 @dwiamfurry A lightweight discord AI agent."
+    },
+    {
+      "name": "eli32-vlc/lumen-agent",
+      "github_url": "https://github.com/eli32-vlc/lumen-agent",
+      "stars": 1,
+      "language": "Go",
+      "pushed_at_date": "2026-05-15",
+      "x_username": "dwiamfurry",
+      "description": "A lightweight discord AI agent. [gccyk-futur/voice-input](https://github.com/gccyk-futur/voice-input) 1 Swift 2026-07-18 @gccyk2000"
+    },
+    {
+      "name": "gccyk-futur/voice-input",
+      "github_url": "https://github.com/gccyk-futur/voice-input",
+      "stars": 1,
+      "language": "Swift",
+      "pushed_at_date": "2026-07-18",
+      "x_username": "gccyk2000",
+      "description": "[gobing-ai/spur](https://github.com/gobing-ai/spur) 1 TypeScript 2026-08-01 @tangmian Spur is a solid harness engineering toolkit which cooperates with these mainstream coding"
+    },
+    {
+      "name": "gobing-ai/spur",
+      "github_url": "https://github.com/gobing-ai/spur",
+      "stars": 1,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "tangmian",
+      "description": "Spur is a solid harness engineering toolkit which cooperates with these mainstream coding [gordonlu/zhongshu](https://github.com/gordonlu/zhongshu) 1 Rust 2026-07-27 @gordonl75165499 Desktop AI assistant overlay with DeepSeek-optimized"
+    },
+    {
+      "name": "gordonlu/zhongshu",
+      "github_url": "https://github.com/gordonlu/zhongshu",
+      "stars": 1,
+      "language": "Rust",
+      "pushed_at_date": "2026-07-27",
+      "x_username": "gordonl75165499",
+      "description": "Desktop AI assistant overlay with DeepSeek-optimized reasoning, long-term memory, skill/eq [knqiufan/MisakaX](https://github.com/knqiufan/MisakaX) 1 Rust 2026-08-02 @knqiufan Cross-platform desktop AI Agent client built with Tauri"
+    },
+    {
+      "name": "knqiufan/MisakaX",
+      "github_url": "https://github.com/knqiufan/MisakaX",
+      "stars": 1,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "knqiufan",
+      "description": "Cross-platform desktop AI Agent client built with Tauri 2, React 19, and a Python sidecar. [liaocaoxuezhe/ChromeX](https://github.com/liaocaoxuezhe/ChromeX) 1 JavaScript 2026-08-02 @liaocaoxuezhe 通过浏览器插件和 MCP，提供给 Agent 最好的 Chrome 操控体验"
+    },
+    {
+      "name": "liaocaoxuezhe/ChromeX",
+      "github_url": "https://github.com/liaocaoxuezhe/ChromeX",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "liaocaoxuezhe",
+      "description": "通过浏览器插件和 MCP，提供给 Agent 最好的 Chrome 操控体验 [longcipher/pb-spec](https://github.com/longcipher/pb-spec) 1 Python 2026-07-31 @Akagi201 plan-build spec driven development pattern for AI coding agent"
+    },
+    {
+      "name": "longcipher/pb-spec",
+      "github_url": "https://github.com/longcipher/pb-spec",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "Akagi201",
+      "description": "plan-build spec driven development pattern for AI coding agent [shanyuzhe/research-fleet](https://github.com/shanyuzhe/research-fleet) 1 Python 2026-07-04 @syz277527"
+    },
+    {
+      "name": "shanyuzhe/research-fleet",
+      "github_url": "https://github.com/shanyuzhe/research-fleet",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at_date": "2026-07-04",
+      "x_username": "syz277527",
+      "description": "[weynechen/arc-c](https://github.com/weynechen/arc-c) 1 C 2026-02-06 @WeyneChen Agent runtime written in C. Bringing Agentic intelligence to the metal: Lightweight, cross"
+    },
+    {
+      "name": "weynechen/arc-c",
+      "github_url": "https://github.com/weynechen/arc-c",
+      "stars": 1,
+      "language": "C",
+      "pushed_at_date": "2026-02-06",
+      "x_username": "WeyneChen",
+      "description": "Agent runtime written in C. Bringing Agentic intelligence to the metal: Lightweight, cross [wjt0321/s-black-harness-engineering](https://github.com/wjt0321/s-black-harness-engineering) 1 Python 2026-07-29 @WuMark1218 Lightweight Agent Runtime / Harness Orchestrator for"
+    },
+    {
+      "name": "wjt0321/s-black-harness-engineering",
+      "github_url": "https://github.com/wjt0321/s-black-harness-engineering",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "WuMark1218",
+      "description": "Lightweight Agent Runtime / Harness Orchestrator for policy guardrails, task ledgers, agen [wolfprince12/DSonDT](https://github.com/wolfprince12/DSonDT) 1 Rust 2026-08-02 @Mr7369476994681 DSonDT：本地运行、自带长期记忆的 DeepSeek"
+    },
+    {
+      "name": "wolfprince12/DSonDT",
+      "github_url": "https://github.com/wolfprince12/DSonDT",
+      "stars": 1,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Mr7369476994681",
+      "description": "DSonDT：本地运行、自带长期记忆的 DeepSeek 桌面客户端。Tauri 2 构建， [wolfprince12/squirrel-Panel](https://github.com/wolfprince12/squirrel-Panel) 1 Swift 2026-08-02 @Mr7369476994681 鼠须管（Squirrel）macOS 输入法的第三方图形设置面板，由 Mr"
+    },
+    {
+      "name": "wolfprince12/squirrel-Panel",
+      "github_url": "https://github.com/wolfprince12/squirrel-Panel",
+      "stars": 1,
+      "language": "Swift",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Mr7369476994681",
+      "description": "鼠须管（Squirrel）macOS 输入法的第三方图形设置面板，由 Mr 大狼独立 [wxt2rr/Anima](https://github.com/wxt2rr/Anima) 1 Python 2026-04-23 @wangxt0223 Anima 一款优雅的桌面端人工智能助手"
+    },
+    {
+      "name": "wxt2rr/Anima",
+      "github_url": "https://github.com/wxt2rr/Anima",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at_date": "2026-04-23",
+      "x_username": "wangxt0223",
+      "description": "Anima 一款优雅的桌面端人工智能助手 [xyanrch1024/Codis](https://github.com/xyanrch1024/Codis) 1 C++ 2026-06-30 @cheng30324609"
+    },
+    {
+      "name": "xyanrch1024/Codis",
+      "github_url": "https://github.com/xyanrch1024/Codis",
+      "stars": 1,
+      "language": "C++",
+      "pushed_at_date": "2026-06-30",
+      "x_username": "cheng30324609",
+      "description": "[yangliangyl/project-handoff-memory](https://github.com/yangliangyl/project-handoff-memory) 1 Python 2026-07-13 @yanglia01183455 给 AI 装上长期项目记忆的 Agent Skill：把项目记忆沉淀成文件，跨会�"
+    },
+    {
+      "name": "yangliangyl/project-handoff-memory",
+      "github_url": "https://github.com/yangliangyl/project-handoff-memory",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at_date": "2026-07-13",
+      "x_username": "yanglia01183455",
+      "description": "给 AI 装上长期项目记忆的 Agent Skill：把项目记忆沉淀成文件，跨会� [yuanchenglu/deepseekagent](https://github.com/yuanchenglu/deepseekagent) 1 Python 2026-07-30 @bluth111 Deepseek Code Agent and Deepseek Common Agent"
+    },
+    {
+      "name": "yuanchenglu/deepseekagent",
+      "github_url": "https://github.com/yuanchenglu/deepseekagent",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "bluth111",
+      "description": "Deepseek Code Agent and Deepseek Common Agent [zhuangbiaowei/smart_bot](https://github.com/zhuangbiaowei/smart_bot) 1 C 2026-02-24 @zhuangbiaowei"
+    },
+    {
+      "name": "zhuangbiaowei/smart_bot",
+      "github_url": "https://github.com/zhuangbiaowei/smart_bot",
+      "stars": 1,
+      "language": "C",
+      "pushed_at_date": "2026-02-24",
+      "x_username": "zhuangbiaowei",
+      "description": "[2045max/octclaw](https://github.com/2045max/octclaw) 0 Shell 2026-04-01 @2045max"
+    },
+    {
+      "name": "2045max/octclaw",
+      "github_url": "https://github.com/2045max/octclaw",
+      "stars": 0,
+      "language": "Shell",
+      "pushed_at_date": "2026-04-01",
+      "x_username": "2045max",
+      "description": "[8749236/open-agent-kernel](https://github.com/8749236/open-agent-kernel) 0 Python 2026-07-23 @SeaEagl93131423"
+    },
+    {
+      "name": "8749236/open-agent-kernel",
+      "github_url": "https://github.com/8749236/open-agent-kernel",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-23",
+      "x_username": "SeaEagl93131423",
+      "description": "[Andy8647/pi-starline](https://github.com/Andy8647/pi-starline) 0 TypeScript 2026-07-30 @Andy8647L A Starship-inspired statusline and Opencode-style TUI for Pi"
+    },
+    {
+      "name": "Andy8647/pi-starline",
+      "github_url": "https://github.com/Andy8647/pi-starline",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "Andy8647L",
+      "description": "A Starship-inspired statusline and Opencode-style TUI for Pi [Charleyli925/PageRoot](https://github.com/Charleyli925/PageRoot) 0 JavaScript 2026-08-02 @Charley_lzx 源页（PageRoot）--- Edit visually. Stay in source."
+    },
+    {
+      "name": "Charleyli925/PageRoot",
+      "github_url": "https://github.com/Charleyli925/PageRoot",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "Charley_lzx",
+      "description": "源页（PageRoot）--- Edit visually. Stay in source. [CisaSettle/bluffking](https://github.com/CisaSettle/bluffking) 0 Rust 2026-08-01 @BluffKingAI BluffKing --- open-source poker engine, Mental Poker verifiable dealing, and a free postfl"
+    },
+    {
+      "name": "CisaSettle/bluffking",
+      "github_url": "https://github.com/CisaSettle/bluffking",
+      "stars": 0,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "BluffKingAI",
+      "description": "BluffKing --- open-source poker engine, Mental Poker verifiable dealing, and a free postfl [DeepVectorOps/MixLLMProxy](https://github.com/DeepVectorOps/MixLLMProxy) 0 Haskell 2026-07-05 @chrisczynski"
+    },
+    {
+      "name": "DeepVectorOps/MixLLMProxy",
+      "github_url": "https://github.com/DeepVectorOps/MixLLMProxy",
+      "stars": 0,
+      "language": "Haskell",
+      "pushed_at_date": "2026-07-05",
+      "x_username": "chrisczynski",
+      "description": "[Drinkwater0922/workhorse-ai](https://github.com/Drinkwater0922/workhorse-ai) 0 Python 2026-08-02 @drinkwater0718 Workhorse AI --- 跨平台办公文档聚合的统一 Agent 入口（桌面本地优先，"
+    },
+    {
+      "name": "Drinkwater0922/workhorse-ai",
+      "github_url": "https://github.com/Drinkwater0922/workhorse-ai",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "drinkwater0718",
+      "description": "Workhorse AI --- 跨平台办公文档聚合的统一 Agent 入口（桌面本地优先， [Gifted87/obsidian](https://github.com/Gifted87/obsidian) 0 TypeScript 2026-08-02 @GiftedBraimah Obsidian is a multi-agent thinking system designed to"
+    },
+    {
+      "name": "Gifted87/obsidian",
+      "github_url": "https://github.com/Gifted87/obsidian",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "GiftedBraimah",
+      "description": "Obsidian is a multi-agent thinking system designed to mirror the structure of deep human r [JACKWang19559/trae-funasr-watch](https://github.com/JACKWang19559/trae-funasr-watch) 0 Python 2026-07-29 @ShuaiWang50019 Trae 视频理解插件：yt-dlp 下载 + ffmpeg 抽帧 + FunASR"
+    },
+    {
+      "name": "JACKWang19559/trae-funasr-watch",
+      "github_url": "https://github.com/JACKWang19559/trae-funasr-watch",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "ShuaiWang50019",
+      "description": "Trae 视频理解插件：yt-dlp 下载 + ffmpeg 抽帧 + FunASR 本地转写（SenseVoice [JackWPP/fox-say](https://github.com/JackWPP/fox-say) 0 Python 2026-07-11 @JackWan85570022"
+    },
+    {
+      "name": "JackWPP/fox-say",
+      "github_url": "https://github.com/JackWPP/fox-say",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-11",
+      "x_username": "JackWan85570022",
+      "description": "[JucieOvo/Pi-Agent-Cluster](https://github.com/JucieOvo/Pi-Agent-Cluster) 0 TypeScript 2026-08-02 @zhazhi0831"
+    },
+    {
+      "name": "JucieOvo/Pi-Agent-Cluster",
+      "github_url": "https://github.com/JucieOvo/Pi-Agent-Cluster",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "zhazhi0831",
+      "description": "[KouriVar/Craft-Agents](https://github.com/KouriVar/Craft-Agents) 0 TypeScript 2026-08-02 @HulaSup"
+    },
+    {
+      "name": "KouriVar/Craft-Agents",
+      "github_url": "https://github.com/KouriVar/Craft-Agents",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "HulaSup",
+      "description": "[NASLXTO/WorkPilot](https://github.com/NASLXTO/WorkPilot) 0 TypeScript 2026-08-02 @GuanZY2"
+    },
+    {
+      "name": "NASLXTO/WorkPilot",
+      "github_url": "https://github.com/NASLXTO/WorkPilot",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "GuanZY2",
+      "description": "[NeoCh3n/Mu](https://github.com/NeoCh3n/Mu) 0 Swift 2026-08-02 @N3o_Chan"
+    },
+    {
+      "name": "NeoCh3n/Mu",
+      "github_url": "https://github.com/NeoCh3n/Mu",
+      "stars": 0,
+      "language": "Swift",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "N3o_Chan",
+      "description": "[Onion-L/carrent](https://github.com/Onion-L/carrent) 0 TypeScript 2026-08-03 @onionl5236"
+    },
+    {
+      "name": "Onion-L/carrent",
+      "github_url": "https://github.com/Onion-L/carrent",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "onionl5236",
+      "description": "[PuvaanRaaj/repolatch](https://github.com/PuvaanRaaj/repolatch) 0 Rust 2026-08-02 @puvaan_raaj Run terminal coding agents in policy-filtered workspaces with explicit file, command, and"
+    },
+    {
+      "name": "PuvaanRaaj/repolatch",
+      "github_url": "https://github.com/PuvaanRaaj/repolatch",
+      "stars": 0,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "puvaan_raaj",
+      "description": "Run terminal coding agents in policy-filtered workspaces with explicit file, command, and [TTTPOB/opencode-task-plugin](https://github.com/TTTPOB/opencode-task-plugin) 0 TypeScript 2026-07-20 @tttpob OpenCode task plugin with per-task model and variant"
+    },
+    {
+      "name": "TTTPOB/opencode-task-plugin",
+      "github_url": "https://github.com/TTTPOB/opencode-task-plugin",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-20",
+      "x_username": "tttpob",
+      "description": "OpenCode task plugin with per-task model and variant selection [TuanVibeCode/longctx](https://github.com/TuanVibeCode/longctx) 0 Python 2026-07-26 @JiaMiXingTuan Longctx"
+    },
+    {
+      "name": "TuanVibeCode/longctx",
+      "github_url": "https://github.com/TuanVibeCode/longctx",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-26",
+      "x_username": "JiaMiXingTuan",
+      "description": "Longctx 是一个专为本地大语言模型设计的超长上下文优化引擎，通过� [XaoticLabs/grimoire](https://github.com/XaoticLabs/grimoire) 0 Rust 2026-06-28 @SomeFatGeek Daemon based agent orchestrator"
+    },
+    {
+      "name": "XaoticLabs/grimoire",
+      "github_url": "https://github.com/XaoticLabs/grimoire",
+      "stars": 0,
+      "language": "Rust",
+      "pushed_at_date": "2026-06-28",
+      "x_username": "SomeFatGeek",
+      "description": "Daemon based agent orchestrator [XiChuan9/StravaStats](https://github.com/XiChuan9/StravaStats) 0 JavaScript 2026-08-02 @WestChuan Web App used to analyze Strava data. Trying to cover all strava premium features for free"
+    },
+    {
+      "name": "XiChuan9/StravaStats",
+      "github_url": "https://github.com/XiChuan9/StravaStats",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "WestChuan",
+      "description": "Web App used to analyze Strava data. Trying to cover all strava premium features for free [a2eprotocol/python-sdk](https://github.com/a2eprotocol/python-sdk) 0 Python 2026-07-16 @ParikhRajesh07 Python SDK for A2E hosts and clients"
+    },
+    {
+      "name": "a2eprotocol/python-sdk",
+      "github_url": "https://github.com/a2eprotocol/python-sdk",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-16",
+      "x_username": "ParikhRajesh07",
+      "description": "Python SDK for A2E hosts and clients [chuccp/go-agent-sdk](https://github.com/chuccp/go-agent-sdk) 0 Go 2026-08-03 @coke_CAO go-agent-sdk"
+    },
+    {
+      "name": "chuccp/go-agent-sdk",
+      "github_url": "https://github.com/chuccp/go-agent-sdk",
+      "stars": 0,
+      "language": "Go",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "coke_CAO",
+      "description": "go-agent-sdk [dlxeva/canvas-prompt](https://github.com/dlxeva/canvas-prompt) 0 TypeScript 2026-08-02 @dlxeva A high-bandwidth input protocol for thinking with AI before goals are fully formed."
+    },
+    {
+      "name": "dlxeva/canvas-prompt",
+      "github_url": "https://github.com/dlxeva/canvas-prompt",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "dlxeva",
+      "description": "A high-bandwidth input protocol for thinking with AI before goals are fully formed. [g023/g023code](https://github.com/g023/g023code) 0 Python 2026-08-02 @g023dev Pure-Python AI coding agent powered by DeepSeek V4 -"
+    },
+    {
+      "name": "g023/g023code",
+      "github_url": "https://github.com/g023/g023code",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "g023dev",
+      "description": "Pure-Python AI coding agent powered by DeepSeek V4 - Subagent-First architecture · Contex [gsangeryee/agent-from-scratch](https://github.com/gsangeryee/agent-from-scratch) 0 TypeScript 2026-08-01 @tsaneryeer 直播／影片連載《從零手把手實現一個 AI"
+    },
+    {
+      "name": "gsangeryee/agent-from-scratch",
+      "github_url": "https://github.com/gsangeryee/agent-from-scratch",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "tsaneryeer",
+      "description": "直播／影片連載《從零手把手實現一個 AI Agent》的配套程式碼庫。不 [iannil/codecoder](https://github.com/iannil/codecoder) 0 Rust 2026-08-03 @Zhurongx"
+    },
+    {
+      "name": "iannil/codecoder",
+      "github_url": "https://github.com/iannil/codecoder",
+      "stars": 0,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "Zhurongx",
+      "description": "[js110/yueCode](https://github.com/js110/yueCode) 0 TypeScript 2026-08-02 @saasa140097 self use code agent"
+    },
+    {
+      "name": "js110/yueCode",
+      "github_url": "https://github.com/js110/yueCode",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "saasa140097",
+      "description": "self use code agent [ksana-ai/agent-harness-learning-series](https://github.com/ksana-ai/agent-harness-learning-series) 0 Python 2026-07-29 @Alen50182236 Runnable Chinese Agent Harness learning series with reference implementation and tests"
+    },
+    {
+      "name": "ksana-ai/agent-harness-learning-series",
+      "github_url": "https://github.com/ksana-ai/agent-harness-learning-series",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "Alen50182236",
+      "description": "Runnable Chinese Agent Harness learning series with reference implementation and tests [ktappdev/contexting](https://github.com/ktappdev/contexting) 0 Go 2026-07-13 @ktappdev A fast, deterministic codebase indexer that maps"
+    },
+    {
+      "name": "ktappdev/contexting",
+      "github_url": "https://github.com/ktappdev/contexting",
+      "stars": 0,
+      "language": "Go",
+      "pushed_at_date": "2026-07-13",
+      "x_username": "ktappdev",
+      "description": "A fast, deterministic codebase indexer that maps natural-language queries to project files [landws/Anti-Agent](https://github.com/landws/Anti-Agent) 0 \\- 2026-03-23 @hemsh2025 Anti-Agent represents an important research & product"
+    },
+    {
+      "name": "landws/Anti-Agent",
+      "github_url": "https://github.com/landws/Anti-Agent",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "lawluoxi",
+      "description": null
+    },
+    {
+      "name": "lawRossi/Broca",
+      "github_url": "https://github.com/lawRossi/Broca",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-08-01",
+      "x_username": "lawluoxi",
+      "description": "[leisc/cli-chat](https://github.com/leisc/cli-chat) 0 Python 2025-12-04 @LouisSu5825349"
+    },
+    {
+      "name": "leisc/cli-chat",
+      "github_url": "https://github.com/leisc/cli-chat",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2025-12-04",
+      "x_username": "LouisSu5825349",
+      "description": "[leosongwei/Trilobite](https://github.com/leosongwei/Trilobite) 0 Python 2026-07-31 @SaladTea"
+    },
+    {
+      "name": "leosongwei/Trilobite",
+      "github_url": "https://github.com/leosongwei/Trilobite",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-31",
+      "x_username": "SaladTea",
+      "description": "[noetheadynamics/alethea-v2](https://github.com/noetheadynamics/alethea-v2) 0 Python 2026-07-11 @CryptoGhoul_07 Alethea V2 --- Agentic LLM system built on Retrieval-First Reasoning Architecture (RFRA) w"
+    },
+    {
+      "name": "noetheadynamics/alethea-v2",
+      "github_url": "https://github.com/noetheadynamics/alethea-v2",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-11",
+      "x_username": "CryptoGhoul_07",
+      "description": "Alethea V2 --- Agentic LLM system built on Retrieval-First Reasoning Architecture (RFRA) w [novvoo/mastery](https://github.com/novvoo/mastery) 0 JavaScript 2026-07-24 @Nupvss"
+    },
+    {
+      "name": "novvoo/mastery",
+      "github_url": "https://github.com/novvoo/mastery",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at_date": "2026-07-24",
+      "x_username": "Nupvss",
+      "description": "[qing3a/md-agent](https://github.com/qing3a/md-agent) 0 Rust 2026-08-02 @qingbens 本地 Agent Harness：MD 持久记忆 + 检索/图谱/网页/任务工具链 + 待审人�"
+    },
+    {
+      "name": "qing3a/md-agent",
+      "github_url": "https://github.com/qing3a/md-agent",
+      "stars": 0,
+      "language": "Rust",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "qingbens",
+      "description": "本地 Agent Harness：MD 持久记忆 + 检索/图谱/网页/任务工具链 + 待审人� [quantumtool/Veridion](https://github.com/quantumtool/Veridion) 0 Python 2026-07-12 @huangchenlin001"
+    },
+    {
+      "name": "quantumtool/Veridion",
+      "github_url": "https://github.com/quantumtool/Veridion",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-12",
+      "x_username": "huangchenlin001",
+      "description": "[sdougbrown/avenor](https://github.com/sdougbrown/avenor) 0 Go 2026-08-03 @sdougbrown 🏇 Control your stable of agents"
+    },
+    {
+      "name": "sdougbrown/avenor",
+      "github_url": "https://github.com/sdougbrown/avenor",
+      "stars": 0,
+      "language": "Go",
+      "pushed_at_date": "2026-08-03",
+      "x_username": "sdougbrown",
+      "description": "🏇 Control your stable of agents [shiphex/lite_harness](https://github.com/shiphex/lite_harness) 0 Python 2026-08-02 @zx_shiphex 一个规范化、可拓展的轻量级 harness"
+    },
+    {
+      "name": "shiphex/lite_harness",
+      "github_url": "https://github.com/shiphex/lite_harness",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "zx_shiphex",
+      "description": "一个规范化、可拓展的轻量级 harness [sleeplessai/LuisaML](https://github.com/sleeplessai/LuisaML) 0 \\- 2026-05-29 @sleeplessai High-Performance Machine-Learning Framework based on LuisaCompute"
+    },
+    {
+      "name": "sleeplessai/LuisaML",
+      "github_url": "https://github.com/sleeplessai/LuisaML",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "bluth111",
+      "description": "DeepCode: 基于 OpenCode 二次改造，深度适配 DeepSeek V4 的"
+    },
+    {
+      "name": "yuanchenglu/deepcode",
+      "github_url": "https://github.com/yuanchenglu/deepcode",
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at_date": "2026-07-30",
+      "x_username": "bluth111",
+      "description": "DeepCode: 基于 OpenCode 二次改造，深度适配 DeepSeek V4 的 AI 编程助手 [yuanchenglu/deepseek_runtime](https://github.com/yuanchenglu/deepseek_runtime) 0 Python 2026-07-29 @bluth111 Fork-ready DeepSeek-native Python runtime kernel for"
+    },
+    {
+      "name": "yuanchenglu/deepseek_runtime",
+      "github_url": "https://github.com/yuanchenglu/deepseek_runtime",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at_date": "2026-07-29",
+      "x_username": "bluth111",
+      "description": "Fork-ready DeepSeek-native Python runtime kernel for local agents [zhuangbiaowei/smart_brain](https://github.com/zhuangbiaowei/smart_brain) 0 Ruby 2026-03-08 @zhuangbiaowei"
+    },
+    {
+      "name": "zhuangbiaowei/smart_brain",
+      "github_url": "https://github.com/zhuangbiaowei/smart_brain",
+      "stars": 0,
+      "language": "Ruby",
+      "pushed_at_date": "2026-03-08",
+      "x_username": "zhuangbiaowei",
+      "description": "[zhuangbiaowei/smart_rag](https://github.com/zhuangbiaowei/smart_rag) 0 Ruby 2026-03-07 @zhuangbiaowei"
+    },
+    {
+      "name": "zhuangbiaowei/smart_rag",
+      "github_url": "https://github.com/zhuangbiaowei/smart_rag",
+      "stars": 0,
+      "language": "Ruby",
+      "pushed_at_date": "2026-03-07",
+      "x_username": "zhuangbiaowei",
+      "description": "[zhulin025/LaoA-Harness](https://github.com/zhulin025/LaoA-Harness) 0 Go 2026-08-02 @zhulin014 Local-first agent runtime with OmniRoute free-source routing, durable runs, sandboxed tool"
+    },
+    {
+      "name": "zhulin025/LaoA-Harness",
+      "github_url": "https://github.com/zhulin025/LaoA-Harness",
+      "stars": 0,
+      "language": "Go",
+      "pushed_at_date": "2026-08-02",
+      "x_username": "zhulin014",
+      "description": "Local-first agent runtime with OmniRoute free-source routing, durable runs, sandboxed tool ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
+    }
+  ]
+}

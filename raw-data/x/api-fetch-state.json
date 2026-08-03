@@ -1,0 +1,8 @@
+{
+  "started": "2026-08-03T05:08:55.483Z",
+  "finished": "2026-08-03T05:09:17.664Z",
+  "query": "conversation_id:2083519855203078320 -is:retweet",
+  "pages": 12,
+  "count": 1081,
+  "out": "raw-data/x/replies-import.json"
+}

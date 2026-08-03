@@ -1,0 +1,13 @@
+{
+  "applicants": 769,
+  "project_rows": 726,
+  "unique_urls": 712,
+  "developer_md_files": 769,
+  "orphan_md_pages": 0,
+  "missing_md_pages": 0,
+  "bad_project_developer_links": 0,
+  "dedupe": {
+    "deduped_project_rows": 0,
+    "developers_touched": 0
+  }
+}

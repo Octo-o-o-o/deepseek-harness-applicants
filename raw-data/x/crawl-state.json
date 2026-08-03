@@ -1,0 +1,29 @@
+{
+  "conversation_id": "2083519855203078320",
+  "strategy": "max_id_desc + time_window_fill",
+  "started_at": "2026-08-03T04:16:07.187Z",
+  "tool_limit_per_query": 10,
+  "known_reply_ids": 1081,
+  "cursors": {
+    "max_id_walk": null,
+    "pages_completed": 0
+  },
+  "notes": [
+    "Built-in X search returns max 10 posts per query.",
+    "Guest GraphQL SearchTimeline returned HTTP 404 (query id / guest path unavailable).",
+    "GitHub enrichment uses authenticated gh CLI; no extra user token required."
+  ],
+  "last_build_at": "2026-08-03T05:27:31.056Z",
+  "normalized": {
+    "developers": 769,
+    "project_records": 733,
+    "with_github_username": 372,
+    "with_projects": 640,
+    "profile_only": 79,
+    "x_replies_raw": 1081,
+    "x_replies_classified_applicant": 784,
+    "x_replies_classified_non_applicant": 297,
+    "unlinked_project_mentions": 11,
+    "unresolved_submissions": 5
+  }
+}

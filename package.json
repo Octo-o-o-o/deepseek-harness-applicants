@@ -1,0 +1,16 @@
+{
+  "name": "deepseek-harness-applicants",
+  "private": true,
+  "version": "1.3.0",
+  "description": "Community archive of DeepSeek Harness early-access applicants",
+  "scripts": {
+    "build": "node scripts/build-archive.mjs",
+    "enrich": "node scripts/enrich-github-repos.mjs",
+    "enrich:deep": "node scripts/enrich-github-deep.mjs",
+    "offline": "node scripts/offline-complete.mjs && node scripts/offline-enhance.mjs && node scripts/offline-finalize.mjs",
+    "enhance": "node scripts/offline-enhance.mjs",
+    "finalize": "node scripts/offline-finalize.mjs",
+    "prep-showcase": "node scripts/prep-showcase.mjs",
+    "validate": "node scripts/validate-archive.mjs"
+  }
+}

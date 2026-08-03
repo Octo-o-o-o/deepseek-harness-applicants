@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/deepseek-harness-applicants/applicants.schema.json",
+  "title": "DeepSeek Harness Applicants Archive",
+  "type": "object",
+  "required": ["schema_version", "dataset", "applicants"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "dataset": { "type": "object" },
+    "applicants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["developer_id", "x_username", "representative_projects"],
+        "properties": {
+          "developer_id": { "type": "string" },
+          "x_username": { "type": "string" },
+          "github_username": { "type": ["string", "null"] },
+          "intent": { "type": "string" },
+          "intent_confidence": { "type": "string" },
+          "identity_confidence": { "type": "string" },
+          "identity_basis": { "type": "string" },
+          "application_excerpt": { "type": ["string", "null"] },
+          "representative_projects": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "github_url"],
+              "properties": {
+                "name": { "type": "string" },
+                "github_url": { "type": "string" },
+                "description": { "type": ["string", "null"] },
+                "category": { "type": "string" },
+                "project_role": { "type": "string" },
+                "harness_relevance": { "type": "string" },
+                "deepseek_native": { "type": "boolean" },
+                "github_metrics": { "type": ["object", "null"] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "unresolved_submissions": { "type": "array" }
+  }
+}

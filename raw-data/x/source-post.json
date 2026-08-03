@@ -1,0 +1,26 @@
+{
+  "id": "2083519855203078320",
+  "url": "https://x.com/tianyi/status/2083519855203078320",
+  "author": {
+    "username": "tianyi",
+    "name": "Tianyi Cui"
+  },
+  "created_at": "2026-08-01T11:46:58Z",
+  "text": "如果你是 Agent Harness 相关开源项目的开发者，希望参加 DeepSeek Harness 的内测，可以回复或私信联系我。请附上 GitHub id 以及开源代表作。",
+  "engagement_observed": {
+    "observed_at": "2026-08-03T04:00:00Z",
+    "likes": 2650,
+    "reposts": 279,
+    "quotes": 167,
+    "replies": 904,
+    "bookmarks": 1637,
+    "views": 749203,
+    "note": "Platform tool reading; replies count includes nested/noise and is not equal to distinct applicants."
+  },
+  "research_report_counts": {
+    "as_of": "2026-08-03",
+    "reply_posts": 380,
+    "distinct_users": 368,
+    "users_with_github_work": 292
+  }
+}
