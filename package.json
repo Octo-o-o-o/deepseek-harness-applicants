@@ -3,6 +3,13 @@
   "private": true,
   "version": "1.3.0",
   "description": "Community archive of DeepSeek Harness early-access applicants",
+  "contributors": [
+    {
+      "name": "dongzq1980",
+      "email": "dongzq1980@gmail.com",
+      "url": "https://github.com/dongzq1980-maker"
+    }
+  ],
   "scripts": {
     "build": "node scripts/build-archive.mjs",
     "enrich": "node scripts/enrich-github-repos.mjs",

@@ -138,3 +138,7 @@ AI / 研究用途仍以本仓库 `data/`、`docs/`、`exports/` 为准；网站�
 ## 许可
 
 除个别文件另有说明外，仓库内容采用 [MIT License](LICENSE)。对外分发前请先阅读原始调研报告的来源说明（[sources/README.md](sources/README.md)）。
+
+## 致谢
+
+感谢 [dongzq1980](CONTRIBUTORS.md) 在活动期间的数据收集贡献。完整的贡献者记录见 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
