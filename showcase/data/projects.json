@@ -2975,7 +2975,7 @@
           "pct": 0
         }
       ],
-      "category": "unclassified",
+      "category": "agent-client",
       "role": "org_repo_submitter",
       "relevance": "high",
       "deepseek_native": false,
@@ -7712,7 +7712,7 @@
           "pct": 0.4
         }
       ],
-      "category": "unclassified",
+      "category": "infrastructure",
       "role": "org_repo_submitter",
       "relevance": "high",
       "deepseek_native": true,
@@ -11276,7 +11276,7 @@
           "pct": 100
         }
       ],
-      "category": "unclassified",
+      "category": "developer-tools",
       "role": "org_repo",
       "relevance": "unclear",
       "deepseek_native": false,
@@ -17338,7 +17338,7 @@
           "pct": 0.3
         }
       ],
-      "category": "unclassified",
+      "category": "developer-tools",
       "role": "likely_owner",
       "relevance": "high",
       "deepseek_native": false,
@@ -30509,7 +30509,7 @@
           "pct": 0
         }
       ],
-      "category": "unclassified",
+      "category": "developer-tools",
       "role": "likely_owner",
       "relevance": "medium",
       "deepseek_native": false,
@@ -31379,7 +31379,7 @@
           "pct": 0.4
         }
       ],
-      "category": "unclassified",
+      "category": "developer-tools",
       "role": "likely_owner",
       "relevance": "unclear",
       "deepseek_native": false,
@@ -32356,7 +32356,7 @@
           "pct": 0.2
         }
       ],
-      "category": "unclassified",
+      "category": "security-governance",
       "role": "likely_owner",
       "relevance": "unclear",
       "deepseek_native": false,
@@ -37459,7 +37459,7 @@
           "pct": 0
         }
       ],
-      "category": "unclassified",
+      "category": "creative-tools",
       "role": "likely_owner",
       "relevance": "medium",
       "deepseek_native": true,
@@ -38072,7 +38072,7 @@
           "pct": 0.2
         }
       ],
-      "category": "unclassified",
+      "category": "domain-application",
       "role": "likely_owner",
       "relevance": "medium",
       "deepseek_native": false,
@@ -38421,7 +38421,7 @@
           "pct": 11.5
         }
       ],
-      "category": "unclassified",
+      "category": "developer-tools",
       "role": "unknown",
       "relevance": "unclear",
       "deepseek_native": false,

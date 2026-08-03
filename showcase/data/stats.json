@@ -1,6 +1,6 @@
 {
   "snapshot_id": "2026-08-03-manual",
-  "prepared_at": "2026-08-03T05:47:18.596Z",
+  "prepared_at": "2026-08-03T06:33:28.636Z",
   "disclaimer": "Community archive, not affiliated with DeepSeek. Metrics are point-in-time snapshots.",
   "totals": {
     "replies_raw": 1081,
@@ -35,8 +35,8 @@
       "stars": 139967
     },
     "infrastructure": {
-      "count": 26,
-      "stars": 48024
+      "count": 27,
+      "stars": 48645
     },
     "tooling-automation": {
       "count": 39,
@@ -59,16 +59,16 @@
       "stars": 193885
     },
     "security-governance": {
-      "count": 23,
-      "stars": 10135
+      "count": 24,
+      "stars": 10136
     },
     "agent-workspace": {
       "count": 48,
       "stars": 100034
     },
     "agent-client": {
-      "count": 35,
-      "stars": 39679
+      "count": 36,
+      "stars": 45313
     },
     "research-evaluation": {
       "count": 24,
@@ -83,23 +83,23 @@
       "stars": 35
     },
     "developer-tools": {
-      "count": 13,
-      "stars": 101804
+      "count": 18,
+      "stars": 102080
     },
     "other": {
       "count": 3,
       "stars": 30139
     },
     "creative-tools": {
-      "count": 26,
+      "count": 27,
       "stars": 39560
     },
     "unclassified": {
-      "count": 18,
-      "stars": 6675
+      "count": 8,
+      "stars": 143
     },
     "domain-application": {
-      "count": 2,
+      "count": 3,
       "stars": 3301
     }
   },
@@ -143,6 +143,6 @@
     "no_project": 130,
     "github_404": 8,
     "empty_description": 17,
-    "unclassified": 18
+    "unclassified": 8
   }
 }

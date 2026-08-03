@@ -1,6 +1,6 @@
 # agent-client
 
-共 **35** 个不重复仓库。
+共 **36** 个不重复仓库。
 
 | Project | Stars | Lang | Applicant | Role | Relevance |
 |---|---:|---|---|---|---|
@@ -8,6 +8,7 @@
 | [yaoapp/yao](https://github.com/yaoapp/yao) | 7555 | Go | @MaxYaoapp | org_repo_submitter | high |
 | [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 6186 | TypeScript | @imwritingbugs | org_repo | high |
 | [liliMozi/openhanako](https://github.com/liliMozi/openhanako) | 5706 | TypeScript | @lilililiMozi | likely_owner | high |
+| [Mai-with-u/MaiBot](https://github.com/Mai-with-u/MaiBot) | 5634 | Python | @ColaSengok1755 | org_repo_submitter | high |
 | [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) | 3032 | Swift | @wsvn53 | likely_owner | high |
 | [maka-agent/maka-agent](https://github.com/maka-agent/maka-agent) | 1108 | TypeScript | @AstroHanRay | likely_owner | high |
 | [nowledge-co/con-terminal](https://github.com/nowledge-co/con-terminal) | 540 | Rust | @wey_gu | likely_owner | high |

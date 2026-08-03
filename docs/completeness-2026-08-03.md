@@ -14,17 +14,21 @@
 |--------|------:|
 | X replies raw | 1081 |
 | Developers | 769 |
-| With projects | 640 |
-| Project rows | 733 |
+| With projects | 639 |
+| Project rows | 726 |
 | Unique repo URLs | 712 |
 | Explicit `github_username` | 608 |
-| Metrics ok | 725 |
+| Metrics ok (rows) | 718 |
 | Metrics 404 | 8 |
-| DeepSeek-native (heuristic) | 49 |
-| Review: missing GH id (has project) | 112 |
-| Review: no project | 129 |
+| DeepSeek-native (heuristic, unique) | 121 |
+| Review: missing GH id (has project) | 111 |
+| Review: no project | 130 |
 | Developer pages | 769 (0 orphan) |
 | Bad project→developer links | 0 |
+
+Counting semantics: project rows = developer→project attachments; unique repo
+URLs = distinct repositories; metrics ok is counted per attachment row (718/726),
+which corresponds to 704 unique repositories with a live snapshot.
 
 ## Consistency
 

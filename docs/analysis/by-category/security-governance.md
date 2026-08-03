@@ -1,6 +1,6 @@
 # security-governance
 
-共 **23** 个不重复仓库。
+共 **24** 个不重复仓库。
 
 | Project | Stars | Lang | Applicant | Role | Relevance |
 |---|---:|---|---|---|---|
@@ -22,6 +22,7 @@
 | [JieNEUer/ActionLens](https://github.com/JieNEUer/ActionLens) | 2 | Python | @Chengjie_Fu | likely_owner | high |
 | [lloydzhou/bash-guard](https://github.com/lloydzhou/bash-guard) | 2 | Rust | @lloydzhou1210 | likely_owner | high |
 | [yuelangmanle/plankton](https://github.com/yuelangmanle/plankton) | 1 | Kotlin | @ChtoMai29843 | likely_owner | medium |
+| [17sho/pass-vault-v2](https://github.com/17sho/pass-vault-v2) | 1 | JavaScript | @HOrrGN4yHHcPlwz | likely_owner | unclear |
 | [wjt0321/s-black-harness-engineering](https://github.com/wjt0321/s-black-harness-engineering) | 1 | Python | @WuMark1218 | likely_owner | high |
 | [CS-Samuel-hamo/fractal-agent-governance](https://github.com/CS-Samuel-hamo/fractal-agent-governance) | 0 | Python | @CSh35196920 | likely_owner | high |
 | [PuvaanRaaj/repolatch](https://github.com/PuvaanRaaj/repolatch) | 0 | Rust | @puvaan_raaj | likely_owner | high |

@@ -13,21 +13,25 @@ Thank you for helping maintain the archive. Contributions should improve traceab
 
 ## Recommended Workflow
 
-1. Prefer updating sources (`raw-data/x-replies.json` or the frozen Markdown) then regenerating:
+1. Prefer updating sources (`raw-data/x/replies.json` or the frozen Markdown) then regenerating:
 
    ```sh
-   node scripts/rebuild-from-sources.mjs
-   node scripts/enrich-github-repos.mjs   # needs authenticated `gh`
-   node scripts/merge-github-metrics.mjs
-   node scripts/rebuild-from-sources.mjs  # refresh pages + metrics attach
+   npm run build            # records + developer pages
+   npm run enrich           # base GitHub metrics for uncached repos (needs `gh`)
+   npm run enrich:deep      # deep GitHub fields (no git clone)
+   npm run offline          # completion + confidence + finalize
+   npm run prep-showcase    # showcase package
+   npm run check            # validate + tests
    ```
 
+   The whole chain is also available as `npm run refresh`. With the current
+   snapshot the GitHub steps are cache-aware and make zero API calls.
+
 2. Or edit `data/applicants.json` first, then the matching file under `developers/` and the auxiliary `data/projects.json`.
-3. Run validation:
+3. Run validation and tests before committing:
 
    ```sh
-   node -e "JSON.parse(require('fs').readFileSync('data/applicants.json'))"
-   node -e "JSON.parse(require('fs').readFileSync('data/projects.json'))"
+   npm run check
    ```
 
 4. Explain any count change and include the source citation.

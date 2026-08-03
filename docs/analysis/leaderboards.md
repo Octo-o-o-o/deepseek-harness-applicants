@@ -45,7 +45,7 @@
 | 37 | [drakeet/MultiType](https://github.com/drakeet/MultiType) | 5759 | Kotlin | other | [@hibikedoraki](https://x.com/hibikedoraki) | 2016-08-03 | 2022-08-28 |
 | 38 | [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) | 5750 | TypeScript | agent-workspace | [@fun000001](https://x.com/fun000001) | 2026-02-12 | 2026-08-03 |
 | 39 | [liliMozi/openhanako](https://github.com/liliMozi/openhanako) | 5706 | TypeScript | agent-client | [@lilililiMozi](https://x.com/lilililiMozi) | 2026-03-15 | 2026-08-02 |
-| 40 | [Mai-with-u/MaiBot](https://github.com/Mai-with-u/MaiBot) | 5634 | Python | unclassified | [@ColaSengok1755](https://x.com/ColaSengok1755) | 2025-02-25 | 2026-08-03 |
+| 40 | [Mai-with-u/MaiBot](https://github.com/Mai-with-u/MaiBot) | 5634 | Python | agent-client | [@ColaSengok1755](https://x.com/ColaSengok1755) | 2025-02-25 | 2026-08-03 |
 
 ## DeepSeek-native 相关（启发式）
 
@@ -95,7 +95,7 @@
 | 9 | [poco-ai/poco-claw](https://github.com/poco-ai/poco-claw) | 1343 | @qychen2001 |
 | 10 | [Cai-aa/CAE-Agent-Hub](https://github.com/Cai-aa/CAE-Agent-Hub) | 667 | @GoGoFly23 |
 
-### infrastructure (26 projects)
+### infrastructure (27 projects)
 
 | # | Project | Stars | X |
 | ---: | --- | ---: | --- |
@@ -103,12 +103,12 @@
 | 2 | [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) | 14469 | @codingzx |
 | 3 | [tbphp/gpt-load](https://github.com/tbphp/gpt-load) | 6260 | @tangb7420 |
 | 4 | [CJackHwang/ds2api](https://github.com/CJackHwang/ds2api) | 4761 | @tetr5354 |
-| 5 | [bex-co/bex](https://github.com/bex-co/bex) | 414 | @tianpan_co |
-| 6 | [aeroxy/ast-bro](https://github.com/aeroxy/ast-bro) | 218 | @aerowindwalker |
-| 7 | [cloudwego/dynamicgo](https://github.com/cloudwego/dynamicgo) | 179 | @jack_kehan |
-| 8 | [noumena-labs/Sipp](https://github.com/noumena-labs/Sipp) | 102 | @Constannnnnt |
-| 9 | [MoFox-Studio/Neo-MoFox](https://github.com/MoFox-Studio/Neo-MoFox) | 86 | @ikun11451ikun |
-| 10 | [TuTouPower/omni_trends](https://github.com/TuTouPower/omni_trends) | 53 | @TuTouPower |
+| 5 | [openinfer-project/openinfer](https://github.com/openinfer-project/openinfer) | 621 | @SuJinYan123 |
+| 6 | [bex-co/bex](https://github.com/bex-co/bex) | 414 | @tianpan_co |
+| 7 | [aeroxy/ast-bro](https://github.com/aeroxy/ast-bro) | 218 | @aerowindwalker |
+| 8 | [cloudwego/dynamicgo](https://github.com/cloudwego/dynamicgo) | 179 | @jack_kehan |
+| 9 | [noumena-labs/Sipp](https://github.com/noumena-labs/Sipp) | 102 | @Constannnnnt |
+| 10 | [MoFox-Studio/Neo-MoFox](https://github.com/MoFox-Studio/Neo-MoFox) | 86 | @ikun11451ikun |
 
 ### tooling-automation (39 projects)
 
@@ -185,7 +185,7 @@
 | 9 | [GCWing/BitFun](https://github.com/GCWing/BitFun) | 1397 | @bowen628 |
 | 10 | [via007/bilibili-rag](https://github.com/via007/bilibili-rag) | 1277 | @viahe2 |
 
-### security-governance (23 projects)
+### security-governance (24 projects)
 
 | # | Project | Stars | X |
 | ---: | --- | ---: | --- |
@@ -215,7 +215,7 @@
 | 9 | [RongleCat/grok-app](https://github.com/RongleCat/grok-app) | 466 | @cgnot996 |
 | 10 | [lyu0805/OpenBrowser](https://github.com/lyu0805/OpenBrowser) | 405 | @lyu00zz |
 
-### agent-client (35 projects)
+### agent-client (36 projects)
 
 | # | Project | Stars | X |
 | ---: | --- | ---: | --- |
@@ -223,12 +223,12 @@
 | 2 | [yaoapp/yao](https://github.com/yaoapp/yao) | 7555 | @MaxYaoapp |
 | 3 | [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 6186 | @imwritingbugs |
 | 4 | [liliMozi/openhanako](https://github.com/liliMozi/openhanako) | 5706 | @lilililiMozi |
-| 5 | [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) | 3032 | @wsvn53 |
-| 6 | [maka-agent/maka-agent](https://github.com/maka-agent/maka-agent) | 1108 | @AstroHanRay |
-| 7 | [nowledge-co/con-terminal](https://github.com/nowledge-co/con-terminal) | 540 | @wey_gu |
-| 8 | [haseeb-heaven/open-agent](https://github.com/haseeb-heaven/open-agent) | 278 | @HaseebMir91 |
-| 9 | [Kingfish404/segment-anything-webui](https://github.com/Kingfish404/segment-anything-webui) | 273 | @kingfish404 |
-| 10 | [Eric-Song-Nop/mobvibe](https://github.com/Eric-Song-Nop/mobvibe) | 142 | @ericoolen_eric |
+| 5 | [Mai-with-u/MaiBot](https://github.com/Mai-with-u/MaiBot) | 5634 | @ColaSengok1755 |
+| 6 | [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) | 3032 | @wsvn53 |
+| 7 | [maka-agent/maka-agent](https://github.com/maka-agent/maka-agent) | 1108 | @AstroHanRay |
+| 8 | [nowledge-co/con-terminal](https://github.com/nowledge-co/con-terminal) | 540 | @wey_gu |
+| 9 | [haseeb-heaven/open-agent](https://github.com/haseeb-heaven/open-agent) | 278 | @HaseebMir91 |
+| 10 | [Kingfish404/segment-anything-webui](https://github.com/Kingfish404/segment-anything-webui) | 273 | @kingfish404 |
 
 ### research-evaluation (24 projects)
 
@@ -260,7 +260,7 @@
 | 9 | [IanFrog/Senate-Investment](https://github.com/IanFrog/Senate-Investment) | 1 | @IanWangFrog |
 | 10 | [minmengxhw-cpu/mingmeng-history-research](https://github.com/minmengxhw-cpu/mingmeng-history-research) | 1 | @xiao_ban0928 |
 
-### developer-tools (13 projects)
+### developer-tools (18 projects)
 
 | # | Project | Stars | X |
 | ---: | --- | ---: | --- |
@@ -269,13 +269,13 @@
 | 3 | [looplj/axonhub](https://github.com/looplj/axonhub) | 4854 | @loop_lj |
 | 4 | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | 4536 | @binaricat |
 | 5 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) | 375 | @emeifeng1990 |
-| 6 | [lispking/agent-io](https://github.com/lispking/agent-io) | 58 | @lispking |
-| 7 | [marswaveai/listenhub-cli](https://github.com/marswaveai/listenhub-cli) | 57 | @zhrichard196220 |
-| 8 | [terryso/open-agent-sdk-swift](https://github.com/terryso/open-agent-sdk-swift) | 28 | @Suchuanyi |
-| 9 | [CNife/pi-extensions](https://github.com/CNife/pi-extensions) | 6 | @ArrayDeque |
-| 10 | [Xnmk029/Xnmk_Prompt_Library_1.0](https://github.com/Xnmk029/Xnmk_Prompt_Library_1.0) | 6 | @xiaoming470595 |
+| 6 | [getz3/polystate](https://github.com/getz3/polystate) | 235 | @ShangDi37992449 |
+| 7 | [lispking/agent-io](https://github.com/lispking/agent-io) | 58 | @lispking |
+| 8 | [marswaveai/listenhub-cli](https://github.com/marswaveai/listenhub-cli) | 57 | @zhrichard196220 |
+| 9 | [irmia2026/irmia_devkit_open](https://github.com/irmia2026/irmia_devkit_open) | 38 | @Epybh7F44091741 |
+| 10 | [terryso/open-agent-sdk-swift](https://github.com/terryso/open-agent-sdk-swift) | 28 | @Suchuanyi |
 
-### creative-tools (26 projects)
+### creative-tools (27 projects)
 
 | # | Project | Stars | X |
 | ---: | --- | ---: | --- |
@@ -290,21 +290,6 @@
 | 9 | [e01-ai/starfall](https://github.com/e01-ai/starfall) | 60 | @mikeluan123 |
 | 10 | [ImitationGameLabs/aifed](https://github.com/ImitationGameLabs/aifed) | 11 | @SimplexForce |
 
-### unclassified (18 projects)
-
-| # | Project | Stars | X |
-| ---: | --- | ---: | --- |
-| 1 | [Mai-with-u/MaiBot](https://github.com/Mai-with-u/MaiBot) | 5634 | @ColaSengok1755 |
-| 2 | [openinfer-project/openinfer](https://github.com/openinfer-project/openinfer) | 621 | @SuJinYan123 |
-| 3 | [getz3/polystate](https://github.com/getz3/polystate) | 235 | @ShangDi37992449 |
-| 4 | [xlight/chatlog-session](https://github.com/xlight/chatlog-session) | 121 | @xlight |
-| 5 | [irmia2026/irmia_devkit_open](https://github.com/irmia2026/irmia_devkit_open) | 38 | @Epybh7F44091741 |
-| 6 | [Sakura520222/Sakura-AI-Reviewer](https://github.com/Sakura520222/Sakura-AI-Reviewer) | 18 | @CherrySakura520 |
-| 7 | [his1devil/x-relay](https://github.com/his1devil/x-relay) | 3 | @evilat1 |
-| 8 | [shuwenhe/s](https://github.com/shuwenhe/s) | 2 | @shuwen2024 |
-| 9 | [zhuimeng1233/ink-Z-decompiler](https://github.com/zhuimeng1233/ink-Z-decompiler) | 1 | @bigsmall1123 |
-| 10 | [17sho/pass-vault-v2](https://github.com/17sho/pass-vault-v2) | 1 | @HOrrGN4yHHcPlwz |
-
 ### education (6 projects)
 
 | # | Project | Stars | X |
@@ -316,6 +301,16 @@
 | 5 | [ksana-ai/agent-harness-learning-series](https://github.com/ksana-ai/agent-harness-learning-series) | 0 | @Alen50182236 |
 | 6 | [sleeplessai/LuisaML](https://github.com/sleeplessai/LuisaML) | 0 | @sleeplessai |
 
+### unclassified (8 projects)
+
+| # | Project | Stars | X |
+| ---: | --- | ---: | --- |
+| 1 | [xlight/chatlog-session](https://github.com/xlight/chatlog-session) | 121 | @xlight |
+| 2 | [Sakura520222/Sakura-AI-Reviewer](https://github.com/Sakura520222/Sakura-AI-Reviewer) | 18 | @CherrySakura520 |
+| 3 | [his1devil/x-relay](https://github.com/his1devil/x-relay) | 3 | @evilat1 |
+| 4 | [EchoesSnake/Gongyang_Hypertext](https://github.com/EchoesSnake/Gongyang_Hypertext) | 1 | @VoidAIObserver |
+| 5 | [Onion-L/carrent](https://github.com/Onion-L/carrent) | 0 | @onionl5236 |
+
 ### other (3 projects)
 
 | # | Project | Stars | X |
@@ -324,9 +319,10 @@
 | 2 | [drakeet/MultiType](https://github.com/drakeet/MultiType) | 5759 | @hibikedoraki |
 | 3 | [nianhua99/PandoraHelper](https://github.com/nianhua99/PandoraHelper) | 1354 | @asdfgad335948 |
 
-### domain-application (2 projects)
+### domain-application (3 projects)
 
 | # | Project | Stars | X |
 | ---: | --- | ---: | --- |
 | 1 | [spring-ai-alibaba/DataAgent](https://github.com/spring-ai-alibaba/DataAgent) | 2390 | @Mengnankk1 |
 | 2 | [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) | 911 | @ZenHuifer |
+| 3 | [tonyjin1206/MAZU](https://github.com/tonyjin1206/MAZU) | 0 | @KIMMICH1206 |

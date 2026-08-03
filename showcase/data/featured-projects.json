@@ -787,7 +787,7 @@
       "url": "https://github.com/Mai-with-u/MaiBot",
       "stars": 5634,
       "language": "Python",
-      "category": "unclassified",
+      "category": "agent-client",
       "deepseek_native": false,
       "harness_relevance": "high",
       "project_role": "org_repo_submitter",

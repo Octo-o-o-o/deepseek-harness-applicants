@@ -1,6 +1,6 @@
 # infrastructure
 
-共 **26** 个不重复仓库。
+共 **27** 个不重复仓库。
 
 | Project | Stars | Lang | Applicant | Role | Relevance |
 |---|---:|---|---|---|---|
@@ -8,6 +8,7 @@
 | [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) | 14469 | TypeScript | @codingzx | org_repo | high |
 | [tbphp/gpt-load](https://github.com/tbphp/gpt-load) | 6260 | Go | @tangb7420 | likely_owner | high |
 | [CJackHwang/ds2api](https://github.com/CJackHwang/ds2api) | 4761 | Go | @tetr5354 | likely_owner | medium |
+| [openinfer-project/openinfer](https://github.com/openinfer-project/openinfer) | 621 | Rust | @SuJinYan123 | org_repo_submitter | high |
 | [bex-co/bex](https://github.com/bex-co/bex) | 414 | Go | @tianpan_co | likely_owner | high |
 | [aeroxy/ast-bro](https://github.com/aeroxy/ast-bro) | 218 | Rust | @aerowindwalker | likely_owner | high |
 | [cloudwego/dynamicgo](https://github.com/cloudwego/dynamicgo) | 179 | Go | @jack_kehan | likely_owner | unclear |

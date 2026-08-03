@@ -1,6 +1,6 @@
 # creative-tools
 
-共 **26** 个不重复仓库。
+共 **27** 个不重复仓库。
 
 | Project | Stars | Lang | Applicant | Role | Relevance |
 |---|---:|---|---|---|---|
@@ -27,6 +27,7 @@
 | [dlxeva/canvas-prompt](https://github.com/dlxeva/canvas-prompt) | 0 | TypeScript | @dlxeva | likely_owner | medium |
 | [wine-fall/murmur](https://github.com/wine-fall/murmur) | 0 | TypeScript | @fawinell | likely_owner | high |
 | [Gifted87/obsidian](https://github.com/Gifted87/obsidian) | 0 | TypeScript | @GiftedBraimah | likely_owner | high |
+| [feihu-lgtm/qucuo](https://github.com/feihu-lgtm/qucuo) | 0 | JavaScript | @haoer_li55262 | likely_owner | medium |
 | [lispking/suix](https://github.com/lispking/suix) | 0 | Rust | @lispking | unknown | high |
 | [swiftczz/DeepListen](https://github.com/swiftczz/DeepListen) | 0 | Swift | @swiftczz | likely_owner | medium |
 | [SeaAndStars/LabelPlusFX_New](https://github.com/SeaAndStars/LabelPlusFX_New) | 0 | — | @yixuanzhou16 | fork | unclear |

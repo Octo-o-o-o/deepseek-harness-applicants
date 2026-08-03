@@ -1,7 +1,7 @@
 # Showcase data package
 
 Point-in-time snapshot: `2026-08-03-manual`  
-Prepared: 2026-08-03T05:47:18.596Z
+Prepared: 2026-08-03T06:33:28.636Z
 
 ## Files for frontend / demo
 

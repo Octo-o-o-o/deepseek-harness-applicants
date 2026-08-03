@@ -1,7 +1,7 @@
 {
-  "captured_at": "2026-08-03T05:16:43.838Z",
+  "captured_at": "2026-08-03T06:27:59.822Z",
   "source": "GitHub REST API via gh cli",
-  "total_requested": 714,
+  "total_requested": 715,
   "stats": {
     "ok": 704,
     "not_found": 9,
@@ -29678,6 +29678,94 @@
       "fetched_at": "2026-08-03T04:01:48.370Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     },
+    "hanyo-ai/pulse": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-06-23T10:08:59Z",
+      "default_branch": "main",
+      "description": "The missing observability layer for AI agents.  Real-time session visualization. Every prompt. Every tool call. Every model switch. Live.  Drop-in OpenAI/Anthropic gateway. Self-hosted. Bun + SQLite.",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 0,
+      "full_name": "hanyo-ai/pulse",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": "",
+      "html_url": "https://github.com/hanyo-ai/pulse",
+      "is_template": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "network_count": 0,
+      "open_issues_count": 0,
+      "owner_login": "hanyo-ai",
+      "owner_type": "Organization",
+      "parent": null,
+      "pushed_at": "2026-08-02T06:30:01Z",
+      "size": 46977,
+      "source": null,
+      "stargazers_count": 6,
+      "subscribers_count": 0,
+      "topics": [
+        "agent-debugging",
+        "agent-framework",
+        "agent-observability",
+        "ai-gateway",
+        "anthropic-api",
+        "audit-log",
+        "cost-tracking",
+        "llm-gateway",
+        "llm-observability",
+        "openai-api",
+        "openai-compatible",
+        "session-visualization",
+        "tool-calling-streaming"
+      ],
+      "updated_at": "2026-07-27T11:19:13Z",
+      "visibility": "public",
+      "watchers_count": 6,
+      "languages_top": [
+        {
+          "language": "TypeScript",
+          "bytes": 274561,
+          "pct": 82.2
+        },
+        {
+          "language": "CSS",
+          "bytes": 42932,
+          "pct": 12.9
+        },
+        {
+          "language": "Shell",
+          "bytes": 11074,
+          "pct": 3.3
+        },
+        {
+          "language": "Python",
+          "bytes": 4461,
+          "pct": 1.3
+        },
+        {
+          "language": "HTML",
+          "bytes": 788,
+          "pct": 0.2
+        }
+      ],
+      "languages_total_bytes": 333816,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 6953,
+        "excerpt": "<div align=\"center\">\n\n# ⚡ PULSE\n\n**See inside every AI agent. Real-time session visualization, debugging & observability.**\n\nWatch agent conversations unfold live — `system` prompts, `user` messages, `assistant` responses, `tool_result` returns — elegantly visualized in a single dashboard. A self-hosted AI gateway powered by Bun, OpenAI & Anthropic compatible, with cost tracking and audit logs built in.\n\n<img src=\"./assets/pulse.jpg\" alt=\"PULSE - AI Agent Observability\" width=\"800\" />\n\n[![Powered by Bun](https://img.shields.io/badge/Powered%20by-Bun-black?logo=bun)](https://bun.sh)\n[![Built with Elysia](https://img.shields.io/badge/Built%20with-Elysia-blue)](https://elysiajs.com)\n[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)](https://www.typescriptlang.org/)\n[![React 19](https://img.shields.io/badge/React-19-61dafb?logo=react)](https://react.dev)\n\n[中文](./README.zh-CN.md) · [Demo](#-demo) · [Quick Start](#-quick-start) · [API](#-api-reference) · [Deploy](#-deployment)\n\n</div>\n\n---\n\n## 🎬 Demo\n\n<div align=\"center\">\n\n![PULSE demo](./assets/demo.gif)\n\n</div>\n\n---\n\n## ✨ Why PULSE\n\n---\n\n## 🚀 Quick Start\n\nRequires [Bun](https://bun.sh) **>= 1.2**.\n\n**Install Bun** (if you don't have it yet):\n\n```bash\ncurl -fsSL https://bun.sh/install | bash\n```\n\n> Already have Bun? Run `bun upgrade` to get the latest version.\n\n### Install from npm (single-user / local)\n\n```bash\n# npm\nnpm install -g @hanyo_ai/pulse\n\n# bun\nbun install -g @hanyo_ai/pulse\n\n# yarn / pnpm\nyarn global add @hanyo_ai/pulse\npnpm add -g @hanyo_ai/pulse\n\n# then run\npulse run\n```\n\nOpens on `http://127.0.0.1:3000` with no login — data lives at `~/.pulse/pulse.db`. Use `pulse run --help` for flags (`--port`, `--host`, `--db-path`, `--auth` to enable the login page).\n\nUpdate to the latest version anytime:\n\n```bash\npulse update\n```\n\n> **💡 For VPN / proxy updates:**\n> ```bash\n> HTTPS_PROXY=http://127.0.0.1:7890 pulse update\n> ```\n\n### From source (development)\n\n```bash\ngit clone <your-repo\n…"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-03T05:39:06.927Z",
+      "deep_enriched_at": "2026-08-03T05:39:06.927Z"
+    },
     "hanyo-ai/taus": {
       "status": "ok",
       "allow_forking": true,
@@ -57400,95 +57488,7 @@
       },
       "fetched_at": "2026-08-03T03:52:04.546Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
-    },
-    "hanyo-ai/pulse": {
-      "status": "ok",
-      "allow_forking": true,
-      "archived": false,
-      "created_at": "2026-06-23T10:08:59Z",
-      "default_branch": "main",
-      "description": "The missing observability layer for AI agents.  Real-time session visualization. Every prompt. Every tool call. Every model switch. Live.  Drop-in OpenAI/Anthropic gateway. Self-hosted. Bun + SQLite.",
-      "disabled": false,
-      "fork": false,
-      "forks_count": 0,
-      "full_name": "hanyo-ai/pulse",
-      "has_discussions": false,
-      "has_downloads": false,
-      "has_issues": true,
-      "has_pages": false,
-      "has_projects": true,
-      "has_wiki": true,
-      "homepage": "",
-      "html_url": "https://github.com/hanyo-ai/pulse",
-      "is_template": false,
-      "language": "TypeScript",
-      "license": "MIT",
-      "network_count": 0,
-      "open_issues_count": 0,
-      "owner_login": "hanyo-ai",
-      "owner_type": "Organization",
-      "parent": null,
-      "pushed_at": "2026-08-02T06:30:01Z",
-      "size": 46977,
-      "source": null,
-      "stargazers_count": 6,
-      "subscribers_count": 0,
-      "topics": [
-        "agent-debugging",
-        "agent-framework",
-        "agent-observability",
-        "ai-gateway",
-        "anthropic-api",
-        "audit-log",
-        "cost-tracking",
-        "llm-gateway",
-        "llm-observability",
-        "openai-api",
-        "openai-compatible",
-        "session-visualization",
-        "tool-calling-streaming"
-      ],
-      "updated_at": "2026-07-27T11:19:13Z",
-      "visibility": "public",
-      "watchers_count": 6,
-      "languages_top": [
-        {
-          "language": "TypeScript",
-          "bytes": 274561,
-          "pct": 82.2
-        },
-        {
-          "language": "CSS",
-          "bytes": 42932,
-          "pct": 12.9
-        },
-        {
-          "language": "Shell",
-          "bytes": 11074,
-          "pct": 3.3
-        },
-        {
-          "language": "Python",
-          "bytes": 4461,
-          "pct": 1.3
-        },
-        {
-          "language": "HTML",
-          "bytes": 788,
-          "pct": 0.2
-        }
-      ],
-      "languages_total_bytes": 333816,
-      "readme": {
-        "name": "README.md",
-        "path": "README.md",
-        "size": 6953,
-        "excerpt": "<div align=\"center\">\n\n# ⚡ PULSE\n\n**See inside every AI agent. Real-time session visualization, debugging & observability.**\n\nWatch agent conversations unfold live — `system` prompts, `user` messages, `assistant` responses, `tool_result` returns — elegantly visualized in a single dashboard. A self-hosted AI gateway powered by Bun, OpenAI & Anthropic compatible, with cost tracking and audit logs built in.\n\n<img src=\"./assets/pulse.jpg\" alt=\"PULSE - AI Agent Observability\" width=\"800\" />\n\n[![Powered by Bun](https://img.shields.io/badge/Powered%20by-Bun-black?logo=bun)](https://bun.sh)\n[![Built with Elysia](https://img.shields.io/badge/Built%20with-Elysia-blue)](https://elysiajs.com)\n[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)](https://www.typescriptlang.org/)\n[![React 19](https://img.shields.io/badge/React-19-61dafb?logo=react)](https://react.dev)\n\n[中文](./README.zh-CN.md) · [Demo](#-demo) · [Quick Start](#-quick-start) · [API](#-api-reference) · [Deploy](#-deployment)\n\n</div>\n\n---\n\n## 🎬 Demo\n\n<div align=\"center\">\n\n![PULSE demo](./assets/demo.gif)\n\n</div>\n\n---\n\n## ✨ Why PULSE\n\n---\n\n## 🚀 Quick Start\n\nRequires [Bun](https://bun.sh) **>= 1.2**.\n\n**Install Bun** (if you don't have it yet):\n\n```bash\ncurl -fsSL https://bun.sh/install | bash\n```\n\n> Already have Bun? Run `bun upgrade` to get the latest version.\n\n### Install from npm (single-user / local)\n\n```bash\n# npm\nnpm install -g @hanyo_ai/pulse\n\n# bun\nbun install -g @hanyo_ai/pulse\n\n# yarn / pnpm\nyarn global add @hanyo_ai/pulse\npnpm add -g @hanyo_ai/pulse\n\n# then run\npulse run\n```\n\nOpens on `http://127.0.0.1:3000` with no login — data lives at `~/.pulse/pulse.db`. Use `pulse run --help` for flags (`--port`, `--host`, `--db-path`, `--auth` to enable the login page).\n\nUpdate to the latest version anytime:\n\n```bash\npulse update\n```\n\n> **💡 For VPN / proxy updates:**\n> ```bash\n> HTTPS_PROXY=http://127.0.0.1:7890 pulse update\n> ```\n\n### From source (development)\n\n```bash\ngit clone <your-repo\n…"
-      },
-      "latest_release": null,
-      "fetched_at": "2026-08-03T05:39:06.927Z",
-      "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     }
   },
-  "deep_captured_at": "2026-08-03T05:39:06.927Z"
+  "deep_captured_at": "2026-08-03T06:28:00.113Z"
 }

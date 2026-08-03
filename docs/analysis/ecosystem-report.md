@@ -31,17 +31,17 @@
 | memory-context | 57 |
 | agent-workspace | 47 |
 | tooling-automation | 39 |
-| agent-client | 35 |
-| infrastructure | 26 |
-| creative-tools | 26 |
+| agent-client | 36 |
+| infrastructure | 27 |
+| creative-tools | 27 |
+| security-governance | 24 |
 | research-evaluation | 24 |
-| security-governance | 23 |
-| unclassified | 18 |
-| developer-tools | 13 |
+| developer-tools | 18 |
 | research-tools | 10 |
+| unclassified | 8 |
 | education | 6 |
 | other | 3 |
-| domain-application | 2 |
+| domain-application | 3 |
 
 解读（保守）：
 
@@ -118,7 +118,7 @@ Top 命中见 leaderboards 专节。
 | 无项目记录 | 130 | 见 `exports/review-no-project.csv` |
 | 仓库 404 | 8 | 见 `exports/review-github-404.csv` |
 | 无 GitHub 描述 | 17 | 上游为空 |
-| unclassified | 18 | 宁可空着不硬猜 |
+| unclassified | 8 | 宁可空着不硬猜 |
 
 ## 8. 使用建议
 

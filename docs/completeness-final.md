@@ -11,7 +11,7 @@ Snapshot: `2026-08-03-manual` · schema `1.3.0` · validate: **ok**
 | 项目行 / 不重复仓 | 726 / 712 |
 | 显式 GitHub 账号 | 608 (79%) |
 | 项目描述 | 709/726 (~98%) |
-| 分类（非 unclassified） | ~708/726（unclassified ~18） |
+| 分类（非 unclassified） | ~718/726（unclassified 8） |
 | GitHub metrics ok | 718/726 |
 | languages_top | ~703 |
 | readme_excerpt | ~710 |
@@ -29,7 +29,7 @@ Snapshot: `2026-08-03-manual` · schema `1.3.0` · validate: **ok**
 | 无项目 | 130 | 表态/灌水/仅主页 | 「仅兴趣」或默认不进主列表 |
 | GitHub 404 | 8 | 仓不存在或私有 | 禁用链接 |
 | 无描述 | 17 | 无 description 且 README 抽不出有效段落 | 「暂无描述」 |
-| unclassified | 18 | 无法安全归类 | 归入「其他」 |
+| unclassified | 8 | 无法安全归类 | 归入「其他」 |
 | 无 release | ~半仓 | 上游未发 release | 隐藏该字段 |
 | 无 languages | 少量 | 空仓/纯文档 | 显示 — |
 | bio/background | 几乎空 | 源未提供 | 不展示或用 name |

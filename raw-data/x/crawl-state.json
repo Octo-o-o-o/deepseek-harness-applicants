@@ -13,17 +13,18 @@
     "Guest GraphQL SearchTimeline returned HTTP 404 (query id / guest path unavailable).",
     "GitHub enrichment uses authenticated gh CLI; no extra user token required."
   ],
-  "last_build_at": "2026-08-03T05:27:31.056Z",
+  "last_build_at": "2026-08-03T06:27:30.948Z",
   "normalized": {
     "developers": 769,
     "project_records": 733,
-    "with_github_username": 372,
+    "with_github_username": 608,
     "with_projects": 640,
-    "profile_only": 79,
+    "profile_only": 80,
     "x_replies_raw": 1081,
     "x_replies_classified_applicant": 784,
     "x_replies_classified_non_applicant": 297,
     "unlinked_project_mentions": 11,
     "unresolved_submissions": 5
-  }
+  },
+  "notes_updated_at": "2026-08-03T05:47:18.000Z"
 }

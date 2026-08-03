@@ -35,7 +35,7 @@
       "offline_complete": {
         "gh_filled": 0,
         "desc_filled": 0,
-        "cat_filled": 0,
+        "cat_filled": 10,
         "owner_hint": 0
       },
       "unique_project_urls": 712,
@@ -62,11 +62,11 @@
         "error": 0
       }
     },
-    "offline_completed_at": "2026-08-03T05:32:02.944Z",
-    "finalized_at": "2026-08-03T05:47:18.436Z",
+    "offline_completed_at": "2026-08-03T06:33:27.601Z",
+    "finalized_at": "2026-08-03T06:33:28.225Z",
     "schema_note": "1.3.0 adds intent/identity confidence, project_role, deep github metrics (no clone), harness_relevance",
-    "enhanced_at": "2026-08-03T05:47:18.260Z",
-    "showcase_prepared_at": "2026-08-03T05:47:18.596Z"
+    "enhanced_at": "2026-08-03T06:33:27.906Z",
+    "showcase_prepared_at": "2026-08-03T06:33:28.636Z"
   },
   "applicants": [
     {
@@ -1838,7 +1838,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -2463,7 +2464,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -2586,7 +2588,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -3066,7 +3069,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -3599,7 +3603,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -3884,7 +3889,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -4371,7 +4377,8 @@
           "project_role": "fork",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -4793,7 +4800,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -5444,7 +5452,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -5570,7 +5579,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -5807,7 +5817,8 @@
           "project_role": "non_owner_link",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -5909,7 +5920,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -6336,7 +6348,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -6462,7 +6475,8 @@
           "project_role": "non_owner_link",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -6616,7 +6630,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "Hmbown/CodeWhale",
@@ -7055,8 +7070,8 @@
           "name": "zhuimeng1233/ink-Z-decompiler",
           "github_url": "https://github.com/zhuimeng1233/ink-Z-decompiler",
           "description": "将 **Ink 叙事引擎**的运行时 JSON 还原为可读、可编辑、可重新编译的 `.ink` 源码的 Python 反编译器。",
-          "category": "unclassified",
-          "category_confidence": "unclassified",
+          "category": "developer-tools",
+          "category_confidence": "source_keyword",
           "source": {
             "document": "raw-data/x/replies.json",
             "section": "live replies",
@@ -7378,7 +7393,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -7635,7 +7651,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -7849,7 +7866,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -8118,7 +8136,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "yuanchenglu/deepseek_runtime",
@@ -8173,7 +8192,8 @@
           "project_role": "fork",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "yuanchenglu/deepseekagent",
@@ -8263,7 +8283,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "yuanchenglu/llm-harness-agent",
@@ -8336,7 +8357,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "yuanchenglu/oh-my-deepseek-harness",
@@ -8401,7 +8423,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -8665,7 +8688,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -10117,7 +10141,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -10671,7 +10696,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -12428,7 +12454,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -13588,7 +13615,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -13630,8 +13658,8 @@
           "name": "Mai-with-u/MaiBot",
           "github_url": "https://github.com/Mai-with-u/MaiBot",
           "description": "MaiSaka, an LLM-based intelligent agent, is a digital lifeform devoted to understanding you and interacting in the style of a real human. She does not pursue perfection, nor does she seek efficiency; instead, she values warmth, authenticity, and genuine connection.",
-          "category": "unclassified",
-          "category_confidence": "unclassified",
+          "category": "agent-client",
+          "category_confidence": "source_keyword",
           "source": {
             "document": "raw-data/x/replies.json",
             "section": "live replies",
@@ -14001,7 +14029,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -14122,7 +14151,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -14613,7 +14643,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -14899,7 +14930,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -15277,7 +15309,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -15440,7 +15473,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -16165,7 +16199,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -16563,7 +16598,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -16982,7 +17018,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -17356,7 +17393,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "dlxeva/FlowGrid",
@@ -17420,7 +17458,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -18007,7 +18046,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -18208,7 +18248,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -18505,7 +18546,8 @@
           "project_role": "non_owner_link",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -19203,7 +19245,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -19245,8 +19288,8 @@
           "name": "irmia2026/irmia_devkit_open",
           "github_url": "https://github.com/irmia2026/irmia_devkit_open",
           "description": "AstrBot 插件，为 LLM Agent 提供代码开发工具集。",
-          "category": "unclassified",
-          "category_confidence": "unclassified",
+          "category": "developer-tools",
+          "category_confidence": "source_keyword",
           "source": {
             "document": "raw-data/x/replies.json",
             "section": "live replies",
@@ -19650,7 +19693,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -20635,7 +20679,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -21750,7 +21795,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "ZSeven-W/zode",
@@ -21996,7 +22042,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -22561,7 +22608,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -22810,7 +22858,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -22931,7 +22980,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -23548,7 +23598,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -23659,7 +23710,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -23887,7 +23939,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "QuantumBFS/Yao.jl",
@@ -23967,7 +24020,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -24614,7 +24668,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -24976,7 +25031,8 @@
           "project_role": "non_owner_link",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "greatwallisme/rustnmap",
@@ -25471,7 +25527,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -26539,8 +26596,8 @@
           "name": "feihu-lgtm/qucuo",
           "github_url": "https://github.com/feihu-lgtm/qucuo",
           "description": "Qucuo Game Demo Developing",
-          "category": "unclassified",
-          "category_confidence": "unclassified",
+          "category": "creative-tools",
+          "category_confidence": "source_keyword",
           "source": {
             "document": "raw-data/x/replies.json",
             "section": "live replies",
@@ -26760,7 +26817,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -26975,7 +27033,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -27371,7 +27430,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -27571,7 +27631,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "unclear"
+          "harness_relevance": "unclear",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -27865,7 +27926,7 @@
           "name": "17sho/pass-vault-v2",
           "github_url": "https://github.com/17sho/pass-vault-v2",
           "description": "Zero-knowledge password vault for Cloudflare D1 and Linux SQLite",
-          "category": "unclassified",
+          "category": "security-governance",
           "source": {
             "document": "deepseek-harness-内测回复开发者调研报告_utf8.md",
             "section": "Appendix A: all submitted repositories",
@@ -27950,7 +28011,7 @@
             "readme_excerpt": "# Pass Vault V2\n\n[中文](README.md) · [English](README.en.md)\n\n一个移动优先、可自托管、默认采用零知识边界的密码库。共享前端可搭配 **Cloudflare Workers + Static Assets + D1** 或 **Linux Node.js + SQLite** 后端运行；可选的服务器辅助 Passkey 会明确改变该边界。\n\n> 如果这个项目对你有帮助，欢迎点一个 Star 小星星⭐️ ，也欢迎提交问题与改进。\n\n## 功能\n\n- 保存账号、网站、安全笔记与TOTP动态验证码；TOTP密钥进入客户端加密载荷，浏览器本地生成默认6位、30秒自动刷新的验证码，服务端只保存密文\n- 账号、网站、笔记、TOTP与附件各有隐式“全部”视图和相互独立的加密自定义分组；空分组可持久化，分组筛选可与模糊搜索组合\n- 支持标签、当前分类及全站模糊搜索、编辑、置顶、最近查看与加密回收站；搜索支持中文片段与英文拼写容错，且解密后的查询和内容只在浏览器内匹配\n- 笔记图片与独立附件库：上传、分类/分组筛选、预览/播放、下载、重命名、移动分组和删除\n- 响应式桌面/移动界面，无需原生客户端\n- 加密备份导入/导出与主密码修改\n- 可选的设备级快速解锁：自动锁定后可通过平台WebAuthn用户验证（如Face ID、Touch ID或Windows Hello）解锁；仅在浏览器支持PRF扩展时启用，本机密文绑定当前账户与会话，主密码始终作为回退\n- 可选的服务器辅助Passkey：先在已认证会话中注册；后续即使没有现有会话，也可通过匿名challenge和平台用户验证恢复服务器包装的vault key并创建新会话，因此会改变下述默认零知识边界\n- 完整认证、会话、CSRF、同源检查和限速\n- 同一密文 API 契约、两种独立部署方式\n\n## 零知识架构\n\n```text\n主密码（仅浏览器）\n  └─ PBKDF2-SHA-256（随机盐，310,000 次）→ KEK\n       └─ 解包随机 AES-256-GCM vault key\n            ├─ 每个条目/附件元数据在浏览器单独加密 → 密文 envelope → 后端\n            └─ 每个附件以唯一 IV + 认证 AAD 加密 → 密文对象 → R2/服务器磁盘\n```\n\n默认模式下，服务端只保存认证材料、由主密码派生密钥保护的 vault key、条目/附件元数据密文和附件密文对象，不接收主密码，也不持有可独立恢复 vault key 的服务器密钥。启用**服务器辅助 Passkey**后，服务端会额外保存由服务器 KEK 包装的 vault key；匿名 Passkey challenge 经 WebAuthn 用户验证、精确 RP ID/Origin、凭据归属和 counter 校验通过后，服务端可恢复该 vault key 并创建新会话。因此服务器辅助 Passkey 会改变默认零知识边界，服务器或前端失陷时可能导致已存密文被解密。主密码仍不上传；修改主密码或用户名会撤销辅助凭据。任何模式都不能替代可信终端、HTTPS、及时更新与可靠备份。\n\n## 两个版本的区别\n\n| | Cloudflare 版 | Linux 版 |\n|---|---|---|\n| 运行时 | Workers + Static Assets | Node.js 22+ |\n| 数据库/附件存储 | D1 + R2（使用附件功能前必须先启用并绑定 R2） | SQLite + Linux 服务器磁盘（附件功能可用） |\n| 运维 | Wrangler / Cloudflare Dashboard | systemd + Caddy/Nginx |\n| 适合 | 无服务器、边缘部署 | 完全掌控主机与数据文件 |\n| 数据同步 | **不与 Linux 版自动同步** | **不与 Cloudflare 版自动同步** |\n\n两套账户与数据完全独立。迁移时在源端导出**加密备份**，在目标端先创建账户并解锁，再导入；验证成功前保留源数据。\n\nCloudflare 版为避免 R2 超额费用而设有月度应用级配额；Linux 版不使用 R2，因此没有这些月度配额，总容量由服务器磁盘与管理员配置决定。两版无需强行保持相同的资源策略。\n\n## 截图\n\n以下截图由本地隔离环境和虚构的 `example.com` / `example.org` 测试数据生成，不包含生产账户、密码、Cookie 或真实域名。\n\n### 桌面端密码库\n\n![桌面端密码库界面](https://raw.githubusercontent.com/17\n…",
             "readme_name": "README.md"
           },
-          "category_confidence": "unclassified",
+          "category_confidence": "source_keyword",
           "repo_owner_hint": "17sho",
           "project_role": "likely_owner",
           "project_role_confidence": "high",
@@ -28732,7 +28793,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -29219,7 +29281,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -29525,7 +29588,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "low_weak_tie"
+          "harness_relevance": "low_weak_tie",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -29961,7 +30025,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -30330,7 +30395,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "balaenis/pi-x-ide",
@@ -30412,7 +30478,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -30510,7 +30577,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -30662,7 +30730,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -31635,7 +31704,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -31766,7 +31836,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "unclear"
+          "harness_relevance": "unclear",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -32228,7 +32299,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -32341,7 +32413,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -32587,7 +32660,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -32715,7 +32789,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -33077,7 +33152,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -33173,7 +33249,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -33688,7 +33765,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -34467,7 +34545,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -35967,7 +36046,7 @@
           "name": "tonyjin1206/MAZU",
           "github_url": "https://github.com/tonyjin1206/MAZU",
           "description": "MaZu A Lightweight Trade Management Platform — 面向中小外贸企业的轻量管理平台",
-          "category": "unclassified",
+          "category": "domain-application",
           "source": {
             "document": "raw-data/x-replies.json",
             "section": "live replies"
@@ -36041,7 +36120,7 @@
             "readme_excerpt": "# Mazu Trade System (MTS)\n\n> **v2.5.0** — Mazu Trade System — A Lightweight Trade Management Platform  \n> 采购 · 销售 · 生产 · 库存 · 财务 · 退税 — 全链路数字化  \n> **支持 AI 智能助手对话式操作**\n\n---\n\n## 快速开始\n\n```bash\n# macOS / Linux\nchmod +x install.sh && ./install.sh\n\n# 或者使用跨平台启动器（macOS / Windows / Linux 通用）\npython launcher.py\n```\n\n启动后自动打开：\n| 地址 | 说明 |\n|------|------|\n| `http://localhost:5173` | 前端系统界面 |\n| `http://localhost:8788` | 后端 API |\n\n**默认账户：** `admin` / `admin123`\n\n### Windows 手动启动\n\n> 💡 推荐使用仓库根目录的开发脚本（自动清除 `PYTHONPATH`，避免 Hermes 等其他环境的\n> site-packages 抢占项目依赖版本）：\n\n```bash\n# 终端 1：启动后端（清 PYTHONPATH + 开发热重载）\n./dev.sh        # git-bash；Windows 资源管理器可直接双击 dev.bat\n\n# 终端 2：启动前端\ncd frontend\nnpm run dev\n```\n\n手动等效方式：\n\n```powershell\n# 终端 1：启动后端\ncd backend\nvenv\\Scripts\\activate\npython run.py\n\n# 终端 2：启动前端\ncd frontend\nnpm run dev\n```\n\n### 跨平台启动器（推荐）\n\n```bash\n# 安装依赖（首次运行）\npython launcher.py install\n\n# 启动服务\npython launcher.py start\n\n# 一键安装 + 启动\npython launcher.py\n\n# 重置数据库\npython launcher.py reset-db\n\n# 查看帮助\npython launcher.py --help\n```\n\n> ⏱ 首次安装约需 3-5 分钟（取决于网络速度）\n\n---\n\n## 系统要求\n\n| 组件 | 最低版本 |\n|------|---------|\n| 操作系统 | macOS 12+ / Windows 10+ / Linux |\n| Python | 3.10 或更高 |\n| Node.js | 18 或更高 |\n| 内存 | 4GB 以上 |\n| 磁盘 | 500MB 可用空间 |\n\n---\n\n## 功能模块\n\n```\n基础档案 → 客户 / 供应商 / 物料 / 产品 / BOM / 工序 / HS编码 / 币种汇率（自动获取+手工维护）/ 仓库维护\n采购管理 → 采购需求（外购转单）/ 采购订单（含成品采购）→ 采购入库 → 采购发票 → 应付账款 → 付款\n销售管理 → 销售订单 → 销售发货 → 销售发票 → 应收账款 → 收款\n生产管理 → 生产订单（自产/委外/外购备货方式）→ 派产 → 发料 → 完工 → 成品入库 / 委外 / 加工费发票 / 外购直采推采购需求\n库存管理 → 收发存报表 / 库存流水 / 批次追溯 / 盘点（独立菜单·盘盈盘亏）/ 采购红冲 / 销售退货 / 出入库仓库参照校验\n退税申报 → 申报期管理 / 发票关联 / 状态跟踪\nAI 助手 → 右下角悬浮球随时对话 / 档案与库存查询 / 创建与审核单据 / 收付款 / 发票录入 / 发料入库 / 操作手册问答（按菜单权限控制，全程留痕）\n管理驾驶舱 → 现金收支 / 应收应付账龄 / 销售毛利分析（支持穿透查询）\n```\n\n---\n\n## 技术栈\n\n```\n后端：Python FastAPI + SQLAlchemy + SQLite\n前端：Vue 3 + Vite + Element Plus\n认证：JWT Token\n部署：前后端分离，零配置启动\n```\n\n---\n\n## 文档\n\n| 文档 | 说明 |\n|------|------|\n| `docs/product-overview.md` | 产品功能概述 |\n| `docs/operations-manual.md` | 用户操作手册（含场景举例） |\n| `docs/one-pager.html` | 赛博朋克风格产品宣传页 |\n| `docs/test-report-\n…",
             "readme_name": "README.md"
           },
-          "category_confidence": "unclassified",
+          "category_confidence": "source_keyword",
           "repo_owner_hint": "tonyjin1206",
           "project_role": "likely_owner",
           "project_role_confidence": "high",
@@ -36499,7 +36578,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "knqiufan/MisakaX",
@@ -36574,7 +36654,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -37012,7 +37093,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -37475,7 +37557,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -38367,7 +38450,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "open-octo/octo-agent",
@@ -38475,7 +38559,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -38785,7 +38870,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -39391,7 +39477,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "liaocaoxuezhe/FigmaX",
@@ -39461,7 +39548,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -39562,7 +39650,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -39726,7 +39815,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -39857,7 +39947,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -39956,7 +40047,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -40195,7 +40287,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "l0o0/translators_CN",
@@ -40264,7 +40357,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -41652,7 +41746,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -41768,7 +41863,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -41876,7 +41972,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "lloydzhou/bash-agent",
@@ -42129,7 +42226,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -42933,7 +43031,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -44251,7 +44350,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -44663,8 +44763,8 @@
           "name": "yztaoj/zigmupdf",
           "github_url": "https://github.com/yztaoj/zigmupdf",
           "description": "mupdf ported to zig",
-          "category": "unclassified",
-          "category_confidence": "unclassified",
+          "category": "developer-tools",
+          "category_confidence": "source_keyword",
           "source": {
             "document": "raw-data/x/replies.json",
             "section": "live replies",
@@ -45110,7 +45210,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -46158,7 +46259,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "spring-ai-alibaba/DataAgent",
@@ -46255,7 +46357,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -46664,7 +46767,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -46798,7 +46902,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -47167,7 +47272,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -47953,7 +48059,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "wolfprince12/squirrel-Panel",
@@ -48195,7 +48302,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -48531,7 +48639,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -48749,7 +48858,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -49691,7 +49801,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -50336,7 +50447,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -51374,7 +51486,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -52167,7 +52280,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -52642,7 +52756,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -52853,7 +52968,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -52963,7 +53079,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -53827,7 +53944,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "PengJunchen/render-mermaid-markdown",
@@ -54544,7 +54662,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -54984,7 +55103,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -55395,7 +55515,8 @@
           "project_role": "fork",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -55722,7 +55843,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -55820,7 +55942,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -56089,7 +56212,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -56385,7 +56509,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -56524,7 +56649,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -56795,7 +56921,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -57885,7 +58012,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -58027,7 +58155,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -58470,7 +58599,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -58696,7 +58826,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -59046,7 +59177,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -59147,7 +59279,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -59496,7 +59629,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -59592,7 +59726,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -59863,8 +59998,8 @@
           "name": "getz3/polystate",
           "github_url": "https://github.com/getz3/polystate",
           "description": "Build type-safe finite state machines with higher-order states.",
-          "category": "unclassified",
-          "category_confidence": "unclassified",
+          "category": "developer-tools",
+          "category_confidence": "source_keyword",
           "source": {
             "document": "raw-data/x/replies.json",
             "section": "live replies",
@@ -61037,7 +61172,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -61170,8 +61306,8 @@
           "name": "shuwenhe/s",
           "github_url": "https://github.com/shuwenhe/s",
           "description": "S language is the native language of Artificial Intelligence.",
-          "category": "unclassified",
-          "category_confidence": "unclassified",
+          "category": "developer-tools",
+          "category_confidence": "source_keyword",
           "source": {
             "document": "raw-data/x/replies.json",
             "section": "live replies",
@@ -61854,7 +61990,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -62464,7 +62601,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -63138,7 +63276,8 @@
           "project_role": "non_owner_link",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -64063,7 +64202,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -64586,8 +64726,8 @@
           "name": "openinfer-project/openinfer",
           "github_url": "https://github.com/openinfer-project/openinfer",
           "description": "Pure Rust + CUDA LLM inference engine — no PyTorch, OpenAI-compatible, serves Qwen3 to Kimi-K2",
-          "category": "unclassified",
-          "category_confidence": "unclassified",
+          "category": "infrastructure",
+          "category_confidence": "source_keyword",
           "source": {
             "document": "raw-data/x/replies.json",
             "section": "live replies",
@@ -65285,7 +65425,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -65412,7 +65553,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "mco-org/squad",
@@ -65489,7 +65631,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "tt-a1i/archify",
@@ -65584,7 +65727,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "tt-a1i/hive",
@@ -65672,7 +65816,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -65778,7 +65923,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -65919,7 +66065,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -66032,7 +66179,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -66184,7 +66332,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -66334,7 +66483,8 @@
           "project_role": "self_reported_contributor",
           "project_role_confidence": "medium",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -66578,7 +66728,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -66848,7 +66999,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -67463,7 +67615,8 @@
           "project_role": "org_repo_submitter",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -67609,7 +67762,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "bex-co/bex",
@@ -67714,7 +67868,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -68364,7 +68519,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "trynhexagon/tide",
@@ -68554,7 +68710,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -68723,7 +68880,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -69068,7 +69226,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -69551,7 +69710,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -69929,7 +70089,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -70932,7 +71093,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -71286,7 +71448,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -72263,7 +72426,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -72493,7 +72657,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -72735,7 +72900,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -72836,7 +73002,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -73210,7 +73377,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "WilliamShi666/Vegito",
@@ -73892,7 +74060,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -74011,7 +74180,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -74134,7 +74304,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -74606,7 +74777,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "benchflow-ai/skillsbench",
@@ -74706,7 +74878,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -74841,7 +75014,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "cubeplexai/cubeplex",
@@ -74945,7 +75119,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -76232,7 +76407,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -76614,7 +76790,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -76870,7 +77047,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -77954,7 +78132,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -78055,7 +78234,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -78992,7 +79172,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -79125,7 +79306,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -79272,7 +79454,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -79491,7 +79674,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -79725,7 +79909,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -80181,7 +80366,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -80543,7 +80729,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "synvo-ai/local-cocoa",
@@ -80629,7 +80816,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "synvo-ai/mobile-cocoa",
@@ -80709,7 +80897,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -80842,7 +81031,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -80957,7 +81147,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -81207,7 +81398,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -81617,7 +81809,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "yologdev/yoyo-evolve",
@@ -81694,7 +81887,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -82018,7 +82212,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -82588,7 +82783,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -83016,7 +83212,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -83686,7 +83883,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -84195,7 +84393,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -84430,7 +84629,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "ZhenHuangLab/collaborating-with-gemini-cli",
@@ -84485,7 +84685,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "ZhenHuangLab/pi-xai-search",
@@ -84556,7 +84757,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "medium"
+          "harness_relevance": "medium",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [
@@ -85211,7 +85413,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -85726,7 +85929,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         },
         {
           "name": "zhuangbiaowei/smart_bot",
@@ -86123,7 +86327,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -86457,7 +86662,8 @@
           "project_role": "org_repo",
           "project_role_confidence": "medium",
           "deepseek_native": true,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -86689,7 +86895,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -86823,7 +87030,8 @@
           "project_role": "likely_owner",
           "project_role_confidence": "high",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],
@@ -86954,7 +87162,8 @@
           "project_role": "unknown",
           "project_role_confidence": "low",
           "deepseek_native": false,
-          "harness_relevance": "high"
+          "harness_relevance": "high",
+          "category_confidence": "source_keyword"
         }
       ],
       "notes": [],

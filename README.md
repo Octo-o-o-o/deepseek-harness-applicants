@@ -2,6 +2,10 @@
 
 > **This is a community-maintained archive. It is not affiliated with DeepSeek.**
 
+Source repository: <https://github.com/Octo-o-o-o/deepseek-harness-applicants>
+
+[![validate](https://github.com/Octo-o-o-o/deepseek-harness-applicants/actions/workflows/validate.yml/badge.svg)](https://github.com/Octo-o-o-o/deepseek-harness-applicants/actions/workflows/validate.yml)
+
 This repository records developer profiles from the DeepSeek Harness Early Access recruitment event. The event asked developers working on open-source Agent Harness projects to reply with an X identity, a GitHub ID, and a representative open-source work.
 
 The archive is deliberately **developer-centric**:
@@ -26,24 +30,35 @@ The source event produced a wide snapshot of the Agent Harness ecosystem: coding
 |-------|--------|----------------------:|
 | X replies | X API Recent Search once + offline `t.co` expand | **1081** |
 | Developers | Normalized applicants | **769** |
-| Projects (rows / unique URLs) | Linked from replies + reports | **733 / 712** |
+| Projects (rows / unique URLs) | Linked from replies + reports | **726 / 712** |
 | Explicit GitHub username | Only when text states it | **608** |
-| GitHub metrics | `gh` REST snapshot | **725** ok · **8** 404 |
+| GitHub metrics | `gh` REST snapshot | **718** rows ok · **8** 404 |
 
 Prefer `data/applicants.json` → `dataset.normalized_counts` over prose numbers.
+
+**Counting semantics:** "project rows" counts every developer→project attachment
+(726); "unique URLs" counts distinct repositories (712). "Metrics ok" is counted
+per attachment row (718), which equals 704 unique repositories with a live
+snapshot. All counts are derived from `data/applicants.json` /
+`data/projects.json`, never from prose.
 
 GitHub metrics are **point-in-time** (`captured_at`). This archive does **not** auto-refresh. Re-running full X conversation search costs real API credits (~$0.005/post).
 
 ### Offline rebuild (no X API; GitHub metadata via `gh` only, no clone)
 
 ```sh
-node scripts/build-archive.mjs
-node scripts/enrich-github-repos.mjs   # base metrics if new repos
-node scripts/enrich-github-deep.mjs    # languages / readme excerpt / release / fork (no git clone)
-node scripts/offline-enhance.mjs       # confidence fields + indexes + anomalies
-node scripts/offline-finalize.mjs      # leaderboards + CSV
-npm run validate
+npm run build            # Layer 0 → Layer 1 → developer pages
+npm run enrich           # base GitHub metrics, only for repos missing from the snapshot
+npm run enrich:deep      # languages / README excerpt / release / fork (no git clone)
+npm run offline          # completion + confidence fields + finalize (no network)
+npm run prep-showcase    # showcase JSON package
+npm run validate         # cross-layer consistency checks
+npm test                 # archive regression tests
 ```
+
+There is also a single-command `npm run refresh` that runs the whole chain in
+order. The GitHub enrichment steps are cache-aware: with the current snapshot
+they make zero API calls. Full details per script: [scripts/README.md](scripts/README.md).
 
 ## How To Use
 
@@ -105,9 +120,9 @@ Point-in-time community archive — **not** an official DeepSeek directory and *
 
 Known residual gaps (intentional / honest):
 
-- **112** applicants have projects but no *explicit* GitHub id in text (see review queue; owner ≠ identity).
-- **129** have no representative project row (cheers / profile-only / no link).
-- **8** GitHub 404 repos; **~159** projects still `unclassified`.
+- **111** applicants have projects but no *explicit* GitHub id in text (see review queue; owner ≠ identity).
+- **130** have no representative project row (cheers / profile-only / no link).
+- **8** GitHub 404 repos; **8** projects still `unclassified`.
 - Stars/language/`pushed_at` are snapshot values only.
 
 ## License
