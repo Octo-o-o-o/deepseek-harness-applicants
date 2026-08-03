@@ -1518,6 +1518,8 @@ main { padding-top: var(--nav-h); min-height: 70vh; }
 .foot-brand .brand-mark { width: 26px; height: 26px; margin-top: 2px; }
 .foot-brand strong { font-family: var(--display); color: var(--ink-strong); }
 .foot-brand p { margin: 8px 0 0; font-size: 0.8rem; color: var(--faint); line-height: 1.7; }
+.foot-credit { margin-top: 10px; font-size: 0.78rem; color: var(--muted); }
+.foot-credit a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
 .foot-head {
   font-size: 0.66rem;
   letter-spacing: 0.22em;

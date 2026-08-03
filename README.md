@@ -6,6 +6,14 @@
 
 [![validate](https://github.com/Octo-o-o-o/deepseek-harness-applicants/actions/workflows/validate.yml/badge.svg)](https://github.com/Octo-o-o-o/deepseek-harness-applicants/actions/workflows/validate.yml)
 
+## 在线展示（人类友好）
+
+除了仓库里的 Markdown 档案，还有一个适合直接浏览的静态网站：
+
+**<https://deepseek-harness-applicants.octoooo.com/>**
+
+上面有排行榜（Stars / 上线时间 / 最后更新）、18 个赛道索引、项目与开发者检索、生态分析等。数据与仓库同源（快照时点，非实时），由[千手工作室](https://octoooo.com/)与 dongzq1980 共同收集数据和制作展示。
+
 这个仓库记录了 DeepSeek Harness 内测招募活动中报名者的公开信息。招募帖要求报名者在 X 上回复：**X 身份、GitHub ID、代表性开源项目**。我们把整场活动整理成一个可检索、可审计、可复现的结构化档案，供以下人群使用：
 
 - **报名者本人**：在 `developers/` 里找到自己的页面，确认档案是否准确；
