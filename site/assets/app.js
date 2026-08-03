@@ -79,7 +79,16 @@ function esc(s) {
 
 /* ---------- 轻量 Markdown 渲染（无依赖、安全） ---------- */
 const MD_SAFE_URL = /^(https?:|mailto:|#|\/)/i;
+const MD_IMG_URL = /\.(?:png|jpe?g|gif|webp|svg)(?:\?[^\s<]*)?$/i;
+const MD_ATTACH_URL = /^https?:\/\/github\.com\/user-attachments\/[^\s<]+$/i;
 const MD_HTML = { imgs: [], links: [], ctx: null };
+const MD_ALERTS = {
+  "[!NOTE]": "📌 提示",
+  "[!TIP]": "💡 建议",
+  "[!IMPORTANT]": "❗ 重要",
+  "[!WARNING]": "⚠️ 警告",
+  "[!CAUTION]": "⚠️ 注意",
+};
 
 /** 把 README 中的相对路径解析为 GitHub raw/blob 绝对链接。 */
 function mdResolve(u, kind) {
@@ -184,7 +193,13 @@ function mdInline(s) {
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")
     .replace(/~~([^~]+)~~/g, "<del>$1</del>")
-    .replace(/(^|[^\w"'>])(https?:\/\/[^\s<]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+    .replace(/(^|[^\w"'>])(https?:\/\/[^\s<]+)/g, (m, pre, rawUrl) => {
+      const url = rawUrl.replace(/[),.;:!?]+$/, "");
+      if (MD_IMG_URL.test(url) || MD_ATTACH_URL.test(url)) {
+        return pre + '<img src="' + esc(url) + '" alt="" loading="lazy">';
+      }
+      return pre + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + url + "</a>";
+    });
   t = t.replace(/\u0000C(\d+)\u0000/g, (m, i) => "<code>" + codeSpans[+i] + "</code>");
   t = t.replace(/\u0000I(\d+)\u0000/g, (m, i) => MD_HTML.imgs[+i] || "");
   t = t.replace(/\u0000A(\d+)\u0000/g, (m, i) => MD_HTML.links[+i] || "");
@@ -235,7 +250,12 @@ function mdRender(src, ctx) {
       flushList();
       const buf = [];
       while (i < lines.length && /^>\s?/.test(lines[i])) { buf.push(lines[i].replace(/^>\s?/, "")); i++; }
-      out.push("<blockquote>" + buf.map(x => mdInline(x)).join("<br>") + "</blockquote>");
+      const rendered = buf.map(x => mdInline(x));
+      if (rendered[0] && MD_ALERTS[rendered[0].replace(/<[^>]+>/g, "").trim()]) {
+        const key = rendered[0].replace(/<[^>]+>/g, "").trim();
+        rendered[0] = "<strong>" + MD_ALERTS[key] + "</strong>" + rendered[0].slice(key.length);
+      }
+      out.push("<blockquote>" + rendered.join("<br>") + "</blockquote>");
       continue;
     }
     if (/^[-*+]\s+/.test(l)) {

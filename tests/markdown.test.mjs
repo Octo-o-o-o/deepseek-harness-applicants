@@ -58,6 +58,23 @@ test("mdInline: links", () => {
   assert.ok(auto.includes('<a href="https://example.com/x"'));
 });
 
+test("mdInline: bare image URL becomes img", () => {
+  const out = mdInline("看 https://example.com/a.png 这个");
+  assert.ok(out.includes('<img src="https://example.com/a.png"'), out);
+  assert.ok(!out.includes("<a "), out);
+});
+
+test("mdInline: github user-attachments URL becomes img", () => {
+  const out = mdInline("https://github.com/user-attachments/assets/abc123");
+  assert.ok(out.includes('<img src="https://github.com/user-attachments/assets/abc123"'), out);
+});
+
+test("mdRender: github alert block renders label", () => {
+  const out = mdRender("> [!NOTE]\n> 这是提示");
+  assert.ok(out.includes("📌 提示"), out);
+  assert.ok(out.includes("这是提示"), out);
+});
+
 test("mdInline: markdown image becomes img", () => {
   const out = mdInline("![截图](https://example.com/a.png)");
   assert.ok(out.includes('<img src="https://example.com/a.png" alt="截图" loading="lazy">'));
