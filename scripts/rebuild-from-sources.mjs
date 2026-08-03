@@ -3,8 +3,8 @@
  * Rebuild / update applicants from:
  * 1. Existing applicants.json (base)
  * 2. raw-data/appendix-a-parsed.json (x handle + repo links)
- * 3. raw-data/x-replies.json (new replies with text)
- * 4. raw-data/github-repos-snapshot.json (metrics)
+ * 3. raw-data/x/replies.json (new replies with text)
+ * 4. raw-data/github/repos-snapshot.json (metrics)
  *
  * Extracts github_username from reply text patterns when explicit.
  * Adds new developers found only in x-replies.
@@ -22,10 +22,10 @@ import { join } from "path";
 const applicants = JSON.parse(readFileSync("data/applicants.json", "utf8"));
 const projectsIdx = JSON.parse(readFileSync("data/projects.json", "utf8"));
 const snap = JSON.parse(
-  readFileSync("raw-data/github-repos-snapshot.json", "utf8")
+  readFileSync("raw-data/github/repos-snapshot.json", "utf8")
 );
-const xReplies = existsSync("raw-data/x-replies.json")
-  ? JSON.parse(readFileSync("raw-data/x-replies.json", "utf8"))
+const xReplies = existsSync("raw-data/x/replies.json")
+  ? JSON.parse(readFileSync("raw-data/x/replies.json", "utf8"))
   : { replies: {} };
 
 function parseRepo(url) {
@@ -140,7 +140,7 @@ function ensureDev(map, username, extra = {}) {
       source: extra.source || {
         origin: "DeepSeek Harness Early Access X post",
         reference: {
-          document: "raw-data/x-replies.json",
+          document: "raw-data/x/replies.json",
           section: "live replies",
         },
         x_post_url: "https://x.com/tianyi/status/2083519855203078320",
@@ -181,7 +181,7 @@ function addProject(dev, { name, github_url, description, category }) {
       null,
     category: category || "unclassified",
     source: {
-      document: "raw-data/x-replies.json",
+      document: "raw-data/x/replies.json",
       section: "live replies",
     },
     ...(metrics ? { github_metrics: metrics } : {}),
@@ -209,7 +209,7 @@ for (const [id, r] of Object.entries(xReplies.replies || {})) {
     source: {
       origin: "DeepSeek Harness Early Access X post",
       reference: {
-        document: "raw-data/x-replies.json",
+        document: "raw-data/x/replies.json",
         section: "live replies",
         reply_id: id,
       },

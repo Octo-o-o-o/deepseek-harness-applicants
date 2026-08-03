@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Merge raw-data/github-repos-snapshot.json into applicants.json + projects.json.
+ * Merge raw-data/github/repos-snapshot.json into applicants.json + projects.json.
  * Adds github_metrics snapshot fields; does not invent github_username from owners.
  * Bumps schema_version to 1.1.0.
  */
@@ -8,7 +8,9 @@ import { readFileSync, writeFileSync } from "fs";
 
 const applicants = JSON.parse(readFileSync("data/applicants.json", "utf8"));
 const projects = JSON.parse(readFileSync("data/projects.json", "utf8"));
-const snap = JSON.parse(readFileSync("raw-data/github-repos-snapshot.json", "utf8"));
+const snap = JSON.parse(
+  readFileSync("raw-data/github/repos-snapshot.json", "utf8")
+);
 
 function parseRepo(url) {
   if (!url) return null;

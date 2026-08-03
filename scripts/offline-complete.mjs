@@ -11,6 +11,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import { join } from "path";
+import { categorizeCategory } from "./lib/categories.mjs";
 
 const SNAPSHOT_ID = "2026-08-03-manual";
 const a = JSON.parse(readFileSync("data/applicants.json", "utf8"));
@@ -42,31 +43,6 @@ function extractGithubUsername(text) {
     if (["http", "https", "www", "github", "com"].includes(id.toLowerCase()))
       continue;
     return id;
-  }
-  return null;
-}
-
-function categorize(name, description) {
-  const s = `${name || ""} ${description || ""}`.toLowerCase();
-  const rules = [
-    [/skill|skills\b|skillpack|slash.?command/, "skills", "source_keyword"],
-    [/memory|context.?engine|mem0|rag\b|vector.?store|knowledge.?base/, "memory-context", "source_keyword"],
-    [/orchestr|multi.?agent|swarm|fleet|crew|squad|hive|team.?agent/, "agent-orchestration", "source_keyword"],
-    [/coding.?agent|code.?agent|cli.?agent|terminal.?agent|copilot|codex|claude.?code|opencode|qwen.?code/, "coding-agent", "source_keyword"],
-    [/harness|agent.?loop|agent.?runtime|agent.?framework|agent.?os\b/, "agent-harness", "source_keyword"],
-    [/desktop|workbench|workspace|ide\b|obsidian|canvas|tui\b/, "agent-workspace", "source_keyword"],
-    [/client|chat.?ui|webui|frontend|app\b/, "agent-client", "source_keyword"],
-    [/eval|benchmark|bench|arena|judge|metric/, "research-evaluation", "source_keyword"],
-    [/research|paper|arxiv|sci\b|science/, "research-tools", "source_keyword"],
-    [/sandbox|security|permission|policy|govern|scan|vulnerab/, "security-governance", "source_keyword"],
-    [/infra|deploy|k8s|kubernetes|docker|observab|otel|profiler/, "infrastructure", "source_keyword"],
-    [/automat|workflow|pipeline|ci\b|cd\b|mcp\b/, "tooling-automation", "source_keyword"],
-    [/design|draw|image|video|midi|music|creative|art\b/, "creative-tools", "source_keyword"],
-    [/educat|course|tutorial|learn|teach/, "education", "source_keyword"],
-    [/dev.?tool|sdk\b|library|plugin|extension/, "developer-tools", "source_keyword"],
-  ];
-  for (const [re, cat, conf] of rules) {
-    if (re.test(s)) return { category: cat, category_confidence: conf };
   }
   return null;
 }
@@ -107,17 +83,26 @@ for (const d of a.applicants) {
       pr.description = pr.github_metrics.description;
       stats.desc_filled++;
     }
-    // category
+    // category: only unclassified rows are (re-)categorized, conservatively.
     if (!pr.category || pr.category === "unclassified") {
-      const c = categorize(pr.name, pr.description);
+      const c = categorizeCategory(
+        `${pr.name || ""} ${pr.description || ""} ${
+          pr.github_metrics?.readme_excerpt || ""
+        } ${(pr.github_metrics?.topics || []).join(" ")}`
+      );
       if (c) {
-        pr.category = c.category;
-        pr.category_confidence = c.category_confidence;
+        pr.category = c;
+        pr.category_confidence = "source_keyword";
         stats.cat_filled++;
       } else {
-        pr.category = pr.category || "unclassified";
-        pr.category_confidence = pr.category_confidence || "unclassified";
+        pr.category = "unclassified";
+        pr.category_confidence = "unclassified";
       }
+    }
+    // normalize missing confidence (pre-1.3 records may lack it)
+    if (!pr.category_confidence) {
+      pr.category_confidence =
+        pr.category === "unclassified" ? "unclassified" : "source_keyword";
     }
     // owner hint (not identity)
     if (

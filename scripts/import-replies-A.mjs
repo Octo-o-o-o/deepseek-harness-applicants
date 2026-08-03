@@ -94,7 +94,7 @@ store.last_import = {
 
 writeFileSync(OUT, JSON.stringify(store, null, 2) + "\n");
 // legacy mirror
-writeFileSync("raw-data/x-replies.json", JSON.stringify(store, null, 2) + "\n");
+writeFileSync("raw-data/x/replies.json", JSON.stringify(store, null, 2) + "\n");
 
 console.log(JSON.stringify(store.last_import, null, 2));
 console.log("Next: node scripts/build-archive.mjs && node scripts/enrich-github-repos.mjs && node scripts/build-archive.mjs");

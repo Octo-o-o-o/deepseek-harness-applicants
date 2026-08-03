@@ -18,7 +18,6 @@ import { promisify } from "util";
 
 const execFileP = promisify(execFile);
 const OUT = "raw-data/github/repos-snapshot.json";
-const LEGACY = "raw-data/github-repos-snapshot.json";
 const CONCURRENCY = 6;
 const README_MAX = 2000;
 const force = process.argv.includes("--force");
@@ -198,5 +197,4 @@ snap.stats = {
 snap.deep_captured_at = captured_at;
 mkdirSync("raw-data/github", { recursive: true });
 writeFileSync(OUT, JSON.stringify(snap, null, 2));
-writeFileSync(LEGACY, JSON.stringify(snap, null, 2));
 console.log(JSON.stringify(snap.stats, null, 2));

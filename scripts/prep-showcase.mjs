@@ -15,6 +15,7 @@ import {
   existsSync,
 } from "fs";
 import { join } from "path";
+import { categorizeCategory } from "./lib/categories.mjs";
 
 const SNAPSHOT = "2026-08-03-manual";
 const a = JSON.parse(readFileSync("data/applicants.json", "utf8"));
@@ -111,26 +112,6 @@ function firstParagraphFromReadme(excerpt) {
   return s.slice(0, 280);
 }
 
-function categorize(text) {
-  const s = (text || "").toLowerCase();
-  const rules = [
-    [/skill|skills\b|skillpack/, "skills"],
-    [/memory|mem0|rag\b|context.?engine|knowledge.?base/, "memory-context"],
-    [/orchestr|multi.?agent|swarm|fleet|crew|squad|hive/, "agent-orchestration"],
-    [/coding.?agent|code.?agent|cli.?agent|copilot|codex|claude.?code|opencode|qwen.?code/, "coding-agent"],
-    [/harness|agent.?loop|agent.?runtime|agent.?framework|agent.?os\b/, "agent-harness"],
-    [/desktop|workbench|workspace|obsidian|canvas|tui\b/, "agent-workspace"],
-    [/eval|benchmark|bench|arena/, "research-evaluation"],
-    [/sandbox|security|permission|govern/, "security-governance"],
-    [/infra|deploy|k8s|docker|observab/, "infrastructure"],
-    [/mcp\b|automat|workflow|pipeline/, "tooling-automation"],
-    [/design|draw|image|video|midi|creative/, "creative-tools"],
-    [/educat|tutorial|learn/, "education"],
-  ];
-  for (const [re, cat] of rules) if (re.test(s)) return cat;
-  return null;
-}
-
 for (const d of a.applicants) {
   if (!d.name) {
     d.name = d.x_username;
@@ -155,13 +136,16 @@ for (const d of a.applicants) {
       }
     }
     if ((pr.category || "unclassified") === "unclassified") {
-      const cat = categorize(
+      const cat = categorizeCategory(
         `${pr.name} ${pr.description || ""} ${m?.readme_excerpt || ""} ${(m?.topics || []).join(" ")}`
       );
       if (cat) {
         pr.category = cat;
         pr.category_confidence = "source_keyword";
         stats.cat_from_readme++;
+      } else {
+        pr.category = "unclassified";
+        pr.category_confidence = "unclassified";
       }
     }
   }

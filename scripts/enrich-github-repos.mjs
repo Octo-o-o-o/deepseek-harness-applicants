@@ -13,15 +13,10 @@ import { execFileSync } from "child_process";
 
 const LIST_PATH = "raw-data/repo-list.json";
 const OUT_PATH = "raw-data/github/repos-snapshot.json";
-const LEGACY_OUT_PATH = "raw-data/github-repos-snapshot.json";
 const CONCURRENCY = 8;
 
 const repos = JSON.parse(readFileSync(LIST_PATH, "utf8"));
-const existingPath = existsSync(OUT_PATH)
-  ? OUT_PATH
-  : existsSync(LEGACY_OUT_PATH)
-    ? LEGACY_OUT_PATH
-    : null;
+const existingPath = existsSync(OUT_PATH) ? OUT_PATH : null;
 const existing = existingPath
   ? JSON.parse(readFileSync(existingPath, "utf8"))
   : { captured_at: null, repos: {} };
@@ -32,6 +27,7 @@ const pending = repos.filter((r) => {
   const prev = cache[r.toLowerCase()];
   return !prev || prev.status === "error";
 });
+const requested = new Set(repos.map((r) => r.toLowerCase()));
 
 console.error(
   `Total ${repos.length}, cached ok ${Object.values(cache).filter((x) => x.status === "ok").length}, pending ${pending.length}`
@@ -109,17 +105,23 @@ const out = {
   repos: {},
 };
 
+// Evidence preservation: keep cached entries even when they are no longer in
+// the current repo-list (e.g. repos mentioned without a URL, or renamed
+// links). The snapshot layer is append-only; refreshing must never delete.
+for (const [key, rec] of Object.entries(cache)) {
+  if (!requested.has(key)) out.repos[key] = rec;
+}
 for (const name of repos) {
   const key = name.toLowerCase();
   const rec = cache[key];
-  if (!rec) continue;
-  out.repos[key] = rec;
+  if (rec) out.repos[key] = rec;
+}
+for (const [key, rec] of Object.entries(out.repos)) {
   if (rec.status === "ok") out.stats.ok++;
   else if (rec.status === "not_found") out.stats.not_found++;
   else out.stats.error++;
 }
 
 writeFileSync(OUT_PATH, JSON.stringify(out, null, 2));
-writeFileSync(LEGACY_OUT_PATH, JSON.stringify(out, null, 2));
 console.error("Wrote", OUT_PATH, out.stats);
 console.log(JSON.stringify(out.stats));

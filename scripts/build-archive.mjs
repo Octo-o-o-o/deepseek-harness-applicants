@@ -34,10 +34,11 @@ function loadJson(path, fallback = null) {
 
 const prevApplicants = loadJson("data/applicants.json", { applicants: [], unresolved_submissions: [] });
 const xStore = loadJson("raw-data/x/replies.json", { replies: {} });
-const snap =
-  loadJson("raw-data/github/repos-snapshot.json") ||
-  loadJson("raw-data/github-repos-snapshot.json") ||
-  { repos: {}, captured_at: null, stats: {} };
+const snap = loadJson("raw-data/github/repos-snapshot.json", {
+  repos: {},
+  captured_at: null,
+  stats: {},
+});
 
 function parseRepo(url) {
   if (!url) return null;
@@ -46,15 +47,10 @@ function parseRepo(url) {
   );
   if (!m) return null;
   const owner = m[1];
-  let repo = m[2] ? m[2].replace(/\.git$/i, "") : null;
-  if (
-    repo &&
-    ["commits", "issues", "pulls", "tree", "blob", "actions", "settings", "pulse", "security"].includes(
-      repo.toLowerCase()
-    )
-  ) {
-    repo = null;
-  }
+  // NOTE: the second path segment is always a repository name, never a UI tab
+  // (tabs such as /pulse, /actions or /security only exist *under* a repo).
+  // Repos named "pulse", "actions" etc. must not be treated as profile URLs.
+  const repo = m[2] ? m[2].replace(/\.git$/i, "") : null;
   return { owner, repo, profile_only: !repo };
 }
 

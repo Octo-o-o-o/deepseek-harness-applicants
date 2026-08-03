@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Merge reply objects into raw-data/x-replies.json (dedupe by post id).
+ * Merge reply objects into raw-data/x/replies.json (dedupe by post id).
  * Usage: node scripts/ingest-x-replies.mjs < replies-batch.json
  * Or:    node scripts/ingest-x-replies.mjs path/to/batch.json
  *
@@ -9,7 +9,7 @@
  */
 import { readFileSync, writeFileSync, existsSync } from "fs";
 
-const OUT = "raw-data/x-replies.json";
+const OUT = "raw-data/x/replies.json";
 const path = process.argv[2];
 const input = path
   ? readFileSync(path, "utf8")
