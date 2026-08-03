@@ -1412,6 +1412,11 @@ main { padding-top: var(--nav-h); min-height: 70vh; }
   max-height: 340px;
   overflow: auto;
   padding: 20px 24px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.readme-box::-webkit-scrollbar {
+  display: none;
 }
 .readme-box pre {
   margin: 0;
