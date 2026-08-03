@@ -1423,6 +1423,58 @@ main { padding-top: var(--nav-h); min-height: 70vh; }
   word-break: break-word;
 }
 
+/* Markdown 渲染正文（README 摘录等） */
+.md-body {
+  font-size: 0.86rem;
+  color: var(--ink);
+  line-height: 1.75;
+  word-break: break-word;
+}
+.md-body h1, .md-body h2, .md-body h3, .md-body h4 {
+  font-family: var(--display);
+  color: var(--ink-strong);
+  margin: 18px 0 8px;
+}
+.md-body h1 { font-size: 1.25rem; }
+.md-body h2 { font-size: 1.12rem; }
+.md-body h3 { font-size: 1rem; }
+.md-body h4 { font-size: 0.92rem; }
+.md-body p { margin: 8px 0; }
+.md-body ul, .md-body ol { margin: 8px 0; padding-left: 22px; }
+.md-body li { margin: 3px 0; }
+.md-body blockquote {
+  margin: 10px 0;
+  padding: 8px 14px;
+  border-left: 2px solid var(--gold);
+  background: var(--gold-soft);
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+  color: var(--muted);
+}
+.md-body code {
+  font-family: var(--mono);
+  font-size: 0.8em;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--gold);
+}
+.md-body pre {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 14px 16px;
+  overflow: auto;
+  margin: 10px 0;
+}
+.md-body pre code { background: none; border: 0; padding: 0; color: var(--muted); display: block; }
+.md-body a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+.md-body a:hover { color: var(--gold); }
+.md-body table { border-collapse: collapse; margin: 10px 0; font-size: 0.82rem; width: 100%; }
+.md-body th, .md-body td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
+.md-body th { background: var(--surface); color: var(--ink-strong); }
+.md-body img { max-width: 100%; }
+
 .applicant-card {
   display: flex;
   align-items: center;

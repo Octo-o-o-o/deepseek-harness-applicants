@@ -20,7 +20,7 @@
     "prep-showcase": "node scripts/prep-showcase.mjs",
     "site:sync": "node scripts/sync-site-data.mjs",
     "validate": "node scripts/validate-archive.mjs",
-    "test": "node --test tests/archive.test.mjs",
+    "test": "node --test tests/archive.test.mjs tests/markdown.test.mjs",
     "check": "npm run validate && npm test",
     "refresh": "npm run build && npm run enrich && npm run enrich:deep && npm run offline && npm run prep-showcase && npm run check"
   }

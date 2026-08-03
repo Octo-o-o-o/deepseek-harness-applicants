@@ -76,6 +76,119 @@ function esc(s) {
     .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
+
+/* ---------- 轻量 Markdown 渲染（无依赖、安全） ---------- */
+const MD_SAFE_URL = /^(https?:|mailto:|#|\/)/i;
+
+function mdInline(s) {
+  let t = esc(s);
+  const codeSpans = [];
+  t = t.replace(/`([^`\n]+)`/g, (m, c) => {
+    codeSpans.push(c);
+    return "\u0000C" + (codeSpans.length - 1) + "\u0000";
+  });
+  t = t
+    .replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+&quot;[^&]*&quot;)?\)/g, (m, alt, url) => {
+      return MD_SAFE_URL.test(url)
+        ? '<a href="' + url + '" target="_blank" rel="noopener">' + (alt || url) + " ↗</a>"
+        : alt || url;
+    })
+    .replace(/\[([^\]]+)\]\(([^)\s]+)(?:\s+&quot;[^&]*&quot;)?\)/g, (m, txt, url) => {
+      return MD_SAFE_URL.test(url)
+        ? '<a href="' + url + '" target="_blank" rel="noopener">' + txt + "</a>"
+        : txt;
+    })
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")
+    .replace(/~~([^~]+)~~/g, "<del>$1</del>")
+    .replace(/(^|[^\w"'>])(https?:\/\/[^\s<]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+  t = t.replace(/\u0000C(\d+)\u0000/g, (m, i) => "<code>" + codeSpans[+i] + "</code>");
+  return t;
+}
+
+function mdRender(src) {
+  const lines = String(src == null ? "" : src).replace(/\r\n/g, "\n").split("\n");
+  const out = [];
+  let list = null;
+  const flushList = () => {
+    if (list) {
+      out.push("<" + list.type + ">" + list.items.map(x => "<li>" + mdInline(x) + "</li>").join("") + "</" + list.type + ">");
+      list = null;
+    }
+  };
+  let i = 0;
+  while (i < lines.length) {
+    const l = lines[i];
+    if (/^```/.test(l)) {
+      flushList();
+      const buf = [];
+      i++;
+      while (i < lines.length && !/^```/.test(lines[i])) { buf.push(lines[i]); i++; }
+      i++;
+      out.push("<pre><code>" + esc(buf.join("\n")) + "</code></pre>");
+      continue;
+    }
+    if (/^#{1,4}\s+/.test(l)) {
+      flushList();
+      const level = l.match(/^#{1,4}/)[0].length;
+      out.push("<h" + level + ">" + mdInline(l.replace(/^#{1,4}\s*/, "")) + "</h" + level + ">");
+      i++;
+      continue;
+    }
+    if (/^>\s?/.test(l)) {
+      flushList();
+      const buf = [];
+      while (i < lines.length && /^>\s?/.test(lines[i])) { buf.push(lines[i].replace(/^>\s?/, "")); i++; }
+      out.push("<blockquote>" + buf.map(x => mdInline(x)).join("<br>") + "</blockquote>");
+      continue;
+    }
+    if (/^[-*+]\s+/.test(l)) {
+      if (!list || list.type !== "ul") { flushList(); list = { type: "ul", items: [] }; }
+      list.items.push(l.replace(/^[-*+]\s+/, ""));
+      i++;
+      continue;
+    }
+    if (/^\d+[.)]\s+/.test(l)) {
+      if (!list || list.type !== "ol") { flushList(); list = { type: "ol", items: [] }; }
+      list.items.push(l.replace(/^\d+[.)]\s+/, ""));
+      i++;
+      continue;
+    }
+    if (/^\|.*\|\s*$/.test(l) && i + 1 < lines.length && /^\|[\s:|-]+\|$/.test(lines[i + 1])) {
+      flushList();
+      const head = l.split("|").slice(1, -1).map(x => mdInline(x.trim()));
+      i += 2;
+      const rows = [];
+      while (i < lines.length && /^\|.*\|\s*$/.test(lines[i])) {
+        rows.push(lines[i].split("|").slice(1, -1).map(x => mdInline(x.trim())));
+        i++;
+      }
+      out.push(
+        "<table><thead><tr>" + head.map(x => "<th>" + x + "</th>").join("") + "</tr></thead><tbody>" +
+        rows.map(r => "<tr>" + r.map(c => "<td>" + c + "</td>").join("") + "</tr>").join("") +
+        "</tbody></table>"
+      );
+      continue;
+    }
+    flushList();
+    if (l.trim() === "") { i++; continue; }
+    const buf = [l];
+    i++;
+    while (
+      i < lines.length && lines[i].trim() !== "" &&
+      !/^#{1,4}\s+/.test(lines[i]) && !/^```/.test(lines[i]) &&
+      !/^>\s?/.test(lines[i]) && !/^[-*+]\s+/.test(lines[i]) &&
+      !/^\d+[.)]\s+/.test(lines[i])
+    ) {
+      buf.push(lines[i]);
+      i++;
+    }
+    out.push("<p>" + buf.map(x => mdInline(x)).join("<br>") + "</p>");
+  }
+  flushList();
+  return out.join("\n");
+}
+
 function fmtNum(n) {
   if (n == null || isNaN(n)) return "—";
   return Number(n).toLocaleString("en-US");
@@ -179,7 +292,7 @@ function tableRow(p, rank) {
     '<tr data-proj="' + esc(p.name) + '">' +
     '<td><span class="rank' + rc + '">' + rank + "</span></td>" +
     '<td class="t-proj"><span class="t-name">' + esc(p.name) + "</span>" +
-    (p.description ? '<span class="t-desc">' + esc(p.description) + "</span>" : "") +
+        (p.description ? '<span class="t-desc">' + mdInline(p.description) + "</span>" : "") +
     "</td>" +
     '<td class="col-num"><span class="t-stars">' + fmtNum(p.stars) + "</span></td>" +
     "<td>" + langHtml(p.language) + "</td>" +
@@ -206,7 +319,7 @@ function projectCard(p) {
     '<span class="p-card-name">' + esc(p.name) + "</span>" +
     '<span class="p-card-stars">' + starSvg() + fmtK(p.stars) + "</span>" +
     "</div>" +
-    '<p class="p-card-desc">' + esc(p.description || "（无描述）") + "</p>" +
+    '<p class="p-card-desc">' + mdInline(p.description || "（无描述）") + "</p>" +
     '<div class="p-card-meta">' +
     langHtml(p.language) +
     '<span class="cat-tag">' + esc(catOf(p.category).zh) + "</span>" +
@@ -264,7 +377,7 @@ function devCard(d) {
       ? '<div class="dev-gh">gh: ' + esc(d.github) + "</div>"
       : '<div class="dev-gh" style="color:var(--faint)">GitHub 未确认</div>') +
     '<div class="dev-badges">' + intentBadge(d.intent) + identityBadge(d.identity_confidence) + "</div>" +
-    (d.excerpt ? '<p class="dev-excerpt">' + esc(d.excerpt) + "</p>" : "") +
+    (d.excerpt ? '<p class="dev-excerpt">' + mdInline(d.excerpt) + "</p>" : "") +
     '<div class="dev-foot">' +
     (d.project_count || 0) + " 个代表项目" +
     (top ? " · 最高 " + fmtK(top.stars) + "★" : "") +
@@ -399,7 +512,7 @@ function renderHome() {
       return '<tr data-proj="' + esc(p.name) + '">' +
         '<td><span class="rank' + rc + '">' + (i + 1) + "</span></td>" +
         '<td class="t-proj"><span class="t-name">' + esc(p.name) + "</span>" +
-        (p.description ? '<span class="t-desc">' + esc(p.description) + "</span>" : "") + "</td>" +
+        (p.description ? '<span class="t-desc">' + mdInline(p.description) + "</span>" : "") + "</td>" +
         '<td class="col-num"><span class="t-stars">' + fmtNum(p.stars) + "</span></td>" +
         "<td>" + langHtml(p.language) + "</td>" +
         '<td><span class="cat-tag">' + esc(catOf(p.category).zh) + "</span></td>" +
@@ -736,7 +849,7 @@ function renderProjectDetail(params) {
 
   const readme = p.readme_excerpt
     ? '<div class="detail-sec"><h3>README 摘录 <span class="panel-hint">快照截取</span></h3>' +
-      '<div class="readme-box"><pre>' + esc(p.readme_excerpt.slice(0, 4000)) + "</pre></div></div>"
+      '<div class="readme-box md-body">' + mdRender(p.readme_excerpt.slice(0, 4000)) + "</div></div>"
     : "";
 
   const applicant = p.applicant_x
@@ -763,7 +876,7 @@ function renderProjectDetail(params) {
     '<div class="detail-head">' +
     '<div class="detail-kicker">' + badges + "</div>" +
     '<h1 class="detail-title"><span class="owner">' + esc(name.split("/")[0]) + " /</span> " + esc(name.split("/").slice(1).join("/")) + "</h1>" +
-    (p.description ? '<p class="detail-desc">' + esc(p.description) + "</p>" : "") +
+    (p.description ? '<p class="detail-desc">' + mdInline(p.description) + "</p>" : "") +
     '<div class="detail-links">' +
     '<a class="btn btn-primary" href="' + esc(p.url) + '" target="_blank" rel="noopener">GitHub 仓库 ↗</a>' +
     (p.homepage ? '<a class="btn btn-ghost" href="' + esc(p.homepage) + '" target="_blank" rel="noopener">项目主页 ↗</a>' : "") +
@@ -902,7 +1015,7 @@ function renderDeveloperDetail(params) {
     (d.identity_confidence === "unconfirmed"
       ? '<p class="identity-note">GitHub 身份未在报名来源中显式给出，标记为「未确认」——这是档案的诚实策略，不是数据错误。</p>'
       : "") +
-    (d.excerpt ? '<blockquote class="dev-quote">' + esc(d.excerpt) + "</blockquote>" : "") +
+    (d.excerpt ? '<blockquote class="dev-quote">' + mdInline(d.excerpt) + "</blockquote>" : "") +
     "</div></div>" +
     projCards +
     '<div style="height:80px"></div>';
