@@ -1,0 +1,1606 @@
+{
+  "snapshot_id": "2026-08-03-manual",
+  "count": 80,
+  "projects": [
+    {
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "stars": 88004,
+      "language": "Python",
+      "category": "memory-context",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "homepage": "https://vllm.ai",
+      "latest_release": "v0.26.0",
+      "created_at": "2023-02-09T11:23:20Z",
+      "pushed_at": "2026-08-03T05:33:15Z",
+      "applicant": {
+        "x": "skyloevil",
+        "github": "skyloevil",
+        "developer_id": "x:skyloevil"
+      }
+    },
+    {
+      "name": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "stars": 83268,
+      "language": "TypeScript",
+      "category": "coding-agent",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "🎨 The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / Gemini / OpenCode / Qwen & 20+ CLIs via BYOK.",
+      "homepage": "https://open-design.ai",
+      "latest_release": "open-design-v0.16.1",
+      "created_at": "2026-04-28T04:25:20Z",
+      "pushed_at": "2026-08-03T05:30:01Z",
+      "applicant": {
+        "x": "JoyLi629",
+        "github": null,
+        "developer_id": "x:JoyLi629"
+      }
+    },
+    {
+      "name": "lobehub/lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "stars": 81142,
+      "language": "TypeScript",
+      "category": "agent-workspace",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by",
+      "homepage": "https://lobehub.com",
+      "latest_release": "v2.2.13",
+      "created_at": "2023-05-21T07:19:12Z",
+      "pushed_at": "2026-08-03T05:35:55Z",
+      "applicant": {
+        "x": "lobehub",
+        "github": "lobehub",
+        "developer_id": "x:lobehub"
+      }
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars": 79024,
+      "language": "Python",
+      "category": "agent-harness",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With t",
+      "homepage": "https://deerflow.tech",
+      "latest_release": "v2.0.0",
+      "created_at": "2025-05-07T02:50:19Z",
+      "pushed_at": "2026-08-03T02:50:12Z",
+      "applicant": {
+        "x": "taohe669360",
+        "github": null,
+        "developer_id": "x:taohe669360"
+      }
+    },
+    {
+      "name": "Egonex-AI/Understand-Anything",
+      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "stars": 77233,
+      "language": "TypeScript",
+      "category": "developer-tools",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph",
+      "homepage": "https://understand-anything.com/",
+      "latest_release": "v2.9.0",
+      "created_at": "2026-03-15T02:30:51Z",
+      "pushed_at": "2026-07-30T02:54:18Z",
+      "applicant": {
+        "x": "YuxiangLin_Lum",
+        "github": "Lum1104",
+        "developer_id": "x:YuxiangLin_Lum"
+      }
+    },
+    {
+      "name": "santifer/career-ops",
+      "url": "https://github.com/santifer/career-ops",
+      "stars": 62573,
+      "language": "JavaScript",
+      "category": "coding-agent",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "unknown",
+      "description": "Open-source AI job search: scan job portals, evaluate listings with a structured A-F rubric into a 1.0-5.0 score, tailor your CV, track applications — runs locally in your AI coding CLI (Claude Code, Codex, OpenCode, Antigravity…)",
+      "homepage": "https://career-ops.org",
+      "latest_release": "career-ops-v1.24.0",
+      "created_at": "2026-04-04T18:21:18Z",
+      "pushed_at": "2026-08-03T00:27:33Z",
+      "applicant": {
+        "x": "luochenkafei",
+        "github": null,
+        "developer_id": "x:luochenkafei"
+      }
+    },
+    {
+      "name": "HKUDS/nanobot",
+      "url": "https://github.com/HKUDS/nanobot",
+      "stars": 46528,
+      "language": "Python",
+      "category": "memory-context",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP, multi-agent workflows, automation, and chat apps",
+      "homepage": "https://nanobot.wiki",
+      "latest_release": "v0.3.0",
+      "created_at": "2026-02-01T07:16:15Z",
+      "pushed_at": "2026-08-03T03:33:03Z",
+      "applicant": {
+        "x": "marco_theorys",
+        "github": "HKUDS",
+        "developer_id": "x:marco_theorys"
+      }
+    },
+    {
+      "name": "Hmbown/CodeWhale",
+      "url": "https://github.com/Hmbown/CodeWhale",
+      "stars": 40383,
+      "language": "Rust",
+      "category": "agent-harness",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "self_reported_contributor",
+      "description": "Open-source, community-driven agent harness",
+      "homepage": "https://codewhale.net/",
+      "latest_release": "v0.9.3",
+      "created_at": "2026-01-19T18:21:01Z",
+      "pushed_at": "2026-08-03T05:24:17Z",
+      "applicant": {
+        "x": "BELLOSHEHU14718",
+        "github": "LING71671",
+        "developer_id": "x:BELLOSHEHU14718"
+      }
+    },
+    {
+      "name": "chatchat-space/Langchain-Chatchat",
+      "url": "https://github.com/chatchat-space/Langchain-Chatchat",
+      "stars": 38498,
+      "language": "Python",
+      "category": "memory-context",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 | Langchain-Chatchat (formerly langchain-ChatGLM), local knowledge based LLM (like ChatGLM, Qwen and Llama) RAG and Agent app with langchain ",
+      "homepage": null,
+      "latest_release": "v0.3.1",
+      "created_at": "2023-03-31T12:12:45Z",
+      "pushed_at": "2025-11-10T09:27:42Z",
+      "applicant": {
+        "x": "huang_zhiguo",
+        "github": "hzg0601",
+        "developer_id": "x:huang_zhiguo"
+      }
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 36013,
+      "language": "TypeScript",
+      "category": "agent-orchestration",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo_submitter",
+      "description": "Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with you",
+      "homepage": "https://onOrca.dev",
+      "latest_release": "v1.4.164",
+      "created_at": "2026-03-17T03:28:57Z",
+      "pushed_at": "2026-08-03T05:40:30Z",
+      "applicant": {
+        "x": "JinjingLiang",
+        "github": "AmethystLiang",
+        "developer_id": "x:JinjingLiang"
+      }
+    },
+    {
+      "name": "esengine/DeepSeek-Reasonix",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix",
+      "stars": 29298,
+      "language": "Go",
+      "category": "coding-agent",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "self_reported_contributor",
+      "description": "DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave it running.",
+      "homepage": "http://reasonix.io/",
+      "latest_release": "desktop-v1.19.3",
+      "created_at": "2026-04-21T08:27:02Z",
+      "pushed_at": "2026-08-03T04:52:43Z",
+      "applicant": {
+        "x": "qinhaoxian70186",
+        "github": "zdjmrq",
+        "developer_id": "x:qinhaoxian70186"
+      }
+    },
+    {
+      "name": "badges/shields",
+      "url": "https://github.com/badges/shields",
+      "stars": 27011,
+      "language": "JavaScript",
+      "category": "tooling-automation",
+      "deepseek_native": false,
+      "harness_relevance": "medium",
+      "project_role": "org_repo",
+      "description": "Concise, consistent, and legible badges in SVG and raster format",
+      "homepage": "https://shields.io",
+      "latest_release": null,
+      "created_at": "2013-01-30T07:41:54Z",
+      "pushed_at": "2026-08-02T18:52:36Z",
+      "applicant": {
+        "x": "LitoMore",
+        "github": "LitoMore",
+        "developer_id": "x:LitoMore"
+      }
+    },
+    {
+      "name": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "stars": 26530,
+      "language": "TypeScript",
+      "category": "coding-agent",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
+      "latest_release": "v0.21.4",
+      "created_at": "2025-06-26T01:37:46Z",
+      "pushed_at": "2026-08-03T05:35:53Z",
+      "applicant": {
+        "x": "pomelo_nwu",
+        "github": "QwenLM",
+        "developer_id": "x:pomelo_nwu"
+      }
+    },
+    {
+      "name": "simple-icons/simple-icons",
+      "url": "https://github.com/simple-icons/simple-icons",
+      "stars": 25546,
+      "language": "JavaScript",
+      "category": "tooling-automation",
+      "deepseek_native": false,
+      "harness_relevance": "medium",
+      "project_role": "org_repo",
+      "description": "SVG icons for popular brands",
+      "homepage": "https://simpleicons.org",
+      "latest_release": "16.28.0",
+      "created_at": "2012-11-16T11:09:13Z",
+      "pushed_at": "2026-08-02T01:27:31Z",
+      "applicant": {
+        "x": "LitoMore",
+        "github": "LitoMore",
+        "developer_id": "x:LitoMore"
+      }
+    },
+    {
+      "name": "EveryInc/compound-engineering-plugin",
+      "url": "https://github.com/EveryInc/compound-engineering-plugin",
+      "stars": 23713,
+      "language": "TypeScript",
+      "category": "coding-agent",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
+      "homepage": "https://every.to/guides/compound-engineering",
+      "latest_release": "compound-engineering-v3.21.0",
+      "created_at": "2025-10-09T19:43:46Z",
+      "pushed_at": "2026-08-02T23:40:41Z",
+      "applicant": {
+        "x": "trevin",
+        "github": "EveryInc",
+        "developer_id": "x:trevin"
+      }
+    },
+    {
+      "name": "readest/readest",
+      "url": "https://github.com/readest/readest",
+      "stars": 23026,
+      "language": "TypeScript",
+      "category": "other",
+      "deepseek_native": false,
+      "harness_relevance": "low_weak_tie",
+      "project_role": "org_repo_submitter",
+      "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless",
+      "homepage": "https://readest.com",
+      "latest_release": "v0.11.20",
+      "created_at": "2024-10-12T23:16:55Z",
+      "pushed_at": "2026-08-03T04:45:09Z",
+      "applicant": {
+        "x": "hwangxin",
+        "github": "chrox",
+        "developer_id": "x:hwangxin"
+      }
+    },
+    {
+      "name": "can1357/oh-my-pi",
+      "url": "https://github.com/can1357/oh-my-pi",
+      "stars": 21376,
+      "language": "TypeScript",
+      "category": "coding-agent",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "⌥  AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more",
+      "homepage": "https://omp.sh",
+      "latest_release": "v17.2.5",
+      "created_at": "2025-12-31T14:01:28Z",
+      "pushed_at": "2026-08-03T04:52:14Z",
+      "applicant": {
+        "x": "o0x80t",
+        "github": "can1357",
+        "developer_id": "x:o0x80t"
+      }
+    },
+    {
+      "name": "coze-dev/coze-studio",
+      "url": "https://github.com/coze-dev/coze-studio",
+      "stars": 21318,
+      "language": "TypeScript",
+      "category": "infrastructure",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation.",
+      "homepage": null,
+      "latest_release": "v0.5.1",
+      "created_at": "2025-06-26T02:19:21Z",
+      "pushed_at": "2026-07-29T03:18:43Z",
+      "applicant": {
+        "x": "fanlvlgh",
+        "github": "fanlv",
+        "developer_id": "x:fanlvlgh"
+      }
+    },
+    {
+      "name": "Mikubill/sd-webui-controlnet",
+      "url": "https://github.com/Mikubill/sd-webui-controlnet",
+      "stars": 17852,
+      "language": "Python",
+      "category": "creative-tools",
+      "deepseek_native": false,
+      "harness_relevance": "medium",
+      "project_role": "non_owner_link",
+      "description": "WebUI extension for ControlNet",
+      "homepage": null,
+      "latest_release": null,
+      "created_at": "2023-02-12T16:26:27Z",
+      "pushed_at": "2024-08-12T13:06:00Z",
+      "applicant": {
+        "x": "bdsqlsz",
+        "github": "sdbds",
+        "developer_id": "x:bdsqlsz"
+      }
+    },
+    {
+      "name": "camel-ai/camel",
+      "url": "https://github.com/camel-ai/camel",
+      "stars": 17530,
+      "language": "Python",
+      "category": "agent-orchestration",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
+      "homepage": "https://docs.camel-ai.org/",
+      "latest_release": "v0.2.90",
+      "created_at": "2023-03-17T21:41:54Z",
+      "pushed_at": "2026-07-31T06:03:14Z",
+      "applicant": {
+        "x": "Puzhen_h0",
+        "github": null,
+        "developer_id": "x:Puzhen_h0"
+      }
+    },
+    {
+      "name": "browser-use/web-ui",
+      "url": "https://github.com/browser-use/web-ui",
+      "stars": 16257,
+      "language": "Python",
+      "category": "tooling-automation",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "🖥️ Run AI Agent in your browser.",
+      "homepage": null,
+      "latest_release": "v3.0.0",
+      "created_at": "2025-01-02T01:29:44Z",
+      "pushed_at": "2026-05-15T07:26:24Z",
+      "applicant": {
+        "x": "warmshao",
+        "github": null,
+        "developer_id": "x:warmshao"
+      }
+    },
+    {
+      "name": "eigent-ai/eigent",
+      "url": "https://github.com/eigent-ai/eigent",
+      "stars": 14720,
+      "language": "TypeScript",
+      "category": "coding-agent",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "Eigent: The Open Source Cowork Desktop - Local and Free Alternative to Claude Cowork and Codex",
+      "homepage": "https://www.eigent.ai",
+      "latest_release": "v1.0.2",
+      "created_at": "2025-07-29T15:56:02Z",
+      "pushed_at": "2026-08-01T07:11:38Z",
+      "applicant": {
+        "x": "Puzhen_h0",
+        "github": null,
+        "developer_id": "x:Puzhen_h0"
+      }
+    },
+    {
+      "name": "electerm/electerm",
+      "url": "https://github.com/electerm/electerm",
+      "stars": 14645,
+      "language": "JavaScript",
+      "category": "developer-tools",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "📻Terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Andr",
+      "homepage": "https://electerm.org",
+      "latest_release": "v3.15.186",
+      "created_at": "2017-10-07T09:54:11Z",
+      "pushed_at": "2026-08-03T03:52:57Z",
+      "applicant": {
+        "x": "zxdong",
+        "github": "electerm",
+        "developer_id": "x:zxdong"
+      }
+    },
+    {
+      "name": "YishenTu/claudian",
+      "url": "https://github.com/YishenTu/claudian",
+      "stars": 14504,
+      "language": "TypeScript",
+      "category": "agent-client",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "An Obsidian plugin that embeds Claude Code/Codex as an AI collaborator in your vault",
+      "homepage": null,
+      "latest_release": "2.0.43",
+      "created_at": "2025-12-05T17:58:26Z",
+      "pushed_at": "2026-08-03T02:54:12Z",
+      "applicant": {
+        "x": "Yishen_Tu",
+        "github": "YishenTu",
+        "developer_id": "x:Yishen_Tu"
+      }
+    },
+    {
+      "name": "web-infra-dev/midscene",
+      "url": "https://github.com/web-infra-dev/midscene",
+      "stars": 14469,
+      "language": "TypeScript",
+      "category": "infrastructure",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "AI-powered, vision-driven UI automation for every platform.",
+      "homepage": "https://midscenejs.com",
+      "latest_release": "v1.10.8",
+      "created_at": "2024-07-23T04:03:50Z",
+      "pushed_at": "2026-08-03T04:39:12Z",
+      "applicant": {
+        "x": "codingzx",
+        "github": "zhoushaw",
+        "developer_id": "x:codingzx"
+      }
+    },
+    {
+      "name": "plait-board/drawnix",
+      "url": "https://github.com/plait-board/drawnix",
+      "stars": 14367,
+      "language": "TypeScript",
+      "category": "creative-tools",
+      "deepseek_native": false,
+      "harness_relevance": "low_weak_tie",
+      "project_role": "org_repo_submitter",
+      "description": "开源白板工具（SaaS），一体化白板，包含思维导图、流程图、自由画等。All in one open-source whiteboard tool with mind, flowchart, freehand and etc.",
+      "homepage": "https://drawnix.com",
+      "latest_release": "v0.4.0",
+      "created_at": "2024-06-04T14:49:58Z",
+      "pushed_at": "2026-08-03T01:44:36Z",
+      "applicant": {
+        "x": "nightt5879",
+        "github": "nightt5879",
+        "developer_id": "x:nightt5879"
+      }
+    },
+    {
+      "name": "hangwin/mcp-chrome",
+      "url": "https://github.com/hangwin/mcp-chrome",
+      "stars": 12247,
+      "language": "TypeScript",
+      "category": "tooling-automation",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
+      "homepage": null,
+      "latest_release": "v1.0.0",
+      "created_at": "2025-06-09T09:07:06Z",
+      "pushed_at": "2026-01-06T13:05:39Z",
+      "applicant": {
+        "x": "hang49911102",
+        "github": "hangwin",
+        "developer_id": "x:hang49911102"
+      }
+    },
+    {
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "stars": 8611,
+      "language": "HTML",
+      "category": "skills",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "unknown",
+      "description": "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lif",
+      "homepage": "https://tt-a1i.github.io/archify/",
+      "latest_release": "v2.13.0",
+      "created_at": "2026-04-15T05:27:37Z",
+      "pushed_at": "2026-08-03T02:34:12Z",
+      "applicant": {
+        "x": "t20000622yy",
+        "github": null,
+        "developer_id": "x:t20000622yy"
+      }
+    },
+    {
+      "name": "yaoapp/yao",
+      "url": "https://github.com/yaoapp/yao",
+      "stars": 7555,
+      "language": "Go",
+      "category": "agent-client",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo_submitter",
+      "description": "✨ Build AI agents and web apps — with a single binary.",
+      "homepage": "https://yaoagents.com",
+      "latest_release": "v1.0.0-rc10",
+      "created_at": "2021-09-06T09:20:27Z",
+      "pushed_at": "2026-08-03T01:11:33Z",
+      "applicant": {
+        "x": "MaxYaoapp",
+        "github": "trheyi",
+        "developer_id": "x:MaxYaoapp"
+      }
+    },
+    {
+      "name": "l0o0/jasminum",
+      "url": "https://github.com/l0o0/jasminum",
+      "stars": 7115,
+      "language": "TypeScript",
+      "category": "research-tools",
+      "deepseek_native": false,
+      "harness_relevance": "medium",
+      "project_role": "likely_owner",
+      "description": "A Zotero add-on to retrive CNKI meta data. 一个简单的Zotero 插件，用于识别中",
+      "homepage": null,
+      "latest_release": "v1.1.37",
+      "created_at": "2020-06-16T14:34:00Z",
+      "pushed_at": "2026-06-03T16:44:23Z",
+      "applicant": {
+        "x": "linxzh",
+        "github": "l0o0",
+        "developer_id": "x:linxzh"
+      }
+    },
+    {
+      "name": "open-multi-agent/open-multi-agent",
+      "url": "https://github.com/open-multi-agent/open-multi-agent",
+      "stars": 6705,
+      "language": "TypeScript",
+      "category": "agent-orchestration",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "TypeScript AI agent orchestration framework with dynamic workflows. Describe the goal, not the graph: a coordinator plans the task DAG at runtime and runs it on any LLM (Claude, ChatGPT, Gemini, DeepSeek, or local models).",
+      "homepage": "https://open-multi-agent.com",
+      "latest_release": "v1.14.0",
+      "created_at": "2026-03-31T19:07:34Z",
+      "pushed_at": "2026-08-02T17:15:13Z",
+      "applicant": {
+        "x": "JackChen_x",
+        "github": "JackChen-me",
+        "developer_id": "x:JackChen_x"
+      }
+    },
+    {
+      "name": "crisxuan/bestjavaer",
+      "url": "https://github.com/crisxuan/bestjavaer",
+      "stars": 6615,
+      "language": "JavaScript",
+      "category": "agent-orchestration",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "unknown",
+      "description": "现在这个 repo 它已转型为 cxuan-ai-labs：一个普通开发者在 AI 时代的个人实验室，用来记录 AI 文章、工具资源、Agent 实验、模型观察、踩坑复盘，以及一些未必成熟但真实有趣的 AI 作品。旧 Java 内容已归档保留，新主线转向 AI。",
+      "homepage": "https://cxuan-labs.vercel.app",
+      "latest_release": null,
+      "created_at": "2020-06-03T21:31:03Z",
+      "pushed_at": "2026-07-28T12:37:41Z",
+      "applicant": {
+        "x": "criscxuan",
+        "github": null,
+        "developer_id": "x:criscxuan"
+      }
+    },
+    {
+      "name": "DerekYRC/mini-spring",
+      "url": "https://github.com/DerekYRC/mini-spring",
+      "stars": 6371,
+      "language": "Java",
+      "category": "coding-agent",
+      "deepseek_native": false,
+      "harness_relevance": "medium",
+      "project_role": "likely_owner",
+      "description": "mini-spring is a simplified version of the Spring framework that helps you quickly familiarize yourself with Spring source code and master Spring's core principles. It extracts Spring's core logic with extremely simplified code while preserving Spring's core functionality.",
+      "homepage": "https://github.com/DerekYRC/mini-spring",
+      "latest_release": "V5.0.0",
+      "created_at": "2020-11-17T11:59:18Z",
+      "pushed_at": "2026-07-03T09:30:21Z",
+      "applicant": {
+        "x": "PlanB4Freedom",
+        "github": "DerekYRC",
+        "developer_id": "x:PlanB4Freedom"
+      }
+    },
+    {
+      "name": "op7418/CodePilot",
+      "url": "https://github.com/op7418/CodePilot",
+      "stars": 6325,
+      "language": "TypeScript",
+      "category": "skills",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "A multi-model AI agent desktop client — connect any AI provider, extend with MCP & skills, control from your phone. Built with Electron + Next.js.",
+      "homepage": "https://www.codepilot.sh/",
+      "latest_release": "v0.64.0",
+      "created_at": "2026-02-06T12:38:55Z",
+      "pushed_at": "2026-08-02T16:32:34Z",
+      "applicant": {
+        "x": "op7418",
+        "github": "op7418",
+        "developer_id": "x:op7418"
+      }
+    },
+    {
+      "name": "tbphp/gpt-load",
+      "url": "https://github.com/tbphp/gpt-load",
+      "stars": 6260,
+      "language": "Go",
+      "category": "infrastructure",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "Multi-channel AI proxy with intelligent key rotation. 智能密钥轮询的多渠道 AI",
+      "homepage": "https://www.gpt-load.com",
+      "latest_release": "v1.4.9",
+      "created_at": "2025-06-06T16:04:32Z",
+      "pushed_at": "2026-08-03T03:13:03Z",
+      "applicant": {
+        "x": "tangb7420",
+        "github": "tbphp",
+        "developer_id": "x:tangb7420"
+      }
+    },
+    {
+      "name": "ThinkInAIXYZ/deepchat",
+      "url": "https://github.com/ThinkInAIXYZ/deepchat",
+      "stars": 6186,
+      "language": "TypeScript",
+      "category": "agent-client",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
+      "homepage": "https://deepchat.thinkinai.xyz/",
+      "latest_release": "v1.0.9",
+      "created_at": "2025-02-14T01:56:51Z",
+      "pushed_at": "2026-08-02T09:35:11Z",
+      "applicant": {
+        "x": "imwritingbugs",
+        "github": "zerob13",
+        "developer_id": "x:imwritingbugs"
+      }
+    },
+    {
+      "name": "drakeet/MultiType",
+      "url": "https://github.com/drakeet/MultiType",
+      "stars": 5759,
+      "language": "Kotlin",
+      "category": "other",
+      "deepseek_native": false,
+      "harness_relevance": "unclear",
+      "project_role": "likely_owner",
+      "description": "Flexible multiple types for Android RecyclerView.",
+      "homepage": null,
+      "latest_release": "4.3.0",
+      "created_at": "2016-08-03T12:55:32Z",
+      "pushed_at": "2022-08-28T04:51:44Z",
+      "applicant": {
+        "x": "hibikedoraki",
+        "github": "drakeet",
+        "developer_id": "x:hibikedoraki"
+      }
+    },
+    {
+      "name": "netease-youdao/LobsterAI",
+      "url": "https://github.com/netease-youdao/LobsterAI",
+      "stars": 5750,
+      "language": "TypeScript",
+      "category": "agent-workspace",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "non_owner_link",
+      "description": "Open-source, desktop-grade AI agent that gets real work done — data analysis, slides, docs, video & web research. Built on OpenClaw; runs tools on your real desktop and takes commands from your phone via WeChat, Feishu, DingTalk & Telegram.",
+      "homepage": "https://lobsterai.youdao.com",
+      "latest_release": "2026.7.29",
+      "created_at": "2026-02-12T09:56:20Z",
+      "pushed_at": "2026-08-03T04:16:27Z",
+      "applicant": {
+        "x": "fun000001",
+        "github": "fisherdaddy",
+        "developer_id": "x:fun000001"
+      }
+    },
+    {
+      "name": "liliMozi/openhanako",
+      "url": "https://github.com/liliMozi/openhanako",
+      "stars": 5706,
+      "language": "TypeScript",
+      "category": "agent-client",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "A personal AI agent with memory, personality, and autonomy.",
+      "homepage": null,
+      "latest_release": "v0.421.24",
+      "created_at": "2026-03-15T07:01:45Z",
+      "pushed_at": "2026-08-02T19:55:04Z",
+      "applicant": {
+        "x": "lilililiMozi",
+        "github": "liliMozi",
+        "developer_id": "x:lilililiMozi"
+      }
+    },
+    {
+      "name": "Mai-with-u/MaiBot",
+      "url": "https://github.com/Mai-with-u/MaiBot",
+      "stars": 5634,
+      "language": "Python",
+      "category": "agent-client",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo_submitter",
+      "description": "MaiSaka, an LLM-based intelligent agent, is a digital lifeform devoted to understanding you and interacting in the style of a real human. She does not pursue perfection, nor does she seek efficiency; instead, she values warmth, authenticity, and genuine connection.",
+      "homepage": "https://docs.mai-mai.org/",
+      "latest_release": "1.1.3",
+      "created_at": "2025-02-25T16:05:07Z",
+      "pushed_at": "2026-08-03T03:14:49Z",
+      "applicant": {
+        "x": "ColaSengok1755",
+        "github": "SengokuCola",
+        "developer_id": "x:ColaSengok1755"
+      }
+    },
+    {
+      "name": "KunAgent/Kun",
+      "url": "https://github.com/KunAgent/Kun",
+      "stars": 5615,
+      "language": "TypeScript",
+      "category": "agent-workspace",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "Local-first AI agent workspace for coding, writing, design, research, and automation --- o",
+      "homepage": "https://www.kun-agent.com",
+      "latest_release": "v0.2.34",
+      "created_at": "2026-05-21T13:22:06Z",
+      "pushed_at": "2026-08-02T17:56:40Z",
+      "applicant": {
+        "x": "zhongxingyuyes",
+        "github": "KunAgent",
+        "developer_id": "x:zhongxingyuyes"
+      }
+    },
+    {
+      "name": "mindcraft-bots/mindcraft",
+      "url": "https://github.com/mindcraft-bots/mindcraft",
+      "stars": 5593,
+      "language": "JavaScript",
+      "category": "security-governance",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo_submitter",
+      "description": "Minecraft AI with LLMs+Mineflayer",
+      "homepage": null,
+      "latest_release": "v0.1.4",
+      "created_at": "2023-08-16T06:39:59Z",
+      "pushed_at": "2026-06-10T14:58:17Z",
+      "applicant": {
+        "x": "xiaozhugeQY",
+        "github": "Ninot1Quyi",
+        "developer_id": "x:xiaozhugeQY"
+      }
+    },
+    {
+      "name": "looplj/axonhub",
+      "url": "https://github.com/looplj/axonhub",
+      "stars": 4854,
+      "language": "Go",
+      "category": "developer-tools",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing.",
+      "homepage": "https://axonhub.onrender.com/",
+      "latest_release": "v1.0.0-beta6",
+      "created_at": "2025-09-09T17:04:33Z",
+      "pushed_at": "2026-08-02T01:39:30Z",
+      "applicant": {
+        "x": "loop_lj",
+        "github": "looplj",
+        "developer_id": "x:loop_lj"
+      }
+    },
+    {
+      "name": "CJackHwang/ds2api",
+      "url": "https://github.com/CJackHwang/ds2api",
+      "stars": 4761,
+      "language": "Go",
+      "category": "infrastructure",
+      "deepseek_native": true,
+      "harness_relevance": "medium",
+      "project_role": "likely_owner",
+      "description": "DeepSeek-Compatible Middleware Interface: A technical exploration project in Go, focusing on high-concurrency protocol adaptation. It serves as a reference implementation for converting diverse web protocols into standardized formats.",
+      "homepage": "https://linux.do/u/cjackhwang",
+      "latest_release": "v4.6.1",
+      "created_at": "2026-01-21T15:14:40Z",
+      "pushed_at": "2026-05-10T15:33:52Z",
+      "applicant": {
+        "x": "tetr5354",
+        "github": "CJackHwang",
+        "developer_id": "x:tetr5354"
+      }
+    },
+    {
+      "name": "l0o0/translators_CN",
+      "url": "https://github.com/l0o0/translators_CN",
+      "stars": 4698,
+      "language": "JavaScript",
+      "category": "research-tools",
+      "deepseek_native": false,
+      "harness_relevance": "medium",
+      "project_role": "likely_owner",
+      "description": "Zotero translator中文网页抓取翻译器🎉This is Zotero translators for Chinese Sit",
+      "homepage": null,
+      "latest_release": null,
+      "created_at": "2019-11-21T06:13:09Z",
+      "pushed_at": "2026-07-10T05:30:33Z",
+      "applicant": {
+        "x": "linxzh",
+        "github": "l0o0",
+        "developer_id": "x:linxzh"
+      }
+    },
+    {
+      "name": "MaaXYZ/MaaFramework",
+      "url": "https://github.com/MaaXYZ/MaaFramework",
+      "stars": 4574,
+      "language": "C++",
+      "category": "tooling-automation",
+      "deepseek_native": false,
+      "harness_relevance": "unclear",
+      "project_role": "org_repo",
+      "description": "基于图像识别的自动化黑盒测试框架 | An automation black-box testing framework based on image recognition",
+      "homepage": "https://maafw.com",
+      "latest_release": "v5.12.3",
+      "created_at": "2023-04-24T14:50:25Z",
+      "pushed_at": "2026-08-02T23:21:18Z",
+      "applicant": {
+        "x": "Winds_Land",
+        "github": "Windsland52",
+        "developer_id": "x:Winds_Land"
+      }
+    },
+    {
+      "name": "ZSeven-W/openpencil",
+      "url": "https://github.com/ZSeven-W/openpencil",
+      "stars": 4557,
+      "language": "Rust",
+      "category": "creative-tools",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo_submitter",
+      "description": "The world's first open-source AI-native vector design tool and the first to feature concur",
+      "homepage": "https://op.zseven.tech",
+      "latest_release": null,
+      "created_at": "2026-02-17T10:51:46Z",
+      "pushed_at": "2026-08-03T02:12:40Z",
+      "applicant": {
+        "x": "FiniYang",
+        "github": "finiking",
+        "developer_id": "x:FiniYang"
+      }
+    },
+    {
+      "name": "binaricat/Netcatty",
+      "url": "https://github.com/binaricat/Netcatty",
+      "stars": 4536,
+      "language": "TypeScript",
+      "category": "developer-tools",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "SSH workspace, SFTP, and terminals in one",
+      "homepage": "https://netcatty.app",
+      "latest_release": "v1.1.75",
+      "created_at": "2025-12-06T19:22:10Z",
+      "pushed_at": "2026-08-03T04:35:43Z",
+      "applicant": {
+        "x": "binaricat",
+        "github": "binaricat",
+        "developer_id": "x:binaricat"
+      }
+    },
+    {
+      "name": "phodal/auto-dev",
+      "url": "https://github.com/phodal/auto-dev",
+      "stars": 4521,
+      "language": "Kotlin",
+      "category": "agent-orchestration",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "🧙‍AutoDev: the AI-native Multi-Agent development platform built on Kotlin Multiplatform, covering all 7 phases of SDLC.",
+      "homepage": "https://ide.unitmesh.cc/",
+      "latest_release": "compose-v3.0.0-alpha5",
+      "created_at": "2023-04-14T13:46:07Z",
+      "pushed_at": "2026-06-24T00:18:43Z",
+      "applicant": {
+        "x": "phodal_huang",
+        "github": "phodal",
+        "developer_id": "x:phodal_huang"
+      }
+    },
+    {
+      "name": "oomol-lab/open-connector",
+      "url": "https://github.com/oomol-lab/open-connector",
+      "stars": 4131,
+      "language": "TypeScript",
+      "category": "tooling-automation",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "Open-source auth gateway connecting 1000+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
+      "homepage": "https://oomol.com",
+      "latest_release": "v1.3.4",
+      "created_at": "2026-06-29T10:49:36Z",
+      "pushed_at": "2026-08-03T04:18:45Z",
+      "applicant": {
+        "x": "OomolShaun",
+        "github": "alwaysmavs",
+        "developer_id": "x:OomolShaun"
+      }
+    },
+    {
+      "name": "nextlevelbuilder/goclaw",
+      "url": "https://github.com/nextlevelbuilder/goclaw",
+      "stars": 3501,
+      "language": "Go",
+      "category": "agent-harness",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo_submitter",
+      "description": "GoClaw - GoClaw is OpenClaw rebuilt in Go --- with multi-tenant isolation, 5-layer securit",
+      "homepage": "https://goclaw.sh",
+      "latest_release": "v3.14.0",
+      "created_at": "2026-02-22T07:26:36Z",
+      "pushed_at": "2026-08-02T07:09:36Z",
+      "applicant": {
+        "x": "thieunguyen_it",
+        "github": "thieung",
+        "developer_id": "x:thieunguyen_it"
+      }
+    },
+    {
+      "name": "EverMind-AI/Raven",
+      "url": "https://github.com/EverMind-AI/Raven",
+      "stars": 3480,
+      "language": "Python",
+      "category": "memory-context",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "The memory-first, self-improving agent harness built on EverOS, with MiroThinker-powered deep research and reasoning.",
+      "homepage": "https://raven.evermind.ai",
+      "latest_release": "v0.1.10",
+      "created_at": "2026-05-21T08:45:07Z",
+      "pushed_at": "2026-08-03T03:33:52Z",
+      "applicant": {
+        "x": "Yangtze_Seventh",
+        "github": "EverMind-AI",
+        "developer_id": "x:Yangtze_Seventh"
+      }
+    },
+    {
+      "name": "xingkongliang/skills-manager",
+      "url": "https://github.com/xingkongliang/skills-manager",
+      "stars": 3469,
+      "language": "Rust",
+      "category": "skills",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "unknown",
+      "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 15+ coding",
+      "homepage": null,
+      "latest_release": "v1.28.3",
+      "created_at": "2026-03-02T00:38:18Z",
+      "pushed_at": "2026-07-14T19:11:32Z",
+      "applicant": {
+        "x": "JayTL00",
+        "github": null,
+        "developer_id": "x:JayTL00"
+      }
+    },
+    {
+      "name": "strukto-ai/mirage",
+      "url": "https://github.com/strukto-ai/mirage",
+      "stars": 3377,
+      "language": "TypeScript",
+      "category": "memory-context",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo_submitter",
+      "description": "The World's First Unified Virtual Filesystem For AI Agents",
+      "homepage": "https://www.strukto.ai/mirage",
+      "latest_release": "v0.0.4",
+      "created_at": "2026-05-06T17:00:48Z",
+      "pushed_at": "2026-08-03T05:32:09Z",
+      "applicant": {
+        "x": "zechengzh",
+        "github": "zechengz",
+        "developer_id": "x:zechengzh"
+      }
+    },
+    {
+      "name": "VectifyAI/OpenKB",
+      "url": "https://github.com/VectifyAI/OpenKB",
+      "stars": 3241,
+      "language": "Python",
+      "category": "memory-context",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo_submitter",
+      "description": "OpenKB: Open LLM Knowledge Base",
+      "homepage": "https://pageindex.ai",
+      "latest_release": "v0.4.5",
+      "created_at": "2026-04-04T12:26:04Z",
+      "pushed_at": "2026-07-22T03:45:16Z",
+      "applicant": {
+        "x": "Benda95787",
+        "github": "KylinMountain",
+        "developer_id": "x:Benda95787"
+      }
+    },
+    {
+      "name": "XiaoMi/xiaomi-miloco",
+      "url": "https://github.com/XiaoMi/xiaomi-miloco",
+      "stars": 3184,
+      "language": "Python",
+      "category": "memory-context",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "Xiaomi Miloco",
+      "homepage": null,
+      "latest_release": "v2026.7.17",
+      "created_at": "2025-11-06T13:01:59Z",
+      "pushed_at": "2026-08-03T02:46:44Z",
+      "applicant": {
+        "x": "kisonlee",
+        "github": "lixiangnlp",
+        "developer_id": "x:kisonlee"
+      }
+    },
+    {
+      "name": "jihe520/MathModelAgent",
+      "url": "https://github.com/jihe520/MathModelAgent",
+      "stars": 3126,
+      "language": "Python",
+      "category": "skills",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "unknown",
+      "description": "🤖📐专为数学建模设计的 Agent & skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission.",
+      "homepage": "https://mathmodel.top/home",
+      "latest_release": "v0.0.1",
+      "created_at": "2025-01-30T14:02:20Z",
+      "pushed_at": "2026-07-20T02:31:33Z",
+      "applicant": {
+        "x": "EqbymCi",
+        "github": null,
+        "developer_id": "x:EqbymCi"
+      }
+    },
+    {
+      "name": "OpenMinis/OpenMinis",
+      "url": "https://github.com/OpenMinis/OpenMinis",
+      "stars": 3032,
+      "language": "Swift",
+      "category": "agent-client",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "OpenMinis --- The AI Agent app across platforms. Fully free and open source.",
+      "homepage": "https://openminis.app",
+      "latest_release": null,
+      "created_at": "2026-04-25T14:35:18Z",
+      "pushed_at": "2026-08-01T12:28:20Z",
+      "applicant": {
+        "x": "wsvn53",
+        "github": "OpenMinis",
+        "developer_id": "x:wsvn53"
+      }
+    },
+    {
+      "name": "teaql/teaql-agent-kit",
+      "url": "https://github.com/teaql/teaql-agent-kit",
+      "stars": 2803,
+      "language": null,
+      "category": "agent-harness",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "A model-mediated harness for reliable agentic software development.",
+      "homepage": "https://teaql.io",
+      "latest_release": "v2.0.0",
+      "created_at": "2018-12-17T18:07:12Z",
+      "pushed_at": "2026-08-02T08:24:52Z",
+      "applicant": {
+        "x": "teaqlio",
+        "github": "teaql",
+        "developer_id": "x:teaqlio"
+      }
+    },
+    {
+      "name": "BannyLon/DifyAIA",
+      "url": "https://github.com/BannyLon/DifyAIA",
+      "stars": 2624,
+      "language": "HTML",
+      "category": "tooling-automation",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "基于Dify自主创建的AI应用DSL工作流，你可以免费获取，无论是出于个人需求还是学习目的，它都能为您开启一段充满无限可能的智能之旅。",
+      "homepage": null,
+      "latest_release": null,
+      "created_at": "2024-10-14T09:44:12Z",
+      "pushed_at": "2026-07-13T03:14:32Z",
+      "applicant": {
+        "x": "NpieAI",
+        "github": "BannyLon",
+        "developer_id": "x:NpieAI"
+      }
+    },
+    {
+      "name": "metatool-ai/metamcp",
+      "url": "https://github.com/metatool-ai/metamcp",
+      "stars": 2575,
+      "language": "TypeScript",
+      "category": "agent-orchestration",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo_submitter",
+      "description": "MCP Aggregator, Orchestrator, Middleware, Gateway in one docker",
+      "homepage": "https://docs.metamcp.com",
+      "latest_release": "v2.4.22",
+      "created_at": "2025-01-22T11:58:52Z",
+      "pushed_at": "2026-06-22T16:50:50Z",
+      "applicant": {
+        "x": "0xeddiezhu",
+        "github": "0xeddiezhu",
+        "developer_id": "x:0xeddiezhu"
+      }
+    },
+    {
+      "name": "heshengtao/super-agent-party",
+      "url": "https://github.com/heshengtao/super-agent-party",
+      "stars": 2543,
+      "language": "JavaScript",
+      "category": "agent-harness",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "unknown",
+      "description": "⭐ All-in-one AI companion! Super Agent Party = Self hosted neuro sama + openclaw! ⭐ 全能AI伴侣！超级智能体派对 = 自托管neuro sama + openclaw!",
+      "homepage": "https://www.agentparty.top",
+      "latest_release": "v0.4.2",
+      "created_at": "2025-03-08T15:31:51Z",
+      "pushed_at": "2026-08-01T15:55:06Z",
+      "applicant": {
+        "x": "AILM32442",
+        "github": null,
+        "developer_id": "x:AILM32442"
+      }
+    },
+    {
+      "name": "spring-ai-alibaba/DataAgent",
+      "url": "https://github.com/spring-ai-alibaba/DataAgent",
+      "stars": 2390,
+      "language": "Java",
+      "category": "domain-application",
+      "deepseek_native": true,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "Spring AI Alibaba DataAgent",
+      "homepage": null,
+      "latest_release": "1.0.0-rc7",
+      "created_at": "2025-09-12T09:29:55Z",
+      "pushed_at": "2026-07-29T15:44:52Z",
+      "applicant": {
+        "x": "Mengnankk1",
+        "github": "mengnankkkk",
+        "developer_id": "x:Mengnankk1"
+      }
+    },
+    {
+      "name": "kubeovn/kube-ovn",
+      "url": "https://github.com/kubeovn/kube-ovn",
+      "stars": 2361,
+      "language": "Go",
+      "category": "security-governance",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "A Bridge between SDN and Cloud Native (Project under CNCF)",
+      "homepage": "https://kube-ovn.io",
+      "latest_release": "v1.16.2",
+      "created_at": "2019-03-22T04:02:14Z",
+      "pushed_at": "2026-08-02T12:34:51Z",
+      "applicant": {
+        "x": "liumengxinfly",
+        "github": null,
+        "developer_id": "x:liumengxinfly"
+      }
+    },
+    {
+      "name": "oiov/wr.do",
+      "url": "https://github.com/oiov/wr.do",
+      "stars": 2271,
+      "language": "TypeScript",
+      "category": "coding-agent",
+      "deepseek_native": false,
+      "harness_relevance": "medium",
+      "project_role": "unknown",
+      "description": "一站式域名服务平台，集成短链生成、无限域名邮箱、文件存储和子域名管理，带有管理员面板，支持自部署",
+      "homepage": "https://like.do",
+      "latest_release": "v1.1.7",
+      "created_at": "2024-07-26T14:06:39Z",
+      "pushed_at": "2026-06-04T05:10:53Z",
+      "applicant": {
+        "x": "yesmoree",
+        "github": null,
+        "developer_id": "x:yesmoree"
+      }
+    },
+    {
+      "name": "lioensky/VCPToolBox",
+      "url": "https://github.com/lioensky/VCPToolBox",
+      "stars": 2226,
+      "language": "JavaScript",
+      "category": "memory-context",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "VCP 部署在 AI 模型 API 与前端应用之间，是面向AGI OS开发和探索的工业级基建示范项目。通过统一指令协议、多层级持久化记忆、分布式插件引擎及多 Agent 协作框架，将原本“无状态、无记忆、无工具调用能力”的大语言模型，彻底改造成拥有永久自我意识、物理世界操作权及群体协作智能的完整智能体系统。",
+      "homepage": "https://www.vcptoolbox.com",
+      "latest_release": "VCP安装包",
+      "created_at": "2025-05-12T13:51:06Z",
+      "pushed_at": "2026-08-02T23:07:20Z",
+      "applicant": {
+        "x": "Lionskyeons",
+        "github": "lioensky",
+        "developer_id": "x:Lionskyeons"
+      }
+    },
+    {
+      "name": "org2AI/ORG2",
+      "url": "https://github.com/org2AI/ORG2",
+      "stars": 2181,
+      "language": "TypeScript",
+      "category": "agent-harness",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "System of record for how agents build software: Built-in rust harness & 20+ CLIs.",
+      "homepage": null,
+      "latest_release": "v1.2.3",
+      "created_at": "2026-06-01T12:52:57Z",
+      "pushed_at": "2026-08-03T05:38:45Z",
+      "applicant": {
+        "x": "HOUYI_99",
+        "github": null,
+        "developer_id": "x:HOUYI_99"
+      }
+    },
+    {
+      "name": "openakita/openakita",
+      "url": "https://github.com/openakita/openakita",
+      "stars": 1895,
+      "language": "Python",
+      "category": "agent-harness",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "An open-source AI assistant framework with skills and agent architecture",
+      "homepage": "http://openakita.ai",
+      "latest_release": "v1.27.33",
+      "created_at": "2026-01-30T17:36:05Z",
+      "pushed_at": "2026-08-03T02:25:09Z",
+      "applicant": {
+        "x": "zacon365",
+        "github": "openakita",
+        "developer_id": "x:zacon365"
+      }
+    },
+    {
+      "name": "proma-ai/Proma",
+      "url": "https://github.com/proma-ai/Proma",
+      "stars": 1881,
+      "language": "TypeScript",
+      "category": "tooling-automation",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "Proma brings a seamless general-purpose Agent experience to your workflow. Built for 100× professionals and the proactive Agent era, it supports Claude and Pi runtimes, Feishu group chats, and any LLM provider.",
+      "homepage": "https://proma.cool/download",
+      "latest_release": "v0.16.8",
+      "created_at": "2026-01-31T06:26:28Z",
+      "pushed_at": "2026-08-03T05:09:14Z",
+      "applicant": {
+        "x": "ErlichLiu",
+        "github": "ErlichLiu",
+        "developer_id": "x:ErlichLiu"
+      }
+    },
+    {
+      "name": "yologdev/yoyo-evolve",
+      "url": "https://github.com/yologdev/yoyo-evolve",
+      "stars": 1851,
+      "language": "Rust",
+      "category": "agent-harness",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "unknown",
+      "description": "A coding agent that evolves its own source, in public --- 200 lines of Rust on day one, ev",
+      "homepage": "https://yoyo.yolog.dev",
+      "latest_release": "v0.1.16",
+      "created_at": "2026-03-01T00:25:19Z",
+      "pushed_at": "2026-08-03T03:17:37Z",
+      "applicant": {
+        "x": "yuanhao",
+        "github": null,
+        "developer_id": "x:yuanhao"
+      }
+    },
+    {
+      "name": "benchflow-ai/skillsbench",
+      "url": "https://github.com/benchflow-ai/skillsbench",
+      "stars": 1622,
+      "language": "PDDL",
+      "category": "research-evaluation",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "SkillsBench evaluates how well skills work and how effective agents are at using them.",
+      "homepage": "https://www.skillsbench.ai",
+      "latest_release": "v1.1",
+      "created_at": "2025-12-29T05:04:57Z",
+      "pushed_at": "2026-07-23T19:09:35Z",
+      "applicant": {
+        "x": "xdotli",
+        "github": "benchflow-ai",
+        "developer_id": "x:xdotli"
+      }
+    },
+    {
+      "name": "skyllwt/AutoSci",
+      "url": "https://github.com/skyllwt/AutoSci",
+      "stars": 1599,
+      "language": "Python",
+      "category": "research-evaluation",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "Karpathy's LLM-Wiki vision, fully realized --- wiki-centric full-lifecycle AI research pla",
+      "homepage": null,
+      "latest_release": null,
+      "created_at": "2026-04-09T14:10:46Z",
+      "pushed_at": "2026-07-30T12:12:49Z",
+      "applicant": {
+        "x": "Corin1572512",
+        "github": "skyllwt",
+        "developer_id": "x:Corin1572512"
+      }
+    },
+    {
+      "name": "tddworks/baguette",
+      "url": "https://github.com/tddworks/baguette",
+      "stars": 1596,
+      "language": "Swift",
+      "category": "tooling-automation",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "Headless control for Apple's Simulators --- taps, swipes, multi-finger gestures, 60 fps s",
+      "homepage": "https://tddworks.github.io/baguette/",
+      "latest_release": "v0.1.88",
+      "created_at": "2026-05-01T08:14:13Z",
+      "pushed_at": "2026-08-01T17:33:00Z",
+      "applicant": {
+        "x": "itshanrw",
+        "github": "tddworks",
+        "developer_id": "x:itshanrw"
+      }
+    },
+    {
+      "name": "DeadWaveWave/opencove",
+      "url": "https://github.com/DeadWaveWave/opencove",
+      "stars": 1550,
+      "language": "TypeScript",
+      "category": "coding-agent",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "Your infinite canvas workspace for agents, tasks, knowledge, and research. An infinite canvas for Claude Code, Codex, terminals, tasks, and notes.",
+      "homepage": null,
+      "latest_release": "v0.2.0",
+      "created_at": "2026-03-09T11:56:55Z",
+      "pushed_at": "2026-08-01T01:34:21Z",
+      "applicant": {
+        "x": "DeadWaveWave",
+        "github": "DeadWaveWave",
+        "developer_id": "x:DeadWaveWave"
+      }
+    },
+    {
+      "name": "kenryu42/cc-safety-net",
+      "url": "https://github.com/kenryu42/cc-safety-net",
+      "stars": 1466,
+      "language": "TypeScript",
+      "category": "coding-agent",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "A coding agent CLI hook that acts as a safety net, catching destructive git and filesystem commands and secret file access before they execute. Supports Claude Code, Codex, Gemini CLI, Copilot CLI, Antigravity CLI, Kimi Code, OpenCode, Pi, Cursor, and Amp Code.",
+      "homepage": "https://ccsafetynet.com",
+      "latest_release": "v1.0.6",
+      "created_at": "2025-12-25T17:52:57Z",
+      "pushed_at": "2026-07-31T10:49:41Z",
+      "applicant": {
+        "x": "kenryu42",
+        "github": "kenryu42",
+        "developer_id": "x:kenryu42"
+      }
+    },
+    {
+      "name": "myshell-ai/AIlice",
+      "url": "https://github.com/myshell-ai/AIlice",
+      "stars": 1413,
+      "language": "Python",
+      "category": "tooling-automation",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "AIlice is a fully autonomous, general-purpose AI agent.",
+      "homepage": null,
+      "latest_release": null,
+      "created_at": "2023-10-16T01:51:14Z",
+      "pushed_at": "2025-08-18T03:24:03Z",
+      "applicant": {
+        "x": "feynmion",
+        "github": "myshell-ai",
+        "developer_id": "x:feynmion"
+      }
+    },
+    {
+      "name": "GCWing/BitFun",
+      "url": "https://github.com/GCWing/BitFun",
+      "stars": 1397,
+      "language": "Rust",
+      "category": "agent-workspace",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "BitFun is a desktop-grade Agent runtimeand a ready-to-use suite of desktop Agent applicati",
+      "homepage": "https://openbitfun.com/",
+      "latest_release": "v0.2.15",
+      "created_at": "2026-02-02T09:52:10Z",
+      "pushed_at": "2026-08-03T03:33:33Z",
+      "applicant": {
+        "x": "CWing_Gyu",
+        "github": "GCWing",
+        "developer_id": "x:CWing_Gyu"
+      }
+    },
+    {
+      "name": "nianhua99/PandoraHelper",
+      "url": "https://github.com/nianhua99/PandoraHelper",
+      "stars": 1354,
+      "language": "TypeScript",
+      "category": "other",
+      "deepseek_native": false,
+      "harness_relevance": "medium",
+      "project_role": "likely_owner",
+      "description": "使用 PandoraHelper 轻松和你的小伙伴共享 ChatGPT Plus/Claude Pro 服务！",
+      "homepage": "https://wiki.oai2b.com",
+      "latest_release": "v1.3.5",
+      "created_at": "2023-12-18T13:18:50Z",
+      "pushed_at": "2025-07-01T06:45:32Z",
+      "applicant": {
+        "x": "asdfgad335948",
+        "github": "nianhua99",
+        "developer_id": "x:asdfgad335948"
+      }
+    },
+    {
+      "name": "poco-ai/poco-claw",
+      "url": "https://github.com/poco-ai/poco-claw",
+      "stars": 1343,
+      "language": "Python",
+      "category": "agent-harness",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "org_repo",
+      "description": "A more beautiful and easier-to-use alternative to OpenClaw. It features a nicer Web UI, bu",
+      "homepage": "https://poco-docs.vercel.app/",
+      "latest_release": "0.5.7",
+      "created_at": "2026-01-08T10:48:17Z",
+      "pushed_at": "2026-06-18T02:32:30Z",
+      "applicant": {
+        "x": "qychen2001",
+        "github": "qychen2001",
+        "developer_id": "x:qychen2001"
+      }
+    },
+    {
+      "name": "Lapis0x0/obsidian-yolo",
+      "url": "https://github.com/Lapis0x0/obsidian-yolo",
+      "stars": 1288,
+      "language": "TypeScript",
+      "category": "agent-workspace",
+      "deepseek_native": false,
+      "harness_relevance": "high",
+      "project_role": "likely_owner",
+      "description": "Agent-native AI assistant — chat, write, learning, all in one.",
+      "homepage": null,
+      "latest_release": "1.6.4.1",
+      "created_at": "2025-06-02T20:00:54Z",
+      "pushed_at": "2026-08-03T05:27:31Z",
+      "applicant": {
+        "x": "lapis0x065612",
+        "github": "Lapis0x0",
+        "developer_id": "x:lapis0x065612"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# 本站为静态档案展示；权威数据在 GitHub 仓库
