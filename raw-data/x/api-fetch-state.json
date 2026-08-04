@@ -1,8 +1,12 @@
 {
-  "started": "2026-08-03T05:08:55.483Z",
-  "finished": "2026-08-03T05:09:17.664Z",
+  "started": "2026-08-04T15:35:44.738Z",
+  "finished": "2026-08-04T15:35:50.105Z",
+  "mode": "incremental",
   "query": "conversation_id:2083519855203078320 -is:retweet",
-  "pages": 12,
-  "count": 1081,
+  "since_id": "2084142506116296753",
+  "start_time": null,
+  "pages": 3,
+  "count": 247,
+  "local_max_id_before": "2084142506116296753",
   "out": "raw-data/x/replies-import.json"
 }

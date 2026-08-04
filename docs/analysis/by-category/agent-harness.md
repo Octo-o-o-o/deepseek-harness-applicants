@@ -1,6 +1,6 @@
 # agent-harness
 
-共 **130** 个不重复仓库。
+共 **139** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [yologdev/yoyo-evolve](https://github.com/yologdev/yoyo-evolve) | 1851 | Rust | @yuanhao | 未知 | 高 | 2026-03-01 | 2026-08-03 |
 | [poco-ai/poco-claw](https://github.com/poco-ai/poco-claw) | 1343 | Python | @qychen2001 | 组织仓库 | 高 | 2026-01-08 | 2026-06-18 |
 | [Cai-aa/CAE-Agent-Hub](https://github.com/Cai-aa/CAE-Agent-Hub) | 667 | Python | @GoGoFly23 | 疑似作者 | 高 | 2026-04-27 | 2026-08-02 |
+| [datagallery-lab/datafoundry](https://github.com/datagallery-lab/datafoundry) | 601 | TypeScript | @iancaooo | 组织仓库提交者 | 高 | 2026-06-18 | 2026-08-04 |
 | [SII-Holos/synergy](https://github.com/SII-Holos/synergy) | 529 | TypeScript | @Marzich1744 | 组织仓库 | 高 | 2026-03-27 | 2026-08-03 |
 | [kachofugetsu09/akashic-agent](https://github.com/kachofugetsu09/akashic-agent) | 467 | Python | @kcfg258 | 未知 | 高 | 2026-03-04 | 2026-08-03 |
 | [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) | 270 | TypeScript | @code_hiyouga | 组织仓库提交者 | 高 | 2026-07-19 | 2026-08-03 |
@@ -42,6 +43,7 @@
 | [lispking/ferrum-bot](https://github.com/lispking/ferrum-bot) | 24 | Rust | @lispking | 未知 | 高 | 2026-02-09 | 2026-02-10 |
 | [greatwallisme/juncture](https://github.com/greatwallisme/juncture) | 23 | Rust | @greatwallisme | 非作者链接 | 高 | 2026-06-02 | 2026-07-30 |
 | [Nanki-nn/axon](https://github.com/Nanki-nn/axon) | 23 | TypeScript | @jiangna37206302 | 疑似作者 | 高 | 2026-05-24 | 2026-07-14 |
+| [Octo-o-o-o/deepseek-harness-applicants](https://github.com/Octo-o-o-o/deepseek-harness-applicants) | 23 | JavaScript | @yyyyyyyyxi | 未知 | 高 | 2026-08-03 | 2026-08-03 |
 | [ldclabs/anda-bot](https://github.com/ldclabs/anda-bot) | 22 | Rust | @xzensh | 组织仓库 | 高 | 2026-04-27 | 2026-08-01 |
 | [project-epb/SILI-agent](https://github.com/project-epb/SILI-agent) | 21 | TypeScript | @XiaoYuJunDesu | 组织仓库 | 高 | 2022-08-06 | 2026-07-20 |
 | [myc0576/SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) | 19 | Python | @myc0576 | 疑似作者 | 高 | 2026-06-25 | 2026-07-30 |
@@ -50,7 +52,7 @@
 | [aulafy/r](https://github.com/aulafy/r) | 14 | Python | @learntouseai | 疑似作者 | 高 | 2025-12-14 | 2026-06-17 |
 | [JohnnyZ93/pi-agent-studio](https://github.com/JohnnyZ93/pi-agent-studio) | 14 | TypeScript | @qiang0615974425 | Fork | 高 | 2026-06-11 | 2026-08-02 |
 | [MoveCloudROY/ecs-agent](https://github.com/MoveCloudROY/ecs-agent) | 13 | Python | @CitrusME1 | 疑似作者 | 高 | 2026-02-24 | 2026-07-27 |
-| [FTShare-Lab/agent-claim-network](https://github.com/FTShare-Lab/agent-claim-network) | 13 | Rust | @jtx_ai | 组织仓库 | 高 | 2026-07-31 | 2026-07-31 |
+| [FTShare-Lab/agent-claim-network](https://github.com/FTShare-Lab/agent-claim-network) | 13 | Rust | @jtx_ai | 组织仓库提交者 | 高 | 2026-07-31 | 2026-07-31 |
 | [DLYZZT/bash-agent](https://github.com/DLYZZT/bash-agent) | 12 | Python | @dlyzzt | 未知 | 高 | 2025-10-26 | 2025-10-31 |
 | [simple-agent-lab/simple-long-horizon-agent](https://github.com/simple-agent-lab/simple-long-horizon-agent) | 11 | Python | @SiyuYeAndy | 组织仓库 | 高 | 2026-05-10 | 2026-07-31 |
 | [MaloneTalk/DataAgent](https://github.com/MaloneTalk/DataAgent) | 10 | Java | @Mengnankk1 | 组织仓库 | 高 | 2026-04-29 | 2026-08-02 |
@@ -58,6 +60,7 @@
 | [balaenis/pi-toolset](https://github.com/balaenis/pi-toolset) | 9 | TypeScript | @ilihziac | 组织仓库提交者 | 高 | 2026-06-21 | 2026-08-02 |
 | [openduo/duoduo](https://github.com/openduo/duoduo) | 9 | HTML | @openduoai | 组织仓库 | 高 | 2026-03-05 | 2026-07-28 |
 | [eloklam/oh-my-hermes-agent](https://github.com/eloklam/oh-my-hermes-agent) | 8 | — | @elok_lam | 疑似作者 | 高 | 2026-05-10 | 2026-05-28 |
+| [gyc567/AutoHarness](https://github.com/gyc567/AutoHarness) | 8 | Rust | @EricBlock2100 | 未知 | 高 | 2026-03-21 | 2026-08-04 |
 | [Kosthi/kddcup2026-dataagents](https://github.com/Kosthi/kddcup2026-dataagents) | 8 | Python | @Koschei_Real | 疑似作者 | 高 | 2026-07-16 | 2026-07-21 |
 | [Atmeplz/easymc-server-agent](https://github.com/Atmeplz/easymc-server-agent) | 6 | JavaScript | @inorg_acid | 疑似作者 | 高 | 2026-07-03 | 2026-07-28 |
 | [nieao/harness](https://github.com/nieao/harness) | 5 | TypeScript | @nieao1 | 疑似作者 | 高 | 2026-05-29 | 2026-05-29 |
@@ -105,8 +108,10 @@
 | [WeiSuanDi/EvoPi](https://github.com/WeiSuanDi/EvoPi) | 1 | Python | @RuotianZhu | 未知 | 高 | 2026-07-22 | 2026-07-30 |
 | [Slipstream-Max/DwoAgent](https://github.com/Slipstream-Max/DwoAgent) | 1 | Rust | @slipstream233 | 疑似作者 | 高 | 2026-06-05 | 2026-08-03 |
 | [gobing-ai/spur](https://github.com/gobing-ai/spur) | 1 | TypeScript | @tangmian | 疑似作者 | 高 | 2026-06-03 | 2026-08-03 |
+| [hilt21/Adaptive-Harness](https://github.com/hilt21/Adaptive-Harness) | 1 | Python | @Toby_Elk | 未知 | 高 | 2026-07-16 | 2026-07-31 |
 | [Winsaney/brainstorming](https://github.com/Winsaney/brainstorming) | 1 | JavaScript | @wainsaney1 | 未知 | 高 | 2026-04-09 | 2026-08-02 |
 | [xxf-ai/RecHarness](https://github.com/xxf-ai/RecHarness) | 1 | Python | @xxf_ai | 疑似作者 | 高 | 2026-06-15 | 2026-06-15 |
+| [Daemonyn/twin-team-harness](https://github.com/Daemonyn/twin-team-harness) | 1 | Python | @YDaemon38722 | 未知 | 高 | 2026-08-03 | 2026-08-03 |
 | [Linjiangxian0203/deepagent](https://github.com/Linjiangxian0203/deepagent) | 1 | Python | @zhangJoe21559 | 疑似作者 | 高 | 2026-05-23 | 2026-08-01 |
 | [zhourui392/agent-langchain4j](https://github.com/zhourui392/agent-langchain4j) | 1 | Java | @zhourui0125 | 疑似作者 | 高 | 2026-05-17 | 2026-07-30 |
 | [Andy8647/pi-starline](https://github.com/Andy8647/pi-starline) | 0 | TypeScript | @Andy8647L | Fork | 中 | 2026-07-27 | 2026-07-30 |
@@ -115,9 +120,11 @@
 | [cc-agi/sentinel-os](https://github.com/cc-agi/sentinel-os) | 0 | TypeScript | @datong282 | 疑似作者 | 高 | 2026-07-20 | 2026-08-02 |
 | [problaems/PowerChat](https://github.com/problaems/PowerChat) | 0 | C# | @DODO02806602 | 疑似作者 | 高 | 2026-08-01 | 2026-08-01 |
 | [Drinkwater0922/workhorse-ai](https://github.com/Drinkwater0922/workhorse-ai) | 0 | Python | @drinkwater0718 | 疑似作者 | 高 | 2026-08-02 | 2026-08-02 |
+| [fanfan520zzq/hard-dsp-harness](https://github.com/fanfan520zzq/hard-dsp-harness) | 0 | Python | @fyinganyi | 疑似作者 | 高 | 2026-08-03 | 2026-08-03 |
 | [g023/g023code](https://github.com/g023/g023code) | 0 | Python | @g023dev | 疑似作者 | 高 | 2026-08-02 | 2026-08-02 |
 | [NASLXTO/WorkPilot](https://github.com/NASLXTO/WorkPilot) | 0 | TypeScript | @GuanZY2 | 疑似作者 | 高 | 2026-08-02 | 2026-08-02 |
 | [KouriVar/Craft-Agents](https://github.com/KouriVar/Craft-Agents) | 0 | TypeScript | @HulaSup | 疑似作者 | 高 | 2026-07-08 | 2026-08-02 |
+| [mellivora-tech/mellivora-malatang-agent-chat](https://github.com/mellivora-tech/mellivora-malatang-agent-chat) | 0 | TypeScript | @mellivora313109 | 未知 | 高 | 2026-07-03 | 2026-08-03 |
 | [alexalexalex222/Loop-Factory-mcp-public](https://github.com/alexalexalex222/Loop-Factory-mcp-public) | 0 | JavaScript | @neuralwhisperer | 疑似作者 | 高 | 2026-07-01 | 2026-07-20 |
 | [qing3a/md-agent](https://github.com/qing3a/md-agent) | 0 | Rust | @qingbens | 未知 | 高 | 2026-08-02 | 2026-08-02 |
 | [js110/yueCode](https://github.com/js110/yueCode) | 0 | TypeScript | @saasa140097 | 疑似作者 | 高 | 2026-08-02 | 2026-08-02 |
@@ -129,6 +136,8 @@
 | [litianyi-007/harnessloop](https://github.com/litianyi-007/harnessloop) | 0 | Python | @TianyiLi_007 | 疑似作者 | 高 | 2026-06-28 | 2026-08-03 |
 | [gsangeryee/agent-from-scratch](https://github.com/gsangeryee/agent-from-scratch) | 0 | TypeScript | @tsaneryeer | 疑似作者 | 高 | 2026-08-01 | 2026-08-01 |
 | [TTTPOB/opencode-task-plugin](https://github.com/TTTPOB/opencode-task-plugin) | 0 | TypeScript | @tttpob | 疑似作者 | 高 | 2026-07-19 | 2026-07-20 |
+| [PuddingAgent/PuddingAgent](https://github.com/PuddingAgent/PuddingAgent) | 0 | C# | @XianqiangW88006 | 组织仓库 | 高 | 2026-02-12 | 2026-08-04 |
+| [yxswe/LoopIQ-AgentHarness](https://github.com/yxswe/LoopIQ-AgentHarness) | 0 | TypeScript | @XiaoYan06132464 | 疑似作者 | 高 | 2026-07-10 | 2026-08-03 |
 | [onesmash/slm-as-harness](https://github.com/onesmash/slm-as-harness) | 0 | Python | @xuhui122000 | 疑似作者 | 高 | 2026-05-13 | 2026-07-31 |
 | [xukin10/AgentOS](https://github.com/xukin10/AgentOS) | 0 | Python | @xukinil | 疑似作者 | 高 | 2026-08-01 | 2026-08-01 |
 | [JucieOvo/Pi-Agent-Cluster](https://github.com/JucieOvo/Pi-Agent-Cluster) | 0 | TypeScript | @zhazhi0831 | 疑似作者 | 高 | 2026-07-30 | 2026-08-02 |

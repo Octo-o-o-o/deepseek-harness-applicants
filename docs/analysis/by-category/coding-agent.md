@@ -1,6 +1,6 @@
 # coding-agent
 
-共 **112** 个不重复仓库。
+共 **139** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -12,7 +12,9 @@
 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 21376 | TypeScript | @o0x80t | 疑似作者 | 高 | 2025-12-31 | 2026-08-03 |
 | [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 14720 | TypeScript | @Puzhen_h0 | 组织仓库 | 高 | 2025-07-29 | 2026-08-01 |
 | [DerekYRC/mini-spring](https://github.com/DerekYRC/mini-spring) | 6371 | Java | @PlanB4Freedom | 疑似作者 | 中 | 2020-11-17 | 2026-07-03 |
+| [crafter-station/petdex](https://github.com/crafter-station/petdex) | 3687 | TypeScript | @henryisbusynow | 组织仓库提交者 | 高 | 2026-05-02 | 2026-08-04 |
 | [oiov/wr.do](https://github.com/oiov/wr.do) | 2271 | TypeScript | @yesmoree | 未知 | 中 | 2024-07-26 | 2026-06-04 |
+| [makecindy/cindy](https://github.com/makecindy/cindy) | 1698 | TypeScript | @xwen_h | 组织仓库 | 高 | 2026-07-22 | 2026-08-04 |
 | [DeadWaveWave/opencove](https://github.com/DeadWaveWave/opencove) | 1550 | TypeScript | @DeadWaveWave | 疑似作者 | 高 | 2026-03-09 | 2026-08-01 |
 | [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) | 1466 | TypeScript | @kenryu42 | 疑似作者 | 高 | 2025-12-25 | 2026-07-31 |
 | [Vizards/deepseek-v4-for-copilot](https://github.com/Vizards/deepseek-v4-for-copilot) | 1272 | TypeScript | @Philomilan | 疑似作者 | 高 | 2026-04-24 | 2026-07-29 |
@@ -44,8 +46,13 @@
 | [Menfre01/waveloom](https://github.com/Menfre01/waveloom) | 105 | Go | @menfrexu | 疑似作者 | 高 | 2026-06-24 | 2026-08-03 |
 | [Sma1lboy/kobe](https://github.com/Sma1lboy/kobe) | 93 | TypeScript | @Sma1lboy | 未知 | 高 | 2026-05-09 | 2026-08-02 |
 | [zhuzhaoyun/Molio](https://github.com/zhuzhaoyun/Molio) | 90 | TypeScript | @yosn883271 | 疑似作者 | 高 | 2026-06-04 | 2026-08-03 |
+| [lingcoder/crab-code](https://github.com/lingcoder/crab-code) | 74 | Rust | @lingcoder | 未知 | 高 | 2026-04-02 | 2026-07-20 |
 | [PzMNo1/PzMCiphertool](https://github.com/PzMNo1/PzMCiphertool) | 74 | JavaScript | @VanLaw1661942 | 疑似作者 | 高 | 2025-02-17 | 2026-07-24 |
+| [lbiceman/iceCoder](https://github.com/lbiceman/iceCoder) | 72 | TypeScript | @lbiceman | 未知 | 高 | 2026-04-20 | 2026-08-03 |
 | [lloydzhou/bash-agent](https://github.com/lloydzhou/bash-agent) | 72 | C | @lloydzhou1210 | 疑似作者 | 高 | 2026-04-10 | 2026-08-02 |
+| [aaravarr/openrouter-proxy](https://github.com/aaravarr/openrouter-proxy) | 68 | JavaScript | @aaravarr | 疑似作者 | 中 | 2026-03-27 | 2026-07-30 |
+| [fanfan-de/anybox](https://github.com/fanfan-de/anybox) | 59 | TypeScript | @fanfan45136808 | 疑似作者 | 高 | 2026-01-12 | 2026-08-04 |
+| [kuangre123/codex-switch](https://github.com/kuangre123/codex-switch) | 57 | Python | @CrazyAIAgent | 未知 | 高 | 2026-06-14 | 2026-08-04 |
 | [DaviRain-Su/hyper-grok-build](https://github.com/DaviRain-Su/hyper-grok-build) | 57 | Rust | @DaviRainivaa | Fork | 高 | 2026-07-20 | 2026-08-02 |
 | [ZacharyZhang-NY/Kigi-CLI](https://github.com/ZacharyZhang-NY/Kigi-CLI) | 54 | Rust | @Zachary_haha | 未知 | 高 | 2026-07-17 | 2026-07-27 |
 | [modelzen/feishu-codex-bridge](https://github.com/modelzen/feishu-codex-bridge) | 48 | TypeScript | @Sixerpig | 组织仓库提交者 | 高 | 2026-05-29 | 2026-07-31 |
@@ -56,23 +63,34 @@
 | [linxule/kimi-plugin-cc](https://github.com/linxule/kimi-plugin-cc) | 28 | TypeScript | @LinXule | 疑似作者 | 高 | 2026-04-15 | 2026-08-01 |
 | [xaixapi/xai](https://github.com/xaixapi/xai) | 26 | — | @xaixagent | 疑似作者 | 高 | 2025-06-29 | 2026-01-10 |
 | [147228/whitelabel-claude](https://github.com/147228/whitelabel-claude) | 22 | JavaScript | @BingnanX | 疑似作者 | 高 | 2026-04-01 | 2026-04-01 |
+| [cicialgo/rockycode](https://github.com/cicialgo/rockycode) | 21 | Python | @cicialgo | 疑似作者 | 高 | 2026-07-19 | 2026-08-03 |
 | [yuanlang12/Kite](https://github.com/yuanlang12/Kite) | 19 | TypeScript | @yuanlang01 | 未知 | 中 | 2026-03-21 | 2026-05-22 |
 | [BCS1037/codian](https://github.com/BCS1037/codian) | 18 | TypeScript | @bcs1037 | 未知 | 高 | 2026-07-23 | 2026-07-30 |
 | [felixzhang-glitch/codeClaw](https://github.com/felixzhang-glitch/codeClaw) | 18 | Python | @nr8_sw | 疑似作者 | 高 | 2026-02-22 | 2026-08-01 |
+| [gadzan/xacpx](https://github.com/gadzan/xacpx) | 14 | TypeScript | @gadzan | 未知 | 高 | 2026-03-26 | 2026-08-04 |
 | [zhangle1/AiAgent](https://github.com/zhangle1/AiAgent) | 13 | C# | @LZhangle398892 | 疑似作者 | 高 | 2026-07-22 | 2026-08-03 |
+| [caic-xyz/caic](https://github.com/caic-xyz/caic) | 12 | Go | @marcaruel | 组织仓库提交者 | 高 | 2026-02-06 | 2026-08-04 |
 | [taxueseek/kimix](https://github.com/taxueseek/kimix) | 12 | Rust | @TaXue2025 | 未知 | 高 | 2026-07-25 | 2026-08-01 |
+| [DeconBear/hadamard](https://github.com/DeconBear/hadamard) | 12 | TypeScript | @ZhenqiXu6 | 未知 | 高 | 2026-04-01 | 2026-08-02 |
+| [rocky2431/ultra-builder-pro](https://github.com/rocky2431/ultra-builder-pro) | 11 | Python | @rockylu84463829 | 未知 | 高 | 2025-10-28 | 2026-08-03 |
 | [zwrong/pi-discuss-mode](https://github.com/zwrong/pi-discuss-mode) | 11 | TypeScript | @Vinen77 | 疑似作者 | 高 | 2026-07-01 | 2026-07-23 |
+| [dingaiminGIT/codex-usage-hud](https://github.com/dingaiminGIT/codex-usage-hud) | 7 | Swift | @baiyaAI | 疑似作者 | 中 | 2026-07-19 | 2026-07-21 |
 | [geminixiang/mikan](https://github.com/geminixiang/mikan) | 7 | TypeScript | @geminixiang | 疑似作者 | 高 | 2026-03-11 | 2026-08-02 |
 | [Bald0Wang/whale-cli](https://github.com/Bald0Wang/whale-cli) | 7 | HTML | @wangyiming34110 | 疑似作者 | 高 | 2026-07-16 | 2026-07-29 |
+| [hypernewbie/phi](https://github.com/hypernewbie/phi) | 6 | JavaScript | @n0madsky | 自称贡献者 | 高 | 2026-05-31 | 2026-08-04 |
 | [heimoshuiyu/opencode](https://github.com/heimoshuiyu/opencode) | 5 | TypeScript | @heimoshuiyu | Fork | 高 | 2025-12-17 | 2026-08-02 |
 | [lznauy/NekoCode](https://github.com/lznauy/NekoCode) | 5 | Go | @inaho22369528 | 自称贡献者 | 高 | 2026-04-24 | 2026-08-01 |
 | [ChisaAlter/ChisaCode](https://github.com/ChisaAlter/ChisaCode) | 4 | TypeScript | @a114477652 | 疑似作者 | 高 | 2026-05-31 | 2026-08-03 |
+| [aaravarr/claudex](https://github.com/aaravarr/claudex) | 4 | TypeScript | @aaravarr | 疑似作者 | 高 | 2026-05-07 | 2026-06-02 |
 | [wxy2ab/sgar](https://github.com/wxy2ab/sgar) | 4 | Python | @againstllmex | 疑似作者 | 高 | 2026-06-26 | 2026-08-02 |
+| [Anon2Tokyo/MgCode](https://github.com/Anon2Tokyo/MgCode) | 4 | Java | @anno2Tokyo | 未知 | 高 | 2026-04-16 | 2026-04-16 |
 | [Yorha9e/oh-my-kimi-code](https://github.com/Yorha9e/oh-my-kimi-code) | 4 | TypeScript | @ChiwenHu24260 | 疑似作者 | 高 | 2026-07-22 | 2026-08-02 |
 | [hxs996-beep/deepAct](https://github.com/hxs996-beep/deepAct) | 4 | Go | @exchanghz | 疑似作者 | 高 | 2026-05-31 | 2026-08-01 |
+| [La-fe/vercel-claude-code](https://github.com/La-fe/vercel-claude-code) | 4 | TypeScript | @Lafe8088 | 未知 | 高 | 2026-03-31 | 2026-04-01 |
 | [GrayCodeAI/hawk](https://github.com/GrayCodeAI/hawk) | 4 | Go | @Lakshman2302 | 组织仓库提交者 | 高 | 2026-04-30 | 2026-08-03 |
 | [XiaomingX/mimofan](https://github.com/XiaomingX/mimofan) | 4 | Rust | @seclink | 疑似作者 | 高 | 2026-06-25 | 2026-08-03 |
 | [ayusrjn/lambda-agent](https://github.com/ayusrjn/lambda-agent) | 3 | Python | @ayusrjn | 疑似作者 | 高 | 2026-04-08 | 2026-07-28 |
+| [chasey-myagi/harness-pi](https://github.com/chasey-myagi/harness-pi) | 3 | TypeScript | @chasey_myagi | 疑似作者 | 高 | 2026-05-24 | 2026-08-04 |
 | [codeAnqiang-ma/ocr-deepseek-proxy](https://github.com/codeAnqiang-ma/ocr-deepseek-proxy) | 3 | JavaScript | @mishitrxio | 未知 | 中 | 2026-07-04 | 2026-07-04 |
 | [TTTPOB/jcli](https://github.com/TTTPOB/jcli) | 3 | Python | @tttpob | 疑似作者 | 高 | 2026-04-07 | 2026-08-02 |
 | [drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-100pct-Abliterated-Dual-DGX-Sparks](https://github.com/drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-100pct-Abliterated-Dual-DGX-Sparks) | 3 | Python | @u1tra_instinct | 疑似作者 | 高 | 2026-07-26 | 2026-07-26 |
@@ -83,11 +101,14 @@
 | [tuxi/code-agent](https://github.com/tuxi/code-agent) | 2 | Go | @thebitcode | 疑似作者 | 高 | 2026-06-14 | 2026-08-02 |
 | [Lancetwang/friday](https://github.com/Lancetwang/friday) | 2 | Python | @zaizwk | 疑似作者 | 高 | 2026-06-25 | 2026-08-02 |
 | [xyanrch1024/Codis](https://github.com/xyanrch1024/Codis) | 1 | C++ | @cheng30324609 | 未知 | 高 | 2026-06-23 | 2026-06-30 |
+| [Elohia/pi-evolve](https://github.com/Elohia/pi-evolve) | 1 | TypeScript | @ElohiaO_o | 未知 | 高 | 2026-08-03 | 2026-08-03 |
 | [llmrust/llmrust](https://github.com/llmrust/llmrust) | 1 | Rust | @gousenxs | 疑似作者 | 高 | 2026-06-01 | 2026-08-03 |
+| [billion-token-one-task/Codex_testing_bench](https://github.com/billion-token-one-task/Codex_testing_bench) | 1 | Rust | @JimSZ7 | 组织仓库提交者 | 高 | 2026-03-10 | 2026-08-03 |
 | [karhuzin-lgtm/claude-budget-guard](https://github.com/karhuzin-lgtm/claude-budget-guard) | 1 | Python | @karhuzin | 疑似作者 | 高 | 2026-07-23 | 2026-07-24 |
 | [karhuzin-lgtm/crosscheck](https://github.com/karhuzin-lgtm/crosscheck) | 1 | Python | @karhuzin | 疑似作者 | 高 | 2026-07-23 | 2026-07-24 |
 | [KomorebiLabs/Klaude-Code](https://github.com/KomorebiLabs/Klaude-Code) | 1 | TypeScript | @KomorebiK52928 | 未知 | 高 | 2026-07-30 | 2026-08-03 |
 | [octyean/lystar-agent](https://github.com/octyean/lystar-agent) | 1 | TypeScript | @LiteasyYean | 未知 | 高 | 2026-07-25 | 2026-08-02 |
+| [ezdemo/loopra](https://github.com/ezdemo/loopra) | 1 | Java | @Loopraxevw | 未知 | 高 | 2026-06-11 | 2026-08-04 |
 | [shiyuanecho/Seegent](https://github.com/shiyuanecho/Seegent) | 1 | HTML | @MeXminder | 疑似作者 | 高 | 2026-06-26 | 2026-07-17 |
 | [nolotus/nolo-cli](https://github.com/nolotus/nolo-cli) | 1 | TypeScript | @nolotus2 | 疑似作者 | 高 | 2026-06-12 | 2026-08-03 |
 | [oines/astral-code](https://github.com/oines/astral-code) | 1 | Rust | @oines_ | 疑似作者 | 高 | 2026-06-09 | 2026-07-31 |
@@ -105,14 +126,20 @@
 | [Charleyli925/PageRoot](https://github.com/Charleyli925/PageRoot) | 0 | JavaScript | @Charley_lzx | 疑似作者 | 高 | 2026-07-20 | 2026-08-03 |
 | [naklitechie/ntkit](https://github.com/naklitechie/ntkit) | 0 | — | @chirag | 疑似作者 | 高 | 2026-06-22 | 2026-08-02 |
 | [seek-hope/pi-ex](https://github.com/seek-hope/pi-ex) | 0 | TypeScript | @guangye73789 | Fork | 高 | 2026-07-27 | 2026-08-03 |
+| [bytonylee/solar-code](https://github.com/bytonylee/solar-code) | 0 | Python | @humantonylee | 未知 | 高 | 2026-07-31 | 2026-08-04 |
 | [JackWPP/fox-say](https://github.com/JackWPP/fox-say) | 0 | Python | @JackWan85570022 | 疑似作者 | 中 | 2026-05-10 | 2026-07-11 |
+| [xu-jin-cs/agent-templates](https://github.com/xu-jin-cs/agent-templates) | 0 | Python | @KevinLyle292702 | 疑似作者 | 高 | 2026-08-01 | 2026-08-02 |
 | [jenningsloy318/super-dev-plugin](https://github.com/jenningsloy318/super-dev-plugin) | 0 | JavaScript | @KyleLBY | 疑似作者 | 高 | 2026-05-06 | 2026-08-03 |
 | [jenningsloy318/pi-super-dev](https://github.com/jenningsloy318/pi-super-dev) | 0 | TypeScript | @KyleLBY | 疑似作者 | 高 | 2026-07-05 | 2026-08-03 |
 | [leisc/cli-chat](https://github.com/leisc/cli-chat) | 0 | Python | @LouisSu5825349 | 疑似作者 | 高 | 2025-12-04 | 2025-12-04 |
+| [allendred/parallel-codex-tui](https://github.com/allendred/parallel-codex-tui) | 0 | TypeScript | @mac9uff1n | 未知 | 高 | 2026-07-07 | 2026-07-30 |
+| [lazy-opencode/lazy-opencode](https://github.com/lazy-opencode/lazy-opencode) | 0 | TypeScript | @Mouyase | 组织仓库 | 高 | 2026-06-30 | 2026-07-06 |
 | [green-dalii/pi-shift-router](https://github.com/green-dalii/pi-shift-router) | 0 | TypeScript | @myGreenerDalii | 疑似作者 | 高 | 2026-07-23 | 2026-08-01 |
 | [xuex991/issue-path-router](https://github.com/xuex991/issue-path-router) | 0 | Python | @ootR77013489 | 疑似作者 | 高 | 2026-08-02 | 2026-08-02 |
 | [quark-zju/opencode](https://github.com/quark-zju/opencode) | 0 | TypeScript | @Quark_zju | Fork | 高 | 2026-07-20 | 2026-08-02 |
+| [rrrrrredy/beforedone](https://github.com/rrrrrredy/beforedone) | 0 | Go | @rrrrrredy | 未知 | 高 | 2026-07-21 | 2026-08-03 |
 | [leosongwei/Trilobite](https://github.com/leosongwei/Trilobite) | 0 | Python | @SaladTea | 未知 | 高 | 2026-07-22 | 2026-08-03 |
 | [TongDucThanhNam/eragear-code-copilot](https://github.com/TongDucThanhNam/eragear-code-copilot) | 0 | TypeScript | @tongducthanhnam | 疑似作者 | 高 | 2026-01-27 | 2026-06-19 |
 | [uset82/thedelegator](https://github.com/uset82/thedelegator) | 0 | JavaScript | @uset82 | 疑似作者 | 高 | 2026-08-01 | 2026-08-02 |
+| [PhDhang/codex-pet-hud](https://github.com/PhDhang/codex-pet-hud) | 0 | Swift | @wzem007 | 未知 | 不明 | 2026-07-26 | 2026-07-31 |
 | [iannil/codecoder](https://github.com/iannil/codecoder) | 0 | Rust | @Zhurongx | 未知 | 高 | 2026-07-23 | 2026-08-03 |

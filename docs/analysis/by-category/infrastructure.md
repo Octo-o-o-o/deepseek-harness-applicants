@@ -1,6 +1,6 @@
 # infrastructure
 
-共 **27** 个不重复仓库。
+共 **30** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -9,7 +9,9 @@
 | [tbphp/gpt-load](https://github.com/tbphp/gpt-load) | 6260 | Go | @tangb7420 | 疑似作者 | 高 | 2025-06-06 | 2026-08-03 |
 | [CJackHwang/ds2api](https://github.com/CJackHwang/ds2api) | 4761 | Go | @tetr5354 | 疑似作者 | 中 | 2026-01-21 | 2026-05-10 |
 | [openinfer-project/openinfer](https://github.com/openinfer-project/openinfer) | 621 | Rust | @SuJinYan123 | 组织仓库提交者 | 高 | 2026-02-17 | 2026-08-02 |
+| [openxlings/xlings](https://github.com/openxlings/xlings) | 598 | C++ | @sunrisepeak_x | 组织仓库 | 高 | 2024-08-19 | 2026-08-03 |
 | [bex-co/bex](https://github.com/bex-co/bex) | 414 | Go | @tianpan_co | 疑似作者 | 高 | 2024-04-30 | 2026-08-03 |
+| [chaitin/agent-compose](https://github.com/chaitin/agent-compose) | 225 | Go | @wenhuiwang10 | 组织仓库提交者 | 高 | 2026-06-06 | 2026-08-04 |
 | [aeroxy/ast-bro](https://github.com/aeroxy/ast-bro) | 218 | Rust | @aerowindwalker | 疑似作者 | 高 | 2026-04-25 | 2026-07-31 |
 | [cloudwego/dynamicgo](https://github.com/cloudwego/dynamicgo) | 179 | Go | @jack_kehan | 疑似作者 | 不明 | 2023-01-04 | 2026-04-29 |
 | [noumena-labs/Sipp](https://github.com/noumena-labs/Sipp) | 102 | Rust | @Constannnnnt | 组织仓库 | 高 | 2026-03-25 | 2026-08-01 |
@@ -27,6 +29,7 @@
 | [openmodu/modu](https://github.com/openmodu/modu) | 5 | Go | @yff666 | 组织仓库 | 高 | 2025-04-19 | 2026-08-03 |
 | [sluke/freeChat](https://github.com/sluke/freeChat) | 2 | Python | @_sluke_ | 疑似作者 | 中 | 2025-09-04 | 2026-08-01 |
 | [shinjiyu/amadues](https://github.com/shinjiyu/amadues) | 2 | TypeScript | @matou_shinji_2 | 疑似作者 | 高 | 2026-05-22 | 2026-07-30 |
+| [hahhforest/linka](https://github.com/hahhforest/linka) | 1 | TypeScript | @EnochForest | 未知 | 高 | 2026-05-14 | 2026-05-22 |
 | [weynechen/arc-c](https://github.com/weynechen/arc-c) | 1 | C | @WeyneChen | 疑似作者 | 高 | 2026-01-09 | 2026-02-06 |
 | [DeepVectorOps/MixLLMProxy](https://github.com/DeepVectorOps/MixLLMProxy) | 0 | Haskell | @chrisczynski | 疑似作者 | 高 | 2026-06-16 | 2026-07-05 |
 | [chuccp/go-agent-sdk](https://github.com/chuccp/go-agent-sdk) | 0 | Go | @coke_CAO | 疑似作者 | 高 | 2026-07-28 | 2026-08-03 |

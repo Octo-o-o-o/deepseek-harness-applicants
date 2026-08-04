@@ -3,10 +3,10 @@
 ## 档案
 
 - X: @kenliiiiii
-- GitHub: 未在来源中确认
+- GitHub: [281189660](https://github.com/281189660)
 - 开发者 ID: `x:kenliiiiii`
 - 意图: 强报名（置信度 高）
-- 身份: 未确认（仅 X）
+- 身份: 来源映射（来源映射）
 
 ## 申请摘录
 
@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [kangqiang1996-bot/picture-book-generator](https://github.com/kangqiang1996-bot/picture-book-generator) | 0 | 2026-08-01 | 2026-08-01 | — | 未知 | A Codex skill for creating consistent picture-book MVPs. |
+| [kangqiang1996-bot/picture-book-generator](https://github.com/kangqiang1996-bot/picture-book-generator) | 0 | 2026-08-01 | 2026-08-01 | — | 非作者链接 | A Codex skill for creating consistent picture-book MVPs. |
 
 ## 备注
 

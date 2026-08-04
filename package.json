@@ -14,6 +14,7 @@
     "build": "node scripts/build-archive.mjs",
     "enrich": "node scripts/enrich-github-repos.mjs",
     "enrich:deep": "node scripts/enrich-github-deep.mjs",
+    "enrich:users": "node scripts/enrich-github-users.mjs",
     "offline": "node scripts/offline-complete.mjs && node scripts/offline-enhance.mjs && node scripts/offline-finalize.mjs",
     "enhance": "node scripts/offline-enhance.mjs",
     "finalize": "node scripts/offline-finalize.mjs",
@@ -22,6 +23,6 @@
     "validate": "node scripts/validate-archive.mjs",
     "test": "node --test tests/archive.test.mjs tests/markdown.test.mjs",
     "check": "npm run validate && npm test",
-    "refresh": "npm run build && npm run enrich && npm run enrich:deep && npm run offline && npm run prep-showcase && npm run check"
+    "refresh": "npm run build && npm run enrich && npm run enrich:deep && npm run enrich:users && npm run offline && npm run prep-showcase && npm run check"
   }
 }

@@ -1,6 +1,6 @@
 # agent-workspace
 
-共 **48** 个不重复仓库。
+共 **53** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -10,6 +10,7 @@
 | [GCWing/BitFun](https://github.com/GCWing/BitFun) | 1397 | Rust | @CWing_Gyu | 疑似作者 | 高 | 2026-02-02 | 2026-08-03 |
 | [Lapis0x0/obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | 1288 | TypeScript | @lapis0x065612 | 疑似作者 | 高 | 2025-06-02 | 2026-08-03 |
 | [xuzhougeng/wisp-science](https://github.com/xuzhougeng/wisp-science) | 834 | HTML | @xuzhougeng | 疑似作者 | 高 | 2026-07-01 | 2026-08-03 |
+| [AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot) | 739 | Rust | @licoycn | 组织仓库 | 高 | 2026-03-24 | 2026-07-30 |
 | [basionwang-bot/HermesPet](https://github.com/basionwang-bot/HermesPet) | 591 | TypeScript | @Basionwang | 疑似作者 | 高 | 2026-05-15 | 2026-07-24 |
 | [Nour833/StegoForge](https://github.com/Nour833/StegoForge) | 570 | Python | @nourelislem83 | 疑似作者 | 中 | 2026-04-10 | 2026-04-26 |
 | [GoDiao/dreamcoder](https://github.com/GoDiao/dreamcoder) | 481 | TypeScript | @GoDiao2002 | 未知 | 中 | 2026-05-26 | 2026-07-14 |
@@ -24,11 +25,13 @@
 | [luneth90/lifeos](https://github.com/luneth90/lifeos) | 36 | TypeScript | @luneth90 | 未知 | 高 | 2026-03-24 | 2026-08-02 |
 | [loocor/mcpmate](https://github.com/loocor/mcpmate) | 36 | Rust | @umatedotai | 未知 | 高 | 2026-03-13 | 2026-08-03 |
 | [P-A-N-52/kimi-code-desktop](https://github.com/P-A-N-52/kimi-code-desktop) | 29 | TypeScript | @PHR2042379 | 疑似作者 | 高 | 2026-05-31 | 2026-08-02 |
+| [peisp/catdb](https://github.com/peisp/catdb) | 28 | Go | @Changfeng21 | 未知 | 不明 | 2026-06-14 | 2026-07-31 |
 | [Chasen-Liao/pi-agent-desktop](https://github.com/Chasen-Liao/pi-agent-desktop) | 26 | TypeScript | @chasen_liao | 未知 | 高 | 2026-05-27 | 2026-08-03 |
 | [CiferaTeam/GitIM](https://github.com/CiferaTeam/GitIM) | 22 | Rust | @arknights60 | 组织仓库 | 高 | 2026-03-10 | 2026-08-03 |
 | [LCorleone/pi-desktop](https://github.com/LCorleone/pi-desktop) | 21 | TypeScript | @zola_xynb | 未知 | 高 | 2026-06-01 | 2026-07-24 |
 | [rustscript-lang/rustscript](https://github.com/rustscript-lang/rustscript) | 18 | Rust | @fffonion | 组织仓库提交者 | 中 | 2026-03-03 | 2026-07-30 |
 | [rongxinzy/RongxinAI](https://github.com/rongxinzy/RongxinAI) | 18 | TypeScript | @Saber_AI_Agent | 组织仓库 | 高 | 2026-05-11 | 2026-08-03 |
+| [tangtangtang1995/3D-Claw](https://github.com/tangtangtang1995/3D-Claw) | 18 | C++ | @tayloroot162051 | 疑似作者 | 中 | 2026-06-01 | 2026-06-02 |
 | [LiYuanStudio/Papyrus_Desktop](https://github.com/LiYuanStudio/Papyrus_Desktop) | 15 | TypeScript | @loganalpaca | 组织仓库提交者 | 高 | 2026-02-21 | 2026-08-02 |
 | [ZSeven-W/zode](https://github.com/ZSeven-W/zode) | 14 | Rust | @FiniYang | 组织仓库提交者 | 中 | 2026-03-30 | 2026-07-31 |
 | [vst93/ttm](https://github.com/vst93/ttm) | 11 | Go | @vstcoo | 疑似作者 | 不明 | 2025-12-04 | 2026-07-24 |
@@ -44,11 +47,13 @@
 | [KtKID/kongming-agent](https://github.com/KtKID/kongming-agent) | 2 | Python | @KID1287062 | 疑似作者 | 高 | 2026-04-20 | 2026-08-02 |
 | [xiaomao361/claracore-desktop](https://github.com/xiaomao361/claracore-desktop) | 2 | JavaScript | @zhouwei361 | 未知 | 高 | 2026-06-25 | 2026-08-03 |
 | [JunJD/Jingle](https://github.com/JunJD/Jingle) | 1 | TypeScript | @alading22 | 疑似作者 | 高 | 2026-03-22 | 2026-08-02 |
+| [kevinforge/orbit](https://github.com/kevinforge/orbit) | 1 | TypeScript | @kevinkarq7 | 疑似作者 | 中 | 2026-05-21 | 2026-07-10 |
 | [wolfprince12/squirrel-Panel](https://github.com/wolfprince12/squirrel-Panel) | 1 | Swift | @Mr7369476994681 | 未知 | 高 | 2026-07-31 | 2026-08-02 |
 | [sambazhu/agentseek-enterprise](https://github.com/sambazhu/agentseek-enterprise) | 1 | Python | @piewei193403 | 疑似作者 | 高 | 2026-06-24 | 2026-07-23 |
 | [oliverzhu823/vizruna](https://github.com/oliverzhu823/vizruna) | 1 | TypeScript | @XichengAI | 未知 | 高 | 2026-07-28 | 2026-08-03 |
 | [acosmi/CrabCode-TUI](https://github.com/acosmi/CrabCode-TUI) | 0 | Rust | @Acoami_AI | 疑似作者 | 高 | 2026-07-27 | 2026-08-03 |
 | [AtomicsLaboratory/atomstudio](https://github.com/AtomicsLaboratory/atomstudio) | 0 | JavaScript | @david0520782123 | 组织仓库提交者 | 高 | 2026-08-02 | 2026-08-02 |
 | [Diwak4r/agent-coworker](https://github.com/Diwak4r/agent-coworker) | 0 | — | @Norwakar | Fork | 高 | 2026-03-09 | 2026-07-08 |
+| [alsolisa/digital-tools-guide](https://github.com/alsolisa/digital-tools-guide) | 0 | TypeScript | @sali1296259 | 疑似作者 | 中 | 2026-07-12 | 2026-08-04 |
 | [sealionking/divo-agent-pub](https://github.com/sealionking/divo-agent-pub) | 0 | — | @wangjuejudotcn | 疑似作者 | 高 | 2026-07-03 | 2026-07-03 |
 | [1989tianlong/EnvBoard](https://github.com/1989tianlong/EnvBoard) | 0 | Swift | @ytlclaw | 未知 | 不明 | 2026-08-02 | 2026-08-02 |

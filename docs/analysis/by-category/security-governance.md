@@ -1,6 +1,6 @@
 # security-governance
 
-共 **24** 个不重复仓库。
+共 **26** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -13,11 +13,13 @@
 | [cofy-x/axern](https://github.com/cofy-x/axern) | 61 | Go | @rcywjo | 组织仓库 | 高 | 2026-07-28 | 2026-08-01 |
 | [Ephemeral-AI-Lab/ephemeral-sandbox](https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox) | 52 | Rust | @yifanxu_ephai | 组织仓库 | 高 | 2026-04-04 | 2026-08-02 |
 | [ythx-101/agent-sop](https://github.com/ythx-101/agent-sop) | 46 | Python | @YuLin807 | 疑似作者 | 高 | 2026-07-17 | 2026-07-17 |
+| [startvibecoding/mothx](https://github.com/startvibecoding/mothx) | 16 | Go | @ZhenruyanB | 组织仓库 | 高 | 2026-05-12 | 2026-08-04 |
 | [talesofai/cohub](https://github.com/talesofai/cohub) | 11 | TypeScript | @xiuhan_xhu | 疑似作者 | 高 | 2026-03-05 | 2026-08-03 |
 | [greatwallisme/rustnmap](https://github.com/greatwallisme/rustnmap) | 7 | Rust | @greatwallisme | 非作者链接 | 中 | 2026-04-19 | 2026-04-20 |
 | [hututuQQQ/sigma](https://github.com/hututuQQQ/sigma) | 6 | TypeScript | @962950733qqco | 疑似作者 | 高 | 2026-07-06 | 2026-08-03 |
 | [RunMintOn/pi-guard-sandbox](https://github.com/RunMintOn/pi-guard-sandbox) | 6 | JavaScript | @alert090579992 | 疑似作者 | 高 | 2026-04-30 | 2026-07-22 |
 | [arcabotai/clawfix](https://github.com/arcabotai/clawfix) | 6 | JavaScript | @Felirami | 非作者链接 | 高 | 2026-02-22 | 2026-08-02 |
+| [kirkchinese/Diffable_Drone_Pytorch3D](https://github.com/kirkchinese/Diffable_Drone_Pytorch3D) | 6 | Jupyter Notebook | @MisakaM55561189 | 未知 | 不明 | 2026-01-07 | 2026-07-08 |
 | [wxy2ab/against-llm-mediocrity](https://github.com/wxy2ab/against-llm-mediocrity) | 2 | TypeScript | @againstllmex | 疑似作者 | 高 | 2026-06-03 | 2026-08-01 |
 | [JieNEUer/ActionLens](https://github.com/JieNEUer/ActionLens) | 2 | Python | @Chengjie_Fu | 疑似作者 | 高 | 2026-06-21 | 2026-07-31 |
 | [lloydzhou/bash-guard](https://github.com/lloydzhou/bash-guard) | 2 | Rust | @lloydzhou1210 | 疑似作者 | 高 | 2026-07-10 | 2026-07-17 |

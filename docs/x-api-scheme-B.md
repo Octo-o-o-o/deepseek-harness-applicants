@@ -71,8 +71,15 @@ export X_BEARER_TOKEN='你的BearerToken整串'
 ```bash
 cd /path/to/deepseek-harness-applicants
 
-# 从 API 拉全 conversation 公开推文 → raw-data/x/replies-import.json
-node scripts/fetch-x-replies-api.mjs
+# ★ 推荐：增量（只拉本地档案 max_id 之后的新回复；通常 1–3 页）
+node scripts/fetch-x-replies-api.mjs --incremental
+
+# 显式指定水位（二选一或并用）
+# node scripts/fetch-x-replies-api.mjs --since-id 2084142506116296753
+# node scripts/fetch-x-replies-api.mjs --start-time 2026-08-03T05:01:09.000Z
+
+# 全量（贵：会把 7 天窗口内整帖匹配结果再扫一遍；须显式 --full）
+# node scripts/fetch-x-replies-api.mjs --full
 
 # 合并进 Layer0 + 重建档案 + GitHub metrics
 node scripts/import-replies-A.mjs
@@ -84,12 +91,16 @@ node scripts/build-archive.mjs
 脚本行为：
 
 - 查询：`conversation_id:2083519855203078320 -is:retweet`（可调）  
-- 分页直到没有 `next_token`  
+- **增量**（`--incremental` / `--since-id` / `--start-time`）：  
+  - 从 `raw-data/x/replies.json`（优先）或 `replies-import.json` 读本地最大 tweet id  
+  - 请求参数带 `since_id` / `start_time`，只拉更新的推文  
+  - `replies-import.json` 写的是 **DELTA 批次**（仅新回复）；`import-replies-A.mjs` 按 id 合并进 `replies.json`，旧数据不丢  
+- **全量**（`--full`，或本地尚无档案时的首次拉取）：分页直到没有 `next_token`  
+- 本地已有档案时，**裸跑**（不带 `--incremental` / `--full`）会 **exit 2** 并提示，避免误全量扣费  
 - 请求间隔默认 ~1.2s，降低限流  
-- 输出：`raw-data/x/replies-import.json`（标准 `{ count, replies: [...] }`）  
 - 跳过主帖自身  
 
-限流时脚本会 **sleep 后重试**；若 402/403，多半是套餐不含 Search。
+限流时脚本会 **sleep 后重试**；若 402/403，多半是套餐不含 Search 或 credits 用尽。
 
 ---
 
