@@ -2,6 +2,8 @@
 
 > **这是社区维护的非官方档案，与 DeepSeek 无关。**
 
+**统计截止至北京时间 2026 年 8 月 4 日 23:30。** 文中开发者数、仓库数、Stars 等规模数字均以此为快照时点；之后如有新回复或指标变化，需重新抓取后才会更新。
+
 仓库地址：<https://github.com/Octo-o-o-o/deepseek-harness-applicants>
 
 [![validate](https://github.com/Octo-o-o-o/deepseek-harness-applicants/actions/workflows/validate.yml/badge.svg)](https://github.com/Octo-o-o-o/deepseek-harness-applicants/actions/workflows/validate.yml)
