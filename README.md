@@ -32,17 +32,17 @@
 
 项目是挂在开发者记录下的证据，**不是**主实体；仓库 owner 不会自动被视为报名者本人。
 
-## 数据规模（快照 `2026-08-03-manual`）
+## 数据规模（快照 `2026-08-03-manual`，含 2026-08-04 增量）
 
 | 层 | 来源 | 数量 |
 |----|------|-----:|
-| X 回复 | X API Recent Search 一次 + 离线 `t.co` 展开 | **1081** |
-| 开发者 | 规范化后的报名者 | **769** |
-| 项目（行 / 不重复 URL） | 回复与报告中的链接 | **726 / 712** |
-| 显式 GitHub 账号 | 仅当正文明确写出 | **608** |
-| GitHub 指标 | `gh` REST 快照 | **718** 行正常 · **8** 行 404 |
+| X 回复 | X API Recent Search（全量 + 增量续拉）+ 离线 `t.co` 展开 | **1328** |
+| 开发者 | 规范化后的报名者 | **942** |
+| 项目（行 / 不重复 URL） | 回复与报告中的链接 | **880 / 860** |
+| 显式 GitHub 账号 | 仅当正文明确写出 | **680** |
+| GitHub 指标 | `gh` REST 快照 | **870** 行正常 · **10** 行 404 |
 
-**计数口径**：“项目行”指每条开发者→项目挂接记录（726）；“不重复 URL”指不同仓库（712）。指标按挂接行统计（718 行正常），等价于 704 个有有效快照的不重复仓库。所有数字以 `data/applicants.json` → `dataset.normalized_counts` 为准，不要用文档里的文字数字做机器判断。
+**计数口径**：“项目行”指每条开发者→项目挂接记录（880）；“不重复 URL”指不同仓库（860）。指标按挂接行统计（870 行正常），等价于约 850 个有有效快照的不重复仓库。所有数字以 `data/applicants.json` → `dataset.normalized_counts` 为准，不要用文档里的文字数字做机器判断。
 
 ## 项目排行榜（快速入口）
 
@@ -51,7 +51,7 @@
 - 完整榜单：[总榜 Top 40 + 18 个分赛道 Top 10](docs/analysis/leaderboards.md)
 - 赛道索引：[按赛道浏览全部项目](docs/analysis/by-category/README.md)
 - DeepSeek-native：[与 DeepSeek 相关的项目（启发式）](docs/analysis/deepseek-native.md)
-- 表格下载：[`exports/leaderboards.csv`](exports/leaderboards.csv)（全量 704 个仓库，含时间列）
+- 表格下载：[`exports/leaderboards.csv`](exports/leaderboards.csv)（全量不重复仓库，含时间列）
 
 ### 总榜 Top 10（快照）
 
@@ -94,7 +94,7 @@ npm run check            # 校验 + 测试
 
 也可以一条命令跑完：`npm run refresh`。当前快照下 GitHub 步骤有缓存保护，**不会产生任何 API 调用**。每个脚本的职责见 [scripts/README.md](scripts/README.md)。
 
-**注意**：X 全量回复的抓取需要 API 额度（约 $0.005/条），不要随意重跑；现有 1081 条回复已冻结在 `raw-data/x/replies.json`。
+**注意**：X 回复抓取消耗 API 额度。本地已有档案时请用 **增量**：`node scripts/fetch-x-replies-api.mjs --incremental`（只拉 `max_id` 之后的新回复）。全量须显式 `--full`；裸跑会被拒绝以防误扣费。当前 Layer-0 共 **1328** 条回复在 `raw-data/x/replies.json`。
 
 ## 数据模型速览
 
@@ -109,11 +109,11 @@ npm run check            # 校验 + 测试
 
 ## 已知缺口（诚实保留）
 
-- **111** 位报名者有项目但没有显式 GitHub ID（见[待确认清单](docs/analysis/review-queues.md)；owner 提示仅供参考，不能当身份）；
-- **130** 位报名者没有代表项目（仅表态 / 仅主页 / 未贴链接）；
-- **8** 个仓库 404（可能私有或被删除）；**8** 个项目暂无法安全归类（宁可留空，不硬猜）；
-- 17 个项目没有可用描述；Stars 等指标是快照值，不自动刷新；
-- X 回复覆盖率为尽力而为（内置搜索每页最多 10 条），不保证 100% 全量。
+- **197** 位报名者有项目但没有显式 GitHub ID（见[待确认清单](docs/analysis/review-queues.md)；owner 提示仅供参考，不能当身份）；
+- **161** 位报名者没有代表项目（仅表态 / 仅主页 / 未贴链接）；
+- **10** 个仓库 404（可能私有或被删除）；**17** 个项目暂无法安全归类（宁可留空，不硬猜）；
+- **21** 个项目没有可用描述；Stars 等指标是快照值，不自动刷新；
+- X 回复覆盖率为尽力而为（Recent Search 7 天窗 + 分页），不保证与网页展示回复数逐条相等。
 
 ## 仓库结构
 

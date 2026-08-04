@@ -1,102 +1,105 @@
 {
   "snapshot_id": "2026-08-03-manual",
-  "prepared_at": "2026-08-03T10:02:22.497Z",
-  "disclaimer": "社区维护档案，与 DeepSeek 无关。指标为快照时点数据，非实时。",
+  "prepared_at": "2026-08-04T15:49:30.951Z",
+  "disclaimer": "社区维护档案，与 DeepSeek 无关。指标为快照时点数据，非实时。项目主页/简介来自 GitHub 公开字段与 README 启发式抽取，非人工背书。",
   "totals": {
-    "replies_raw": 1081,
-    "developers": 769,
-    "strong_or_application": 639,
-    "with_projects": 639,
-    "project_rows": 726,
-    "unique_repos": 712,
-    "with_github_username": 608,
-    "deepseek_native": 121,
-    "metrics_ok": 704,
-    "stars_sum": 1227831
+    "replies_raw": 1328,
+    "developers": 942,
+    "strong_or_application": 781,
+    "with_projects": 781,
+    "project_rows": 880,
+    "unique_repos": 860,
+    "with_github_username": 680,
+    "with_github_profile": 663,
+    "with_homepage": 498,
+    "with_docs_url": 75,
+    "deepseek_native": 145,
+    "metrics_ok": 850,
+    "stars_sum": 1321133
   },
   "intent_breakdown": {
-    "strong_application": 622,
-    "interest_only": 44,
-    "profile_only": 80,
+    "strong_application": 764,
+    "interest_only": 59,
+    "profile_only": 96,
     "application": 17,
     "unknown": 4,
     "bot": 1,
     "noise_or_comment": 1
   },
   "identity_breakdown": {
-    "explicit": 508,
-    "unconfirmed": 160,
-    "mapped": 100,
+    "explicit": 570,
+    "unconfirmed": 261,
+    "mapped": 110,
     "bot": 1
   },
   "category_stats": {
     "agent-harness": {
-      "count": 130,
-      "stars": 139967
+      "count": 140,
+      "stars": 140607
     },
     "infrastructure": {
-      "count": 27,
-      "stars": 48645
+      "count": 30,
+      "stars": 49469
     },
     "tooling-automation": {
-      "count": 39,
-      "stars": 100788
+      "count": 47,
+      "stars": 103059
     },
     "skills": {
-      "count": 83,
-      "stars": 29618
+      "count": 114,
+      "stars": 91870
     },
     "agent-orchestration": {
-      "count": 58,
-      "stars": 81729
+      "count": 71,
+      "stars": 82887
     },
     "coding-agent": {
-      "count": 112,
-      "stars": 284499
+      "count": 143,
+      "stars": 290357
     },
     "memory-context": {
-      "count": 56,
-      "stars": 193885
+      "count": 75,
+      "stars": 204711
     },
     "security-governance": {
-      "count": 24,
-      "stars": 10136
+      "count": 26,
+      "stars": 10158
+    },
+    "creative-tools": {
+      "count": 30,
+      "stars": 40238
     },
     "agent-workspace": {
-      "count": 48,
-      "stars": 100034
+      "count": 59,
+      "stars": 108036
     },
     "agent-client": {
       "count": 36,
       "stars": 45313
     },
     "research-evaluation": {
-      "count": 24,
-      "stars": 4960
+      "count": 27,
+      "stars": 4977
     },
     "research-tools": {
-      "count": 10,
-      "stars": 12999
+      "count": 11,
+      "stars": 13003
+    },
+    "unclassified": {
+      "count": 17,
+      "stars": 731
     },
     "education": {
-      "count": 6,
-      "stars": 35
+      "count": 7,
+      "stars": 193
     },
     "developer-tools": {
-      "count": 18,
-      "stars": 102080
+      "count": 21,
+      "stars": 102084
     },
     "other": {
       "count": 3,
       "stars": 30139
-    },
-    "creative-tools": {
-      "count": 27,
-      "stars": 39560
-    },
-    "unclassified": {
-      "count": 8,
-      "stars": 143
     },
     "domain-application": {
       "count": 3,
@@ -104,45 +107,63 @@
     }
   },
   "language_stats": {
-    "Python": 202,
-    "(none)": 26,
-    "Rust": 74,
-    "TypeScript": 208,
-    "C#": 4,
-    "Go": 53,
+    "Python": 237,
+    "(none)": 31,
+    "Rust": 86,
+    "TypeScript": 259,
+    "C#": 5,
+    "Go": 63,
     "Elixir": 3,
-    "Shell": 8,
+    "Shell": 9,
+    "JavaScript": 66,
     "Dart": 2,
-    "JavaScript": 55,
-    "HTML": 14,
-    "Swift": 18,
-    "C++": 7,
+    "Java": 14,
+    "Swift": 23,
+    "HTML": 16,
+    "C++": 12,
     "PowerShell": 2,
     "Haskell": 1,
     "Kotlin": 5,
+    "Lua": 1,
     "Julia": 1,
-    "Java": 11,
     "C": 6,
+    "PHP": 2,
     "Ruby": 5,
-    "Zig": 1,
+    "Jupyter Notebook": 1,
+    "Svelte": 1,
+    "Zig": 2,
     "Assembly": 2,
     "Solidity": 1,
     "Scala": 1,
+    "Nix": 1,
     "PDDL": 1,
     "Vue": 1
   },
   "star_tiers": {
-    "S_10k": 27,
-    "A_1k": 64,
-    "B_100": 108,
-    "C_1": 399,
-    "Z_0": 114
+    "S_10k": 30,
+    "A_1k": 72,
+    "B_100": 132,
+    "C_1": 477,
+    "Z_0": 149
   },
   "residual_gaps": {
-    "missing_explicit_github_id_with_project": 111,
-    "no_project": 130,
-    "github_404": 8,
-    "empty_description": 17,
-    "unclassified": 8
+    "missing_explicit_github_id_with_project": 197,
+    "no_project": 161,
+    "github_404": 10,
+    "empty_description": 21,
+    "unclassified": 17,
+    "no_homepage": 362
+  },
+  "prep_stats": {
+    "desc_improved": 76,
+    "desc_from_readme": 0,
+    "cat_from_readme": 0,
+    "name_filled": 0,
+    "metrics_reattached": 880,
+    "homepage_github": 285,
+    "homepage_from_readme": 216,
+    "docs_found": 76,
+    "user_profiles_attached": 663,
+    "bio_filled": 316
   }
 }

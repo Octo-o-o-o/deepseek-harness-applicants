@@ -1,6 +1,6 @@
 # creative-tools
 
-共 **27** 个不重复仓库。
+共 **29** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [e01-ai/starfall](https://github.com/e01-ai/starfall) | 60 | TypeScript | @mikeluan123 | 组织仓库 | 高 | 2026-07-28 | 2026-07-28 |
 | [ImitationGameLabs/aifed](https://github.com/ImitationGameLabs/aifed) | 11 | Rust | @SimplexForce | 组织仓库 | 高 | 2026-03-13 | 2026-06-24 |
 | [cyrus-cai/notchi](https://github.com/cyrus-cai/notchi) | 10 | Swift | @cyrusss_7 | 非作者链接 | 高 | 2026-06-07 | 2026-08-02 |
+| [oa1mgo/nook-notch](https://github.com/oa1mgo/nook-notch) | 7 | Swift | @oaimgo | 未知 | 高 | 2026-04-15 | 2026-07-08 |
 | [zhuangbiaowei/smart_prompt](https://github.com/zhuangbiaowei/smart_prompt) | 7 | Ruby | @zhuangbiaowei | 未知 | 高 | 2024-09-28 | 2026-06-24 |
 | [liaocaoxuezhe/FigmaX](https://github.com/liaocaoxuezhe/FigmaX) | 6 | JavaScript | @liaocaoxuezhe | 未知 | 高 | 2026-05-07 | 2026-05-24 |
 | [Kamihimmel/VXLinkShare](https://github.com/Kamihimmel/VXLinkShare) | 4 | JavaScript | @Kamihimmel | 疑似作者 | 中 | 2026-06-23 | 2026-07-03 |
@@ -22,6 +23,7 @@
 | [polylens/synctx](https://github.com/polylens/synctx) | 2 | Solidity | @synctxai | 疑似作者 | 高 | 2026-03-16 | 2026-04-30 |
 | [1480735780/wechat-grab](https://github.com/1480735780/wechat-grab) | 1 | Python | @Eason8769872260 | 疑似作者 | 中 | 2026-06-09 | 2026-06-13 |
 | [pint1022/tf-coriander](https://github.com/pint1022/tf-coriander) | 1 | C++ | @PopcoinL | Fork | 中 | 2019-01-04 | 2019-01-11 |
+| [skd1111/digPref](https://github.com/skd1111/digPref) | 0 | Python | @Aahphbp | 未知 | 高 | 2026-08-04 | 2026-08-04 |
 | [CVTE-PART-IT/OpenAgent](https://github.com/CVTE-PART-IT/OpenAgent) | — | — | @BerwinJoule | 非作者链接 | 高 | — | — |
 | [AtomicsLaboratory/atomdocs](https://github.com/AtomicsLaboratory/atomdocs) | 0 | Python | @david0520782123 | 组织仓库提交者 | 高 | 2026-08-02 | 2026-08-02 |
 | [dlxeva/canvas-prompt](https://github.com/dlxeva/canvas-prompt) | 0 | TypeScript | @dlxeva | 疑似作者 | 中 | 2026-06-19 | 2026-08-02 |

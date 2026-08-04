@@ -5,7 +5,7 @@
 - X: @cicialgo
 - GitHub: [cicialgo](https://github.com/cicialgo)
 - 开发者 ID: `x:cicialgo`
-- 意图: 仅主页（置信度 中）
+- 意图: 强报名（置信度 高）
 - 身份: 显式（回复中的 GitHub ID）
 
 ## 申请摘录
@@ -14,7 +14,9 @@
 
 ## 代表项目
 
-_来源中未关联代表仓库。_
+| 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
+|---|---:|---|---|---|---|---|
+| [cicialgo/rockycode](https://github.com/cicialgo/rockycode) | 21 | 2026-07-19 | 2026-08-03 | Python | 疑似作者 | A coding agent you can talk to — and the harness science to prove it works. amaze amaze! |
 
 ## 备注
 

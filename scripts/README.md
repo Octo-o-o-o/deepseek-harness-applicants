@@ -44,15 +44,21 @@ npm run refresh
 - `ingest-x-replies.mjs` — 把 JSON/JSONL 批数据合并进 `raw-data/x/replies.json`（按 post id 去重）。
 - `rebuild-from-sources.mjs` — 遗留的增量重建脚本（供喜欢直接改来源的贡献者使用）。
 
-### X 抓取（一次性，消耗 API 额度）
+### X 抓取（消耗 API 额度）
 
-- `fetch-x-replies-api.mjs` — 用 X API Recent Search 拉取对话回复（输出 `raw-data/x/replies-import.json`）。重跑约 $0.005/条；除非要做新快照，否则避免。
+- `fetch-x-replies-api.mjs` — 用 X API Recent Search 拉取对话回复（输出 `raw-data/x/replies-import.json`）。
+  - **增量（推荐）**：`node scripts/fetch-x-replies-api.mjs --incremental`  
+    从本地 `replies.json` 取 `max_id`，只请求更新推文（通常 1–3 页）。`import-replies-A.mjs` 按 id 合并，不丢旧数据。
+  - **全量**：`node scripts/fetch-x-replies-api.mjs --full`（须显式确认；裸跑在已有档案时会拒绝，防止误扣费）。
+  - 也可：`--since-id <id>` / `--start-time <ISO8601>`。
 - `browser-export-x-replies.js` — 浏览器控制台导出助手，无需 API Key（见 `docs/export-x-replies-A.md`）。
 
 ### GitHub 补全
 
 - `enrich-github-repos.mjs` — 用 `gh api` 为快照中缺失的仓库拉基础指标；**非破坏性**（保留不在 repo-list 中的证据条目）。
 - `enrich-github-deep.mjs` — `gh api` 拉语言 / README 摘要 / 最新 Release / Fork 信息；带 `deep_enriched_at` 的跳过，除非 `--force`。
+- `enrich-github-users.mjs` — `gh api users/{login}` 拉报名者显式 GitHub 账号的公开资料（bio / website / company / location…）→ `raw-data/github/users-snapshot.json`。
+- `lib/project-enrich.mjs` — 离线：客观简介选择 + 主页/文档链接启发式（README + homepage 字段）。
 - `merge-github-metrics.mjs` — 遗留助手（已被 `offline-enhance.mjs` 取代）。
 
 ### 离线处理

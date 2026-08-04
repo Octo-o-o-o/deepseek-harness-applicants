@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [FTShare-Lab/agent-claim-network](https://github.com/FTShare-Lab/agent-claim-network) | 13 | 2026-07-31 | 2026-07-31 | Rust | 组织仓库 | 面向终端的通用 AI 助手，让 Agent 之间共享可检索、可追溯且允许分歧的知识。让下一次判断，带着来源出发。 |
+| [FTShare-Lab/agent-claim-network](https://github.com/FTShare-Lab/agent-claim-network) | 13 | 2026-07-31 | 2026-07-31 | Rust | 组织仓库提交者 | 面向终端的通用 AI 助手，让 Agent 之间共享可检索、可追溯且允许分歧的知识。让下一次判断，带着来源出发。 |
 
 ## 备注
 

@@ -5,7 +5,7 @@
 "use strict";
 
 /* ---------- 展示用档案更新日期（数据再更新时同步修改） ---------- */
-const DISPLAY_UPDATED_AT = "2026-08-03 11:30";
+const DISPLAY_UPDATED_AT = "2026-08-04 23:50";
 const DISPLAY_UPDATED_TZ = "北京时间";
 
 /* ---------- 元数据 ---------- */
@@ -65,6 +65,7 @@ const GAP_META = [
   ["github_404", "抓取时点返回 404 的仓库"],
   ["empty_description", "描述为空的仓库"],
   ["unclassified", "保守策略下仍未分类的项目"],
+  ["no_homepage", "未解析到项目主页（GitHub homepage / README）"],
 ];
 
 /* ---------- 工具 ---------- */
@@ -428,7 +429,21 @@ function bindTableClicks(tbody) {
   });
 }
 
+function hostLabel(url) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return "site";
+  }
+}
+
 function projectCard(p) {
+  const home = p.homepage
+    ? '<a class="link-chip" href="' + esc(p.homepage) + '" target="_blank" rel="noopener" data-stop title="' + esc(p.homepage) + '">🌐 ' + esc(hostLabel(p.homepage)) + "</a>"
+    : "";
+  const docs = p.docs_url
+    ? '<a class="link-chip muted" href="' + esc(p.docs_url) + '" target="_blank" rel="noopener" data-stop title="文档">Docs</a>'
+    : "";
   return (
     '<article class="p-card reveal" data-proj="' + esc(p.name) + '" tabindex="0" role="link" aria-label="' + esc(p.name) + '">' +
     '<div class="p-card-top">' +
@@ -440,6 +455,8 @@ function projectCard(p) {
     langHtml(p.language) +
     '<span class="cat-tag">' + esc(catOf(p.category).zh) + "</span>" +
     dsBadge(p) +
+    home +
+    docs +
     '<span class="spacer"></span>' +
     (p.applicant_x ? "<span>@" + esc(p.applicant_x) + "</span>" : "") +
     "</div>" +
@@ -610,6 +627,7 @@ function renderHome() {
     [fmtNum(t.unique_repos), "去重仓库"],
     [fmtK(t.stars_sum), "Stars 合计", fmtNum(t.stars_sum)],
     [fmtNum(t.with_github_username), "显式 GitHub 身份"],
+    [fmtNum(t.with_homepage), "解析到主页"],
     [fmtNum(t.deepseek_native), "DeepSeek-native 项目"],
   ];
   $("#kpiRow").innerHTML = kpis.map(k =>
@@ -819,7 +837,7 @@ function renderCategories() {
    视图：项目目录
    ============================================================ */
 const PJ_PAGE = 24;
-const pjState = { q: "", cat: "", lang: "", sort: "stars", ds: false, high: false, page: 1 };
+const pjState = { q: "", cat: "", lang: "", sort: "stars", ds: false, high: false, home: false, page: 1 };
 
 function pjFiltered() {
   let list = App.projects;
@@ -829,6 +847,7 @@ function pjFiltered() {
   }
   if (pjState.ds) list = list.filter(p => p.deepseek_native);
   if (pjState.high) list = list.filter(p => p.relevance === "high");
+  if (pjState.home) list = list.filter(p => !!p.homepage);
   if (pjState.q) {
     const q = pjState.q.toLowerCase();
     list = list.filter(p =>
@@ -836,7 +855,9 @@ function pjFiltered() {
       (p.description || "").toLowerCase().includes(q) ||
       (p.topics || []).some(t => t.toLowerCase().includes(q)) ||
       (p.applicant_x || "").toLowerCase().includes(q) ||
-      (p.applicant_github || "").toLowerCase().includes(q)
+      (p.applicant_github || "").toLowerCase().includes(q) ||
+      (p.homepage || "").toLowerCase().includes(q) ||
+      (p.docs_url || "").toLowerCase().includes(q)
     );
   }
   return sortProjects(list, pjState.sort);
@@ -866,6 +887,7 @@ function pjSyncHash() {
   if (pjState.sort !== "stars") q.set("sort", pjState.sort);
   if (pjState.ds) q.set("ds", "1");
   if (pjState.high) q.set("high", "1");
+  if (pjState.home) q.set("home", "1");
   if (pjState.page > 1) q.set("page", String(pjState.page));
   const s = q.toString();
   history.replaceState(null, "", "#/projects" + (s ? "?" + s : ""));
@@ -878,6 +900,7 @@ function renderProjects(query) {
   pjState.sort = ["stars", "pushed", "created", "name"].includes(query.sort) ? query.sort : "stars";
   pjState.ds = query.ds === "1";
   pjState.high = query.high === "1";
+  pjState.home = query.home === "1";
   pjState.page = parseInt(query.page || "1", 10) || 1;
 
   // 语言下拉
@@ -901,6 +924,11 @@ function renderProjects(query) {
   $("#projDeepseek").onchange = e => { pjState.ds = e.target.checked; pjState.page = 1; pjSyncHash(); renderProjectsBody(); };
   $("#projHigh").checked = pjState.high;
   $("#projHigh").onchange = e => { pjState.high = e.target.checked; pjState.page = 1; pjSyncHash(); renderProjectsBody(); };
+  const homeEl = $("#projHome");
+  if (homeEl) {
+    homeEl.checked = pjState.home;
+    homeEl.onchange = e => { pjState.home = e.target.checked; pjState.page = 1; pjSyncHash(); renderProjectsBody(); };
+  }
 
   $("#projCatChips").innerHTML = catChipsHtml(pjState.cat);
   bindChips($("#projCatChips"), cat => {
@@ -993,9 +1021,20 @@ function renderProjectDetail(params) {
     '<div class="detail-kicker">' + badges + "</div>" +
     '<h1 class="detail-title"><span class="owner">' + esc(name.split("/")[0]) + " /</span> " + esc(name.split("/").slice(1).join("/")) + "</h1>" +
     (p.description ? '<p class="detail-desc">' + mdInline(p.description) + "</p>" : "") +
+    (p.description_source
+      ? '<p class="detail-source mono">简介来源：' + esc({
+          github_description: "GitHub repository description",
+          readme_paragraph: "README 首段启发式",
+          source_or_existing: "报名来源 / 已有字段",
+        }[p.description_source] || p.description_source) + "</p>"
+      : "") +
     '<div class="detail-links">' +
     '<a class="btn btn-primary" href="' + esc(p.url) + '" target="_blank" rel="noopener">GitHub 仓库 ↗</a>' +
     (p.homepage ? '<a class="btn btn-ghost" href="' + esc(p.homepage) + '" target="_blank" rel="noopener">项目主页 ↗</a>' : "") +
+    (p.docs_url ? '<a class="btn btn-ghost" href="' + esc(p.docs_url) + '" target="_blank" rel="noopener">文档 ↗</a>' : "") +
+    (Array.isArray(p.demo_urls) ? p.demo_urls.slice(0, 2).map(function (u, i) {
+      return '<a class="btn btn-ghost" href="' + esc(u) + '" target="_blank" rel="noopener">Demo' + (p.demo_urls.length > 1 ? " " + (i + 1) : "") + " ↗</a>";
+    }).join("") : "") +
     "</div></div>" +
     '<div class="stat-grid">' + stats.map(([v, l]) =>
       '<div class="stat-cell"><div class="kpi-num">' + v + '</div><div class="kpi-label">' + l + "</div></div>").join("") + "</div>" +
@@ -1034,7 +1073,11 @@ function dvFiltered() {
       (d.x || "").toLowerCase().includes(q) ||
       (d.github || "").toLowerCase().includes(q) ||
       (d.name || "").toLowerCase().includes(q) ||
-      (d.excerpt || "").toLowerCase().includes(q)
+      (d.excerpt || "").toLowerCase().includes(q) ||
+      (d.bio || "").toLowerCase().includes(q) ||
+      (d.website || "").toLowerCase().includes(q) ||
+      (d.company || "").toLowerCase().includes(q) ||
+      (d.location || "").toLowerCase().includes(q)
     );
   }
   return list;
@@ -1113,9 +1156,17 @@ function renderDeveloperDetail(params) {
       '<div class="card-grid">' + projs.map(p => projectCard({
         name: p.name, url: p.url, stars: p.stars, language: p.language, category: p.category,
         deepseek_native: p.deepseek_native, relevance: p.relevance, description: p.description,
+        homepage: p.homepage, docs_url: p.docs_url,
         applicant_x: d.x, applicant_github: d.github,
       })).join("") + "</div></div>"
     : '<div class="detail-sec"><div class="empty-state">档案中没有挂接代表项目。</div></div>';
+
+  const metaBits = [
+    d.company ? '<span class="dev-meta-chip">🏢 ' + esc(d.company) + "</span>" : "",
+    d.location ? '<span class="dev-meta-chip">📍 ' + esc(d.location) + "</span>" : "",
+    d.followers != null ? '<span class="dev-meta-chip">GitHub followers ' + fmtNum(d.followers) + "</span>" : "",
+    d.public_repos != null ? '<span class="dev-meta-chip">public repos ' + fmtNum(d.public_repos) + "</span>" : "",
+  ].filter(Boolean).join("");
 
   box.innerHTML =
     '<button class="detail-back" data-back><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7l-7 7 7 7"/></svg>返回目录</button>' +
@@ -1125,13 +1176,20 @@ function renderDeveloperDetail(params) {
     '<div class="detail-kicker">' + intentBadge(d.intent) + identityBadge(d.identity_confidence) + "</div>" +
     '<h1 class="dev-profile-name">' + esc(d.name || d.x) + "</h1>" +
     '<div class="dev-profile-handles">' +
-    '<a href="https://x.com/' + encodeURIComponent(d.x) + '" target="_blank" rel="noopener">x.com/@' + esc(d.x) + " ↗</a>" +
-    (d.github ? '<a href="https://github.com/' + encodeURIComponent(d.github) + '" target="_blank" rel="noopener">github.com/' + esc(d.github) + " ↗</a>" : "") +
+    '<a href="' + esc(d.x_url || ("https://x.com/" + d.x)) + '" target="_blank" rel="noopener">X @' + esc(d.x) + " ↗</a>" +
+    (d.github ? '<a href="' + esc(d.github_url || ("https://github.com/" + d.github)) + '" target="_blank" rel="noopener">GitHub /' + esc(d.github) + " ↗</a>" : "") +
+    (d.website ? '<a href="' + esc(d.website) + '" target="_blank" rel="noopener">个人网站 ↗</a>' : "") +
+    (d.twitter ? '<a href="https://x.com/' + encodeURIComponent(d.twitter) + '" target="_blank" rel="noopener">GH-linked @' + esc(d.twitter) + " ↗</a>" : "") +
     "</div>" +
+    (metaBits ? '<div class="dev-meta-row">' + metaBits + "</div>" : "") +
+    (d.bio ? '<p class="dev-bio">' + mdInline(d.bio) + "</p>" : "") +
     (d.identity_confidence === "unconfirmed"
       ? '<p class="identity-note">GitHub 身份未在报名来源中显式给出，标记为「未确认」——这是档案的诚实策略，不是数据错误。</p>'
       : "") +
     (d.excerpt ? '<blockquote class="dev-quote">' + mdInline(d.excerpt) + "</blockquote>" : "") +
+    (d.bio || d.website
+      ? '<p class="detail-source mono">公开资料来自 GitHub User API 快照，非人工背书。</p>'
+      : "") +
     "</div></div>" +
     projCards +
     '<div style="height:80px"></div>';

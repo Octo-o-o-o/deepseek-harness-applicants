@@ -53,6 +53,26 @@
 | `readme_excerpt` | string 或 null | 经 Contents API 截断的 README 文本（不 clone） |
 | `watchers_count` / `open_issues_count` | number 或 null | 额外仓库计数 |
 
+### 展示层扩展字段（`prep-showcase` 写入，schema 1.3 兼容）
+
+项目侧（`representative_projects[]` / `projects.json` / showcase）：
+
+| 字段 | 含义 |
+|---|---|
+| `homepage` | 项目主页（优先 GitHub `homepage`，否则 README 启发式） |
+| `homepage_source` | `github_field` / `readme_label` / `readme_md_link` / `readme_url` |
+| `docs_url` | 文档站 URL（启发式） |
+| `demo_urls` | Demo 链接数组（启发式，可空） |
+| `description_source` | 简介来源：`github_description` / `readme_paragraph` / `source_or_existing` |
+
+开发者侧：
+
+| 字段 | 含义 |
+|---|---|
+| `github_profile` | GitHub User API 快照（`bio` / `website` / `company` / `location` / `twitter_username` / `avatar_url` / `followers`…） |
+| `x_profile_url` | `https://x.com/<username>` |
+| `bio` | 可由来源或 GitHub 公开 bio 填充 |
+
 ### 开发者置信度字段（schema ≥ 1.3.0）
 
 | 字段 | 含义 |

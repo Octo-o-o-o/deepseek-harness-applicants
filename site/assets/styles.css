@@ -951,6 +951,61 @@ main { padding-top: var(--nav-h); min-height: 70vh; }
 }
 .p-card-meta .spacer { flex: 1; }
 
+.link-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 12rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: border-color 0.2s, background 0.2s;
+}
+.link-chip:hover {
+  border-color: var(--blue);
+  background: rgba(130, 168, 207, 0.2);
+}
+.link-chip.muted {
+  background: var(--surface-2);
+  color: var(--muted);
+}
+
+.detail-source {
+  margin: 6px 0 0;
+  font-size: 0.72rem;
+  color: var(--faint);
+}
+.dev-bio {
+  margin: 10px 0 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.dev-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.dev-meta-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
 /* ---------- 赛道卡片 ---------- */
 .cat-grid {
   display: grid;

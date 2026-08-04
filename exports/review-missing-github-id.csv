@@ -1,64 +1,132 @@
 x_username,developer_id,projects,repo_owner_hints,sample_reply
+Aahphbp,x:Aahphbp,skd1111/digPref,skd1111,@tianyi skd1111: https://github.com/skd1111/digPref
 aiandcloud,x:aiandcloud,tao12345666333/amcp,tao12345666333,@tianyi GitHub ID： https://t.co/eeRBZYg0mU 我也有一个 agent 项目，事务化会话与失败回滚；ToolExecutor 执行边界防护；长期运行的自托管 coding worker https://t.co/2QQy9ND6Ql
 AILM32442,x:AILM32442,heshengtao/super-agent-party,heshengtao,@tianyi 报名，我的Harness工具：自托管neuro sama + openclaw，https://t.co/giP40rk57G
+alanwchat,x:alanwchat,leyen-me/coder,leyen-me,@tianyi 报名: https://github.com/leyen-me/coder
+Albertjeq7,x:Albertjeq7,yxdwind/enterprise-ai-agent,,@tianyi Sign up for the beta test https://github.com/yxdwind/enterprise-ai-agent
+anno2Tokyo,x:anno2Tokyo,Anon2Tokyo/MgCode,Anon2Tokyo,@tianyi 之前claude code源码泄露时倒腾过claude code Java版：https://github.com/Anon2Tokyo/MgCode 大佬大佬，希望可以参加内测😎
+arcadia822,x:arcadia822,Arcadia822/mystra,Arcadia822,@tianyi https://github.com/Arcadia822/mystra 申请
 ARI_SHANA,x:ARI_SHANA,arishana1969/linger-skill,arishana1969,@tianyi 报名报名🎉https://t.co/uLGllhaHzN
+ayGDz0nRXwWYMLh,x:ayGDz0nRXwWYMLh,LtyFantasy/agent-chamber,LtyFantasy,@tianyi 非直接的harness工具，但是是为了跨harness工具，让agent们直接沟通、协作的开源工具 https://github.com/LtyFantasy/agent-chamber
+bangbangta69293,x:bangbangta69293,beelovelife/spice,beelovelife,@tianyi 报名：https://spiceagent.vercel.app/ https://github.com/beelovelife/spice
 bcs1037,x:bcs1037,BCS1037/codian,BCS1037,@tianyi 报名报名，我要第一时间将其接入 Codian 插件里 https://t.co/IZ2yF5oWZY
+BingHeZaiX,x:BingHeZaiX,MengShengbo/TurboFlux,MengShengbo,@tianyi 报名报名希望参加内测，一直在学习Agent，3个月自己搓了一个Ts语言编写的终端TUi，加测试6万行源码，Github链接∶https://github.com/MengShengbo/TurboFlux，外加还有一个专门用来审计vibecoding代码的skills
 BitMetaverseDAO,x:BitMetaverseDAO,alib8b8/llm-box,alib8b8,@tianyi 报名！https://t.co/0LTvVDivBk
 blueberrycongee,x:blueberrycongee,blueberrycongee/wuu,blueberrycongee,@tianyi https://t.co/pzkzexlwf3 报名一下 https://t.co/NRd5uO68GV
 bluth111,x:bluth111,yuanchenglu/deepcode; yuanchenglu/deepseek_runtime; yuanchenglu/deepseekagent; yuanchenglu/llm-harness-agent; yuanchenglu/oh-my-deepseek-harness,yuanchenglu,
+CaoyangLi32683,x:CaoyangLi32683,zedrev/ltp-track-a-agent,zedrev,@tianyi 你好，我是 ltp-track-a-agent 的开发者。项目是一个跑在真实竞赛环境里的 AI 量化交易 Agent。 Harness 层管理注意力：事件驱动唤醒，AI 不轮询市场。Context 分三层注入——系统框架、交易经验积累、实时快照。信号按 OI 周期分层，直接忽略短周期噪声。 https://github.com/zedrev/ltp-track-a-agent
+carmanchou,x:carmanchou,ciao-zbbb/pitch-signal,ciao-zbbb,@tianyi ciao-zbbb https://github.com/ciao-zbbb/pitch-signal
 cgnot996,x:cgnot996,RongleCat/grok-app,RongleCat,@tianyi 为 Grok 打造的桌面端，最新版本支持接入 DeepSeek，借助 Grok 模型拓展图片识别，搜索，图片生成等能力。 申请内测！ https://t.co/wC9UzjfMRd https://t.co/v8aAfG7sZb
+Changfeng21,x:Changfeng21,peisp/catdb,peisp,@tianyi 报名，想蹭个名额 https://github.com/peisp/catdb
 chasen_liao,x:chasen_liao,Chasen-Liao/SuperMew; Chasen-Liao/pi-agent-desktop,Chasen-Liao,@tianyi 我很希望能参加 DeepSeek Harness 的内测： Agentic RAG 的助手 https://t.co/8T300d5S5y pi-agent-desktop https://t.co/GjLCGqN8EB 基于 pi 的一个原生桌面助手，集成了极简的harness设计
 cheng30324609,x:cheng30324609,xyanrch1024/Codis,xyanrch1024,@tianyi https://t.co/Ccz5v9CKPv GitHubid xyanrch1024
 citarreikee,x:citarreikee,citarreikee/visible_manus,citarreikee,@tianyi 报名！我没有很知名的Agent harness项目，但是为了搭建自己的智能体也试着手写了一些从API到Agent的学习性项目，现在也在尝试一些swarm相关的harness，看怎么让多个Agent更好工作。https://t.co/zDLknZQOgY
+CKyIGIzpQW64881,x:CKyIGIzpQW64881,kyrielrving11/LoopForge,kyrielrving11,"@tianyi Context windows are designed for attention, not for persistence. LoopForge treats cross-round cognitive state as a runtime infrastructure problem — the kind you solve with typed persistence, d"
 cosmtrek,x:cosmtrek,cosmtrek/jeju,cosmtrek,@tianyi 想内测下，学习 ds harness 的设计理念 https://t.co/UbxTDZIYYp
 CPakco33362,x:CPakco33362,pakco77/mishu.skill,pakco77,@tianyi 报名感谢 https://t.co/Lyp7KZGDoM
+CrazyAIAgent,x:CrazyAIAgent,kuangre123/codex-switch,kuangre123,@tianyi codex切换工具升级好了，支持自定义模型，这里可以输入自己第三方模型名称比如deepseek什么的，小白友好型工具 https://github.com/kuangre123/codex-switch/
+crazydovebiling,x:crazydovebiling,YangKGcsdms/antlegion-platform,YangKGcsdms,"@tianyi 你好,我是一名独立开发者,日常重度使用 Claude Code、Codex、Kimi Code 完成工程交付,对 DeepSeek 的 harness 工程很感兴趣,想申请一个内测资格。 开源项目:https://github.com/YangKGcsdms/antlegion-platform 我的技术起点是汽车车身控制器硬件工程师,熟悉 CAN 协议,以及各个独立 ECU"
 criscxuan,x:criscxuan,crisxuan/bestjavaer,crisxuan,@tianyi cui tianyi 您好，我这边是 https://t.co/XZ31DfJP4C GithHub 6.6k star 的作者，同时也是 微信公众号「cxuanAI」 的运营者，平常写过很多关于 DeepSeek 的文章，同时也非常对 DeepSeek Harness 的设计感兴趣，希望能够加入内测名单中，非常感谢。 https://t.co/uQ3hx4m38a
+CryptoAaron5,x:CryptoAaron5,haifa-agent/haifa-agent,haifa-agent,"@tianyi 我报名 ，我在做Java世界的Agent平台， 从Agent Core到Agent SDK，再到上层的智能体应用，智能体应用目前有个人助理和Coding Agent , 地址 https://github.com/haifa-agent/haifa-agent"
 dao_leno,x:dao_leno,daoleno/zen,daoleno,@tianyi 来报名了，希望将 DeepSeek Harness 第一时间适配到移动端优先的编排器上。https://t.co/kvFQ9OHc6R
+desperateoicat,x:desperateoicat,desperateoicat/Xianyu-Reply-Bot,desperateoicat,@tianyi 这是我第一个开源项目 虽然没什么star但希望能有个内测名额 https://github.com/desperateoicat/Xianyu-Reply-Bot
 dlyzzt,x:dlyzzt,DLYZZT/bash-agent; DLYZZT/pi-desktop,DLYZZT,@tianyi 希望能参加 DeepSeek Harness 内测 bash-agent（2025） 面向运维场景的轻量 Agent Harness https://t.co/bMUlr1MKoF pi-desktop（2026） 基于 Pi 的本地优先桌面客户端 https://t.co/nuAcUWWFYK
 dlzhou2,x:dlzhou2,zhoudongliang-lut/agent-runtime,zhoudongliang-lut,@tianyi 报名 https://t.co/xhhuaNPZkt
+DougZeng,x:DougZeng,agentra-ai/agentra,agentra-ai,@tianyi 希望参加 DeepSeek Harness 的内测：https://github.com/agentra-ai/agentra
+effi0724,x:effi0724,effi0724/token-ledger,effi0724,@tianyi 最近在做自己的工作站和工作流 https://github.com/effi0724/token-ledger
+ElohiaO_o,x:ElohiaO_o,Elohia/pi-mm-vision; Elohia/pi-evolve,Elohia,@tianyi 报名！ 1、https://github.com/Elohia/pi-mm-vision，，今天刚传到库里，这个是为了让deepseek更好的进行视觉识别的插件； 2、https://github.com/Elohia/pi-evolve，是个自进化更新拓展，目前还在初步构建中
+EnochForest,x:EnochForest,hahhforest/linka,hahhforest,@tianyi linka也想来试试！https://github.com/hahhforest/linka
+Entsil110448,x:Entsil110448,Onebu/Helix,Onebu,@tianyi https://github.com/Onebu/Helix Sign up
 EqbymCi,x:EqbymCi,jihe520/MathModelAgent,jihe520,@tianyi 你好，我希望内测deepseek harness 这是我的github https://t.co/Z0e155jgRj https://t.co/cQIpfZE994
+EricBlock2100,x:EricBlock2100,gyc567/AutoHarness,gyc567,@tianyi https://github.com/gyc567/AutoHarness/tree/main
+EthanL_v5,x:EthanL_v5,hAcKlyc/MyAgents,hAcKlyc,@tianyi @mranti 来报名啦 MyAgents - 自带 MyAgents CLI，让 Agent 拥有接近用户 GUI 的同等权限，还有任务自动还系统与跨 session 通信 https://github.com/hAcKlyc/MyAgents
 evilat1,x:evilat1,his1devil/x-relay,his1devil,@tianyi 来报名了，一个 remote coding agent app，通过中继和文件方案解决穿透和proxy问题 https://t.co/aEqqs63xqw
+FarrerErieo9vh,x:FarrerErieo9vh,koriafarnworthlc635-dotcom/patent-disclosure-decomposer,koriafarnworthlc635-dotcom,@tianyi 申请 DeepSeek Harness 内测。 土木工程背景，正在探索工程 × AI。 项目： https://github.com/koriafarnworthlc635-dotcom/patent-disclosure-decomposer 这是一个将专利技术交底拆解为结构化任务的 Skill。希望测试 Harness 对规则、文档与验证流程的理解能力。
+fggimage,x:fggimage,meixiaoxie/MingXu,meixiaoxie,@tianyi 报名： https://github.com/meixiaoxie/MingXu
+gadzan,x:gadzan,gadzan/xacpx,gadzan,@tianyi 报名，开源作品，基于 acpx 的渐进式远程控制 agent 工具 https://github.com/gadzan/xacpx
+GeminiLight1,x:GeminiLight1,GeminiLight/MindOS,GeminiLight,@tianyi Sign up https://github.com/GeminiLight/MindOS
+ghostcorn,x:ghostcorn,neeboo/ouroboros,neeboo,@tianyi Wow，凑个数，也算是Harness工程：https://github.com/neeboo/ouroboros
 GoDiao2002,x:GoDiao2002,GoDiao/dreamcoder,GoDiao,@tianyi Hi @tianyi ! I'd love to participate in the DeepSeek Harness beta. I would like to share my project which is a open-source agent harness with tauri front-end designed for Claude Code -- it was
 gusibix,x:gusibix,gusibi/molibot,gusibi,@tianyi 报名： https://t.co/r9oMdjVFPV
+hanket7h,x:hanket7h,hencter/Nova,hencter,@tianyi https://github.com/hencter/Nova
 henton64946609,x:henton64946609,wangwu-30/AOS,wangwu-30,@tianyi 报名报名，https://t.co/6gStDjWe5i
 HeyangBaikal,x:HeyangBaikal,QwenLM/qwen-code,QwenLM,"@tianyi Hi DeepSeek Harness team, I’m a Core Contributor to Qwen Code. My GitHub ID is water-in-stone. My representative OSS project is https://t.co/D5zEOpEtZ9, an open-source CLI coding agent for rea"
 hijava,x:hijava,CreminiAI/skillpack,CreminiAI,@tianyi 报名 https://t.co/xP1HE7VYrv 开源作品 Skillpack： https://t.co/SsD8YhO7bf
+Himi_LL,x:Himi_LL,HIMISGOOD/embodied-operation,HIMISGOOD,@tianyi https://github.com/HIMISGOOD/embodied-operation
 HOUYI_99,x:HOUYI_99,org2AI/ORG2,org2AI,@tianyi 来报名，https://t.co/ktB94gDvv1。能团队协作的ADE，rust/tauri构建，&lt;100MB。支持把agent trajetory（内置&amp;外部20+ CLI自动导入）像短视频一样回放。
 huangqingxi,x:huangqingxi,striveh/emergeos,striveh,@tianyi DeepSeek Harness GitHub IDstrivehEmergeOS https://t.co/KT5QGzG5LG durable AgentRunmulti-agent graphPostgreSQL persistence fault/restart
+humantonylee,x:humantonylee,bytonylee/solar-code,bytonylee,"@tianyi @tianyi hi, I want to do test deepseek harness! here is the model-specific harness I developed after measuring model characteristics. https://github.com/bytonylee/solar-code"
+imgoodbai,x:imgoodbai,ImGoodBai/goodable,ImGoodBai,@tianyi Goodable，这可能是国内第一个 Codex 类似的开源 agent 项目，甚至比 OpenClaw 还要早。我是作者古德白。 https://github.com/ImGoodBai/goodable
 infra200000,x:infra200000,cuiyu-ai/Ecdysis,cuiyu-ai,@tianyi 报名 id: https://t.co/aRkIHYry2x 项目地址：https://t.co/loeAU2zh2P Ecdysis: Efficient and Effective Training of Runtime Harnesses for LLM Agents （Harness自进化加速训练框架）
+IronEggLeo,x:IronEggLeo,leo-liushuhong/qalore,leo-liushuhong,@tianyi I am building a software engineering testing method based on deepseek https://github.com/leo-liushuhong/qalore
+Jackyli05,x:Jackyli05,Jacky-li-li-li/Look,Jacky-li-li-li,@tianyi 我的项目： https://github.com/Jacky-li-li-li/Look，hello，tianyi～我来以小概率申请下～ agent 大爆发时代，作为开发小白（也不会代码）但 很想学习，所以抽空自己边学边弄的客户端，虽然我也不会推广，评论区的大部分作品我都下载试用学习过，大佬太多了，俺的项目 只有自己在用，但好想学习啊啊啊啊！
 JameryWang,x:JameryWang,JameryW/XhsGrowthAgent,JameryW,@tianyi 水平比较一般，大佬可以给个内测资格不？ https://t.co/YeEaab5XHk
 Jayden_X_L,x:Jayden_X_L,Jayden-X-L/forkprobe,Jayden-X-L,@tianyi 来报名了，感谢。ForkProbe ：. AI Skill 选型与试跑工具。把同一个任务交给模型本身和多个候选 skill，并排试跑，生成本地 HTML report，用户看到真实输出之后再选择 winner。解决用户不知道用哪个skill以及了解模式本身能力 https://t.co/maNcZq25FS
 JayTL00,x:JayTL00,xingkongliang/skills-manager,xingkongliang,@tianyi 您好，我来报名。skills-manager 作者，当前项目 3.4k 星，跨 agent 的 skills 管理工具。链接 https://t.co/yFR6TexOlT
+JiajiDeng,x:JiajiDeng,agentscope-ai/ReMe,agentscope-ai,@tianyi 报名内测🙋‍♂️ github：https://github.com/agentscope-ai/ReMe 针对agent的memory管理
 jimisGG,x:jimisGG,HXS482/nerve-agent,HXS482,@tianyi 你好想参与内测 HXS482 https://t.co/wwCVJgDnyN
 JoyLi629,x:JoyLi629,nexu-io/open-design,nexu-io,@tianyi This is my github ID：https://t.co/OqPemdqmXS and my github project：https://t.co/r1Qq3tOPxR
+kangkona,x:kangkona,amplifthq/opentag,amplifthq,@tianyi 报个名：开源版本的Claude Tag，https://github.com/amplifthq/opentag/，github id是mingyooagi
 kcfg258,x:kcfg258,kachofugetsu09/akashic-agent,kachofugetsu09,@tianyi 报名一下 githubid kachofugetsu09 一个旨在强调主动性 以及自我热更新的个人agentharness 在v4flash0731high思考强度下 下terminalbench2.1 70.8% https://t.co/3sePW31XHh
-kenliiiiii,x:kenliiiiii,kangqiang1996-bot/picture-book-generator,kangqiang1996-bot,@tianyi 一个绘本生成的skill 链接：https://t.co/AbLKFMpomC 申请内测
 knqiufan,x:knqiufan,knqiufan/Misaka; knqiufan/MisakaX,knqiufan,@tianyi 报名～ GitHub：https://t.co/kVZnVLnhUE 开源项目： https://t.co/95t8KK5Mq4 基于 Flet 构建的 Claude Code 桌面客户端 https://t.co/euwctdpwGW 重做的新版，Tauri 2 的全新桌面 AI Agent，这个还在持续开发中
 KomorebiK52928,x:KomorebiK52928,KomorebiLabs/Klaude-Code,KomorebiLabs,
+Lafe8088,x:Lafe8088,La-fe/vercel-claude-code; La-fe/multi-agent-factory,La-fe,@tianyi 需求拆解与任务调度，多 Agent 串行、并行承接并执行任务流. https://github.com/La-fe/vercel-claude-code https://github.com/La-fe/multi-agent-factory
+lan78787,x:lan78787,wuxiang999/yuexia-qqbot,wuxiang999,@tianyi 凑个数 https://github.com/wuxiang999/yuexia-qqbot 一个 qq 机器人 PHP 框架 希望可以内测 harness 工具 继续开发
+lanyusea,x:lanyusea,lanyusea/screeps,lanyusea,@tianyi https://github.com/lanyusea/screeps hi~ a robotics developer and heavy codex/cc user here. We do have a lot of agents working inside the team and looking forward to see if the Deepseek Harness
+lbiceman,x:lbiceman,lbiceman/iceCoder,lbiceman,@tianyi lbiceman@126.com https://github.com/lbiceman/iceCoder Look me!!!
+LeeLiry233,x:LeeLiry233,2722550596/pi-rp,2722550596,@tianyi pi-rp，以pi coding agent为底座搭建的用于RP的agent基础设施 https://github.com/2722550596/pi-rp
 leihb1992,x:leihb1992,Leihb/learn-agent-the-hard-way; open-octo/octo-agent,Leihb; open-octo,@tianyi 我也报个名 https://github.com/open-octo/octo-agent https://github.com/Leihb/learn-agent-the-hard-way
+lele_wu63736,x:lele_wu63736,Mininglamp-OSS/octo-server,Mininglamp-OSS,@tianyi https://github.com/Mininglamp-OSS/octo-server 报个名，在内网做了一些开发，求体验～
+leo_oday,x:leo_oday,Leo-Ayh-Oday/orcana-runtime,Leo-Ayh-Oday,@tianyi Orcana 面向长期自主任务的可信 Agent Runtime，让 AI 能在真实代码库与 Linux 或者win 环境中可控地执行、验证、恢复并完成工作。 https://github.com/Leo-Ayh-Oday/orcana-runtime
 leochenpm,x:leochenpm,Orkas-AI/Orkas,Orkas-AI,@tianyi 报名了，谢谢： https://t.co/ynVb2PkyLE
 lgg421542639434,x:lgg421542639434,LiKPO4/kimix,LiKPO4,@tianyi 希望参与内测！ https://t.co/f5rshpYERv
 liaocaoxuezhe,x:liaocaoxuezhe,liaocaoxuezhe/ChromeX; liaocaoxuezhe/FigmaX,liaocaoxuezhe,@tianyi 来报名了。擅长 browse-use 和 figma-use； https://t.co/3WlTUDkeHq https://t.co/k92nF8UP5I
+licoycn,x:licoycn,AQBot-Desktop/AQBot,AQBot-Desktop,@tianyi 我也来凑个数，希望可以内测到 https://github.com/AQBot-Desktop/AQBot
+lingcoder,x:lingcoder,lingcoder/crab-code,lingcoder,@tianyi 来了报名， 希望参加 DeepSeek Harness 的内测。 感谢！ https://github.com/lingcoder/crab-code
+linkvibing,x:linkvibing,ghoshadow/llm-context-viz,ghoshadow,@tianyi https://github.com/ghoshadow/llm-context-viz，报名了，感谢
 lispking,x:lispking,lispking/agent-io; lispking/ferrum-bot; lispking/suix,lispking,@tianyi 报名，丰富的Agent开发经验，下面是近期做的几个Agent，还有一个AI原生编程语言Flux（还在打磨中，尚未开源）：https://t.co/lBrIHFjfXK https://t.co/nvUbkea7Wt https://t.co/r1nkMsRpV2
 LiteasyYean,x:LiteasyYean,octyean/lystar-agent,octyean,@tianyi https://t.co/4fJn8ELw2s 报名啦～
 liumengxinfly,x:liumengxinfly,kubeovn/kube-ovn,kubeovn,@tianyi 来报名 oilbeater https://t.co/ksu9IvWTA8 有很多复杂链路逻辑和需要在复杂环境下验证的问题
 LLins_s,x:LLins_s,uisee-ai/zaofu,uisee-ai,@tianyi https://t.co/buhzgiBnRQ 来报名了，我开源的 coding harness platform
+Loopraxevw,x:Loopraxevw,ezdemo/loopra,ezdemo,@tianyi https://github.com/ezdemo/loopra
+ltoddygen,x:ltoddygen,ltoddy/aries,ltoddy,"@tianyi 毛遂自荐一下自己日常开发，并且使用的 Agent, Github 链接: https://github.com/ltoddy/aries , 使用方式类似 claude-code ，同时也支持 acp 协议，目前 Harness 能力也比较成熟，能满足我当然肯定也能满足其他人日常工作需要。也在不断拓展中。"
+lunaxb1l,x:lunaxb1l,NJU-Jet/SR_Mobile_Quantization,NJU-Jet,@tianyi 爱好者报名，企业内做agent无法开源，其他领域有https://github.com/NJU-Jet/SR_Mobile_Quantization
 luneth90,x:luneth90,luneth90/lifeos,luneth90,@tianyi LifeOS个人学习工作流 开源项目，报名测试： https://t.co/EpJtreN9wc
 luochenkafei,x:luochenkafei,santifer/career-ops,santifer,@tianyi 我做的大部分贡献都是harness https://t.co/9ok1aoerr8 希望可以参与内测
+LVadaski,x:LVadaski,Vadaski/va-auto-pilot,Vadaski,@tianyi VA Auto-Pilot 是一个面向 Agent 的 harness 协议它让多个 Agent 围绕同一目标持续协作，在工程循环的约束中涌现出规划、执行、验证和恢复能力，而不是预先定义角色，从而让不同 cli agent 串联表现超出单一顶尖模能力，并交付长程任务。https://github.com/Vadaski/va-auto-pilot
+lxb12123,x:lxb12123,lxb12123/agent-plugin-kit,lxb12123,@tianyi https://github.com/lxb12123/agent-plugin-kit
 lyu00zz,x:lyu00zz,lyu0805/OpenBrowser; lyu0805/pixshell,lyu0805,@tianyi https://t.co/pRvzTYkXlj https://t.co/MiHdxaTQCg 可以报名吗
 M09Ic,x:M09Ic,chainreactors/aiscan,chainreactors,@tianyi 网络安全方向的 harness。 githubid: https://t.co/swo4YvXfDn https://t.co/WOCG7yd8Fw
+M1n9X,x:M1n9X,percena/memfuse,percena,@tianyi 报名 之前的开源 Memory 框架 https://github.com/percena/memfuse
+mac9uff1n,x:mac9uff1n,allendred/parallel-codex-tui,allendred,@tianyi allendred https://github.com/allendred/parallel-codex-tui
 majun62986010,x:majun62986010,yztaoj/zigmupdf,yztaoj,@tianyi https://t.co/QPXI5z3R1q 把mupdf移植到zig了 可以申请内测吗？ yztaoj@gmail.com
+MBearo_0,x:MBearo_0,MBearo/qmcdump,MBearo,@tianyi https://github.com/MBearo/qmcdump 求求了
+mellivora313109,x:mellivora313109,mellivora-tech/mellivora-malatang-agent-chat,mellivora-tech,@tianyi 报名： https://github.com/mellivora-tech/mellivora-malatang-agent-chat
 Michaelzsguo,x:Michaelzsguo,michaelpersonal/goal-forge,michaelpersonal,@tianyi 我也报名。local open model dwarfstar Deepseek 。最近也在做agent team用 Buzz，希望你们也能做出类似的 https://t.co/fBNryomd2W
 mikeluan123,x:mikeluan123,e01-ai/starfall,e01-ai,@tianyi 老师好～ 非常希望参加，我是 @e01ai 的creator，github id 是 luan007，帮助zhipu GLM系列、stepfun-3.7-flash构思制作launch demo。刚刚过去的opus5 3d game wave中做了一个meta-prompt实验。https://t.co/xK7RrvDuI7
+MisakaM55561189,x:MisakaM55561189,kirkchinese/Diffable_Drone_Pytorch3D,kirkchinese,@tianyi 我希望参加！我的开源代表作是与无人机、机械狗、可微分、深度学习等相关的：https://github.com/kirkchinese/Diffable_Drone_Pytorch3D 涉及较高难度的数学问题。
 mishitrxio,x:mishitrxio,codeAnqiang-ma/ocr-deepseek-proxy,codeAnqiang-ma,@tianyi 报名啦！我的开源项目 OCR-Deepseek Proxy：Deepseek 不支持多模态，所以我通过本地代理，用 Mac 原生 Apple Vision 进行本地 OCR，把图片里的文字提取出来喂给 Deepseek，即插即用。 https://t.co/pXZfbNqwEu
+Mouyase,x:Mouyase,lazy-opencode/lazy-opencode,lazy-opencode,@tianyi https://github.com/lazy-opencode/lazy-opencode 一个纯自嗨的Agent编排，希望也能申请到内测
+moxiangyijing,x:moxiangyijing,ErickPang/KairoPilot,ErickPang,@tianyi 报名，感谢： https://github.com/ErickPang/KairoPilot
 Mr7369476994681,x:Mr7369476994681,wolfprince12/DSonDT; wolfprince12/squirrel-Panel,wolfprince12,@tianyi 举爪报名！我有两个开源项目。 第一个：鼠须管输入法的图形化控制面板 https://t.co/wEjkUilnkB 第二个：带有记忆库的DeepSeek桌面端 https://t.co/Az9q781cAt
+mrbone_11,x:mrbone_11,senweiliang/DeepDive,senweiliang,@tianyi https://github.com/senweiliang/DeepDive。还在开发中的一个agent，目前唯一有特点的功能可能就是轮次压缩...多轮btw
 No_tariff3,x:No_tariff3,wcq-glhf/prex-quant,wcq-glhf,@tianyi 来报名了，https://t.co/GA0pqrhaVm 做ai agent trading https://t.co/78Wk0wmAXN
+notnotype,x:notnotype,notnotype/neuro-book,notnotype,@tianyi 报名试试 https://github.com/notnotype/neuro-book Agent 创意写作 IDE
 o4bBxxWIJx30730,x:o4bBxxWIJx30730,zl827654-source/prism-agent,zl827654-source,@tianyi https://t.co/9rsq9Ypq41 GitHubID名:zl827654-source 随便做做的，希望可以参加harness测试😊 https://t.co/K8lgEzI3tt
+oaimgo,x:oaimgo,oa1mgo/nook-notch,oa1mgo,"@tianyi 你好我是一个前端开发者，重度使用codex，这是我其中一个开源作品希望有机会加入内测 https://github.com/oa1mgo/nook-notch oa1mgo/nook-notch: A live MacBook notch surface for agents, music, and system status."
+Pass22917887,x:Pass22917887,BANG404/openagent,BANG404,@tianyi https://github.com/BANG404/openagent 可以使用下我自研的 harness agent，具备 goal 和 graph loop
+peng_li63503,x:peng_li63503,xupengli406-del/ridesafe,xupengli406-del,@tianyi https://github.com/xupengli406-del/ridesafe 来了报名
+pengjianqing,x:pengjianqing,pjq/yodaai,pjq,@tianyi 业余玩的 https://github.com/pjq/yodaai
+pinciyiiaa,x:pinciyiiaa,simahanfeng007-lgtm/Tiangongzaowu-V3,simahanfeng007-lgtm,@tianyi https://github.com/simahanfeng007-lgtm/Tiangongzaowu-V3 天工造物 v3工程生命体，可以自己迭代自己，自己进化，自主反思，自主行动的智能体。
 pjcmice,x:pjcmice,PengJunchen/go-cli; PengJunchen/render-mermaid-markdown,PengJunchen,
 Puzhen_h0,x:Puzhen_h0,camel-ai/camel; eigent-ai/eigent,camel-ai; eigent-ai,@tianyi github id nitpicker55555 开源multi agent框架https://t.co/l8eyTxJJsf 和multi agent桌面端产品https://t.co/r0gh2nYUiq的核心开发 camel框架browser toolkit的作者https://t.co/dFBWDN48YA
+qiaoqian88,x:qiaoqian88,physiclaw/PhysiClaw,physiclaw,@tianyi PhysiClaw 可以物理操作iPhone的agent。 https://github.com/physiclaw/PhysiClaw
 qingbens,x:qingbens,qing3a/md-agent,qing3a,@tianyi 哈喽，报名报名。一看到DeepSeek文思泉涌，专门开了这个项目😀， 希望过关🩷🩷 github：https://t.co/EChP51eB1b https://t.co/dgFSuBL176
 quanruzhuoxiu,x:quanruzhuoxiu,web-infra-dev/midscene,web-infra-dev,@tianyi 报名！ https://t.co/epjlJLwLm0
 Rand01ph,x:Rand01ph,Rand01ph/issue-loop,Rand01ph,@tianyi GitHub: https://t.co/Et7phtA6Gm 刚开源了 issue-loop（https://t.co/u1yhMqUZnn）：Issue 驱动的 Harness，支持多 Agent / 多模型可视化调度与 Gatekeep 审计。另有 devteam_agent（团队 Agent）和 gemma-trans。希望参加内测。
+RayYuying,x:RayYuying,YuYingRay/LaoYu-Professional-Screenwriter,YuYingRay,@tianyi 来了，报名。 希望参加 DeepSeek Harness 的内测 感谢 https://github.com/YuYingRay/LaoYu-Professional-Screenwriter
+rockylu84463829,x:rockylu84463829,rocky2431/ultra-builder-pro,rocky2431,@tianyi https://github.com/rocky2431/ultra-builder-pro 面向真实工程的harness工程。基于ClaudeCode。
+rrrrrredy,x:rrrrrredy,rrrrrredy/beforedone,rrrrrredy,@tianyi BeforeDone 是我做的 coding agent 本地完成证据门：它把 verifier 的 PASS 绑定到当前相关文件状态，在 Agent 宣布完成时通过 Stop Hook 识别缺失或过期的验证证据，并保留可审计的 receipt、incident 和 replay。 https://github.com/rrrrrredy/beforedone
 RuotianZhu,x:RuotianZhu,WeiSuanDi/EvoPi,WeiSuanDi,@tianyi 申请报名，基于pi的设计理念开发的可持续演化的EvoPi https://t.co/toNcfhVn9N
 Saber_AI_Agent,x:Saber_AI_Agent,rongxinzy/RongxinAI,rongxinzy,"@tianyi 报名，个人ID https://t.co/QAu827tCtx, 作品是 https://t.co/pJbXc3kA7a 我们是北京容芯致远科技有限公司，除了Agent开发，我们还在做智算服务器，2卡，4卡，8卡，32卡，64卡整机，全部兼容国产GPU和Nvidia, AMD等GPU. 团队来自清华和中科院计算所。"
 SaladTea,x:SaladTea,leosongwei/Trilobite,leosongwei,@tianyi 报名🥰 自用的coding agent: https://t.co/oku68mpDWw
@@ -71,20 +139,28 @@ sleeplessai,x:sleeplessai,sleeplessai/LuisaML,sleeplessai,@tianyi https://t.co/R
 Sma1lboy,x:Sma1lboy,Sma1lboy/kobe,Sma1lboy,@tianyi https://t.co/qAVNmuaXrU 希望可以参加DS harness内测 这是我自己基于几年开发harness agent之后制作的mutiplexer shell工具。一直更新迭代
 stephen38401220,x:stephen38401220,caiuswang/regin,caiuswang,@tianyi 报名，harness 工具 https://t.co/JjOcoqUllA https://t.co/pMucz5CwRv
 suen_gpt,x:suen_gpt,SUNRNEHUI/agent-reliability-harness,SUNRNEHUI,@tianyi https://t.co/5uaSLD5aVB 携带个人丑作来报名，希望参加 deepseek 内测，谢谢！
+sunrisepeak_x,x:sunrisepeak_x,openxlings/xlings,openxlings,"@tianyi Sunrisepeak 自带SubOS轻量级隔离的包管理器, Agent 功能扩展的武器库 https://github.com/openxlings/xlings"
 suohawking,x:suohawking,hawkingrei/agenthub; linkerdog/rara,hawkingrei; linkerdog,@tianyi 你好，我来报名一下 github: https://t.co/dTpjWjNrbS https://t.co/qCdHSe1I7G https://t.co/I6PhVgW1qr
 syz277527,x:syz277527,shanyuzhe/research-fleet,shanyuzhe,@tianyi 报名求选中https://t.co/pzwSYEhwmO
 t20000622yy,x:t20000622yy,mco-org/mco; mco-org/squad; tt-a1i/archify; tt-a1i/hive,mco-org; tt-a1i,@tianyi 天翼老师好，我是 GitHub @tt-a1i，想申请 DeepSeek Harness 内测 我的代表项目是 Archify，目前 8.4k Star，是一个面向 Claude Code、Codex、Cursor、OpenCode 等 Coding Agent 的架构图生成 Skill： https://t.co/jeV3qYDO1I 另外还在做几套 Agent Harness 
 taohe669360,x:taohe669360,bytedance/deer-flow,bytedance,@tianyi https://t.co/hr69YYTE6o deerflow来报名啦，太期待了！
+taurenshaman,x:taurenshaman,13f/aman,13f,@tianyi 基于事件驱动的拟人 agent 框架。 UI 优先。 https://github.com/13f/aman
 TaXue2025,x:TaXue2025,taxueseek/kimix,taxueseek,@tianyi 希望参与内测， 除了 Harness 做了对话分析跟 agent 搜索也都是围绕 Harness 这个来做的😊 https://t.co/LxKUu5NzQ8
+Toby_Elk,x:Toby_Elk,hilt21/Adaptive-Harness,hilt21,@tianyi 介绍一下特点：模型越强内核越薄、每项权限都绑定可验证的任务身份与执行边界、完成状态只能由可信验收证据触发。 https://github.com/hilt21/Adaptive-Harness
 umatedotai,x:umatedotai,loocor/codmate; loocor/mcpmate,loocor,@tianyi https://t.co/0kOW2yVyms https://t.co/pFsw02ji5B https://t.co/Qi1QMYV3Wx 期待参与内测
 Viking2333,x:Viking2333,Viking602/azem,Viking602,@tianyi https://t.co/wqi5L0UL92 还在开发中 希望参与内测！
+VincentW0W,x:VincentW0W,onetoken-oss/K3Flight,onetoken-oss,@tianyi 我们做了一个最佳的低内存推理大模型的推理引擎，用不到60G内存推理起了kimi k3 2.8T参数模型，速度接近1tps。最近也正在积极适配deepseek，我们希望未来大家都能拥有智能，当然毫无疑问的deepseek是模型这一块最好的infra贡献者，希望参与学习：https://github.com/onetoken-oss/K3Flight
 VoidAIObserver,x:VoidAIObserver,EchoesSnake/Gongyang_Hypertext,EchoesSnake,@tianyi 非常希望可以试用DS-Harness~ https://t.co/7O810bjchN 我的代表作是 一个超链接文本编辑的传统古籍注释系统 Github ID是 EchoesSnake 希望老师积极考虑哦！
 wainsaney1,x:wainsaney1,Winsaney/brainstorming,Winsaney,@tianyi 做了一个梳理想法 的 Agent Harness，帮助用户把模糊想法一步步整理成设计方案，支持多模型、流式对话和会话管理。希望参加内测，验证 DeepSeek 在结构化 Agent 工作流中的表现。 https://t.co/BOpWrRQQkE
 warmshao,x:warmshao,vibesurf-ai/VibeSurf; browser-use/web-ui,vibesurf-ai; browser-use,@tianyi 之前做的开源浏览器助手 https://github.com/vibesurf-ai/VibeSurf 和 https://github.com/browser-use/web-ui
 WestChuan,x:WestChuan,XiChuan9/StravaStats,XiChuan9,@tianyi 资深Agent使用者也申请加入 🐳🙋 https://t.co/UR7eS87pyk
+wholoveyou3,x:wholoveyou3,xiaobox/mdeditor,xiaobox,@tianyi 报名：https://github.com/xiaobox/mdeditor
+wlrtb6r,x:wlrtb6r,lkpsg/mini-pie,lkpsg,"@tianyi 报名！新开的坑。A minimal, headless framework for building agent graphs. https://github.com/lkpsg/mini-pie"
+wzem007,x:wzem007,PhDhang/codex-pet-hud,PhDhang,@tianyi 我是一个只会matlab但是几乎不用，现在重度依赖agent的非专业开发者，申请加入学习 https://github.com/PhDhang/codex-pet-hud
 X1ao_Qx,x:X1ao_Qx,qyiun666/MemHop,qyiun666,"@tianyi 我申请参加deepseekharness的内测, 我的开源项目地址:https://t.co/5eo3oVj2fG, 一个仿人脑记忆,为agent设计的记忆数据库,6层架构"
 XbPvFkW7wv45239,x:XbPvFkW7wv45239,Swayingleaves/novanova-studio,Swayingleaves,@tianyi 申请内测 github id=Swayingleaves NovaNova Studio 是一个 Agent 驱动的 AI 创作工作台，集图片生成、视频生成、无限画布与多模型 API 于一体，为独立创作者和视觉团队打造更智能、更高效的创作体验。 开源项目：https://t.co/MJmG6v6F5z
 xhlink,x:xhlink,linxuhao/AItelier; linxuhao/SkillFlow,linxuhao,@tianyi github id linxuhao 开源代表作： AItelier 一个reAct + DAG 的自进化agent hanrness。 已知的重复流程用DAG执行， 未知的任务用reAct探索，如果可以固化为DAG就固化。 在线演示 https://t.co/ADUz1hA5vD 代码https://t.co/LCbm3FNdFH DAG 图执行器框架/runtime https
+XianqiangW88006,x:XianqiangW88006,PuddingAgent/PuddingAgent,PuddingAgent,"@tianyi https://github.com/PuddingAgent/PuddingAgent Pudding is a harness Agent system that has been heavily optimized for DeepSeek, while also being compatible with other LLM providers and models."
 xiaomanotes,x:xiaomanotes,addsumtech/slides_maker,addsumtech,@tianyi 报名，世界上最好的ppt skill：https://t.co/wLWvPZQgkV
 xiaoxiaodong01,x:xiaoxiaodong01,nevertoday/zhongguo-traditional-colors,nevertoday,@tianyi 果断报名 https://t.co/KIFVMD5VYA
 XiaoYuJunDesu,x:XiaoYuJunDesu,project-epb/SILI-agent,project-epb,@tianyi https://t.co/VgyFPPokPq 报名！ 我的项目：一个专注于IM场景的通用型Agent，已服务于多个千人QQ群
@@ -93,14 +169,23 @@ xicilion,x:xicilion,xicilion/boxsh,xicilion,@tianyi 忙了一天发现没报名�
 xieisabug,x:xieisabug,xieisabug/AIPP,xieisabug,@tianyi 鲸子来报名了 我也做了一个自用的agent项目：https://t.co/duHHFoGVep
 Xudong07452910,x:Xudong07452910,hxdflying/EvoPaw,hxdflying,"@tianyi 搭建的的个人 agent助手 EvoPaw，github ID是 hxdflying, 非常想参加内测。https://t.co/zk1Z8UR9dP"
 xuhuayong,x:xuhuayong,sjtutim/ai_writing_master,sjtutim,@tianyi 内测报名，大量未开源项目可以测试 https://t.co/LKf2qlPczE
+xwen_h,x:xwen_h,makecindy/cindy,makecindy,@tianyi 看看Cindy https://github.com/makecindy/cindy
+XX__Wang,x:XX__Wang,ChironWMY/porous-cli,ChironWMY,@tianyi 报名，凑个热闹，主要太希望有个好用的 Agent 了... 比较个人向的一个记录潜意识碎片的和鸣工具，帮我记录一些梦境碎片，自言自语以及一些感受和问题什么的，让它们成为一个种子，关联起来之后可能发展为一些有趣的东西。它有 CLI 和 App。 https://github.com/ChironWMY/porous-cli
+YDaemon38722,x:YDaemon38722,Daemonyn/twin-team-harness,Daemonyn,"@tianyi https://github.com/Daemonyn/twin-team-harness 把""一个从业者的数字孪生""工程化的完整 Harness。 核心信条：模型提供智能，Harness 提供可靠；纪律是工程的产物，不是提示词的愿望；没有闭环的 harness 只是脚本集合。 本套件是**「多角色 + 数字孪生」**的 Harness 实现——不是通用助手，是特定的人的分身团队。"
 yesmoree,x:yesmoree,oiov/wr.do,oiov,@tianyi 来报名了！ https://t.co/u6T0lseJRy
 ytlclaw,x:ytlclaw,1989tianlong/EnvBoard,1989tianlong,"@tianyi 报名～希望参加 DeepSeek Harness 内测： A native macOS app to view, edit, and safely apply your ~/.zshrc environment variables. https://t.co/Jnk4L19z0V"
 yuanhao,x:yuanhao,yologdev/yoagent; yologdev/yoyo-evolve,yologdev,@tianyi https://t.co/vQzfJeXuhf https://t.co/oPPWpw1M54 https://t.co/aOJjueiFUh 期待参加内测
 yuanlang01,x:yuanlang01,yuanlang12/Kite,yuanlang12,@tianyi https://t.co/Ml7piq41vp 一个联通多种 Agent harness 到 IM 的框架，做到移动端随时随地无缝衔接，希望能参与内测
 yuetao6666,x:yuetao6666,agent-network-protocol/anp,agent-network-protocol,@tianyi 申请内测 代表作（计划开源）：https://t.co/X4sy0LF3ZG 参与项目：https://t.co/okANNEXLLl
+yxdz666,x:yxdz666,yzdz666/QQbot,yzdz666,@tianyi 报个名，https://github.com/yzdz666/QQbot，QQ官方机器人框架，适配wh和ws
+yyyyyyyyxi,x:yyyyyyyyxi,Octo-o-o-o/deepseek-harness-applicants,Octo-o-o-o,@tianyi 好热闹，感觉是中文环境的Harness大神团建，把所有的项目都抓了一遍，方便大家查看，时间截止北京时间2026年8月3日早上11点左右，如有遗漏勿怪； https://github.com/Octo-o-o-o/deepseek-harness-applicants
+z_rui98576,x:z_rui98576,Ray-Code-Svg/SuperNovaAgent,Ray-Code-Svg,@tianyi https://github.com/Ray-Code-Svg/SuperNovaAgent
 Zachary_haha,x:Zachary_haha,ZacharyZhang-NY/Kigi-CLI,ZacharyZhang-NY,@tianyi https://t.co/XHQUJkGy51 希望可以参加DS harness的内测。这是我做的基于grok tui重做的cli工具，内置graph engineering以及Agent swarm模式。
 ZenHuifer,x:ZenHuifer,huifer/WellAlly-health,huifer,@tianyi 报名：这是一个健康相关的 https://t.co/qr1v8LEJqO
 ZeroX2017,x:ZeroX2017,esengine/DeepSeek-Reasonix,esengine,@tianyi 你好，reasonix v2版本目前的主要维护者前来报名。项目仓库是https://t.co/f19FUbVeSj
+zhangchi8058,x:zhangchi8058,chinazc688/mobius-ring-agents,chinazc688,@tianyi 报名，更希望有机会能获得实习机会做一些工作https://github.com/chinazc688/mobius-ring-agents
+ZhenqiXu6,x:ZhenqiXu6,DeconBear/hadamard,DeconBear,@tianyi 我也来报个名，最近还在开发的agent 项目，https://github.com/DeconBear/hadamard，成熟度还不高，初出茅庐，还望不弃
+ZhenruyanB,x:ZhenruyanB,startvibecoding/mothx,startvibecoding,"@tianyi Ultra cost-effective terminal AI coding assistant with excellent token cache hit rate. Built in ~10K lines of Go, it uses DeepSeek by default with multiple modes and sandbox. https://github.co"
 zhihuzheye_001,x:zhihuzheye_001,iancjy-creator/antigravity-agent-rigor-guard,iancjy-creator,@tianyi 你好，GitHub ID 是 iancjy-creator。 我维护了一个与 Agent Harness 直接相关的开源项目：Antigravity Agent Rigor Guard。 项目地址： https://t.co/d4tMZHk1bs 这个项目源于我在实际使用编码 Agent 完成长流程任务时遇到的问题 我目前也在本地 Agent 与 Hermes 工作流中长期使用 D
 zhiren1264561,x:zhiren1264561,byewind1/openbrep,byewind1,"@tianyi 希望参与内测： 报名：""id"": 30742607 代表项目：https://t.co/vlIGoiemJK"
 zhouwei361,x:zhouwei361,xiaomao361/claracore-desktop,xiaomao361,@tianyi 报名， xiaomao361 https://t.co/a4u5Xm6ejZ
@@ -109,4 +194,5 @@ zhuangbiaowei,x:zhuangbiaowei,zhuangbiaowei/smart_agent; zhuangbiaowei/smart_bot
 Zhurongx,x:Zhurongx,iannil/codecoder,iannil,
 Ziyan00001,x:Ziyan00001,luoziyan100/lumen,luoziyan100,@tianyi https://t.co/FAbHjS6Mkb，希望能够参加内测
 zola_xynb,x:zola_xynb,LCorleone/pi-desktop,LCorleone,@tianyi https://t.co/TX97avnaoP 大佬看看我，求内测
+zycsustc,x:zycsustc,zyc-wandering/pacos,zyc-wandering,@tianyi 为了解决之前在很多coding agent里的痛点，做了一个更符合真实世界专注工作的随时可以打断（打断时间片非常短，sse级），恢复，托管代理任务，根据优先级灵活切换任务的多agent系统，希望考虑下我。 https://github.com/zyc-wandering/pacos
 zzz_z1995,x:zzz_z1995,TonyWang-hub/mcp-cn-commerce,TonyWang-hub,@tianyi 目前从事公司内部的AI全流程驱动工程化Harness的建设，agent harness有部分参与，相关开源的暂时没有对外，不过个人的部分非hareness的有，希望能参与内测中来！https://t.co/5wAtvexAC3
