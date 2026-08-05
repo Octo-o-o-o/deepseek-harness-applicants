@@ -2,7 +2,7 @@
 
 > **这是社区维护的非官方档案，与 DeepSeek 无关。**
 
-**统计截止至北京时间 2026 年 8 月 4 日 23:30。** 文中开发者数、仓库数、Stars 等规模数字均以此为快照时点；之后如有新回复或指标变化，需重新抓取后才会更新。
+**统计截止至北京时间 2026 年 8 月 5 日 23:46。** 文中开发者数、仓库数、Stars 等规模数字均以此为快照时点；之后如有新回复或指标变化，需重新抓取后才会更新。
 
 仓库地址：<https://github.com/Octo-o-o-o/deepseek-harness-applicants>
 
@@ -140,7 +140,7 @@ site/                      Cloudflare Pages 静态站（人类浏览）
 |----|------|
 | 本地预览 | `npx serve site -p 4173` |
 | 数据 | `site/data/*`（由 `npm run prep-showcase` 或 `npm run site:sync` 从 `showcase/data` 同步） |
-| 档案更新日期（页内展示） | **2026 年 8 月 3 日 11:30（北京时间）** |
+| 档案更新日期（页内展示） | **2026 年 8 月 5 日 23:46（北京时间）** |
 | Cloudflare Pages | Build output directory = `site`；Build command 可留空。详见 [site/README.md](site/README.md) |
 
 AI / 研究用途仍以本仓库 `data/`、`docs/`、`exports/` 为准；网站只是展示层。
