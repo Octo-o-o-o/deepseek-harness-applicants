@@ -1,6 +1,6 @@
 # agent-harness
 
-共 **139** 个不重复仓库。
+共 **141** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -63,6 +63,7 @@
 | [gyc567/AutoHarness](https://github.com/gyc567/AutoHarness) | 8 | Rust | @EricBlock2100 | 未知 | 高 | 2026-03-21 | 2026-08-04 |
 | [Kosthi/kddcup2026-dataagents](https://github.com/Kosthi/kddcup2026-dataagents) | 8 | Python | @Koschei_Real | 疑似作者 | 高 | 2026-07-16 | 2026-07-21 |
 | [Atmeplz/easymc-server-agent](https://github.com/Atmeplz/easymc-server-agent) | 6 | JavaScript | @inorg_acid | 疑似作者 | 高 | 2026-07-03 | 2026-07-28 |
+| [13f/aman](https://github.com/13f/aman) | 6 | Rust | @taurenshaman | 组织仓库 | 高 | 2026-05-08 | 2026-07-26 |
 | [nieao/harness](https://github.com/nieao/harness) | 5 | TypeScript | @nieao1 | 疑似作者 | 高 | 2026-05-29 | 2026-05-29 |
 | [zhuangbiaowei/smart_agent](https://github.com/zhuangbiaowei/smart_agent) | 5 | Ruby | @zhuangbiaowei | 未知 | 高 | 2025-03-12 | 2026-06-23 |
 | [Codegass/Setup-Agent](https://github.com/Codegass/Setup-Agent) | 4 | Python | @chenhaowww | 疑似作者 | 高 | 2024-04-21 | 2026-07-31 |
@@ -133,6 +134,7 @@
 | [8749236/open-agent-kernel](https://github.com/8749236/open-agent-kernel) | 0 | Python | @SeaEagl93131423 | 未知 | 高 | 2026-07-23 | 2026-07-23 |
 | [FindTreasureIsland/Splitspace](https://github.com/FindTreasureIsland/Splitspace) | 0 | TypeScript | @shuizhuyu | 未知 | 高 | 2026-07-04 | 2026-07-19 |
 | [Sugamsss/agent-teams-android](https://github.com/Sugamsss/agent-teams-android) | — | — | @Sugam_sss | 疑似作者 | 高 | — | — |
+| [SwallowJoe/Pistachio](https://github.com/SwallowJoe/Pistachio) | 0 | TypeScript | @SwallowJox | 未知 | 高 | 2026-04-19 | 2026-07-24 |
 | [litianyi-007/harnessloop](https://github.com/litianyi-007/harnessloop) | 0 | Python | @TianyiLi_007 | 疑似作者 | 高 | 2026-06-28 | 2026-08-03 |
 | [gsangeryee/agent-from-scratch](https://github.com/gsangeryee/agent-from-scratch) | 0 | TypeScript | @tsaneryeer | 疑似作者 | 高 | 2026-08-01 | 2026-08-01 |
 | [TTTPOB/opencode-task-plugin](https://github.com/TTTPOB/opencode-task-plugin) | 0 | TypeScript | @tttpob | 疑似作者 | 高 | 2026-07-19 | 2026-07-20 |

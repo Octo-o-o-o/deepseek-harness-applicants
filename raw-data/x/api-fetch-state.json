@@ -1,12 +1,12 @@
 {
-  "started": "2026-08-04T15:35:44.738Z",
-  "finished": "2026-08-04T15:35:50.105Z",
+  "started": "2026-08-05T15:45:42.263Z",
+  "finished": "2026-08-05T15:45:43.532Z",
   "mode": "incremental",
   "query": "conversation_id:2083519855203078320 -is:retweet",
-  "since_id": "2084142506116296753",
+  "since_id": "2084652589640265967",
   "start_time": null,
-  "pages": 3,
-  "count": 247,
-  "local_max_id_before": "2084142506116296753",
+  "pages": 1,
+  "count": 39,
+  "local_max_id_before": "2084652589640265967",
   "out": "raw-data/x/replies-import.json"
 }

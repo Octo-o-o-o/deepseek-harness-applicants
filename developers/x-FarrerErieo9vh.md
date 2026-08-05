@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [koriafarnworthlc635-dotcom/patent-disclosure-decomposer](https://github.com/koriafarnworthlc635-dotcom/patent-disclosure-decomposer) | 1 | 2026-08-04 | 2026-08-04 | — | 未知 |  |
+| [koriafarnworthlc635-dotcom/patent-disclosure-decomposer](https://github.com/koriafarnworthlc635-dotcom/patent-disclosure-decomposer) | 1 | 2026-08-04 | 2026-08-04 | — | 未知 | 一个用于拆解、学习和复盘专利技术交底书的 Codex/Claude Skill。 |
 
 ## 备注
 

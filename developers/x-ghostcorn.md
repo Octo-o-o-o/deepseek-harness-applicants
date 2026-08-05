@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [neeboo/ouroboros](https://github.com/neeboo/ouroboros) | 0 | 2026-06-13 | 2026-08-04 | TypeScript | 未知 |  |
+| [neeboo/ouroboros](https://github.com/neeboo/ouroboros) | 0 | 2026-06-13 | 2026-08-04 | TypeScript | 未知 | English · 简体中文 |
 
 ## 备注
 

@@ -3,7 +3,7 @@
   "strategy": "max_id_desc + time_window_fill",
   "started_at": "2026-08-03T04:16:07.187Z",
   "tool_limit_per_query": 10,
-  "known_reply_ids": 1328,
+  "known_reply_ids": 1367,
   "cursors": {
     "max_id_walk": null,
     "pages_completed": 0
@@ -12,18 +12,19 @@
     "Built-in X search returns max 10 posts per query.",
     "Guest GraphQL SearchTimeline returned HTTP 404 (query id / guest path unavailable).",
     "GitHub enrichment uses authenticated gh CLI; no extra user token required.",
-    "2026-08-04 incremental fetch: since_id=2084142506116296753, +247 replies, 3 pages."
+    "2026-08-04 incremental fetch: since_id=2084142506116296753, +247 replies, 3 pages.",
+    "2026-08-05 incremental fetch: since_id=2084652589640265967, +39 replies, 1 page."
   ],
-  "last_build_at": "2026-08-04T15:40:35.842Z",
+  "last_build_at": "2026-08-05T15:46:23.472Z",
   "normalized": {
-    "developers": 942,
-    "project_records": 880,
-    "with_github_username": 680,
-    "with_projects": 781,
-    "profile_only": 93,
-    "x_replies_raw": 1328,
-    "x_replies_classified_applicant": 973,
-    "x_replies_classified_non_applicant": 355,
+    "developers": 964,
+    "project_records": 897,
+    "with_github_username": 694,
+    "with_projects": 798,
+    "profile_only": 99,
+    "x_replies_raw": 1367,
+    "x_replies_classified_applicant": 996,
+    "x_replies_classified_non_applicant": 371,
     "unlinked_project_mentions": 11,
     "unresolved_submissions": 5
   },

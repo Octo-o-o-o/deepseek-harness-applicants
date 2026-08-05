@@ -14,38 +14,38 @@
 | 6 | [santifer/career-ops](https://github.com/santifer/career-ops) | 62573 | JavaScript | coding-agent | [@luochenkafei](https://x.com/luochenkafei) | 2026-04-04 | 2026-08-03 |
 | 7 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 46528 | Python | memory-context | [@marco_theorys](https://x.com/marco_theorys) | 2026-02-01 | 2026-08-03 |
 | 8 | [Hmbown/CodeWhale](https://github.com/Hmbown/CodeWhale) | 40383 | Rust | agent-harness | [@BELLOSHEHU14718](https://x.com/BELLOSHEHU14718) | 2026-01-19 | 2026-08-03 |
-| 9 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38498 | Python | memory-context | [@huang_zhiguo](https://x.com/huang_zhiguo) | 2023-03-31 | 2025-11-10 |
-| 10 | [stablyai/orca](https://github.com/stablyai/orca) | 36013 | TypeScript | agent-orchestration | [@JinjingLiang](https://x.com/JinjingLiang) | 2026-03-17 | 2026-08-03 |
-| 11 | [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 29298 | Go | coding-agent | [@qinhaoxian70186](https://x.com/qinhaoxian70186) | 2026-04-21 | 2026-08-03 |
-| 12 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 27907 | Python | skills | [@qin_ctx](https://x.com/qin_ctx) | 2026-01-05 | 2026-08-04 |
-| 13 | [badges/shields](https://github.com/badges/shields) | 27011 | JavaScript | tooling-automation | [@LitoMore](https://x.com/LitoMore) | 2013-01-30 | 2026-08-02 |
-| 14 | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 26530 | TypeScript | coding-agent | [@HeyangBaikal](https://x.com/HeyangBaikal) | 2025-06-26 | 2026-08-03 |
-| 15 | [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) | 25546 | JavaScript | tooling-automation | [@LitoMore](https://x.com/LitoMore) | 2012-11-16 | 2026-08-02 |
-| 16 | [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | 23713 | TypeScript | coding-agent | [@trevin](https://x.com/trevin) | 2025-10-09 | 2026-08-02 |
-| 17 | [readest/readest](https://github.com/readest/readest) | 23026 | TypeScript | other | [@hwangxin](https://x.com/hwangxin) | 2024-10-12 | 2026-08-03 |
-| 18 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 21376 | TypeScript | coding-agent | [@o0x80t](https://x.com/o0x80t) | 2025-12-31 | 2026-08-03 |
-| 19 | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21318 | TypeScript | infrastructure | [@fanlvlgh](https://x.com/fanlvlgh) | 2025-06-26 | 2026-07-29 |
-| 20 | [Mikubill/sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) | 17852 | Python | creative-tools | [@bdsqlsz](https://x.com/bdsqlsz) | 2023-02-12 | 2024-08-12 |
-| 21 | [camel-ai/camel](https://github.com/camel-ai/camel) | 17530 | Python | agent-orchestration | [@Puzhen_h0](https://x.com/Puzhen_h0) | 2023-03-17 | 2026-07-31 |
-| 22 | [browser-use/web-ui](https://github.com/browser-use/web-ui) | 16257 | Python | tooling-automation | [@warmshao](https://x.com/warmshao) | 2025-01-02 | 2026-05-15 |
-| 23 | [larksuite/cli](https://github.com/larksuite/cli) | 16134 | Go | skills | [@Javin1160193](https://x.com/Javin1160193) | 2026-03-25 | 2026-08-04 |
-| 24 | [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 14720 | TypeScript | coding-agent | [@Puzhen_h0](https://x.com/Puzhen_h0) | 2025-07-29 | 2026-08-01 |
-| 25 | [electerm/electerm](https://github.com/electerm/electerm) | 14645 | JavaScript | developer-tools | [@zxdong](https://x.com/zxdong) | 2017-10-07 | 2026-08-03 |
-| 26 | [YishenTu/claudian](https://github.com/YishenTu/claudian) | 14504 | TypeScript | agent-client | [@Yishen_Tu](https://x.com/Yishen_Tu) | 2025-12-05 | 2026-08-03 |
-| 27 | [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) | 14469 | TypeScript | infrastructure | [@codingzx](https://x.com/codingzx) | 2024-07-23 | 2026-08-03 |
-| 28 | [plait-board/drawnix](https://github.com/plait-board/drawnix) | 14367 | TypeScript | creative-tools | [@nightt5879](https://x.com/nightt5879) | 2024-06-04 | 2026-08-03 |
-| 29 | [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) | 13906 | TypeScript | skills | [@relakkesyang](https://x.com/relakkesyang) | 2026-03-31 | 2026-08-04 |
-| 30 | [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) | 12247 | TypeScript | tooling-automation | [@hang49911102](https://x.com/hang49911102) | 2025-06-09 | 2026-01-06 |
-| 31 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 8611 | HTML | skills | [@t20000622yy](https://x.com/t20000622yy) | 2026-04-15 | 2026-08-03 |
-| 32 | [yaoapp/yao](https://github.com/yaoapp/yao) | 7555 | Go | agent-client | [@MaxYaoapp](https://x.com/MaxYaoapp) | 2021-09-06 | 2026-08-03 |
-| 33 | [l0o0/jasminum](https://github.com/l0o0/jasminum) | 7115 | TypeScript | research-tools | [@linxzh](https://x.com/linxzh) | 2020-06-16 | 2026-06-03 |
-| 34 | [ChatLab/ChatLab](https://github.com/ChatLab/ChatLab) | 7088 | TypeScript | unclassified | [@hellodigua](https://x.com/hellodigua) | 2025-11-26 | 2026-08-04 |
-| 35 | [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 6705 | TypeScript | agent-orchestration | [@JackChen_x](https://x.com/JackChen_x) | 2026-03-31 | 2026-08-02 |
-| 36 | [crisxuan/bestjavaer](https://github.com/crisxuan/bestjavaer) | 6615 | JavaScript | agent-orchestration | [@criscxuan](https://x.com/criscxuan) | 2020-06-03 | 2026-07-28 |
-| 37 | [DerekYRC/mini-spring](https://github.com/DerekYRC/mini-spring) | 6371 | Java | coding-agent | [@PlanB4Freedom](https://x.com/PlanB4Freedom) | 2020-11-17 | 2026-07-03 |
-| 38 | [op7418/CodePilot](https://github.com/op7418/CodePilot) | 6325 | TypeScript | skills | [@kinpoe_ray](https://x.com/kinpoe_ray) | 2026-02-06 | 2026-08-02 |
-| 39 | [tbphp/gpt-load](https://github.com/tbphp/gpt-load) | 6260 | Go | infrastructure | [@tangb7420](https://x.com/tangb7420) | 2025-06-06 | 2026-08-03 |
-| 40 | [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 6186 | TypeScript | agent-client | [@imwritingbugs](https://x.com/imwritingbugs) | 2025-02-14 | 2026-08-02 |
+| 9 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 38642 | Python | infrastructure | [@LSoulter20185](https://x.com/LSoulter20185) | 2022-12-08 | 2026-08-05 |
+| 10 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38498 | Python | memory-context | [@huang_zhiguo](https://x.com/huang_zhiguo) | 2023-03-31 | 2025-11-10 |
+| 11 | [stablyai/orca](https://github.com/stablyai/orca) | 36013 | TypeScript | agent-orchestration | [@JinjingLiang](https://x.com/JinjingLiang) | 2026-03-17 | 2026-08-03 |
+| 12 | [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 29298 | Go | coding-agent | [@qinhaoxian70186](https://x.com/qinhaoxian70186) | 2026-04-21 | 2026-08-03 |
+| 13 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 27907 | Python | skills | [@qin_ctx](https://x.com/qin_ctx) | 2026-01-05 | 2026-08-04 |
+| 14 | [badges/shields](https://github.com/badges/shields) | 27011 | JavaScript | tooling-automation | [@LitoMore](https://x.com/LitoMore) | 2013-01-30 | 2026-08-02 |
+| 15 | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 26530 | TypeScript | coding-agent | [@HeyangBaikal](https://x.com/HeyangBaikal) | 2025-06-26 | 2026-08-03 |
+| 16 | [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) | 25546 | JavaScript | tooling-automation | [@LitoMore](https://x.com/LitoMore) | 2012-11-16 | 2026-08-02 |
+| 17 | [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | 23713 | TypeScript | coding-agent | [@trevin](https://x.com/trevin) | 2025-10-09 | 2026-08-02 |
+| 18 | [readest/readest](https://github.com/readest/readest) | 23026 | TypeScript | other | [@hwangxin](https://x.com/hwangxin) | 2024-10-12 | 2026-08-03 |
+| 19 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 21376 | TypeScript | coding-agent | [@o0x80t](https://x.com/o0x80t) | 2025-12-31 | 2026-08-03 |
+| 20 | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21318 | TypeScript | infrastructure | [@fanlvlgh](https://x.com/fanlvlgh) | 2025-06-26 | 2026-07-29 |
+| 21 | [Mikubill/sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) | 17852 | Python | creative-tools | [@bdsqlsz](https://x.com/bdsqlsz) | 2023-02-12 | 2024-08-12 |
+| 22 | [camel-ai/camel](https://github.com/camel-ai/camel) | 17530 | Python | agent-orchestration | [@Puzhen_h0](https://x.com/Puzhen_h0) | 2023-03-17 | 2026-07-31 |
+| 23 | [browser-use/web-ui](https://github.com/browser-use/web-ui) | 16257 | Python | tooling-automation | [@warmshao](https://x.com/warmshao) | 2025-01-02 | 2026-05-15 |
+| 24 | [larksuite/cli](https://github.com/larksuite/cli) | 16134 | Go | skills | [@Javin1160193](https://x.com/Javin1160193) | 2026-03-25 | 2026-08-04 |
+| 25 | [eigent-ai/eigent](https://github.com/eigent-ai/eigent) | 14720 | TypeScript | coding-agent | [@Puzhen_h0](https://x.com/Puzhen_h0) | 2025-07-29 | 2026-08-01 |
+| 26 | [electerm/electerm](https://github.com/electerm/electerm) | 14645 | JavaScript | developer-tools | [@zxdong](https://x.com/zxdong) | 2017-10-07 | 2026-08-03 |
+| 27 | [YishenTu/claudian](https://github.com/YishenTu/claudian) | 14504 | TypeScript | agent-client | [@Yishen_Tu](https://x.com/Yishen_Tu) | 2025-12-05 | 2026-08-03 |
+| 28 | [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) | 14469 | TypeScript | infrastructure | [@codingzx](https://x.com/codingzx) | 2024-07-23 | 2026-08-03 |
+| 29 | [plait-board/drawnix](https://github.com/plait-board/drawnix) | 14367 | TypeScript | creative-tools | [@nightt5879](https://x.com/nightt5879) | 2024-06-04 | 2026-08-03 |
+| 30 | [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) | 13906 | TypeScript | skills | [@relakkesyang](https://x.com/relakkesyang) | 2026-03-31 | 2026-08-04 |
+| 31 | [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) | 12247 | TypeScript | tooling-automation | [@hang49911102](https://x.com/hang49911102) | 2025-06-09 | 2026-01-06 |
+| 32 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 8611 | HTML | skills | [@t20000622yy](https://x.com/t20000622yy) | 2026-04-15 | 2026-08-03 |
+| 33 | [yaoapp/yao](https://github.com/yaoapp/yao) | 7555 | Go | agent-client | [@MaxYaoapp](https://x.com/MaxYaoapp) | 2021-09-06 | 2026-08-03 |
+| 34 | [l0o0/jasminum](https://github.com/l0o0/jasminum) | 7115 | TypeScript | research-tools | [@linxzh](https://x.com/linxzh) | 2020-06-16 | 2026-06-03 |
+| 35 | [ChatLab/ChatLab](https://github.com/ChatLab/ChatLab) | 7088 | TypeScript | agent-workspace | [@hellodigua](https://x.com/hellodigua) | 2025-11-26 | 2026-08-04 |
+| 36 | [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 6705 | TypeScript | agent-orchestration | [@JackChen_x](https://x.com/JackChen_x) | 2026-03-31 | 2026-08-02 |
+| 37 | [crisxuan/bestjavaer](https://github.com/crisxuan/bestjavaer) | 6615 | JavaScript | agent-orchestration | [@criscxuan](https://x.com/criscxuan) | 2020-06-03 | 2026-07-28 |
+| 38 | [DerekYRC/mini-spring](https://github.com/DerekYRC/mini-spring) | 6371 | Java | coding-agent | [@PlanB4Freedom](https://x.com/PlanB4Freedom) | 2020-11-17 | 2026-07-03 |
+| 39 | [op7418/CodePilot](https://github.com/op7418/CodePilot) | 6325 | TypeScript | skills | [@kinpoe_ray](https://x.com/kinpoe_ray) | 2026-02-06 | 2026-08-02 |
+| 40 | [tbphp/gpt-load](https://github.com/tbphp/gpt-load) | 6260 | Go | infrastructure | [@tangb7420](https://x.com/tangb7420) | 2025-06-06 | 2026-08-03 |
 
 ## DeepSeek-native 相关（启发式）
 
@@ -80,7 +80,7 @@
 ## 分赛道 Top 10
 
 
-### agent-harness（139 个项目）
+### agent-harness（141 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -95,22 +95,22 @@
 | 9 | [poco-ai/poco-claw](https://github.com/poco-ai/poco-claw) | 1343 | Python | @qychen2001 | 2026-01-08 | 2026-06-18 |
 | 10 | [Cai-aa/CAE-Agent-Hub](https://github.com/Cai-aa/CAE-Agent-Hub) | 667 | Python | @GoGoFly23 | 2026-04-27 | 2026-08-02 |
 
-### infrastructure（30 个项目）
+### infrastructure（31 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1 | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21318 | TypeScript | @fanlvlgh | 2025-06-26 | 2026-07-29 |
-| 2 | [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) | 14469 | TypeScript | @codingzx | 2024-07-23 | 2026-08-03 |
-| 3 | [tbphp/gpt-load](https://github.com/tbphp/gpt-load) | 6260 | Go | @tangb7420 | 2025-06-06 | 2026-08-03 |
-| 4 | [CJackHwang/ds2api](https://github.com/CJackHwang/ds2api) | 4761 | Go | @tetr5354 | 2026-01-21 | 2026-05-10 |
-| 5 | [openinfer-project/openinfer](https://github.com/openinfer-project/openinfer) | 621 | Rust | @SuJinYan123 | 2026-02-17 | 2026-08-02 |
-| 6 | [openxlings/xlings](https://github.com/openxlings/xlings) | 598 | C++ | @sunrisepeak_x | 2024-08-19 | 2026-08-03 |
-| 7 | [bex-co/bex](https://github.com/bex-co/bex) | 414 | Go | @tianpan_co | 2024-04-30 | 2026-08-03 |
-| 8 | [chaitin/agent-compose](https://github.com/chaitin/agent-compose) | 225 | Go | @wenhuiwang10 | 2026-06-06 | 2026-08-04 |
-| 9 | [aeroxy/ast-bro](https://github.com/aeroxy/ast-bro) | 218 | Rust | @aerowindwalker | 2026-04-25 | 2026-07-31 |
-| 10 | [cloudwego/dynamicgo](https://github.com/cloudwego/dynamicgo) | 179 | Go | @jack_kehan | 2023-01-04 | 2026-04-29 |
+| 1 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 38642 | Python | @LSoulter20185 | 2022-12-08 | 2026-08-05 |
+| 2 | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21318 | TypeScript | @fanlvlgh | 2025-06-26 | 2026-07-29 |
+| 3 | [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) | 14469 | TypeScript | @codingzx | 2024-07-23 | 2026-08-03 |
+| 4 | [tbphp/gpt-load](https://github.com/tbphp/gpt-load) | 6260 | Go | @tangb7420 | 2025-06-06 | 2026-08-03 |
+| 5 | [CJackHwang/ds2api](https://github.com/CJackHwang/ds2api) | 4761 | Go | @tetr5354 | 2026-01-21 | 2026-05-10 |
+| 6 | [openinfer-project/openinfer](https://github.com/openinfer-project/openinfer) | 621 | Rust | @SuJinYan123 | 2026-02-17 | 2026-08-02 |
+| 7 | [openxlings/xlings](https://github.com/openxlings/xlings) | 598 | C++ | @sunrisepeak_x | 2024-08-19 | 2026-08-03 |
+| 8 | [bex-co/bex](https://github.com/bex-co/bex) | 414 | Go | @tianpan_co | 2024-04-30 | 2026-08-03 |
+| 9 | [chaitin/agent-compose](https://github.com/chaitin/agent-compose) | 225 | Go | @wenhuiwang10 | 2026-06-06 | 2026-08-04 |
+| 10 | [aeroxy/ast-bro](https://github.com/aeroxy/ast-bro) | 218 | Rust | @aerowindwalker | 2026-04-25 | 2026-07-31 |
 
-### tooling-automation（45 个项目）
+### tooling-automation（48 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -122,10 +122,10 @@
 | 6 | [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) | 4131 | TypeScript | @OomolShaun | 2026-06-29 | 2026-08-03 |
 | 7 | [BannyLon/DifyAIA](https://github.com/BannyLon/DifyAIA) | 2624 | HTML | @NpieAI | 2024-10-14 | 2026-07-13 |
 | 8 | [proma-ai/Proma](https://github.com/proma-ai/Proma) | 1881 | TypeScript | @ErlichLiu | 2026-01-31 | 2026-08-03 |
-| 9 | [tddworks/baguette](https://github.com/tddworks/baguette) | 1596 | Swift | @itshanrw | 2026-05-01 | 2026-08-01 |
-| 10 | [myshell-ai/AIlice](https://github.com/myshell-ai/AIlice) | 1413 | Python | @feynmion | 2023-10-16 | 2025-08-18 |
+| 9 | [compio-rs/compio](https://github.com/compio-rs/compio) | 1824 | Rust | @real_berrysoft | 2023-08-28 | 2026-08-04 |
+| 10 | [tddworks/baguette](https://github.com/tddworks/baguette) | 1596 | Swift | @itshanrw | 2026-05-01 | 2026-08-01 |
 
-### skills（102 个项目）
+### skills（117 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -134,13 +134,13 @@
 | 3 | [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) | 13906 | TypeScript | @relakkesyang | 2026-03-31 | 2026-08-04 |
 | 4 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 8611 | HTML | @t20000622yy | 2026-04-15 | 2026-08-03 |
 | 5 | [op7418/CodePilot](https://github.com/op7418/CodePilot) | 6325 | TypeScript | @kinpoe_ray | 2026-02-06 | 2026-08-02 |
-| 6 | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) | 3469 | Rust | @JayTL00 | 2026-03-02 | 2026-07-14 |
-| 7 | [jihe520/MathModelAgent](https://github.com/jihe520/MathModelAgent) | 3126 | Python | @EqbymCi | 2025-01-30 | 2026-07-20 |
-| 8 | [amplifthq/opentag](https://github.com/amplifthq/opentag) | 1378 | TypeScript | @kangkona | 2026-06-24 | 2026-08-04 |
-| 9 | [clacky-ai/openclacky](https://github.com/clacky-ai/openclacky) | 1159 | Ruby | @LDstartupnotes | 2025-12-30 | 2026-08-03 |
-| 10 | [nevertoday/zhongguo-traditional-colors](https://github.com/nevertoday/zhongguo-traditional-colors) | 1141 | HTML | @xiaoxiaodong01 | 2026-06-03 | 2026-07-07 |
+| 6 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 4395 | Python | @NeilYale82742 | 2024-12-25 | 2026-08-05 |
+| 7 | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) | 3469 | Rust | @JayTL00 | 2026-03-02 | 2026-07-14 |
+| 8 | [jihe520/MathModelAgent](https://github.com/jihe520/MathModelAgent) | 3126 | Python | @EqbymCi | 2025-01-30 | 2026-07-20 |
+| 9 | [amplifthq/opentag](https://github.com/amplifthq/opentag) | 1378 | TypeScript | @kangkona | 2026-06-24 | 2026-08-04 |
+| 10 | [clacky-ai/openclacky](https://github.com/clacky-ai/openclacky) | 1159 | Ruby | @LDstartupnotes | 2025-12-30 | 2026-08-03 |
 
-### agent-orchestration（68 个项目）
+### agent-orchestration（72 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -155,7 +155,7 @@
 | 9 | [ChesterRa/cccc](https://github.com/ChesterRa/cccc) | 1065 | Python | @waterbang1 | 2025-08-15 | 2026-08-03 |
 | 10 | [proxysoul/Empryo](https://github.com/proxysoul/Empryo) | 893 | TypeScript | @BniWael | 2026-03-01 | 2026-07-29 |
 
-### coding-agent（139 个项目）
+### coding-agent（146 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -170,7 +170,7 @@
 | 9 | [crafter-station/petdex](https://github.com/crafter-station/petdex) | 3687 | TypeScript | @henryisbusynow | 2026-05-02 | 2026-08-04 |
 | 10 | [oiov/wr.do](https://github.com/oiov/wr.do) | 2271 | TypeScript | @yesmoree | 2024-07-26 | 2026-06-04 |
 
-### memory-context（71 个项目）
+### memory-context（77 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -200,7 +200,7 @@
 | 9 | [ythx-101/agent-sop](https://github.com/ythx-101/agent-sop) | 46 | Python | @YuLin807 | 2026-07-17 | 2026-07-17 |
 | 10 | [startvibecoding/mothx](https://github.com/startvibecoding/mothx) | 16 | Go | @ZhenruyanB | 2026-05-12 | 2026-08-04 |
 
-### creative-tools（29 个项目）
+### creative-tools（30 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -209,41 +209,26 @@
 | 3 | [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 4557 | Rust | @FiniYang | 2026-02-17 | 2026-08-03 |
 | 4 | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | 766 | TypeScript | @Notfomo631542 | 2026-07-15 | 2026-08-02 |
 | 5 | [RPG-fan/Cline-Recursive-Chain-of-Thought-System-CRCT-](https://github.com/RPG-fan/Cline-Recursive-Chain-of-Thought-System-CRCT-) | 762 | Python | @DemonSynth | 2025-02-18 | 2026-08-02 |
-| 6 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 519 | TypeScript | @vaintwyt | 2026-06-30 | 2026-07-29 |
-| 7 | [anymouschina/TapCanvas](https://github.com/anymouschina/TapCanvas) | 498 | TypeScript | @vwRKgeYdGC1fwzE | 2025-11-11 | 2026-07-28 |
-| 8 | [1parado/grok-build-switch](https://github.com/1parado/grok-build-switch) | 135 | Go | @paperwang213490 | 2026-07-11 | 2026-07-25 |
-| 9 | [e01-ai/starfall](https://github.com/e01-ai/starfall) | 60 | TypeScript | @mikeluan123 | 2026-07-28 | 2026-07-28 |
-| 10 | [ImitationGameLabs/aifed](https://github.com/ImitationGameLabs/aifed) | 11 | Rust | @SimplexForce | 2026-03-13 | 2026-06-24 |
+| 6 | [xiaobox/mdeditor](https://github.com/xiaobox/mdeditor) | 671 | JavaScript | @wholoveyou3 | 2025-07-26 | 2026-04-24 |
+| 7 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 519 | TypeScript | @vaintwyt | 2026-06-30 | 2026-07-29 |
+| 8 | [anymouschina/TapCanvas](https://github.com/anymouschina/TapCanvas) | 498 | TypeScript | @vwRKgeYdGC1fwzE | 2025-11-11 | 2026-07-28 |
+| 9 | [1parado/grok-build-switch](https://github.com/1parado/grok-build-switch) | 135 | Go | @paperwang213490 | 2026-07-11 | 2026-07-25 |
+| 10 | [e01-ai/starfall](https://github.com/e01-ai/starfall) | 60 | TypeScript | @mikeluan123 | 2026-07-28 | 2026-07-28 |
 
-### unclassified（57 个项目）
-
-| # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
-| ---: | --- | ---: | --- | --- | --- | --- |
-| 1 | [ChatLab/ChatLab](https://github.com/ChatLab/ChatLab) | 7088 | TypeScript | @hellodigua | 2025-11-26 | 2026-08-04 |
-| 2 | [compio-rs/compio](https://github.com/compio-rs/compio) | 1824 | Rust | @real_berrysoft | 2023-08-28 | 2026-08-04 |
-| 3 | [xiaobox/mdeditor](https://github.com/xiaobox/mdeditor) | 671 | JavaScript | @wholoveyou3 | 2025-07-26 | 2026-04-24 |
-| 4 | [yejiming/MuseAI](https://github.com/yejiming/MuseAI) | 472 | TypeScript | @Crypto_419F4 | 2026-04-03 | 2026-08-02 |
-| 5 | [physiclaw/PhysiClaw](https://github.com/physiclaw/PhysiClaw) | 292 | Python | @qiaoqian88 | 2026-03-15 | 2026-08-04 |
-| 6 | [GeniusHu-tgty/Open-tgtylab](https://github.com/GeniusHu-tgty/Open-tgtylab) | 194 | Lua | @GeniusHU66 | 2026-06-29 | 2026-08-03 |
-| 7 | [xlight/chatlog-session](https://github.com/xlight/chatlog-session) | 121 | TypeScript | @xlight | 2025-11-19 | 2026-07-20 |
-| 8 | [wenjinnn/.dotfiles](https://github.com/wenjinnn/.dotfiles) | 115 | Nix | @wenwenwen121212 | 2021-07-04 | 2026-08-04 |
-| 9 | [MBearo/qmcdump](https://github.com/MBearo/qmcdump) | 111 | HTML | @MBearo_0 | 2019-11-12 | 2024-04-10 |
-| 10 | [ghoshadow/llm-context-viz](https://github.com/ghoshadow/llm-context-viz) | 40 | TypeScript | @linkvibing | 2026-06-16 | 2026-07-14 |
-
-### agent-workspace（51 个项目）
+### agent-workspace（58 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
 | 1 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 81142 | TypeScript | @lobehub | 2023-05-21 | 2026-08-03 |
-| 2 | [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) | 5750 | TypeScript | @fun000001 | 2026-02-12 | 2026-08-03 |
-| 3 | [Lapis0x0/obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | 1288 | TypeScript | @lapis0x065612 | 2025-06-02 | 2026-08-03 |
-| 4 | [xuzhougeng/wisp-science](https://github.com/xuzhougeng/wisp-science) | 834 | HTML | @xuzhougeng | 2026-07-01 | 2026-08-03 |
-| 5 | [AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot) | 739 | Rust | @licoycn | 2026-03-24 | 2026-07-30 |
-| 6 | [basionwang-bot/HermesPet](https://github.com/basionwang-bot/HermesPet) | 591 | TypeScript | @Basionwang | 2026-05-15 | 2026-07-24 |
-| 7 | [Nour833/StegoForge](https://github.com/Nour833/StegoForge) | 570 | Python | @nourelislem83 | 2026-04-10 | 2026-04-26 |
-| 8 | [GoDiao/dreamcoder](https://github.com/GoDiao/dreamcoder) | 481 | TypeScript | @GoDiao2002 | 2026-05-26 | 2026-07-14 |
-| 9 | [RongleCat/grok-app](https://github.com/RongleCat/grok-app) | 466 | TypeScript | @cgnot996 | 2026-07-23 | 2026-08-03 |
-| 10 | [lyu0805/OpenBrowser](https://github.com/lyu0805/OpenBrowser) | 405 | JavaScript | @lyu00zz | 2026-07-19 | 2026-08-03 |
+| 2 | [ChatLab/ChatLab](https://github.com/ChatLab/ChatLab) | 7088 | TypeScript | @hellodigua | 2025-11-26 | 2026-08-04 |
+| 3 | [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) | 5750 | TypeScript | @fun000001 | 2026-02-12 | 2026-08-03 |
+| 4 | [Lapis0x0/obsidian-yolo](https://github.com/Lapis0x0/obsidian-yolo) | 1288 | TypeScript | @lapis0x065612 | 2025-06-02 | 2026-08-03 |
+| 5 | [xuzhougeng/wisp-science](https://github.com/xuzhougeng/wisp-science) | 834 | HTML | @xuzhougeng | 2026-07-01 | 2026-08-03 |
+| 6 | [AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot) | 739 | Rust | @licoycn | 2026-03-24 | 2026-07-30 |
+| 7 | [basionwang-bot/HermesPet](https://github.com/basionwang-bot/HermesPet) | 591 | TypeScript | @Basionwang | 2026-05-15 | 2026-07-24 |
+| 8 | [Nour833/StegoForge](https://github.com/Nour833/StegoForge) | 570 | Python | @nourelislem83 | 2026-04-10 | 2026-04-26 |
+| 9 | [GoDiao/dreamcoder](https://github.com/GoDiao/dreamcoder) | 481 | TypeScript | @GoDiao2002 | 2026-05-26 | 2026-07-14 |
+| 10 | [RongleCat/grok-app](https://github.com/RongleCat/grok-app) | 466 | TypeScript | @cgnot996 | 2026-07-23 | 2026-08-03 |
 
 ### agent-client（36 个项目）
 
@@ -260,7 +245,7 @@
 | 9 | [haseeb-heaven/open-agent](https://github.com/haseeb-heaven/open-agent) | 278 | TypeScript | @HaseebMir91 | 2023-10-06 | 2026-08-01 |
 | 10 | [Kingfish404/segment-anything-webui](https://github.com/Kingfish404/segment-anything-webui) | 273 | TypeScript | @kingfish404 | 2023-04-09 | 2026-01-22 |
 
-### research-evaluation（24 个项目）
+### research-evaluation（27 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -290,7 +275,22 @@
 | 9 | [cat0825/research-hub](https://github.com/cat0825/research-hub) | 4 | TypeScript | @MeowTsutaki1 | 2026-04-23 | 2026-05-27 |
 | 10 | [IanFrog/Senate-Investment](https://github.com/IanFrog/Senate-Investment) | 1 | Python | @IanWangFrog | 2026-07-23 | 2026-07-24 |
 
-### developer-tools（19 个项目）
+### unclassified（23 个项目）
+
+| # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
+| ---: | --- | ---: | --- | --- | --- | --- |
+| 1 | [yejiming/MuseAI](https://github.com/yejiming/MuseAI) | 472 | TypeScript | @Crypto_419F4 | 2026-04-03 | 2026-08-02 |
+| 2 | [xlight/chatlog-session](https://github.com/xlight/chatlog-session) | 121 | TypeScript | @xlight | 2025-11-19 | 2026-07-20 |
+| 3 | [MBearo/qmcdump](https://github.com/MBearo/qmcdump) | 111 | HTML | @MBearo_0 | 2019-11-12 | 2024-04-10 |
+| 4 | [AX1202/pi-feishu-lark](https://github.com/AX1202/pi-feishu-lark) | 19 | TypeScript | @axlee26 | 2026-05-25 | 2026-08-04 |
+| 5 | [Sakura520222/Sakura-AI-Reviewer](https://github.com/Sakura520222/Sakura-AI-Reviewer) | 18 | Python | @CherrySakura520 | 2026-03-02 | 2026-08-03 |
+| 6 | [desperateoicat/Xianyu-Reply-Bot](https://github.com/desperateoicat/Xianyu-Reply-Bot) | 4 | JavaScript | @desperateoicat | 2026-06-27 | 2026-07-18 |
+| 7 | [his1devil/x-relay](https://github.com/his1devil/x-relay) | 3 | Swift | @evilat1 | 2026-06-25 | 2026-07-09 |
+| 8 | [ale-160/web-text](https://github.com/ale-160/web-text) | 1 | TypeScript | @aleyibailiu | 2026-05-31 | 2026-08-03 |
+| 9 | [qiyuechen0929/devflow-fullstack](https://github.com/qiyuechen0929/devflow-fullstack) | 1 | Python | @chenqiyueapgm | 2026-08-05 | 2026-08-05 |
+| 10 | [sixdog06/meguri](https://github.com/sixdog06/meguri) | 1 | Python | @sixdog06 | 2026-08-03 | 2026-08-05 |
+
+### developer-tools（21 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |

@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [lanyusea/screeps](https://github.com/lanyusea/screeps) | 2 | 2026-04-25 | 2026-08-04 | TypeScript | 未知 |  |
+| [lanyusea/screeps](https://github.com/lanyusea/screeps) | 2 | 2026-04-25 | 2026-08-04 | TypeScript | 未知 | <p align="center"> </p> |
 
 ## 备注
 

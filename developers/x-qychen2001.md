@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [poco-ai/poco-claw](https://github.com/poco-ai/poco-claw) | 1343 | 2026-01-08 | 2026-06-18 | Python | 组织仓库 | A more beautiful and easier-to-use alternative to OpenClaw. It features a nicer Web UI, bu |
+| [poco-ai/poco-claw](https://github.com/poco-ai/poco-claw) | 1343 | 2026-01-08 | 2026-06-18 | Python | 组织仓库 | A more beautiful and easier-to-use alternative to OpenClaw. It features a nicer Web UI, built-in IM  |
 
 ## 备注
 

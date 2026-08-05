@@ -1,4 +1,4 @@
-# jinjingliang
+# Jinjing 
 
 ## 档案
 
@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 36013 | 2026-03-17 | 2026-08-03 | TypeScript | 组织仓库提交者 | Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with you |
+| [stablyai/orca](https://github.com/stablyai/orca) | 36013 | 2026-03-17 | 2026-08-03 | TypeScript | 组织仓库提交者 | Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subs |
 
 ## 备注
 

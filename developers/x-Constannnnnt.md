@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [noumena-labs/Sipp](https://github.com/noumena-labs/Sipp) | 102 | 2026-03-25 | 2026-08-01 | Rust | 组织仓库 | AI inference, packed simply. A blazing-fast, zero-dependency WebGPU runtime to run GGUF mo |
+| [noumena-labs/Sipp](https://github.com/noumena-labs/Sipp) | 102 | 2026-03-25 | 2026-08-01 | Rust | 组织仓库 | AI inference, packed simply. A blazing-fast, zero-dependency WebGPU runtime to run GGUF models direc |
 
 ## 备注
 

@@ -1,6 +1,6 @@
 # creative-tools
 
-共 **29** 个不重复仓库。
+共 **30** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -9,6 +9,7 @@
 | [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 4557 | Rust | @FiniYang | 组织仓库提交者 | 高 | 2026-02-17 | 2026-08-03 |
 | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | 766 | TypeScript | @Notfomo631542 | 疑似作者 | 高 | 2026-07-15 | 2026-08-02 |
 | [RPG-fan/Cline-Recursive-Chain-of-Thought-System-CRCT-](https://github.com/RPG-fan/Cline-Recursive-Chain-of-Thought-System-CRCT-) | 762 | Python | @DemonSynth | 疑似作者 | 高 | 2025-02-18 | 2026-08-02 |
+| [xiaobox/mdeditor](https://github.com/xiaobox/mdeditor) | 671 | JavaScript | @wholoveyou3 | 未知 | 中 | 2025-07-26 | 2026-04-24 |
 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 519 | TypeScript | @vaintwyt | 疑似作者 | 高 | 2026-06-30 | 2026-07-29 |
 | [anymouschina/TapCanvas](https://github.com/anymouschina/TapCanvas) | 498 | TypeScript | @vwRKgeYdGC1fwzE | 疑似作者 | 高 | 2025-11-11 | 2026-07-28 |
 | [1parado/grok-build-switch](https://github.com/1parado/grok-build-switch) | 135 | Go | @paperwang213490 | 疑似作者 | 高 | 2026-07-11 | 2026-07-25 |

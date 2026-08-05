@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [huiliyi37/Tianshu-Tui](https://github.com/huiliyi37/Tianshu-Tui) | 158 | 2026-06-09 | 2026-08-02 | TypeScript | 疑似作者 | 天枢 (Tianshu) 是一个基于harness工程的终端编程智能体运行时（TUI）， |
+| [huiliyi37/Tianshu-Tui](https://github.com/huiliyi37/Tianshu-Tui) | 158 | 2026-06-09 | 2026-08-02 | TypeScript | 疑似作者 | 天枢 (Tianshu) 是一个基于harness工程的终端编程智能体运行时（TUI），针对DeepSeek V4 做了前缀缓存工程优化（长会话实测稳态命中率 95–99%）和深度适配。它跳出了传统  |
 
 ## 备注
 

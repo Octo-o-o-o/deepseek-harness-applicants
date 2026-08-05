@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [ZNyyyyy-stack/design-canvas-agents](https://github.com/ZNyyyyy-stack/design-canvas-agents) | 3 | 2026-08-02 | 2026-08-02 | TypeScript | 疑似作者 | Agent-driven UI design workbench on an infinite canvas: local agent runtime with tool-call |
+| [ZNyyyyy-stack/design-canvas-agents](https://github.com/ZNyyyyy-stack/design-canvas-agents) | 3 | 2026-08-02 | 2026-08-02 | TypeScript | 疑似作者 | Agent-driven UI design workbench on an infinite canvas: local agent runtime with tool-call contracts |
 
 ## 备注
 

@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) | 911 | 2025-12-31 | 2026-07-16 | Shell | 未知 | Ally-Health is an intelligent healthcare assistant that harnesses advanced AI technology a |
+| [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) | 911 | 2025-12-31 | 2026-07-16 | Shell | 未知 | Ally-Health is an intelligent healthcare assistant that harnesses advanced AI technology and medical |
 
 ## 备注
 

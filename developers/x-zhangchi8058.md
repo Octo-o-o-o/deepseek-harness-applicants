@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [chinazc688/mobius-ring-agents](https://github.com/chinazc688/mobius-ring-agents) | 0 | 2026-06-16 | 2026-06-16 | Python | 未知 |  |
+| [chinazc688/mobius-ring-agents](https://github.com/chinazc688/mobius-ring-agents) | 0 | 2026-06-16 | 2026-06-16 | Python | 未知 | **Mobius Ring Agents (MRA)** is a small research harness for long-running agents. |
 
 ## 备注
 

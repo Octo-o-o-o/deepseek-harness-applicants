@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [DarkNoah/aime-chat](https://github.com/DarkNoah/aime-chat) | 40 | 2025-11-14 | 2026-07-31 | TypeScript | 疑似作者 | A cross-platform AI desktop chat cowork app supporting 10+ LLM providers, RAG knowledge ba |
+| [DarkNoah/aime-chat](https://github.com/DarkNoah/aime-chat) | 40 | 2025-11-14 | 2026-07-31 | TypeScript | 疑似作者 | A cross-platform AI desktop chat cowork app supporting 10+ LLM providers, RAG knowledge base, and MC |
 
 ## 备注
 

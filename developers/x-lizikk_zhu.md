@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [CSZHK/goal-conditions](https://github.com/CSZHK/goal-conditions) | 1 | 2026-05-12 | 2026-05-12 | TypeScript | 疑似作者 | Defensive /goal condition templates for Claude Code · 4-piece recipe · 6 patterns · 8 N |
+| [CSZHK/goal-conditions](https://github.com/CSZHK/goal-conditions) | 1 | 2026-05-12 | 2026-05-12 | TypeScript | 疑似作者 | Defensive /goal condition templates for Claude Code · 4-piece recipe · 6 patterns · 8 NEVER rules ·  |
 
 ## 备注
 

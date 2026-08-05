@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [xiaozhenliu/micro-eval](https://github.com/xiaozhenliu/micro-eval) | 5 | 2026-06-03 | 2026-07-12 | Python | 疑似作者 | Evaluate your agents with ease. |
+| [xiaozhenliu/micro-eval](https://github.com/xiaozhenliu/micro-eval) | 5 | 2026-06-03 | 2026-07-12 | Python | 疑似作者 | Evaluate your agents with ease.  |
 
 ## 备注
 

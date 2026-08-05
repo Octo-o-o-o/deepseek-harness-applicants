@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [noetheadynamics/alethea-v2](https://github.com/noetheadynamics/alethea-v2) | 0 | 2026-07-11 | 2026-07-11 | Python | 疑似作者 | Alethea V2 --- Agentic LLM system built on Retrieval-First Reasoning Architecture (RFRA) w |
+| [noetheadynamics/alethea-v2](https://github.com/noetheadynamics/alethea-v2) | 0 | 2026-07-11 | 2026-07-11 | Python | 疑似作者 | Alethea V2 — Agentic LLM system built on Retrieval-First Reasoning Architecture (RFRA) with AV2 ampl |
 
 ## 备注
 

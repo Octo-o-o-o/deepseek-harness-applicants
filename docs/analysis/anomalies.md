@@ -31,11 +31,11 @@ Snapshot: `2026-08-03-manual`
 
 启发式：高 star 且描述/topics 缺少 agent/harness/llm 等关键词。分析影响力时建议降权或单独标注。
 
-## 组织仓库（197）
+## 组织仓库（199）
 
 完整：`exports/anomaly-org-repos.csv`  
 报名者未必是 owner；看 `project_role`。
 
-## Fork 仓库（20）
+## Fork 仓库（22）
 
 完整：`exports/anomaly-forks.csv`

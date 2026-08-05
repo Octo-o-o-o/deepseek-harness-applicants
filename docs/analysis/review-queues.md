@@ -2,7 +2,7 @@
 
 Snapshot: `2026-08-03-manual`
 
-## A. 有项目但无显式 GitHub 账号（197）
+## A. 有项目但无显式 GitHub 账号（203）
 
 规则：正文未出现可解析的 GitHub ID；`repo_owner_hint` **仅供参考，不能直接当身份**。
 
@@ -20,6 +20,7 @@ Snapshot: `2026-08-03-manual`
 | @anno2Tokyo | Anon2Tokyo/MgCode | Anon2Tokyo |
 | @arcadia822 | Arcadia822/mystra | Arcadia822 |
 | @ARI_SHANA | arishana1969/linger-skill | arishana1969 |
+| @axlee26 | AX1202/pi-feishu-lark | AX1202 |
 | @ayGDz0nRXwWYMLh | LtyFantasy/agent-chamber | LtyFantasy |
 | @bangbangta69293 | beelovelife/spice | beelovelife |
 | @bcs1037 | BCS1037/codian | BCS1037 |
@@ -51,22 +52,23 @@ Snapshot: `2026-08-03-manual`
 | @EnochForest | hahhforest/linka | hahhforest |
 | @Entsil110448 | Onebu/Helix | Onebu |
 | @EqbymCi | jihe520/MathModelAgent | jihe520 |
-| @EricBlock2100 | gyc567/AutoHarness | gyc567 |
 
-## B. 无代表作记录（161）
+## B. 无代表作记录（166）
 
 含：仅表态、仅 GitHub 主页、灌水、未贴链接等。
 
 完整表：[`exports/review-no-project.csv`](../../exports/review-no-project.csv)
 
-## C. GitHub 404（10）
+## C. GitHub 404（12）
 
 | 项目 | X | 链接 |
 | --- | --- | --- |
 | yxdwind/enterprise-ai-agent | @Albertjeq7 | https://github.com/yxdwind/enterprise-ai-agent |
 | CVTE-PART-IT/OpenAgent | @BerwinJoule | https://github.com/CVTE-PART-IT/OpenAgent |
 | agentdev88/agent-harness-core | @ChenshuoAI | https://github.com/agentdev88/agent-harness-core |
+| alibaba/mobileperfOur | @looklukelu | https://github.com/alibaba/mobileperfOur |
 | Moeblack/ComfyUI-Anima | @Moebl4ck | https://github.com/Moeblack/ComfyUI-Anima |
+| YvYi666/llstack | @RotationFFF | https://github.com/YvYi666/llstack |
 | jordan7ellis/harness-engineer | @savage2hook | https://github.com/jordan7ellis/harness-engineer |
 | jordan7ellis/OkfRagMcp | @savage2hook | https://github.com/jordan7ellis/OkfRagMcp |
 | Sugamsss/agent-teams-android | @Sugam_sss | https://github.com/Sugamsss/agent-teams-android |

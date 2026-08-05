@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [tao12345666333/amcp](https://github.com/tao12345666333/amcp) | 30 | 2025-12-15 | 2026-08-02 | Python | 未知 | Out-of-the-box coding-agent runtime for terminal, IDE, server, and Telegram: built-in tool |
+| [tao12345666333/amcp](https://github.com/tao12345666333/amcp) | 30 | 2025-12-15 | 2026-08-02 | Python | 未知 | Out-of-the-box coding-agent runtime for terminal, IDE, server, and Telegram: built-in tools, subagen |
 
 ## 备注
 

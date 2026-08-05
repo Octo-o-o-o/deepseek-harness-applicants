@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [g023/g023code](https://github.com/g023/g023code) | 0 | 2026-08-02 | 2026-08-02 | Python | 疑似作者 | Pure-Python AI coding agent powered by DeepSeek V4 - Subagent-First architecture · Contex |
+| [g023/g023code](https://github.com/g023/g023code) | 0 | 2026-08-02 | 2026-08-02 | Python | 疑似作者 | Pure-Python AI coding agent powered by DeepSeek V4 - Subagent-First architecture · Context is Curren |
 
 ## 备注
 

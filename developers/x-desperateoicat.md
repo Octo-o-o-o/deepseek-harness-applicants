@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [desperateoicat/Xianyu-Reply-Bot](https://github.com/desperateoicat/Xianyu-Reply-Bot) | 4 | 2026-06-27 | 2026-07-18 | JavaScript | 未知 |  |
+| [desperateoicat/Xianyu-Reply-Bot](https://github.com/desperateoicat/Xianyu-Reply-Bot) | 4 | 2026-06-27 | 2026-07-18 | JavaScript | 未知 | 基于 `Playwright + DeepSeek API` 的闲鱼自动回复脚本。 |
 
 ## 备注
 

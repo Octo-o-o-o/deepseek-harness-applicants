@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [MengShengbo/TurboFlux](https://github.com/MengShengbo/TurboFlux) | 7 | 2026-06-17 | 2026-08-03 | TypeScript | 未知 |  |
+| [MengShengbo/TurboFlux](https://github.com/MengShengbo/TurboFlux) | 7 | 2026-06-17 | 2026-08-03 | TypeScript | 未知 | <p align="center"> </p> |
 
 ## 备注
 

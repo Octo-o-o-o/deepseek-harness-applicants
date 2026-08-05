@@ -16,8 +16,8 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [knqiufan/Misaka](https://github.com/knqiufan/Misaka) | 28 | 2026-02-25 | 2026-06-12 | Python | 未知 | Misaka 是一个基于 Python + Flet（Flutter）构建的 Claude Code 桌面 GUI 客户 |
-| [knqiufan/MisakaX](https://github.com/knqiufan/MisakaX) | 1 | 2026-04-25 | 2026-08-02 | Rust | 未知 | Cross-platform desktop AI Agent client built with Tauri 2, React 19, and a Python sidecar. |
+| [knqiufan/Misaka](https://github.com/knqiufan/Misaka) | 28 | 2026-02-25 | 2026-06-12 | Python | 未知 | Misaka 是一个基于 Python + Flet（Flutter）构建的 Claude Code 桌面 GUI 客户端。Misaka is a desktop GUI client for Cla |
+| [knqiufan/MisakaX](https://github.com/knqiufan/MisakaX) | 1 | 2026-04-25 | 2026-08-02 | Rust | 未知 | Cross-platform desktop AI Agent client built with Tauri 2, React 19, and a Python sidecar. Stream mu |
 
 ## 备注
 

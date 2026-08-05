@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [GCWing/BitFun](https://github.com/GCWing/BitFun) | 1397 | 2026-02-02 | 2026-08-03 | Rust | 疑似作者 | BitFun is a desktop-grade Agent runtimeand a ready-to-use suite of desktop Agent applicati |
+| [GCWing/BitFun](https://github.com/GCWing/BitFun) | 1397 | 2026-02-02 | 2026-08-03 | Rust | 疑似作者 | BitFun is a desktop-grade Agent runtimeand a ready-to-use suite of desktop Agent applications.with b |
 
 ## 备注
 

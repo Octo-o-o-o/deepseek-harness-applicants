@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [lazy-opencode/lazy-opencode](https://github.com/lazy-opencode/lazy-opencode) | 0 | 2026-06-30 | 2026-07-06 | TypeScript | 组织仓库 |  |
+| [lazy-opencode/lazy-opencode](https://github.com/lazy-opencode/lazy-opencode) | 0 | 2026-06-30 | 2026-07-06 | TypeScript | 组织仓库 | pnpm monorepo for the `@lazy-opencode` plugin suite. |
 
 ## 备注
 

@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [sjtutim/ai_writing_master](https://github.com/sjtutim/ai_writing_master) | 16 | 2026-01-02 | 2026-01-07 | Vue | 未知 | AWM is a TypeScript RAG writing system with Nuxt 3 frontend, Express backend, pgvector sea |
+| [sjtutim/ai_writing_master](https://github.com/sjtutim/ai_writing_master) | 16 | 2026-01-02 | 2026-01-07 | Vue | 未知 | AWM is a TypeScript RAG writing system with Nuxt 3 frontend, Express backend, pgvector search, and M |
 
 ## 备注
 

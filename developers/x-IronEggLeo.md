@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [leo-liushuhong/qalore](https://github.com/leo-liushuhong/qalore) | 3 | 2026-04-20 | 2026-07-23 | Python | 未知 |  |
+| [leo-liushuhong/qalore](https://github.com/leo-liushuhong/qalore) | 3 | 2026-04-20 | 2026-07-23 | Python | 未知 | AI 是主体，框架是支撑。qalore 装备 AI 为全栈测试工程师，不把 AI 变成流水线。 |
 
 ## 备注
 

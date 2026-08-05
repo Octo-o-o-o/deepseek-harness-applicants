@@ -1,4 +1,4 @@
-# firstintentdev
+# FirstIntent
 
 ## 档案
 
@@ -16,7 +16,7 @@ _No reply text stored._
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [firstintent/ccteam](https://github.com/firstintent/ccteam) | 106 | 2026-05-04 | 2026-08-03 | Rust | 疑似作者 | 多厂商 agent 编队，Rust。 |
+| [firstintent/ccteam](https://github.com/firstintent/ccteam) | 106 | 2026-05-04 | 2026-08-03 | Rust | 疑似作者 | ccteam turns the coding agents you already run (Claude Code, Codex, Grok, Kimi…) into one team — any |
 
 ## 备注
 

@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 81142 | 2023-05-21 | 2026-08-03 | TypeScript | 疑似作者 | 🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by |
+| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 81142 | 2023-05-21 | 2026-08-03 | TypeScript | 疑似作者 | 🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, sche |
 
 ## 备注
 

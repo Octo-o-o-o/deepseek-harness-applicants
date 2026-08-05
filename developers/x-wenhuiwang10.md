@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [winterfx/lossless-memory](https://github.com/winterfx/lossless-memory) | 10 | 2026-04-12 | 2026-04-15 | Go | 疑似作者 |  |
+| [winterfx/lossless-memory](https://github.com/winterfx/lossless-memory) | 10 | 2026-04-12 | 2026-04-15 | Go | 疑似作者 | Claude Code session memory that never forgets. |
 | [chaitin/agent-compose](https://github.com/chaitin/agent-compose) | 225 | 2026-06-06 | 2026-08-04 | Go | 组织仓库提交者 | docker/docker-compose like daemon for agents |
 
 ## 备注

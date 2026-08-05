@@ -1,6 +1,6 @@
 {
   "snapshot_id": "2026-08-03-manual",
-  "count": 942,
+  "count": 964,
   "developers": [
     {
       "id": "x:_kowyo_",
@@ -1344,6 +1344,27 @@
       "projects": []
     },
     {
+      "id": "x:aleksandar_xyz",
+      "x": "aleksandar_xyz",
+      "name": "Aleksandar Grbic",
+      "github": "agjs",
+      "intent": "profile_only",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi Github: https://github.com/agjs Harness: https://tsforge.dev",
+      "bio": "I’m drawn to people who are different from me, especially those who challenge my views and judgments. Beyond that, I'm about technology, music and philosophy.",
+      "website": "https://programmer.network/aleksandar",
+      "company": "@dreamdata-io ",
+      "location": "Copenhagen",
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7226555?v=4",
+      "x_url": "https://x.com/aleksandar_xyz",
+      "github_url": "https://github.com/agjs",
+      "public_repos": 121,
+      "followers": 433,
+      "project_count": 0,
+      "projects": []
+    },
+    {
       "id": "x:Alen50182236",
       "x": "Alen50182236",
       "name": "ksana",
@@ -2038,6 +2059,41 @@
           "relevance": "high",
           "description": "Maka --- local-first AI desktop assistant",
           "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
+      "id": "x:axlee26",
+      "x": "axlee26",
+      "name": "AX 阿煊",
+      "github": null,
+      "intent": "strong_application",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi 希望能获得内测资格。😍 https://github.com/AX1202/pi-feishu-lark",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/axlee26",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "AX1202/pi-feishu-lark",
+          "url": "https://github.com/AX1202/pi-feishu-lark",
+          "stars": 19,
+          "language": "TypeScript",
+          "category": "agent-client",
+          "role": "unknown",
+          "relevance": "high",
+          "description": "飞书/lark 超快速机器人连接至pi agent 扩展！随时随地远程与 pi agent 对话。",
+          "homepage": "https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=57dvecbb-95d3-4d01-b689-6ebc3d17c867",
           "docs_url": null,
           "deepseek_native": false
         }
@@ -3165,6 +3221,41 @@
       ]
     },
     {
+      "id": "x:Bowie_Fengg",
+      "x": "Bowie_Fengg",
+      "name": "Bowie Feng",
+      "github": "brigealong",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi 你好，想申请 DeepSeek Harness 内测。我维护了一组 Agent Workflow Skills（making-contract / agent-handoff / task-orchestration），用于任务定义、跨 Agent 交接和多 Agent 编排。希望在真实长程任务中测试，并反馈可靠性与兼容性问题。 GitHub ID：brigealong 项目：https://github.com/brigealong/skills",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/225526018?v=4",
+      "x_url": "https://x.com/Bowie_Fengg",
+      "github_url": "https://github.com/brigealong",
+      "public_repos": 7,
+      "followers": 0,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "brigealong/skills",
+          "url": "https://github.com/brigealong/skills",
+          "stars": 0,
+          "language": "Python",
+          "category": "skills",
+          "role": "likely_owner",
+          "relevance": "high",
+          "description": "**Your agent can build the wrong thing — correctly.**",
+          "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
       "id": "x:BoyceYue28085",
       "x": "BoyceYue28085",
       "name": "EchoYue",
@@ -4010,6 +4101,41 @@
       "projects": []
     },
     {
+      "id": "x:chenqiyueapgm",
+      "x": "chenqiyueapgm",
+      "name": "chenqiyue",
+      "github": "qiyuechen0929",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi https://github.com/qiyuechen0929/devflow-fullstack github ID：qiyuechen0929 一个为了提高编程效率的skill",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/309989214?v=4",
+      "x_url": "https://x.com/chenqiyueapgm",
+      "github_url": "https://github.com/qiyuechen0929",
+      "public_repos": 6,
+      "followers": 0,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "qiyuechen0929/devflow-fullstack",
+          "url": "https://github.com/qiyuechen0929/devflow-fullstack",
+          "stars": 1,
+          "language": "Python",
+          "category": "skills",
+          "role": "likely_owner",
+          "relevance": "high",
+          "description": "devflow-fullstack",
+          "homepage": "https://python.org/",
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
       "id": "x:ChenRookie61334",
       "x": "ChenRookie61334",
       "name": "chen rookie",
@@ -4294,21 +4420,21 @@
     {
       "id": "x:chirag",
       "x": "chirag",
-      "name": "Chirag",
+      "name": "Chirag Patnaik",
       "github": "naklitechie",
       "intent": "strong_application",
       "identity_confidence": "explicit",
       "excerpt": "GitHub: naklitechie https://github.com/naklitechie/ntkit",
-      "bio": null,
-      "website": null,
+      "bio": "I work at the intersection of marketing, communications, technology & politics. My experience over the last 2 decades has spanned  media and technology firms",
+      "website": "http://www.chiragpatnaik.com/",
       "company": null,
-      "location": null,
-      "twitter": null,
-      "avatar_url": null,
+      "location": "Bombay",
+      "twitter": "chirag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26148333?v=4",
       "x_url": "https://x.com/chirag",
       "github_url": "https://github.com/naklitechie",
-      "public_repos": null,
-      "followers": null,
+      "public_repos": 88,
+      "followers": 16,
       "project_count": 1,
       "projects": [
         {
@@ -4582,6 +4708,27 @@
           "deepseek_native": true
         }
       ]
+    },
+    {
+      "id": "x:chyroc_",
+      "x": "chyroc_",
+      "name": "chyroc",
+      "github": null,
+      "intent": "interest_only",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi 我是字节扣子（Coze）核心开发团队成员，长期从事 AI Agent、开发者平台相关工作。 曾长期参与 LangChain 开源社区建设，并在一段时间内被评为 LangChain Top Contributor。 希望能够参与 DeepSeek Harness 内测，基于真实的 Agent 开发场景进行接入、适配和验证，并持续提供工程实践反馈。",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/chyroc_",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 0,
+      "projects": []
     },
     {
       "id": "x:cicialgo",
@@ -6985,6 +7132,41 @@
       "followers": 0,
       "project_count": 0,
       "projects": []
+    },
+    {
+      "id": "x:Eileeness160708",
+      "x": "Eileeness160708",
+      "name": "Eileeness",
+      "github": "Eileenes",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi 报名 ID:Eileenes GitHub:https://github.com/Eileenes/pi-web 基于pi-web改的桌面端 感谢佬给内测机会",
+      "bio": "Empowering & Forward-Looking",
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/228040956?v=4",
+      "x_url": "https://x.com/Eileeness160708",
+      "github_url": "https://github.com/Eileenes",
+      "public_repos": 15,
+      "followers": 3,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "Eileenes/pi-web",
+          "url": "https://github.com/Eileenes/pi-web",
+          "stars": 0,
+          "language": "TypeScript",
+          "category": "coding-agent",
+          "role": "fork",
+          "relevance": "high",
+          "description": "Web UI for the pi coding agent",
+          "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
     },
     {
       "id": "x:elliotchen100",
@@ -9736,6 +9918,27 @@
       ]
     },
     {
+      "id": "x:haichuan1221",
+      "x": "haichuan1221",
+      "name": "haichuan",
+      "github": null,
+      "intent": "interest_only",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi 业余玩家求内测",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/haichuan1221",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 0,
+      "projects": []
+    },
+    {
       "id": "x:haipingfu",
       "x": "haipingfu",
       "name": "Haiping",
@@ -9990,6 +10193,41 @@
           "homepage": null,
           "docs_url": null,
           "deepseek_native": false
+        }
+      ]
+    },
+    {
+      "id": "x:havingautism",
+      "x": "havingautism",
+      "name": "havingautism",
+      "github": "havingautism",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi Codemini 是一个面向企业级开发场景的 AI Coding Agent Harness，提供 CLI、TUI 和 WebUI，支持 DeepSeek 等模型，重点关注模型在真实代码仓库中的工程化执行能力。 github id：havingautism https://github.com/havingautism/Codemini-CLI https://x.com/havingautism/status/2085010055817200046/photo/1",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/118975437?v=4",
+      "x_url": "https://x.com/havingautism",
+      "github_url": "https://github.com/havingautism",
+      "public_repos": 33,
+      "followers": 19,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "havingautism/Codemini-CLI",
+          "url": "https://github.com/havingautism/Codemini-CLI",
+          "stars": 190,
+          "language": "JavaScript",
+          "category": "coding-agent",
+          "role": "likely_owner",
+          "relevance": "high",
+          "description": "Terminal-first AI workspace with coding agents, workflows and built-in web UI.",
+          "homepage": "https://nodejs.org/",
+          "docs_url": null,
+          "deepseek_native": true
         }
       ]
     },
@@ -12338,16 +12576,16 @@
       "intent": "strong_application",
       "identity_confidence": "explicit",
       "excerpt": "Github id : Nanki-nn https://github.com/Nanki-nn/axon",
-      "bio": null,
+      "bio": "all in ai",
       "website": null,
       "company": null,
       "location": null,
       "twitter": null,
-      "avatar_url": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/69777322?v=4",
       "x_url": "https://x.com/jiangna37206302",
       "github_url": "https://github.com/Nanki-nn",
-      "public_repos": null,
-      "followers": null,
+      "public_repos": 39,
+      "followers": 2,
       "project_count": 1,
       "projects": [
         {
@@ -14190,6 +14428,41 @@
       ]
     },
     {
+      "id": "x:laocoonreal",
+      "x": "laocoonreal",
+      "name": "Yangsheng Li",
+      "github": null,
+      "intent": "strong_application",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi 报名，一直关注 ds 的 harness https://github.com/Bronc-X/Lotus",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/laocoonreal",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "Bronc-X/Lotus",
+          "url": "https://github.com/Bronc-X/Lotus",
+          "stars": 23,
+          "language": "Shell",
+          "category": "coding-agent",
+          "role": "unknown",
+          "relevance": "high",
+          "description": "Write your AI agent rules once, deploy to every IDE. Global protocol for Claude Code, Cursor, Windsurf, Antigravity, Codex & more.",
+          "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
       "id": "x:lapis0x065612",
       "x": "lapis0x065612",
       "name": "酱香型小语言模型大王",
@@ -15370,6 +15643,41 @@
       ]
     },
     {
+      "id": "x:lishengMCP",
+      "x": "lishengMCP",
+      "name": "李紫圣",
+      "github": null,
+      "intent": "strong_application",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi 报名 DeepSeek Harness 内测，代表作： 🔗 https://github.com/mob19898848881-prog/3Dcaipiao 一个生产级 Agent 工具协议实践（45+ 工具，单文件零依赖，可被任意 MCP 客户端加载）。福彩3D 分析 MCP Server 不预测开奖，只秀工程，对应招募帖点名的三大能力版图 MIT 开源，欢迎 review。",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/lishengMCP",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "mob19898848881-prog/3Dcaipiao",
+          "url": "https://github.com/mob19898848881-prog/3Dcaipiao",
+          "stars": 0,
+          "language": "TypeScript",
+          "category": "tooling-automation",
+          "role": "unknown",
+          "relevance": "high",
+          "description": "Production-grade MCP server for Fucai 3D lottery analysis — 45 tools, 6 engines, zero-dep portable bundle",
+          "homepage": "https://modelcontextprotocol.io/",
+          "docs_url": null,
+          "deepseek_native": true
+        }
+      ]
+    },
+    {
       "id": "x:lispking",
       "x": "lispking",
       "name": "King",
@@ -15954,6 +16262,41 @@
       ]
     },
     {
+      "id": "x:looklukelu",
+      "x": "looklukelu",
+      "name": "looklu",
+      "github": "looklukelu",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi github ID：looklukelu a representative open-source work : https://github.com/alibaba/mobileperfOur company project, built using an agent, urgently needs internal testing. https://www.beautystyling.com.cn/",
+      "bio": "a stupid man",
+      "website": null,
+      "company": "bytedance",
+      "location": "HangZhou China",
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/5101694?v=4",
+      "x_url": "https://x.com/looklukelu",
+      "github_url": "https://github.com/looklukelu",
+      "public_repos": 4,
+      "followers": 16,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "alibaba/mobileperfOur",
+          "url": "https://github.com/alibaba/mobileperfOur",
+          "stars": null,
+          "language": null,
+          "category": "unclassified",
+          "role": "non_owner_link",
+          "relevance": "unclear",
+          "description": null,
+          "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
       "id": "x:loop_lj",
       "x": "loop_lj",
       "name": "Loop.lj",
@@ -16113,6 +16456,41 @@
       "followers": null,
       "project_count": 0,
       "projects": []
+    },
+    {
+      "id": "x:LSoulter20185",
+      "x": "LSoulter20185",
+      "name": "S🙃ulter",
+      "github": null,
+      "intent": "strong_application",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi https://github.com/AstrBotDevs/AstrBot Soulter",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/LSoulter20185",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "AstrBotDevs/AstrBot",
+          "url": "https://github.com/AstrBotDevs/AstrBot",
+          "stars": 38642,
+          "language": "Python",
+          "category": "infrastructure",
+          "role": "org_repo",
+          "relevance": "high",
+          "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+          "homepage": "https://astrbot.app/",
+          "docs_url": "https://deepwiki.com/AstrBotDevs/AstrBot",
+          "deepseek_native": false
+        }
+      ]
     },
     {
       "id": "x:LSRain_shenr",
@@ -16501,6 +16879,41 @@
           "relevance": "high",
           "description": "A harness factory for AI coding agents — turn one idea into a verified, installable, multi-host plugin.",
           "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
+      "id": "x:lyccxp",
+      "x": "lyccxp",
+      "name": "ly-ccx",
+      "github": "ly-ccx",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi 报名，完全自建的harness，deepseek适配好，没有使用任何开源工具，CLI和桌面端同步发布，自测下来效果不比CC差（功能丰富度上仍然在演进） ID:ly-ccx GitHub: https://github.com/ly-ccx/Peer-Agent",
+      "bio": null,
+      "website": "https://juejin.im/user/58e328f1a22b9d00587a0dc1/posts",
+      "company": null,
+      "location": "浙江 杭州",
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/24502330?v=4",
+      "x_url": "https://x.com/lyccxp",
+      "github_url": "https://github.com/ly-ccx",
+      "public_repos": 31,
+      "followers": 22,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "ly-ccx/Peer-Agent",
+          "url": "https://github.com/ly-ccx/Peer-Agent",
+          "stars": 29,
+          "language": "TypeScript",
+          "category": "agent-workspace",
+          "role": "likely_owner",
+          "relevance": "high",
+          "description": "Local hands for your AI, keys in your pocket — a desktop agent where every capability is authorized, executed locally, and backed by Evidence.",
+          "homepage": "https://ly-ccx.github.io/Peer-Agent/",
           "docs_url": null,
           "deepseek_native": false
         }
@@ -18413,13 +18826,13 @@
       "bio": null,
       "website": null,
       "company": null,
-      "location": null,
+      "location": "Sydney",
       "twitter": null,
-      "avatar_url": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7017717?v=4",
       "x_url": "https://x.com/n0madsky",
       "github_url": "https://github.com/n0madsky",
-      "public_repos": null,
-      "followers": null,
+      "public_repos": 17,
+      "followers": 13,
       "project_count": 1,
       "projects": [
         {
@@ -18580,6 +18993,41 @@
           "description": "Chat for Agents",
           "homepage": null,
           "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
+      "id": "x:NeilYale82742",
+      "x": "NeilYale82742",
+      "name": "Neil Yale",
+      "github": "NY1024",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi Hi! I'm one of the core developers of AI-Infra-Guard (AIG). GitHub ID: NY1024 Project: https://github.com/Tencent/AI-Infra-Guard AIG is an open-source security framework for AI agents and MCP. We'd love to integrate and support DeepSeek Harness upon release. I'll DM my em",
+      "bio": "Research interest is on Trustwothy AI.",
+      "website": "https://ny1024.github.io/",
+      "company": "UCAS",
+      "location": "Beijing",
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/25688837?v=4",
+      "x_url": "https://x.com/NeilYale82742",
+      "github_url": "https://github.com/NY1024",
+      "public_repos": 61,
+      "followers": 25,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "Tencent/AI-Infra-Guard",
+          "url": "https://github.com/Tencent/AI-Infra-Guard",
+          "stars": 4395,
+          "language": "Python",
+          "category": "skills",
+          "role": "org_repo_submitter",
+          "relevance": "high",
+          "description": "A full-stack AI Red Teaming platform securing AI ecosystems via OpenClaw Security Scan, Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.",
+          "homepage": "https://tencent.github.io/AI-Infra-Guard/",
+          "docs_url": "https://deepwiki.com/Tencent/AI-Infra-Guard",
           "deepseek_native": false
         }
       ]
@@ -20178,16 +20626,16 @@
       "intent": "strong_application",
       "identity_confidence": "explicit",
       "excerpt": "https://github.com/zghuang/opc-agents",
-      "bio": null,
+      "bio": "hello world",
       "website": null,
       "company": null,
-      "location": null,
+      "location": "Shanghai",
       "twitter": null,
-      "avatar_url": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/10396770?v=4",
       "x_url": "https://x.com/Phenlinismine",
       "github_url": "https://github.com/zghuang",
-      "public_repos": null,
-      "followers": null,
+      "public_repos": 13,
+      "followers": 3,
       "project_count": 1,
       "projects": [
         {
@@ -21869,6 +22317,41 @@
       ]
     },
     {
+      "id": "x:RotationFFF",
+      "x": "RotationFFF",
+      "name": "Rotation",
+      "github": "YvYi666",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi 申请参加 DeepSeek Harness 内测。 GitHub：@YvYi666 代表作：llstack https://github.com/YvYi666/llstack 面向 Claude Code / Codex / OpenClaw 的跨工具 Agent Harness：统一分发 Skill/Agent，提供确定性工具执行、项目知识生成、代码审查与独立验证门禁，已用于真实 HIS 研发和 Bug 修复闭环。",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/108977729?v=4",
+      "x_url": "https://x.com/RotationFFF",
+      "github_url": "https://github.com/YvYi666",
+      "public_repos": 10,
+      "followers": 0,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "YvYi666/llstack",
+          "url": "https://github.com/YvYi666/llstack",
+          "stars": null,
+          "language": null,
+          "category": "unclassified",
+          "role": "likely_owner",
+          "relevance": "unclear",
+          "description": null,
+          "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
       "id": "x:rownix101",
       "x": "rownix101",
       "name": "Rownix",
@@ -22911,6 +23394,41 @@
       ]
     },
     {
+      "id": "x:sheen2tn",
+      "x": "sheen2tn",
+      "name": "迷路的小朋友",
+      "github": "Sakjijdidji55",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi GitHub ID：Sakjijdidji55 开源项目仓库： GitHub：https://github.com/Sakjijdidji55/termclerk Gitee（国内主力更新、最新维护）：https://gitee.com/xindonhub/term-clerk 赛道：终端代码Agent / 自研本地评测Harness框架 项目简介： TermClerk 纯C++轻量化终端AI编程代理，原生适配DeepSeek全系列模型，兼容OpenAI标准API。",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/182387746?v=4",
+      "x_url": "https://x.com/sheen2tn",
+      "github_url": "https://github.com/Sakjijdidji55",
+      "public_repos": 32,
+      "followers": 3,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "Sakjijdidji55/termclerk",
+          "url": "https://github.com/Sakjijdidji55/termclerk",
+          "stars": 0,
+          "language": "C++",
+          "category": "memory-context",
+          "role": "likely_owner",
+          "relevance": "high",
+          "description": "终端 Coding Agent（Cpp）。默认 DeepSeek（含 thinking），兼容 OpenAI API。",
+          "homepage": "https://jrsoftware.org/isinfo.php",
+          "docs_url": null,
+          "deepseek_native": true
+        }
+      ]
+    },
+    {
       "id": "x:ShenSeanChen",
       "x": "ShenSeanChen",
       "name": "Shen Sean Chen",
@@ -23365,6 +23883,41 @@
           "relevance": "high",
           "description": "An agent harness designed from the start as a multi-agent system. Agents manage their own subagents and context, and coordinate across projects.",
           "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
+      "id": "x:sixdog06",
+      "x": "sixdog06",
+      "name": "小拳头",
+      "github": null,
+      "intent": "strong_application",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi 动漫场地圣地巡礼harness, 按照用户需求推荐圣地巡礼计划 https://github.com/sixdog06/meguri",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/sixdog06",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "sixdog06/meguri",
+          "url": "https://github.com/sixdog06/meguri",
+          "stars": 1,
+          "language": "Python",
+          "category": "memory-context",
+          "role": "unknown",
+          "relevance": "high",
+          "description": "圣地巡礼行程规划 Agent — 对话式 Web 应用（FastAPI + Vue3 + OpenTripPlanner + pgvector）",
+          "homepage": "https://api.kimi.com/coding/v1",
           "docs_url": null,
           "deepseek_native": false
         }
@@ -24486,6 +25039,41 @@
       "followers": 38,
       "project_count": 0,
       "projects": []
+    },
+    {
+      "id": "x:SwallowJox",
+      "x": "SwallowJox",
+      "name": "SwallowJoe",
+      "github": null,
+      "intent": "strong_application",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi https://github.com/SwallowJoe/Pistachio A scalable AI Agent runtime framework — built with TS+ Bun for the core engine. Runs as a personal assistant by default, interacting through a local Web UI, with built-in capabilities for memory, proactive services, and multi-agent ",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/SwallowJox",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "SwallowJoe/Pistachio",
+          "url": "https://github.com/SwallowJoe/Pistachio",
+          "stars": 0,
+          "language": "TypeScript",
+          "category": "agent-harness",
+          "role": "unknown",
+          "relevance": "high",
+          "description": "Agent Framework",
+          "homepage": "https://bun.sh/",
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
     },
     {
       "id": "x:swiftczz",
@@ -28454,6 +29042,41 @@
       ]
     },
     {
+      "id": "x:xifan_uno",
+      "x": "xifan_uno",
+      "name": "稀饭",
+      "github": "xiongdi",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi 你好，我的Github ID：xiongdi。我是一个独立游戏开发者，维护了一个https://github.com/xiongdi/Claude-Code-Game-Studios项目，探索Agent Harness在游戏开发上一些方法",
+      "bio": "知行合一",
+      "website": "https://xifan.uno/",
+      "company": "稀饭科技",
+      "location": "WuHan",
+      "twitter": "xifan_uno",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1452550?v=4",
+      "x_url": "https://x.com/xifan_uno",
+      "github_url": "https://github.com/xiongdi",
+      "public_repos": 7,
+      "followers": 0,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "xiongdi/Claude-Code-Game-Studios",
+          "url": "https://github.com/xiongdi/Claude-Code-Game-Studios",
+          "stars": 0,
+          "language": "Shell",
+          "category": "skills",
+          "role": "fork",
+          "relevance": "high",
+          "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+          "homepage": null,
+          "docs_url": "https://docs.anthropic.com/en/docs/claude-code",
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
       "id": "x:xilibean",
       "x": "xilibean",
       "name": "Zhengxin",
@@ -28657,16 +29280,16 @@
       "intent": "strong_application",
       "identity_confidence": "explicit",
       "excerpt": "@tianyi We open-sourced a multiagent harness: https://github.com/talesofai/cohub We spent 34B tokens/week inside our own 20-person team stress testing it. Cohub gives you a creative one. Checkpoints you fork like git branches. Native text/image/video/music generation. Works you p",
-      "bio": null,
-      "website": null,
+      "bio": "fantasy fan fanatics",
+      "website": "https://neta.art/",
       "company": null,
-      "location": null,
+      "location": "Hong Kong",
       "twitter": null,
-      "avatar_url": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/120728204?v=4",
       "x_url": "https://x.com/xiuhan_xhu",
       "github_url": "https://github.com/talesofai",
-      "public_repos": null,
-      "followers": null,
+      "public_repos": 38,
+      "followers": 66,
       "project_count": 1,
       "projects": [
         {
@@ -29026,6 +29649,27 @@
           "deepseek_native": false
         }
       ]
+    },
+    {
+      "id": "x:XuJackson0755",
+      "x": "XuJackson0755",
+      "name": "Xu Jackson",
+      "github": "xuji755",
+      "intent": "profile_only",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi githubid:xuji755 ,xuji755/bic-dmdul，",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/55684438?v=4",
+      "x_url": "https://x.com/XuJackson0755",
+      "github_url": "https://github.com/xuji755",
+      "public_repos": 2,
+      "followers": 2,
+      "project_count": 0,
+      "projects": []
     },
     {
       "id": "x:xukinil",
@@ -31081,11 +31725,11 @@
       "company": null,
       "location": null,
       "twitter": null,
-      "avatar_url": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/295017009?v=4",
       "x_url": "https://x.com/ZhengxinGONG",
       "github_url": "https://github.com/psylearnerzenssion-svg",
-      "public_repos": null,
-      "followers": null,
+      "public_repos": 1,
+      "followers": 0,
       "project_count": 1,
       "projects": [
         {
@@ -31229,6 +31873,41 @@
           "relevance": "medium",
           "description": "Model-independent live X search for Pi, powered by xAI's native x_search tool",
           "homepage": "https://nodejs.org/",
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
+      "id": "x:zhihaol_x",
+      "x": "zhihaol_x",
+      "name": "Zhihao",
+      "github": "liuh886",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi I contributed to https://github.com/PleasePrompto/ductor — a local-first agent harness around native provider CLIs, not an API wrapper. My work included Antigravity/MiMo provider adapters, streaming-output parsing, and page https://github.com/liuh886",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/zhihaol_x",
+      "github_url": "https://github.com/liuh886",
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "PleasePrompto/ductor",
+          "url": "https://github.com/PleasePrompto/ductor",
+          "stars": 445,
+          "language": "Python",
+          "category": "memory-context",
+          "role": "non_owner_link",
+          "relevance": "high",
+          "description": "Control Claude Code, Codex CLI and Gemini CLI from Telegram. Live streaming, persistent memory, cron jobs, webhooks, Docker sandboxing.",
+          "homepage": "https://ductor.dev/",
           "docs_url": null,
           "deepseek_native": false
         }
@@ -31934,6 +32613,27 @@
           "deepseek_native": false
         }
       ]
+    },
+    {
+      "id": "x:zy445566",
+      "x": "zy445566",
+      "name": "张原",
+      "github": "zy445566",
+      "intent": "profile_only",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi Github ID: zy445566 最近的代表作： 实现token共享的项目，自己也是使用token大户 fasten-share/fasten-share-client --- fasten-share/fasten-share-client https://x.com/zy445566/status/2084893622827385116/photo/1",
+      "bio": "一只倔强的黑猫",
+      "website": null,
+      "company": null,
+      "location": "Hangzhou, China",
+      "twitter": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/14976489?v=4",
+      "x_url": "https://x.com/zy445566",
+      "github_url": "https://github.com/zy445566",
+      "public_repos": 90,
+      "followers": 167,
+      "project_count": 0,
+      "projects": []
     },
     {
       "id": "x:zycsustc",

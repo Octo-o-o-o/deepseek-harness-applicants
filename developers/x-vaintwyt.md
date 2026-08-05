@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 519 | 2026-06-30 | 2026-07-29 | TypeScript | 疑似作者 | Turn your coding agent into a video studio: describe a video in plain language, and your a |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 519 | 2026-06-30 | 2026-07-29 | TypeScript | 疑似作者 | Turn your coding agent into a video studio: describe a video in plain language, and your agent write |
 
 ## 备注
 

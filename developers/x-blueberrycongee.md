@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 24 | 2026-04-06 | 2026-08-02 | Go | 未知 | Open-source BYOK AI coding agent with a desktop app, scriptable CLI, and built-in multi-ag |
+| [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 24 | 2026-04-06 | 2026-08-02 | Go | 未知 | Open-source BYOK AI coding agent with a desktop app, scriptable CLI, and built-in multi-agent orches |
 
 ## 备注
 

@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [HA7CH/ai-native-company](https://github.com/HA7CH/ai-native-company) | 13 | 2026-07-23 | 2026-07-28 | TypeScript | 疑似作者 | 把你的团队变成 AI native company:一台 Mac mini,一人一个 bot,公司知识全 |
+| [HA7CH/ai-native-company](https://github.com/HA7CH/ai-native-company) | 13 | 2026-07-23 | 2026-07-28 | TypeScript | 疑似作者 | 把你的团队变成 AI native company:一台 Mac mini,一人一个 bot,公司知识全在 markdown 里。One Mac mini, one bot per person, a |
 
 ## 备注
 

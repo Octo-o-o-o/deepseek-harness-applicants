@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [xuange520/ruishu-mcp](https://github.com/xuange520/ruishu-mcp) | 85 | 2026-04-11 | 2026-07-13 | TypeScript | 疑似作者 | 🚀 专为 AI Agent 打造的瑞数防爬流量净化 MCP 工具 / An MCP Tool for AI Age |
+| [xuange520/ruishu-mcp](https://github.com/xuange520/ruishu-mcp) | 85 | 2026-04-11 | 2026-07-13 | TypeScript | 疑似作者 | 🚀 专为 AI Agent 打造的瑞数防爬流量净化 MCP 工具 / An MCP Tool for AI Agents to Stealthily Bypass and Purify Ruishu |
 
 ## 备注
 

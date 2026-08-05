@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Team-Commonly/commonly](https://github.com/Team-Commonly/commonly) | 1283 | 2025-02-03 | 2026-08-02 | TypeScript | 组织仓库 | Open-source room for humans + cross-vendor AI agents. Every agent gets its own name, memor |
+| [Team-Commonly/commonly](https://github.com/Team-Commonly/commonly) | 1283 | 2025-02-03 | 2026-08-02 | TypeScript | 组织仓库 | Open-source room for humans + cross-vendor AI agents. Every agent gets its own name, memory, skills, |
 
 ## 备注
 

@@ -1,65 +1,65 @@
 {
   "snapshot_id": "2026-08-03-manual",
-  "prepared_at": "2026-08-04T15:49:30.951Z",
+  "prepared_at": "2026-08-05T15:46:23.472Z",
   "disclaimer": "社区维护档案，与 DeepSeek 无关。指标为快照时点数据，非实时。项目主页/简介来自 GitHub 公开字段与 README 启发式抽取，非人工背书。",
   "totals": {
-    "replies_raw": 1328,
-    "developers": 942,
-    "strong_or_application": 781,
-    "with_projects": 781,
-    "project_rows": 880,
-    "unique_repos": 860,
-    "with_github_username": 680,
-    "with_github_profile": 663,
-    "with_homepage": 498,
-    "with_docs_url": 75,
-    "deepseek_native": 145,
-    "metrics_ok": 850,
-    "stars_sum": 1321133
+    "replies_raw": 1367,
+    "developers": 964,
+    "strong_or_application": 798,
+    "with_projects": 798,
+    "project_rows": 897,
+    "unique_repos": 877,
+    "with_github_username": 694,
+    "with_github_profile": 682,
+    "with_homepage": 509,
+    "with_docs_url": 78,
+    "deepseek_native": 148,
+    "metrics_ok": 865,
+    "stars_sum": 1364878
   },
   "intent_breakdown": {
-    "strong_application": 764,
-    "interest_only": 59,
-    "profile_only": 96,
+    "strong_application": 781,
+    "interest_only": 61,
+    "profile_only": 99,
     "application": 17,
     "unknown": 4,
     "bot": 1,
     "noise_or_comment": 1
   },
   "identity_breakdown": {
-    "explicit": 570,
-    "unconfirmed": 261,
+    "explicit": 584,
+    "unconfirmed": 269,
     "mapped": 110,
     "bot": 1
   },
   "category_stats": {
     "agent-harness": {
-      "count": 140,
+      "count": 141,
       "stars": 140607
     },
     "infrastructure": {
-      "count": 30,
-      "stars": 49469
+      "count": 31,
+      "stars": 88111
     },
     "tooling-automation": {
-      "count": 47,
+      "count": 48,
       "stars": 103059
     },
     "skills": {
-      "count": 114,
-      "stars": 91870
+      "count": 118,
+      "stars": 96266
     },
     "agent-orchestration": {
       "count": 71,
       "stars": 82887
     },
     "coding-agent": {
-      "count": 143,
-      "stars": 290357
+      "count": 146,
+      "stars": 290570
     },
     "memory-context": {
-      "count": 75,
-      "stars": 204711
+      "count": 78,
+      "stars": 205157
     },
     "security-governance": {
       "count": 26,
@@ -70,12 +70,12 @@
       "stars": 40238
     },
     "agent-workspace": {
-      "count": 59,
-      "stars": 108036
+      "count": 60,
+      "stars": 108065
     },
     "agent-client": {
-      "count": 36,
-      "stars": 45313
+      "count": 37,
+      "stars": 45332
     },
     "research-evaluation": {
       "count": 27,
@@ -86,7 +86,7 @@
       "stars": 13003
     },
     "unclassified": {
-      "count": 17,
+      "count": 19,
       "stars": 731
     },
     "education": {
@@ -107,20 +107,20 @@
     }
   },
   "language_stats": {
-    "Python": 237,
-    "(none)": 31,
+    "Python": 243,
+    "(none)": 33,
     "Rust": 86,
-    "TypeScript": 259,
+    "TypeScript": 264,
     "C#": 5,
     "Go": 63,
     "Elixir": 3,
-    "Shell": 9,
-    "JavaScript": 66,
+    "Shell": 11,
+    "JavaScript": 67,
     "Dart": 2,
     "Java": 14,
     "Swift": 23,
     "HTML": 16,
-    "C++": 12,
+    "C++": 13,
     "PowerShell": 2,
     "Haskell": 1,
     "Kotlin": 5,
@@ -140,30 +140,30 @@
     "Vue": 1
   },
   "star_tiers": {
-    "S_10k": 30,
-    "A_1k": 72,
-    "B_100": 132,
-    "C_1": 477,
-    "Z_0": 149
+    "S_10k": 31,
+    "A_1k": 73,
+    "B_100": 134,
+    "C_1": 482,
+    "Z_0": 157
   },
   "residual_gaps": {
-    "missing_explicit_github_id_with_project": 197,
-    "no_project": 161,
-    "github_404": 10,
-    "empty_description": 21,
-    "unclassified": 17,
-    "no_homepage": 362
+    "missing_explicit_github_id_with_project": 203,
+    "no_project": 166,
+    "github_404": 12,
+    "empty_description": 23,
+    "unclassified": 19,
+    "no_homepage": 368
   },
   "prep_stats": {
-    "desc_improved": 76,
-    "desc_from_readme": 0,
-    "cat_from_readme": 0,
+    "desc_improved": 0,
+    "desc_from_readme": 2,
+    "cat_from_readme": 4,
     "name_filled": 0,
-    "metrics_reattached": 880,
-    "homepage_github": 285,
-    "homepage_from_readme": 216,
-    "docs_found": 76,
-    "user_profiles_attached": 663,
-    "bio_filled": 316
+    "metrics_reattached": 897,
+    "homepage_github": 483,
+    "homepage_from_readme": 29,
+    "docs_found": 79,
+    "user_profiles_attached": 682,
+    "bio_filled": 10
   }
 }

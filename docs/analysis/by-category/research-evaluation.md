@@ -1,6 +1,6 @@
 # research-evaluation
 
-共 **24** 个不重复仓库。
+共 **27** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -17,9 +17,12 @@
 | [yiakwy-xpu-ml-framework-team/flash-float-jit-kernels](https://github.com/yiakwy-xpu-ml-framework-team/flash-float-jit-kernels) | 25 | Python | @yiakwy2023 | 疑似作者 | 高 | 2026-04-21 | 2026-07-21 |
 | [HypoxanthineOvO/Hypo-Workflow](https://github.com/HypoxanthineOvO/Hypo-Workflow) | 23 | JavaScript | @ShushengForever | 疑似作者 | 高 | 2026-04-22 | 2026-07-29 |
 | [Kingfish404/raptor-chip](https://github.com/Kingfish404/raptor-chip) | 18 | C | @kingfish404 | 非作者链接 | 中 | 2023-10-16 | 2026-08-01 |
+| [petrikuittinen/ainiux](https://github.com/petrikuittinen/ainiux) | 12 | C++ | @KuittinenPetri | 疑似作者 | 高 | 2026-06-14 | 2026-08-04 |
 | [xiaozhenliu/micro-eval](https://github.com/xiaozhenliu/micro-eval) | 5 | Python | @poolmoon6 | 疑似作者 | 高 | 2026-06-03 | 2026-07-12 |
 | [ZNyyyyy-stack/design-canvas-agents](https://github.com/ZNyyyyy-stack/design-canvas-agents) | 3 | TypeScript | @Patrickitss | 疑似作者 | 高 | 2026-08-02 | 2026-08-02 |
+| [viloris-org/Runa](https://github.com/viloris-org/Runa) | 3 | Zig | @rownix101 | 组织仓库提交者 | 高 | 2026-07-27 | 2026-08-04 |
 | [shuwenhe/neurx](https://github.com/shuwenhe/neurx) | 3 | Assembly | @shuwen2024 | 疑似作者 | 中 | 2026-03-02 | 2026-08-03 |
+| [lanyusea/screeps](https://github.com/lanyusea/screeps) | 2 | TypeScript | @lanyusea | 未知 | 不明 | 2026-04-25 | 2026-08-04 |
 | [LIHUA919/AI-Researcher](https://github.com/LIHUA919/AI-Researcher) | 2 | Python | @Lihua919 | 疑似作者 | 高 | 2026-03-14 | 2026-07-31 |
 | [hugfeature/drift](https://github.com/hugfeature/drift) | 1 | TypeScript | @agentruntimeX | 疑似作者 | 高 | 2026-05-12 | 2026-06-18 |
 | [LSRain0/LLM-Wiki-demo](https://github.com/LSRain0/LLM-Wiki-demo) | 1 | Python | @LSRain_shenr | 疑似作者 | 高 | 2026-07-26 | 2026-08-01 |

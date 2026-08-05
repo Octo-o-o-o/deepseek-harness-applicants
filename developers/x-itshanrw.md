@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [tddworks/baguette](https://github.com/tddworks/baguette) | 1596 | 2026-05-01 | 2026-08-01 | Swift | 疑似作者 | Headless control for Apple's Simulators --- taps, swipes, multi-finger gestures, 60 fps s |
+| [tddworks/baguette](https://github.com/tddworks/baguette) | 1596 | 2026-05-01 | 2026-08-01 | Swift | 疑似作者 | Headless control for Apple's Simulators —  taps, swipes, multi-finger gestures, 60 fps streaming, an |
 
 ## 备注
 

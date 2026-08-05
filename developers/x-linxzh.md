@@ -1,4 +1,4 @@
-# linxzh
+# l0o0
 
 ## 档案
 
@@ -17,7 +17,7 @@
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
 | [l0o0/jasminum](https://github.com/l0o0/jasminum) | 7115 | 2020-06-16 | 2026-06-03 | TypeScript | 疑似作者 | A Zotero add-on to retrive CNKI meta data. 一个简单的Zotero 插件，用于识别中 |
-| [l0o0/translators_CN](https://github.com/l0o0/translators_CN) | 4698 | 2019-11-21 | 2026-07-10 | JavaScript | 疑似作者 | Zotero translator中文网页抓取翻译器🎉This is Zotero translators for Chinese Sit |
+| [l0o0/translators_CN](https://github.com/l0o0/translators_CN) | 4698 | 2019-11-21 | 2026-07-10 | JavaScript | 疑似作者 | Zotero translator中文网页抓取翻译器🎉This is Zotero translators for Chinese Sites(beta), not the official Zot |
 
 ## 备注
 

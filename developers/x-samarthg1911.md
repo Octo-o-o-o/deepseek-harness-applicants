@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [gupsammy/Claudest](https://github.com/gupsammy/Claudest) | 267 | 2026-02-03 | 2026-06-11 | Python | 疑似作者 | A highly opinionated plugin marketplace for augmenting your Claude Code. Battle-tested sk |
+| [gupsammy/Claudest](https://github.com/gupsammy/Claudest) | 267 | 2026-02-03 | 2026-06-11 | Python | 疑似作者 | A highly opinionated plugin marketplace for augmenting your Claude Code.  Battle-tested skills and t |
 
 ## 备注
 

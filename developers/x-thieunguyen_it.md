@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw) | 3501 | 2026-02-22 | 2026-08-02 | Go | 组织仓库提交者 | GoClaw - GoClaw is OpenClaw rebuilt in Go --- with multi-tenant isolation, 5-layer securit |
+| [nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw) | 3501 | 2026-02-22 | 2026-08-02 | Go | 组织仓库提交者 | GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and nativ |
 
 ## 备注
 

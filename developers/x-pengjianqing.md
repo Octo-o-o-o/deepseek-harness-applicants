@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [pjq/yodaai](https://github.com/pjq/yodaai) | 0 | 2026-01-06 | 2026-07-27 | Swift | 未知 |  |
+| [pjq/yodaai](https://github.com/pjq/yodaai) | 0 | 2026-01-06 | 2026-07-27 | Swift | 未知 | A native macOS AI app that works two ways: a **chat client** for any OpenAI-compatible LLM, and a ** |
 
 ## 备注
 

@@ -40,6 +40,7 @@ ciferateam/gitim,arknights60,22
 arnochenfx/lore-client,arno_chan_,3
 cnife/pi-extensions,ArrayDeque,6
 unicomai/uniharness,aruis32612326,147
+ax1202/pi-feishu-lark,axlee26,19
 ltyfantasy/agent-chamber,ayGDz0nRXwWYMLh,7
 ayusrjn/lambda-agent,ayusrjn,3
 dingaimingit/codex-usage-hud,baiyaAI,7
@@ -57,6 +58,7 @@ mengshengbo/turboflux,BingHeZaiX,7
 dongsheng123132/2origin,Bitplus888,0
 proxysoul/empryo,BniWael,893
 mchicao/swarms-harness,Bolmercl,6
+brigealong/skills,Bowie_Fengg,0
 echoyue-lp/echo-agent,BoyceYue28085,75
 echoyue-lp/echo-agent-cli,BoyceYue28085,2
 shelby-protocol/memory-forge,BruceLe47647639,1
@@ -76,6 +78,7 @@ chasey-myagi/harness-pi,chasey_myagi,3
 kelvinschen/acpus,chekecen,35
 jieneuer/actionlens,Chengjie_Fu,2
 codegass/setup-agent,chenhaowww,4
+qiyuechen0929/devflow-fullstack,chenqiyueapgm,1
 agentdev88/agent-harness-core,ChenshuoAI,
 yuanc3816-wq/deepseek-vision,ChenY85816,0
 mchenziyi/qiuqiupro,ChenY99251,2
@@ -137,6 +140,7 @@ dothinkerlab/agentmeter,dssheng,3
 zhenyu98/codex-chatgpt-bridge,EchoNoteAI,161
 eddyzzl/marvis-risk-agent,EddyZzl,514
 effi0724/token-ledger,effi0724,0
+eileenes/pi-web,Eileeness160708,0
 elohia/pi-mm-vision,ElohiaO_o,1
 elohia/pi-evolve,ElohiaO_o,1
 eloklam/oh-my-hermes-agent,elok_lam,8
@@ -200,6 +204,7 @@ hangwin/mcp-chrome,hang49911102,12247
 hencter/nova,hanket7h,0
 gsh150801/miniagent_rust,Hans2b,4
 feihu-lgtm/qucuo,haoer_li55262,0
+havingautism/codemini-cli,havingautism,190
 heimoshuiyu/opencode,heimoshuiyu,5
 chatlab/chatlab,hellodigua,7088
 crafter-station/petdex,henryisbusynow,3687
@@ -274,6 +279,7 @@ la-fe/multi-agent-factory,Lafe8088,3
 graycodeai/hawk,Lakshman2302,4
 wuxiang999/yuexia-qqbot,lan78787,0
 lanyusea/screeps,lanyusea,2
+bronc-x/lotus,laocoonreal,23
 lapis0x0/obsidian-yolo,lapis0x065612,1288
 lbiceman/icecoder,lbiceman,72
 clacky-ai/openclacky,LDstartupnotes,1159
@@ -292,6 +298,7 @@ lingcoder/crab-code,lingcoder,74
 ghoshadow/llm-context-viz,linkvibing,40
 linxule/kimi-plugin-cc,LinXule,28
 lioensky/vcptoolbox,Lionskyeons,2226
+mob19898848881-prog/3dcaipiao,lishengMCP,0
 lispking/agent-io,lispking,58
 lispking/ferrum-bot,lispking,24
 lispking/suix,lispking,0
@@ -305,9 +312,11 @@ lloydzhou/bash-agent,lloydzhou1210,72
 liyuanstudio/papyrus_desktop,loganalpaca,15
 aqua5230/usage,lollapalooza88,276
 xiaopu-ai/web-clone-prompt,Lollipop_top_ai,16
+alibaba/mobileperfour,looklukelu,
 looplj/axonhub,loop_lj,4854
 ezdemo/loopra,Loopraxevw,1
 lora-sys/ai-engineering-harness,lorasys_,1
+astrbotdevs/astrbot,LSoulter20185,38642
 ltoddy/aries,ltoddygen,1
 eric2003/oneflow,lu_qilin,279
 nju-jet/sr_mobile_quantization,lunaxb1l,158
@@ -317,6 +326,7 @@ luyu2026/skill-bible,LuyuHenry,103
 2921323707/cpa_orbit,lv_chen2006,87
 vadaski/va-auto-pilot,LVadaski,4
 lxb12123/agent-plugin-kit,lxb12123,1
+ly-ccx/peer-agent,lyccxp,29
 lyu0805/openbrowser,lyu00zz,405
 lyu0805/pixshell,lyu00zz,274
 zhangle1/aiagent,LZhangle398892,13
@@ -362,6 +372,7 @@ green-dalii/obsidian-llm-wiki,myGreenerDalii,399
 green-dalii/pi-shift-router,myGreenerDalii,0
 hypernewbie/phi,n0madsky,6
 nefevcore/agentchat,nefevcore,1
+tencent/ai-infra-guard,NeilYale82742,4395
 neohob/herdr-discord-bridge,neohob,3
 alexalexalex222/loop-factory-mcp-public,neuralwhisperer,0
 coo1white/cool-workflow,nickbai97,2
@@ -423,6 +434,7 @@ ai2humanagent/ai2humanwork,Richard_buildai,1
 neryaai/nerya,RickEACC,6
 qq1018408006/hermes_memos,rigoushaonv,1
 rocky2431/ultra-builder-pro,rockylu84463829,11
+yvyi666/llstack,RotationFFF,
 viloris-org/runa,rownix101,3
 devos-ing/omni-skills,roylee0x,161
 rrrrrredy/beforedone,rrrrrredy,0
@@ -438,6 +450,7 @@ xiaomingx/mimofan,seclink,4
 sii-system/agent-opik-plugin,sgwhat1997,5
 getz3/polystate,ShangDi37992449,235
 usewhale/whale,shayne_snape,965
+sakjijdidji55/termclerk,sheen2tn,0
 shenseanchen/waku-agent,ShenSeanChen,789
 seajelly-dev/seajelly,shepherdwitty,5
 stonega/cusco,shimenmen,1
@@ -448,6 +461,7 @@ shuwenhe/s,shuwen2024,2
 siddhj2206/cipher,sid_2206,0
 imitationgamelabs/aifed,SimplexForce,11
 imitationgamelabs/kallipai,SimplexForce,1
+sixdog06/meguri,sixdog06,1
 modelzen/feishu-codex-bridge,Sixerpig,48
 skyloevil/openskald,skyloevil,6
 vllm-project/vllm,skyloevil,88004
@@ -472,6 +486,7 @@ openinfer-project/openinfer,SuJinYan123,621
 openxlings/xlings,sunrisepeak_x,598
 hawkingrei/agenthub,suohawking,31
 linkerdog/rara,suohawking,14
+swallowjoe/pistachio,SwallowJox,0
 swiftczz/deeplisten,swiftczz,0
 polylens/synctx,synctxai,2
 13f/aman,taurenshaman,6
@@ -542,6 +557,7 @@ yxswe/loopiq-agentharness,XiaoYan06132464,0
 mindcraft-bots/mindcraft,xiaozhugeQY,5593
 oliverzhu823/vizruna,XichengAI,1
 xicilion/boxsh,xicilion,325
+xiongdi/claude-code-game-studios,xifan_uno,0
 hareonna-hina/xhaus_final,XIngxingSon,5
 xiongotom/vue2dojo,xiongotom,1
 zgiai/zgi,xishu_ai,310
@@ -589,6 +605,7 @@ zhengyunhui123-dev/pmbrain,zheng_yunh2429,41
 ai-innovation-team/acaworker,ZhengxinGONG,0
 deconbear/hadamard,ZhenqiXu6,12
 startvibecoding/mothx,ZhenruyanB,16
+pleaseprompto/ductor,zhihaol_x,445
 iancjy-creator/antigravity-agent-rigor-guard,zhihuzheye_001,0
 byewind1/openbrep,zhiren1264561,23
 zmgid/kivio,zhmng68778209,467

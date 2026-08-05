@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [ythx-101/agent-sop](https://github.com/ythx-101/agent-sop) | 46 | 2026-07-17 | 2026-07-17 | Python | 疑似作者 | Human-gated, capability-slotted collaboration workflow (SOP) for coding agents --- discove |
+| [ythx-101/agent-sop](https://github.com/ythx-101/agent-sop) | 46 | 2026-07-17 | 2026-07-17 | Python | 疑似作者 | Human-gated, capability-slotted collaboration workflow (SOP) for coding agents — discovered rosters, |
 
 ## 备注
 

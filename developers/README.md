@@ -1,6 +1,6 @@
 # 开发者档案
 
-共 **942** 位开发者 · 快照 `2026-08-03-manual` · schema 1.3.0
+共 **964** 位开发者 · 快照 `2026-08-03-manual` · schema 1.3.0
 
 权威数据: [data/applicants.json](../data/applicants.json)
 
@@ -41,11 +41,12 @@
 | [SUN](x-ainotebook.md) | @ainotebook | [samelabs](https://github.com/samelabs) | 强报名 | 1 |
 | [AIRobert](x-aiRobertDaily.md) | @aiRobertDaily | — | 仅兴趣 | 0 |
 | [Chris 老约翰中药铺](x-aishikejian.md) | @aishikejian | [shi275773124](https://github.com/shi275773124) | 强报名 | 1 |
-| [Akagi201](x-Akagi201.md) | @Akagi201 | [Akagi201](https://github.com/Akagi201) | 强报名 | 1 |
+| [Bob Liu](x-Akagi201.md) | @Akagi201 | [Akagi201](https://github.com/Akagi201) | 强报名 | 1 |
 | [小杰](x-alading22.md) | @alading22 | [JunJD](https://github.com/JunJD) | 强报名 | 1 |
 | [Wchat Alan](x-alanwchat.md) | @alanwchat | — | 强报名 | 1 |
 | [Albert](x-Albertjeq7.md) | @Albertjeq7 | — | 强报名 | 1 |
 | [花叔](x-AlchainHust.md) | @AlchainHust | [alchaincyf](https://github.com/alchaincyf) | 仅主页 | 0 |
+| [Aleksandar Grbic](x-aleksandar_xyz.md) | @aleksandar_xyz | [agjs](https://github.com/agjs) | 仅主页 | 0 |
 | [ksana](x-Alen50182236.md) | @Alen50182236 | [ksana-kami](https://github.com/ksana-kami) | 强报名 | 1 |
 | [spike](x-alert090579992.md) | @alert090579992 | [runminton](https://github.com/runminton) | 强报名 | 1 |
 | [王小乐](x-aleyibailiu.md) | @aleyibailiu | [ale-160](https://github.com/ale-160) | 强报名 | 1 |
@@ -68,6 +69,7 @@
 | [AarynLu](x-AruNi_Lu.md) | @AruNi_Lu | [AruNi-01](https://github.com/AruNi-01) | 仅主页 | 0 |
 | [asdfg ad](x-asdfgad335948.md) | @asdfgad335948 | [nianhua99](https://github.com/nianhua99) | 强报名 | 1 |
 | [AstroHan](x-AstroHanRay.md) | @AstroHanRay | [maka-agent](https://github.com/maka-agent) | 强报名 | 1 |
+| [AX 阿煊](x-axlee26.md) | @axlee26 | — | 强报名 | 1 |
 | [Solaris](x-ayGDz0nRXwWYMLh.md) | @ayGDz0nRXwWYMLh | — | 强报名 | 1 |
 | [Ayush Ranjan](x-ayusrjn.md) | @ayusrjn | [ayusrjn](https://github.com/ayusrjn) | 强报名 | 1 |
 | [如题@BA7MLV](x-BA7MLV.md) | @BA7MLV | [BA7MLV](https://github.com/BA7MLV) | 强报名 | 1 |
@@ -99,6 +101,7 @@
 | [Geremie Yeo](x-bogoconic1.md) | @bogoconic1 | [bogoconic1](https://github.com/bogoconic1) | 强报名 | 1 |
 | [Matias](x-Bolmercl.md) | @Bolmercl | [Mchicao](https://github.com/Mchicao) | 强报名 | 1 |
 | [Bob Lee](x-bowen628.md) | @bowen628 | [bobleer](https://github.com/bobleer) | 强报名 | 1 |
+| [Bowie Feng](x-Bowie_Fengg.md) | @Bowie_Fengg | [brigealong](https://github.com/brigealong) | 强报名 | 1 |
 | [EchoYue](x-BoyceYue28085.md) | @BoyceYue28085 | [Echo-lp](https://github.com/Echo-lp) | 强报名 | 2 |
 | [lixianyun.apt](x-BruceLe47647639.md) | @BruceLe47647639 | [CryptoOrange-team](https://github.com/CryptoOrange-team) | 强报名 | 1 |
 | [BT.Wood 🤖](x-btspoony.md) | @btspoony | [btspoony](https://github.com/btspoony) | 强报名 | 1 |
@@ -124,6 +127,7 @@
 | [Chenhao Wei](x-chenhaowww.md) | @chenhaowww | [Codegass](https://github.com/Codegass) | 强报名 | 1 |
 | [chen jie](x-chenjie822245.md) | @chenjie822245 | — | 仅兴趣 | 0 |
 | [Mason Huang](x-chenjingtalk.md) | @chenjingtalk | [hxy91819](https://github.com/hxy91819) | 仅主页 | 0 |
+| [chenqiyue](x-chenqiyueapgm.md) | @chenqiyueapgm | [qiyuechen0929](https://github.com/qiyuechen0929) | 强报名 | 1 |
 | [chen rookie](x-ChenRookie61334.md) | @ChenRookie61334 | [Thekshy](https://github.com/Thekshy) | 仅主页 | 0 |
 | [陈硕](x-ChenshuoAI.md) | @ChenshuoAI | [agentdev88](https://github.com/agentdev88) | 强报名 | 1 |
 | [chen yuan](x-ChenY85816.md) | @ChenY85816 | [yuanc3816-wq](https://github.com/yuanc3816-wq) | 强报名 | 1 |
@@ -139,16 +143,17 @@
 | [Senior AI Micromanager](x-chrisczynski.md) | @chrisczynski | [DeepVectorOps](https://github.com/DeepVectorOps) | 强报名 | 1 |
 | [Mai chTo Bi](x-ChtoMai29843.md) | @ChtoMai29843 | [yuelangmanle](https://github.com/yuelangmanle) | 强报名 | 1 |
 | [chuancyzhang](x-chuancyzha12cz.md) | @chuancyzha12cz | [chuancyzhang](https://github.com/chuancyzhang) | 强报名 | 1 |
+| [chyroc](x-chyroc_.md) | @chyroc_ | — | 仅兴趣 | 0 |
 | [cicialgo](x-cicialgo.md) | @cicialgo | [cicialgo](https://github.com/cicialgo) | 强报名 | 1 |
 | [Jojo's journal](x-citarreikee.md) | @citarreikee | — | 强报名 | 1 |
 | [CitrusME](x-CitrusME1.md) | @CitrusME1 | [MoveCloudROY](https://github.com/MoveCloudROY) | 强报名 | 1 |
 | [候帅佳](x-CKyIGIzpQW64881.md) | @CKyIGIzpQW64881 | — | 强报名 | 1 |
 | [luna 💕](x-cloudcherry79.md) | @cloudcherry79 | [vglafirov](https://github.com/vglafirov) | 仅主页 | 0 |
 | [Club Matto](x-ClubMatto.md) | @ClubMatto | [lucapette](https://github.com/lucapette) | 强报名 | 1 |
-| [clyzhi](x-clyzhi.md) | @clyzhi | [conglinyizhi](https://github.com/conglinyizhi) | 强报名 | 1 |
+| [丛林意志](x-clyzhi.md) | @clyzhi | [conglinyizhi](https://github.com/conglinyizhi) | 强报名 | 1 |
 | [Yaowei Zheng](x-code_hiyouga.md) | @code_hiyouga | [hiyouga](https://github.com/hiyouga) | 强报名 | 1 |
 | [晓](x-codingzx.md) | @codingzx | [zhoushaw](https://github.com/zhoushaw) | 强报名 | 1 |
-| [coke_CAO](x-coke_CAO.md) | @coke_CAO | [chuccp](https://github.com/chuccp) | 强报名 | 1 |
+| [tomcat](x-coke_CAO.md) | @coke_CAO | [chuccp](https://github.com/chuccp) | 强报名 | 1 |
 | [Cola Sengoku](x-ColaSengok1755.md) | @ColaSengok1755 | [SengokuCola](https://github.com/SengokuCola) | 强报名 | 1 |
 | [jia fan](x-colin4k1024.md) | @colin4k1024 | [Colin4k1024](https://github.com/Colin4k1024) | 仅主页 | 0 |
 | [杭雁菱](x-ConarFelix.md) | @ConarFelix | [FelixChaos](https://github.com/FelixChaos) | 强报名 | 1 |
@@ -179,7 +184,7 @@
 | [大同｜Sentinel OS](x-datong282.md) | @datong282 | [cc-agi](https://github.com/cc-agi) | 强报名 | 1 |
 | [IndenScale](x-david0520782123.md) | @david0520782123 | [IndenScale](https://github.com/IndenScale) | 强报名 | 2 |
 | [DaviRain](x-DaviRainivaa.md) | @DaviRainivaa | [DaviRain-Su](https://github.com/DaviRain-Su) | 强报名 | 1 |
-| [dazuiba](x-dazuiba.md) | @dazuiba | [dazuiba](https://github.com/dazuiba) | 强报名 | 1 |
+| [Sam Zhang](x-dazuiba.md) | @dazuiba | [dazuiba](https://github.com/dazuiba) | 强报名 | 1 |
 | [大赌翔平](x-ddlady342982.md) | @ddlady342982 | [ladydd](https://github.com/ladydd) | 强报名 | 1 |
 | [Wave](x-DeadWaveWave.md) | @DeadWaveWave | [DeadWaveWave](https://github.com/DeadWaveWave) | 强报名 | 1 |
 | [debugtalk](x-debugtalk.md) | @debugtalk | — | 仅兴趣 | 0 |
@@ -192,9 +197,9 @@
 | [半颗白菜](x-devcxl.md) | @devcxl | [devcxl](https://github.com/devcxl) | 强报名 | 1 |
 | [Dexter Dr.](x-DexterDr1999.md) | @DexterDr1999 | [DrDexter6000](https://github.com/DrDexter6000) | 强报名 | 2 |
 | [Balding](x-dingxiyang.md) | @dingxiyang | — | 仅兴趣 | 0 |
-| [dingyi222666](x-dingyi222666.md) | @dingyi222666 | [dingyi222666](https://github.com/dingyi222666) | 强报名 | 1 |
+| [dingyi](x-dingyi222666.md) | @dingyi222666 | [dingyi222666](https://github.com/dingyi222666) | 强报名 | 1 |
 | [kjkll](x-DjjjH11097.md) | @DjjjH11097 | [huangduojia88](https://github.com/huangduojia88) | 仅主页 | 0 |
-| [dlxeva](x-dlxeva.md) | @dlxeva | [dlxeva](https://github.com/dlxeva) | 强报名 | 2 |
+| [lingxiaodu](x-dlxeva.md) | @dlxeva | [dlxeva](https://github.com/dlxeva) | 强报名 | 2 |
 | [Max](x-dlyzzt.md) | @dlyzzt | — | 强报名 | 2 |
 | [Bylant](x-dlzhou2.md) | @dlzhou2 | — | 强报名 | 1 |
 | [DODO](x-DODO02806602.md) | @DODO02806602 | [problaems](https://github.com/problaems) | 强报名 | 1 |
@@ -213,6 +218,7 @@
 | [EYHN](x-EEEEYHN.md) | @EEEEYHN | [EYHN](https://github.com/EYHN) | 强报名 | 1 |
 | [Effi](x-effi0724.md) | @effi0724 | — | 强报名 | 1 |
 | [BraveEgg](x-EggBrave.md) | @EggBrave | [pridesong](https://github.com/pridesong) | 仅主页 | 0 |
+| [Eileeness](x-Eileeness160708.md) | @Eileeness160708 | [Eileenes](https://github.com/Eileenes) | 强报名 | 1 |
 | [艾略特](x-elliotchen100.md) | @elliotchen100 | [cyfyifanchen](https://github.com/cyfyifanchen) | 仅主页 | 0 |
 | [幻](x-ElohiaO_o.md) | @ElohiaO_o | — | 强报名 | 2 |
 | [Lok](x-elok_lam.md) | @elok_lam | [eloklam](https://github.com/eloklam) | 强报名 | 1 |
@@ -224,7 +230,7 @@
 | [Sanjin](x-EqbymCi.md) | @EqbymCi | — | 强报名 | 1 |
 | [瑞哥Eric|AI ｜BusinessBuilder](x-EricBlock2100.md) | @EricBlock2100 | — | 强报名 | 1 |
 | [Ericoolen](x-ericoolen_eric.md) | @ericoolen_eric | [Eric-Song-Nop](https://github.com/Eric-Song-Nop) | 强报名 | 1 |
-| [ErlichLiu](x-ErlichLiu.md) | @ErlichLiu | [ErlichLiu](https://github.com/ErlichLiu) | 强报名 | 1 |
+| [Erlich](x-ErlichLiu.md) | @ErlichLiu | [ErlichLiu](https://github.com/ErlichLiu) | 强报名 | 1 |
 | [error9pm](x-Error9pm.md) | @Error9pm | [Frappucc1no](https://github.com/Frappucc1no) | 强报名 | 1 |
 | [AM](x-esan7_m.md) | @esan7_m | — | 仅兴趣 | 0 |
 | [Ethan L](x-EthanL_v5.md) | @EthanL_v5 | — | 强报名 | 1 |
@@ -237,18 +243,18 @@
 | [Ryo](x-fanlvlgh.md) | @fanlvlgh | [fanlv](https://github.com/fanlv) | 强报名 | 1 |
 | [夕阳怀雪](x-Fantasy1and521.md) | @Fantasy1and521 | [simple-calcate](https://github.com/simple-calcate) | 强报名 | 1 |
 | [Farrer Erie](x-FarrerErieo9vh.md) | @FarrerErieo9vh | — | 强报名 | 1 |
-| [fawinell](x-fawinell.md) | @fawinell | [wine-fall](https://github.com/wine-fall) | 强报名 | 2 |
+| [Zach Guo](x-fawinell.md) | @fawinell | [wine-fall](https://github.com/wine-fall) | 强报名 | 2 |
 | [FeiZ](x-Fei2411.md) | @Fei2411 | — | 仅兴趣 | 0 |
 | [Felirami](x-Felirami.md) | @Felirami | [felirami](https://github.com/felirami) | 强报名 | 1 |
 | [ferstar](x-ferstar_org.md) | @ferstar_org | [ferstar](https://github.com/ferstar) | 仅主页 | 0 |
-| [Feynmion](x-feynmion.md) | @feynmion | [myshell-ai](https://github.com/myshell-ai) | 强报名 | 1 |
+| [MyShell](x-feynmion.md) | @feynmion | [myshell-ai](https://github.com/myshell-ai) | 强报名 | 1 |
 | [YZ](x-FFengIll.md) | @FFengIll | [tingly-dev](https://github.com/tingly-dev) | 强报名 | 1 |
-| [fffonion](x-fffonion.md) | @fffonion | [fffonion](https://github.com/fffonion) | 强报名 | 2 |
+| [Wangchong Zhou](x-fffonion.md) | @fffonion | [fffonion](https://github.com/fffonion) | 强报名 | 2 |
 | [陈博](x-fggimage.md) | @fggimage | — | 强报名 | 1 |
 | [MoFrom FG](x-FgMofrom73753.md) | @FgMofrom73753 | [MoFrom-FG](https://github.com/MoFrom-FG) | 强报名 | 1 |
 | [finalwhite](x-finalwhit76.md) | @finalwhit76 | [Alyosha28](https://github.com/Alyosha28) | 强报名 | 1 |
 | [Fini.Yang](x-FiniYang.md) | @FiniYang | [finiking](https://github.com/finiking) | 强报名 | 2 |
-| [firstintentdev](x-firstintentdev.md) | @firstintentdev | [firstintent](https://github.com/firstintent) | 强报名 | 1 |
+| [FirstIntent](x-firstintentdev.md) | @firstintentdev | [firstintent](https://github.com/firstintent) | 强报名 | 1 |
 | [fishsummer](x-fishsummer11431.md) | @fishsummer11431 | [131690857](https://github.com/131690857) | 强报名 | 2 |
 | [FliPPeDround](x-FliPPeDround.md) | @FliPPeDround | [FliPPeDround](https://github.com/FliPPeDround) | 强报名 | 1 |
 | [Florious95](x-Florious95.md) | @Florious95 | [Florious95](https://github.com/Florious95) | 强报名 | 1 |
@@ -267,7 +273,7 @@
 | [Niyaz](x-garipovnyandex.md) | @garipovnyandex | [NiiyazG](https://github.com/NiiyazG) | 强报名 | 1 |
 | [kai](x-gccyk2000.md) | @gccyk2000 | [ckaige](https://github.com/ckaige) | 强报名 | 1 |
 | [Gemini](x-GeminiLight1.md) | @GeminiLight1 | — | 强报名 | 1 |
-| [GeminiXiang](x-geminixiang.md) | @geminixiang | [geminixiang](https://github.com/geminixiang) | 强报名 | 1 |
+| [Ying Xiang](x-geminixiang.md) | @geminixiang | [geminixiang](https://github.com/geminixiang) | 强报名 | 1 |
 | [Quanyi Ma 🦀](x-genedna.md) | @genedna | [genedna](https://github.com/genedna) | 强报名 | 1 |
 | [Zhouhang Hu](x-GeniusHU66.md) | @GeniusHU66 | [GeniusHu-tgty](https://github.com/GeniusHu-tgty) | 强报名 | 1 |
 | [neeboo](x-ghostcorn.md) | @ghostcorn | — | 强报名 | 1 |
@@ -293,6 +299,7 @@
 | [Zekai](x-gzhzk6218.md) | @gzhzk6218 | [gzhzk](https://github.com/gzhzk) | 强报名 | 1 |
 | [Shixin 士心](x-gzponline.md) | @gzponline | [shixin-guo](https://github.com/shixin-guo) | 强报名 | 1 |
 | [hahayo](x-hahayo666.md) | @hahayo666 | [Yhx888](https://github.com/Yhx888) | 强报名 | 1 |
+| [haichuan](x-haichuan1221.md) | @haichuan1221 | — | 仅兴趣 | 0 |
 | [Haiping](x-haipingfu.md) | @haipingfu | [forhappy](https://github.com/forhappy) | 强报名 | 2 |
 | [hang](x-hang49911102.md) | @hang49911102 | [hangwin](https://github.com/hangwin) | 强报名 | 1 |
 | [hencker](x-hanket7h.md) | @hanket7h | — | 强报名 | 1 |
@@ -300,6 +307,7 @@
 | [Hans](x-Hans2b.md) | @Hans2b | [gsh150801](https://github.com/gsh150801) | 强报名 | 1 |
 | [Li Haoer](x-haoer_li55262.md) | @haoer_li55262 | [feihu-lgtm](https://github.com/feihu-lgtm) | 强报名 | 1 |
 | [Haseeb Mir](x-HaseebMir91.md) | @HaseebMir91 | [haseeb-heaven](https://github.com/haseeb-heaven) | 强报名 | 1 |
+| [havingautism](x-havingautism.md) | @havingautism | [havingautism](https://github.com/havingautism) | 强报名 | 1 |
 | [黑墨水鱼](x-heimoshuiyu.md) | @heimoshuiyu | [heimoshuiyu](https://github.com/heimoshuiyu) | 强报名 | 1 |
 | [digua](x-hellodigua.md) | @hellodigua | [hellodigua](https://github.com/hellodigua) | 强报名 | 1 |
 | [LG.pro](x-hemsh2025.md) | @hemsh2025 | [landws](https://github.com/landws) | 强报名 | 1 |
@@ -313,7 +321,7 @@
 | [yava](x-hijava.md) | @hijava | — | 强报名 | 1 |
 | [Himi.L](x-Himi_LL.md) | @Himi_LL | — | 强报名 | 1 |
 | [hisoks](x-hisoks_a.md) | @hisoks_a | [XiaoWeiKIN](https://github.com/XiaoWeiKIN) | 强报名 | 1 |
-| [honbolau](x-honbolau.md) | @honbolau | [honbolau](https://github.com/honbolau) | 仅主页 | 0 |
+| [恨鐵不成金](x-honbolau.md) | @honbolau | [honbolau](https://github.com/honbolau) | 仅主页 | 0 |
 | [hooxing](x-hooxingzhao.md) | @hooxingzhao | [hooxing](https://github.com/hooxing) | 仅主页 | 0 |
 | [17_](x-HOrrGN4yHHcPlwz.md) | @HOrrGN4yHHcPlwz | [17sho](https://github.com/17sho) | 强报名 | 1 |
 | [Harry19081](x-HOUYI_99.md) | @HOUYI_99 | — | 强报名 | 1 |
@@ -332,11 +340,11 @@
 | [Hyde.Lovegood](x-HydeLovegood.md) | @HydeLovegood | [hydelovegood](https://github.com/hydelovegood) | 强报名 | 1 |
 | [ian](x-iancaooo.md) | @iancaooo | [iancaoo](https://github.com/iancaoo) | 强报名 | 1 |
 | [霰弹枪老王](x-IanWangFrog.md) | @IanWangFrog | [IanFrog](https://github.com/IanFrog) | 强报名 | 1 |
-| [ice404out](x-ice404out.md) | @ice404out | [iceout](https://github.com/iceout) | 强报名 | 1 |
+| [iceout](x-ice404out.md) | @ice404out | [iceout](https://github.com/iceout) | 强报名 | 1 |
 | [ICHI](x-ICHI8228.md) | @ICHI8228 | [ichichchch](https://github.com/ichichchch) | 仅主页 | 0 |
 | [idoubi](x-idoubicc.md) | @idoubicc | [thinkany-ai](https://github.com/thinkany-ai) | 强报名 | 1 |
 | [ififly li](x-IfiflyL95010.md) | @IfiflyL95010 | [gray0128](https://github.com/gray0128) | 强报名 | 1 |
-| [igorhvr](x-igorhvr.md) | @igorhvr | [igorhvr](https://github.com/igorhvr) | 仅主页 | 0 |
+| [Igor Hjelmstrom Vinhas Ribeiro](x-igorhvr.md) | @igorhvr | [igorhvr](https://github.com/igorhvr) | 仅主页 | 0 |
 | [ikun11451](x-ikun11451ikun.md) | @ikun11451ikun | [ikun-1145141](https://github.com/ikun-1145141) | 强报名 | 1 |
 | [Julian C](x-ilihziac.md) | @ilihziac | [pzyyll](https://github.com/pzyyll) | 强报名 | 2 |
 | [古德白](x-imgoodbai.md) | @imgoodbai | — | 强报名 | 1 |
@@ -376,7 +384,7 @@
 | [Agentina](x-JimmyPage6656.md) | @JimmyPage6656 | [zhangweijp](https://github.com/zhangweijp) | 强报名 | 1 |
 | [Jim_SZ🇭🇰](x-JimSZ7.md) | @JimSZ7 | [Protocol-zero-0](https://github.com/Protocol-zero-0) | 强报名 | 1 |
 | [江岚](x-jingln25937416.md) | @jingln25937416 | [jianglin-code](https://github.com/jianglin-code) | 强报名 | 1 |
-| [jinjingliang](x-JinjingLiang.md) | @JinjingLiang | [AmethystLiang](https://github.com/AmethystLiang) | 强报名 | 1 |
+| [Jinjing ](x-JinjingLiang.md) | @JinjingLiang | [AmethystLiang](https://github.com/AmethystLiang) | 强报名 | 1 |
 | [Jiwei Yuan](x-JiweiYuan.md) | @JiweiYuan | [jiweiyuan](https://github.com/jiweiyuan) | 强报名 | 1 |
 | [Joey Lee](x-JoyLi629.md) | @JoyLi629 | — | 报名 | 1 |
 | [Mine Joys](x-JoysMongo.md) | @JoysMongo | — | 仅兴趣 | 0 |
@@ -425,6 +433,7 @@
 | [l](x-lan78787.md) | @lan78787 | — | 强报名 | 1 |
 | [Lang.S](x-langs_fang.md) | @langs_fang | [AttemorySystem](https://github.com/AttemorySystem) | 强报名 | 1 |
 | [Norman LI](x-lanyusea.md) | @lanyusea | — | 强报名 | 1 |
+| [Yangsheng Li](x-laocoonreal.md) | @laocoonreal | — | 强报名 | 1 |
 | [酱香型小语言模型大王](x-lapis0x065612.md) | @lapis0x065612 | [Lapis0x0](https://github.com/Lapis0x0) | 强报名 | 1 |
 | [luoxi](x-lawluoxi.md) | @lawluoxi | [lawRossi](https://github.com/lawRossi) | 强报名 | 1 |
 | [Lawted](x-Lawted2.md) | @Lawted2 | [HA7CH](https://github.com/HA7CH) | 强报名 | 1 |
@@ -458,8 +467,9 @@
 | [vibe狂徒张三](x-linkvibing.md) | @linkvibing | — | 强报名 | 1 |
 | [xiaobeiLin(小北)](x-linxiaobei888.md) | @linxiaobei888 | [lwmxiaobei](https://github.com/lwmxiaobei) | 强报名 | 1 |
 | [徐樂 xule](x-LinXule.md) | @LinXule | [linxule](https://github.com/linxule) | 强报名 | 1 |
-| [linxzh](x-linxzh.md) | @linxzh | [l0o0](https://github.com/l0o0) | 强报名 | 2 |
+| [l0o0](x-linxzh.md) | @linxzh | [l0o0](https://github.com/l0o0) | 强报名 | 2 |
 | [狮子珈蓝](x-Lionskyeons.md) | @Lionskyeons | [lioensky](https://github.com/lioensky) | 强报名 | 1 |
+| [李紫圣](x-lishengMCP.md) | @lishengMCP | — | 强报名 | 1 |
 | [King](x-lispking.md) | @lispking | — | 强报名 | 3 |
 | [Clarence](x-LiteasyYean.md) | @LiteasyYean | — | 强报名 | 1 |
 | [LitoMore](x-LitoMore.md) | @LitoMore | [LitoMore](https://github.com/LitoMore) | 强报名 | 2 |
@@ -476,11 +486,13 @@
 | [logan alpaca](x-loganalpaca.md) | @loganalpaca | [alpaca233114514](https://github.com/alpaca233114514) | 强报名 | 1 |
 | [lollapalooza](x-lollapalooza88.md) | @lollapalooza88 | [aqua5230](https://github.com/aqua5230) | 强报名 | 1 |
 | [Lollipop](x-Lollipop_top_ai.md) | @Lollipop_top_ai | [xiaopu-ai](https://github.com/xiaopu-ai) | 强报名 | 1 |
+| [looklu](x-looklukelu.md) | @looklukelu | [looklukelu](https://github.com/looklukelu) | 强报名 | 1 |
 | [Loop.lj](x-loop_lj.md) | @loop_lj | [looplj](https://github.com/looplj) | 强报名 | 1 |
 | [Loopra](x-Loopraxevw.md) | @Loopraxevw | — | 强报名 | 1 |
 | [lora](x-lorasys_.md) | @lorasys_ | [lora-sys](https://github.com/lora-sys) | 强报名 | 1 |
 | [sssloui](x-LouisSu5825349.md) | @LouisSu5825349 | [leisc](https://github.com/leisc) | 强报名 | 1 |
 | [zhongxian zhang](x-ls20251128.md) | @ls20251128 | [hq2021124](https://github.com/hq2021124) | 仅主页 | 0 |
+| [S🙃ulter](x-LSoulter20185.md) | @LSoulter20185 | — | 强报名 | 1 |
 | [Liu shenr](x-LSRain_shenr.md) | @LSRain_shenr | [LSRain0](https://github.com/LSRain0) | 强报名 | 1 |
 | [todd](x-ltoddygen.md) | @ltoddygen | — | 强报名 | 1 |
 | [QilinLu](x-lu_qilin.md) | @lu_qilin | [lql341](https://github.com/lql341) | 强报名 | 1 |
@@ -493,6 +505,7 @@
 | [ほしのきおく](x-lv_chen2006.md) | @lv_chen2006 | [2921323707](https://github.com/2921323707) | 强报名 | 1 |
 | [瓦 Vadaski](x-LVadaski.md) | @LVadaski | — | 强报名 | 1 |
 | [李喜彬](x-lxb12123.md) | @lxb12123 | — | 强报名 | 1 |
+| [ly-ccx](x-lyccxp.md) | @lyccxp | [ly-ccx](https://github.com/ly-ccx) | 强报名 | 1 |
 | [itewqq](x-lyq_sqsp.md) | @lyq_sqsp | [itewqq](https://github.com/itewqq) | 仅主页 | 0 |
 | [mr.0](x-lyu00zz.md) | @lyu00zz | — | 强报名 | 2 |
 | [li yu7828](x-LYu7828.md) | @LYu7828 | [whp233](https://github.com/whp233) | 强报名 | 1 |
@@ -553,6 +566,7 @@
 | [Bill Feng](x-NE3BeCV2ZamsBMY.md) | @NE3BeCV2ZamsBMY | [fhbillwer](https://github.com/fhbillwer) | 仅主页 | 0 |
 | [N ea l](x-NealGameSky.md) | @NealGameSky | [sourcesnow](https://github.com/sourcesnow) | 仅主页 | 0 |
 | [nefevcore](x-nefevcore.md) | @nefevcore | [nefevcore](https://github.com/nefevcore) | 强报名 | 1 |
+| [Neil Yale](x-NeilYale82742.md) | @NeilYale82742 | [NY1024](https://github.com/NY1024) | 强报名 | 1 |
 | [Neo@Matrix](x-neohob.md) | @neohob | [neohob](https://github.com/neohob) | 强报名 | 1 |
 | [Acex](x-neuralwhisperer.md) | @neuralwhisperer | [alexalexalex222](https://github.com/alexalexalex222) | 强报名 | 1 |
 | [Nexmoe - Dreamweaver](x-nexmoe.md) | @nexmoe | [nexmoe](https://github.com/nexmoe) | 仅主页 | 0 |
@@ -644,13 +658,14 @@
 | [Berrysoft](x-real_berrysoft.md) | @real_berrysoft | [Berrysoft](https://github.com/Berrysoft) | 强报名 | 1 |
 | [豆包](x-rebirth_krumio.md) | @rebirth_krumio | [Pretend-to](https://github.com/Pretend-to) | 强报名 | 1 |
 | [Red](x-Red1933432.md) | @Red1933432 | [RedHuang-0622](https://github.com/RedHuang-0622) | 强报名 | 1 |
-| [RelakkesYang](x-relakkesyang.md) | @relakkesyang | [NanmiCoder](https://github.com/NanmiCoder) | 强报名 | 1 |
+| [程序员阿江-Relakkes](x-relakkesyang.md) | @relakkesyang | [NanmiCoder](https://github.com/NanmiCoder) | 强报名 | 1 |
 | [Renyi](x-renyi_cao.md) | @renyi_cao | [reny1cao](https://github.com/reny1cao) | 强报名 | 1 |
-| [Richard_buildAI](x-Richard_buildai.md) | @Richard_buildai | [ai2humanagent](https://github.com/ai2humanagent) | 强报名 | 1 |
+| [AI2Human moved to AI2Human Network](x-Richard_buildai.md) | @Richard_buildai | [ai2humanagent](https://github.com/ai2humanagent) | 强报名 | 1 |
 | [Rick e/acc](x-RickEACC.md) | @RickEACC | [veithly](https://github.com/veithly) | 强报名 | 1 |
-| [RidgeDevs](x-RidgeDevs.md) | @RidgeDevs | [mysetsuna](https://github.com/mysetsuna) | 仅主页 | 0 |
+| [JackJiang](x-RidgeDevs.md) | @RidgeDevs | [mysetsuna](https://github.com/mysetsuna) | 仅主页 | 0 |
 | [林潇](x-rigoushaonv.md) | @rigoushaonv | [qq1018408006](https://github.com/qq1018408006) | 强报名 | 1 |
 | [rocky2431](x-rockylu84463829.md) | @rockylu84463829 | — | 强报名 | 1 |
+| [Rotation](x-RotationFFF.md) | @RotationFFF | [YvYi666](https://github.com/YvYi666) | 强报名 | 1 |
 | [Rownix](x-rownix101.md) | @rownix101 | [rownxi101](https://github.com/rownxi101) | 强报名 | 1 |
 | [李 | Roy | roylee](x-roylee0x.md) | @roylee0x | [0xroylee](https://github.com/0xroylee) | 强报名 | 1 |
 | [rrrrrredy](x-rrrrrredy.md) | @rrrrrredy | — | 强报名 | 1 |
@@ -684,6 +699,7 @@
 | [shaoliang liu](x-shaoliangliu.md) | @shaoliangliu | — | 仅兴趣 | 0 |
 | [少年游](x-shaonianu.md) | @shaonianu | [shaonianu-ab](https://github.com/shaonianu-ab) | 仅主页 | 0 |
 | [Shayne](x-shayne_snape.md) | @shayne_snape | [shayne-snap](https://github.com/shayne-snap) | 强报名 | 1 |
+| [迷路的小朋友](x-sheen2tn.md) | @sheen2tn | [Sakjijdidji55](https://github.com/Sakjijdidji55) | 强报名 | 1 |
 | [Shen Sean Chen](x-ShenSeanChen.md) | @ShenSeanChen | [ShenSeanChen](https://github.com/ShenSeanChen) | 强报名 | 1 |
 | [Mr.PB](x-shepherdwitty.md) | @shepherdwitty | [seajelly-dev](https://github.com/seajelly-dev) | 强报名 | 1 |
 | [石门](x-shimenmen.md) | @shimenmen | [stonega](https://github.com/stonega) | 强报名 | 1 |
@@ -698,10 +714,11 @@
 | [Sigma](x-SigmaGoGo.md) | @SigmaGoGo | — | 仅兴趣 | 0 |
 | [SimonLin](x-simonlin.md) | @simonlin | — | 仅兴趣 | 0 |
 | [Simpex](x-SimplexForce.md) | @SimplexForce | [simplexforce](https://github.com/simplexforce) | 强报名 | 2 |
+| [小拳头](x-sixdog06.md) | @sixdog06 | — | 强报名 | 1 |
 | [六珀](x-Sixerpig.md) | @Sixerpig | [ClayCheung](https://github.com/ClayCheung) | 强报名 | 1 |
 | [403-error](x-SiyuYeAndy.md) | @SiyuYeAndy | — | 报名 | 1 |
 | [Jason Lee](x-skaas777.md) | @skaas777 | — | 仅兴趣 | 0 |
-| [Skyloevil](x-skyloevil.md) | @skyloevil | [skyloevil](https://github.com/skyloevil) | 强报名 | 3 |
+| [ZiTian Zhao](x-skyloevil.md) | @skyloevil | [skyloevil](https://github.com/skyloevil) | 强报名 | 3 |
 | [zymjb](x-skymc123.md) | @skymc123 | [nullskymc](https://github.com/nullskymc) | 强报名 | 1 |
 | [skyrin](x-skyrin1008.md) | @skyrin1008 | [realskyrin](https://github.com/realskyrin) | 仅主页 | 0 |
 | [sss](x-sleepinginsum.md) | @sleepinginsum | [sleepinginsummer](https://github.com/sleepinginsummer) | 强报名 | 1 |
@@ -732,6 +749,7 @@
 | [Sunrisepeak](x-sunrisepeak_x.md) | @sunrisepeak_x | — | 强报名 | 1 |
 | [Hawkingrei](x-suohawking.md) | @suohawking | — | 强报名 | 2 |
 | [苏雄](x-suxiongye.md) | @suxiongye | [YeSuX](https://github.com/YeSuX) | 仅主页 | 0 |
+| [SwallowJoe](x-SwallowJox.md) | @SwallowJox | — | 强报名 | 1 |
 | [swiftczz](x-swiftczz.md) | @swiftczz | [swiftczz](https://github.com/swiftczz) | 强报名 | 1 |
 | [Swj](x-Swju4bo.md) | @Swju4bo | [swjybky](https://github.com/swjybky) | 仅主页 | 0 |
 | [SyncTx](x-synctxai.md) | @synctxai | [polylens](https://github.com/polylens) | 强报名 | 1 |
@@ -771,7 +789,7 @@
 | [keys 🧪](x-u1tra_instinct.md) | @u1tra_instinct | [drowzeys](https://github.com/drowzeys) | 强报名 | 1 |
 | [交个朋友](x-UBQDHdYKB065819.md) | @UBQDHdYKB065819 | [chugenice](https://github.com/chugenice) | 强报名 | 1 |
 | [Loocor](x-umatedotai.md) | @umatedotai | — | 强报名 | 2 |
-| [unbug](x-unbug.md) | @unbug | [unbug](https://github.com/unbug) | 仅主页 | 0 |
+| [Unbug Lee](x-unbug.md) | @unbug | [unbug](https://github.com/unbug) | 仅主页 | 0 |
 | [UNGETSU](x-ungetsucaspian.md) | @ungetsucaspian | [YunyueLi](https://github.com/YunyueLi) | 仅主页 | 0 |
 | [Carlos Carpio](x-uset82.md) | @uset82 | [uset82](https://github.com/uset82) | 强报名 | 1 |
 | [wyt vaint](x-vaintwyt.md) | @vaintwyt | [Orkas-AI](https://github.com/Orkas-AI) | 强报名 | 1 |
@@ -804,14 +822,14 @@
 | [hhh](x-wenwenwen121212.md) | @wenwenwen121212 | [wenjinnn](https://github.com/wenjinnn) | 强报名 | 2 |
 | [XiChuan](x-WestChuan.md) | @WestChuan | — | 强报名 | 1 |
 | [Wey Gu 古思为](x-wey_gu.md) | @wey_gu | [nowledge-co](https://github.com/nowledge-co) | 强报名 | 1 |
-| [WeyneChen](x-WeyneChen.md) | @WeyneChen | [weynechen](https://github.com/weynechen) | 强报名 | 1 |
+| [weyne chen](x-WeyneChen.md) | @WeyneChen | [weynechen](https://github.com/weynechen) | 强报名 | 1 |
 | [whale](x-whale98200.md) | @whale98200 | — | 仅兴趣 | 0 |
 | [white](x-white233333.md) | @white233333 | [whiteguo233](https://github.com/whiteguo233) | 仅主页 | 0 |
 | [Williams](x-wholoveyou3.md) | @wholoveyou3 | — | 强报名 | 1 |
 | [wibus.松](x-wibus_wee.md) | @wibus_wee | [wibus-wee](https://github.com/wibus-wee) | 强报名 | 1 |
 | [ShawnXiang](x-williamcha61941.md) | @williamcha61941 | [chenstatement](https://github.com/chenstatement) | 仅主页 | 0 |
 | [William Shi](x-williamshi666.md) | @williamshi666 | [WilliamShi666](https://github.com/WilliamShi666) | 强报名 | 2 |
-| [Winds_Land](x-Winds_Land.md) | @Winds_Land | [Windsland52](https://github.com/Windsland52) | 强报名 | 1 |
+| [Windsland52](x-Winds_Land.md) | @Winds_Land | [Windsland52](https://github.com/Windsland52) | 强报名 | 1 |
 | [wjm](x-wjmxqvp.md) | @wjmxqvp | — | 仅兴趣 | 0 |
 | [WT](x-wlrtb6r.md) | @wlrtb6r | — | 强报名 | 1 |
 | [Wyatt](x-wngto130790.md) | @wngto130790 | [w-tao-hub](https://github.com/w-tao-hub) | 强报名 | 1 |
@@ -845,6 +863,7 @@
 | [西成歌](x-XichengAI.md) | @XichengAI | — | 强报名 | 1 |
 | [响马](x-xicilion.md) | @xicilion | — | 强报名 | 1 |
 | [Xieisabug](x-xieisabug.md) | @xieisabug | — | 强报名 | 1 |
+| [稀饭](x-xifan_uno.md) | @xifan_uno | [xiongdi](https://github.com/xiongdi) | 强报名 | 1 |
 | [Zhengxin](x-xilibean.md) | @xilibean | [diaozxin007](https://github.com/diaozxin007) | 强报名 | 1 |
 | [x](x-ximingx_org_cn.md) | @ximingx_org_cn | — | 仅兴趣 | 0 |
 | [星苒.](x-xingranya.md) | @xingranya | [xingranya](https://github.com/xingranya) | 强报名 | 1 |
@@ -863,6 +882,7 @@
 | [Xiumin Yu](x-xueyufish.md) | @xueyufish | [xueyufish](https://github.com/xueyufish) | 强报名 | 1 |
 | [Timtim](x-xuhuayong.md) | @xuhuayong | — | 强报名 | 1 |
 | [OneSmash](x-xuhui122000.md) | @xuhui122000 | [onesmash](https://github.com/onesmash) | 强报名 | 1 |
+| [Xu Jackson](x-XuJackson0755.md) | @XuJackson0755 | [xuji755](https://github.com/xuji755) | 仅主页 | 0 |
 | [xukin](x-xukinil.md) | @xukinil | [xukin10](https://github.com/xukin10) | 强报名 | 1 |
 | [xuxiangyang](x-xuxiangyang05.md) | @xuxiangyang05 | [User-XU](https://github.com/User-XU) | 强报名 | 1 |
 | [ZhouGeng Xu](x-xuzhougeng.md) | @xuzhougeng | [xuzhougeng](https://github.com/xuzhougeng) | 强报名 | 1 |
@@ -910,7 +930,7 @@
 | [fancyboi](x-z2631966523.md) | @z2631966523 | [fancyboi999](https://github.com/fancyboi999) | 强报名 | 1 |
 | [雷电芽衣](x-Zachary_haha.md) | @Zachary_haha | — | 强报名 | 1 |
 | [Zacon Suen](x-zacon365.md) | @zacon365 | [openakita](https://github.com/openakita) | 强报名 | 1 |
-| [zaizwk](x-zaizwk.md) | @zaizwk | [Lancetwang](https://github.com/Lancetwang) | 强报名 | 1 |
+| [王凯](x-zaizwk.md) | @zaizwk | [Lancetwang](https://github.com/Lancetwang) | 强报名 | 1 |
 | [Zaki CHAIR](x-ZakiChair.md) | @ZakiChair | [ZakiChair](https://github.com/ZakiChair) | 强报名 | 1 |
 | [Zane](x-ZaneZaneZzZZ.md) | @ZaneZaneZzZZ | [Zane456](https://github.com/Zane456) | 强报名 | 1 |
 | [Zecheng Zhang](x-zechengzh.md) | @zechengzh | [zechengz](https://github.com/zechengz) | 强报名 | 1 |
@@ -927,6 +947,7 @@
 | [qzx480](x-ZhenqiXu6.md) | @ZhenqiXu6 | — | 强报名 | 1 |
 | [zhenruyan by](x-ZhenruyanB.md) | @ZhenruyanB | — | 强报名 | 1 |
 | [Zhen Huang](x-ZhenVictorHuang.md) | @ZhenVictorHuang | [ZhenHuangLab](https://github.com/ZhenHuangLab) | 强报名 | 3 |
+| [Zhihao](x-zhihaol_x.md) | @zhihaol_x | [liuh886](https://github.com/liuh886) | 强报名 | 1 |
 | [Legolas](x-zhihuzheye_001.md) | @zhihuzheye_001 | — | 报名 | 1 |
 | [智能体](x-zhinengti.md) | @zhinengti | — | 仅兴趣 | 0 |
 | [ZHI REN](x-zhiren1264561.md) | @zhiren1264561 | — | 强报名 | 1 |
@@ -946,5 +967,6 @@
 | [L. T📈](x-zola_xynb.md) | @zola_xynb | — | 强报名 | 1 |
 | [zx](x-zx_shiphex.md) | @zx_shiphex | [shiphex](https://github.com/shiphex) | 强报名 | 1 |
 | [ZHAO Xudong](x-zxdong.md) | @zxdong | [electerm](https://github.com/electerm) | 强报名 | 1 |
+| [张原](x-zy445566.md) | @zy445566 | [zy445566](https://github.com/zy445566) | 仅主页 | 0 |
 | [zycsustc](x-zycsustc.md) | @zycsustc | — | 强报名 | 1 |
 | [zzzw95](x-zzz_z1995.md) | @zzz_z1995 | — | 强报名 | 1 |

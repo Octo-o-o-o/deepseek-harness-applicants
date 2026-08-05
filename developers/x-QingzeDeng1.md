@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Dqz00116/opencode-solo](https://github.com/Dqz00116/opencode-solo) | 31 | 2026-07-04 | 2026-07-08 | — | 疑似作者 | OpenCode agent configuration --- a read-only orchestrator delegates to 6 specialized subag |
+| [Dqz00116/opencode-solo](https://github.com/Dqz00116/opencode-solo) | 31 | 2026-07-04 | 2026-07-08 | — | 疑似作者 | OpenCode agent configuration — a read-only orchestrator delegates to 6 specialized subagents. Expert |
 
 ## 备注
 
