@@ -1,6 +1,6 @@
 # agent-orchestration
 
-共 **68** 个不重复仓库。
+共 **72** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -41,11 +41,13 @@
 | [submerge12/agent-orchestration-harness](https://github.com/submerge12/agent-orchestration-harness) | 21 | JavaScript | @IPhone_89757 | 疑似作者 | 高 | 2026-07-06 | 2026-07-20 |
 | [uisee-ai/zaofu](https://github.com/uisee-ai/zaofu) | 19 | Python | @LLins_s | 组织仓库 | 高 | 2026-07-14 | 2026-08-02 |
 | [its-ahoh/codey](https://github.com/its-ahoh/codey) | 14 | TypeScript | @itsAhOh | 疑似作者 | 高 | 2026-02-20 | 2026-08-03 |
+| [YangKGcsdms/antlegion-platform](https://github.com/YangKGcsdms/antlegion-platform) | 13 | TypeScript | @crazydovebiling | 未知 | 高 | 2026-03-31 | 2026-07-22 |
 | [alib8b8/llm-box](https://github.com/alib8b8/llm-box) | 10 | Go | @BitMetaverseDAO | 未知 | 高 | 2022-10-16 | 2026-08-01 |
 | [xiaohei-info/oh-my-multica](https://github.com/xiaohei-info/oh-my-multica) | 10 | Python | @chiangguantik | 疑似作者 | 高 | 2026-07-03 | 2026-08-04 |
 | [termlnk/termlnk](https://github.com/termlnk/termlnk) | 10 | TypeScript | @telanflow | 疑似作者 | 高 | 2026-03-28 | 2026-08-02 |
 | [Mchicao/swarms-harness](https://github.com/Mchicao/swarms-harness) | 6 | Rust | @Bolmercl | 疑似作者 | 高 | 2026-06-26 | 2026-08-03 |
 | [Keith-CY/melix](https://github.com/Keith-CY/melix) | 6 | Swift | @CHEN_YU_bio | 疑似作者 | 高 | 2026-03-26 | 2026-08-03 |
+| [Leo-Ayh-Oday/orcana-runtime](https://github.com/Leo-Ayh-Oday/orcana-runtime) | 6 | TypeScript | @leo_oday | 未知 | 高 | 2026-06-18 | 2026-08-04 |
 | [trynhexagon/tide](https://github.com/trynhexagon/tide) | 5 | JavaScript | @tryncharles | 疑似作者 | 高 | 2026-06-01 | 2026-07-20 |
 | [Florious95/team-agent](https://github.com/Florious95/team-agent) | 4 | Rust | @Florious95 | 疑似作者 | 高 | 2026-05-17 | 2026-08-01 |
 | [indiekitai/codex-orchestrator](https://github.com/indiekitai/codex-orchestrator) | 4 | Go | @indiekitai | 疑似作者 | 高 | 2026-06-09 | 2026-07-17 |
@@ -61,10 +63,12 @@
 | [0fuk/OpenACCP](https://github.com/0fuk/OpenACCP) | 2 | Python | @0hfuk | 疑似作者 | 高 | 2026-06-03 | 2026-06-20 |
 | [Arcadia822/mystra](https://github.com/Arcadia822/mystra) | 2 | TypeScript | @arcadia822 | 未知 | 高 | 2026-05-09 | 2026-08-03 |
 | [dlxeva/FlowGrid](https://github.com/dlxeva/FlowGrid) | 2 | Python | @dlxeva | 疑似作者 | 高 | 2026-07-02 | 2026-07-22 |
+| [ciao-zbbb/pitch-signal](https://github.com/ciao-zbbb/pitch-signal) | 1 | JavaScript | @carmanchou | 未知 | 中 | 2026-06-25 | 2026-08-02 |
 | [reny1cao/open-fleet](https://github.com/reny1cao/open-fleet) | 1 | TypeScript | @renyi_cao | 疑似作者 | 高 | 2026-03-21 | 2026-04-12 |
 | [ImitationGameLabs/kallipai](https://github.com/ImitationGameLabs/kallipai) | 1 | Rust | @SimplexForce | 组织仓库 | 高 | 2026-05-22 | 2026-08-01 |
 | [skyloevil/codex-sdd](https://github.com/skyloevil/codex-sdd) | 1 | TypeScript | @skyloevil | 疑似作者 | 高 | 2026-07-04 | 2026-07-04 |
 | [GodOnlyKn0w/mnema](https://github.com/GodOnlyKn0w/mnema) | 1 | Rust | @soul_ka58882 | 疑似作者 | 高 | 2026-07-13 | 2026-08-01 |
+| [lkpsg/mini-pie](https://github.com/lkpsg/mini-pie) | 1 | TypeScript | @wlrtb6r | 未知 | 高 | 2026-08-03 | 2026-08-04 |
 | [zyc-wandering/pacos](https://github.com/zyc-wandering/pacos) | 1 | TypeScript | @zycsustc | 未知 | 高 | 2026-03-18 | 2026-05-12 |
 | [DrDexter6000/windows-agent-orchestrator](https://github.com/DrDexter6000/windows-agent-orchestrator) | 0 | JavaScript | @DexterDr1999 | 疑似作者 | 高 | 2026-06-29 | 2026-08-02 |
 | [plhys/VeryAgent](https://github.com/plhys/VeryAgent) | 0 | TypeScript | @EvanL7415 | 疑似作者 | 高 | 2026-07-13 | 2026-08-01 |

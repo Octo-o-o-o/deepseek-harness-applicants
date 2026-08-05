@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [devcxl/opencode-cabbage](https://github.com/devcxl/opencode-cabbage) | 1 | 2026-07-07 | 2026-08-02 | TypeScript | 疑似作者 | OpenCode 全流程开发编排插件：覆盖需求、设计、DAG 任务、并行编码 |
+| [devcxl/opencode-cabbage](https://github.com/devcxl/opencode-cabbage) | 1 | 2026-07-07 | 2026-08-02 | TypeScript | 疑似作者 | OpenCode 全流程开发编排插件：覆盖需求、设计、DAG 任务、并行编码、测试、审查与自动合并。 \| Full-lifecycle development orchestration plugi |
 
 ## 备注
 

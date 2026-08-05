@@ -1,6 +1,6 @@
 # coding-agent
 
-共 **139** 个不重复仓库。
+共 **146** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -32,6 +32,7 @@
 | [aqua5230/usage](https://github.com/aqua5230/usage) | 276 | Python | @lollapalooza88 | 疑似作者 | 高 | 2026-05-17 | 2026-08-02 |
 | [Peiiii/nextclaw](https://github.com/Peiiii/nextclaw) | 248 | TypeScript | @XiaotiaoWang | 疑似作者 | 高 | 2026-02-10 | 2026-08-02 |
 | [shixin-guo/picot](https://github.com/shixin-guo/picot) | 215 | JavaScript | @gzponline | Fork | 高 | 2026-05-21 | 2026-08-03 |
+| [havingautism/Codemini-CLI](https://github.com/havingautism/Codemini-CLI) | 190 | JavaScript | @havingautism | 疑似作者 | 高 | 2026-03-27 | 2026-08-04 |
 | [jianglin-code/android-virtualcamera](https://github.com/jianglin-code/android-virtualcamera) | 172 | C++ | @jingln25937416 | 疑似作者 | 中 | 2021-08-23 | 2024-12-01 |
 | [yologdev/yoagent](https://github.com/yologdev/yoagent) | 172 | Rust | @yuanhao | 未知 | 高 | 2026-02-16 | 2026-07-29 |
 | [Zhenyu98/codex-chatgpt-bridge](https://github.com/Zhenyu98/codex-chatgpt-bridge) | 161 | PowerShell | @EchoNoteAI | 疑似作者 | 高 | 2026-06-22 | 2026-07-30 |
@@ -57,11 +58,13 @@
 | [ZacharyZhang-NY/Kigi-CLI](https://github.com/ZacharyZhang-NY/Kigi-CLI) | 54 | Rust | @Zachary_haha | 未知 | 高 | 2026-07-17 | 2026-07-27 |
 | [modelzen/feishu-codex-bridge](https://github.com/modelzen/feishu-codex-bridge) | 48 | TypeScript | @Sixerpig | 组织仓库提交者 | 高 | 2026-05-29 | 2026-07-31 |
 | [lwmxiaobei/xbcode](https://github.com/lwmxiaobei/xbcode) | 47 | TypeScript | @linxiaobei888 | 疑似作者 | 高 | 2026-03-26 | 2026-07-31 |
+| [ghoshadow/llm-context-viz](https://github.com/ghoshadow/llm-context-viz) | 40 | TypeScript | @linkvibing | 未知 | 高 | 2026-06-16 | 2026-07-14 |
 | [gantrol/AgentController](https://github.com/gantrol/AgentController) | 34 | C# | @gantrols | 疑似作者 | 高 | 2026-07-17 | 2026-07-29 |
 | [CodingThrust/problem-reductions](https://github.com/CodingThrust/problem-reductions) | 34 | Rust | @GiggleLiu | 组织仓库提交者 | 高 | 2026-01-09 | 2026-08-02 |
 | [ccwbb78/mimo-code-Multimodal-integration](https://github.com/ccwbb78/mimo-code-Multimodal-integration) | 34 | TypeScript | @Gracefeejt | 疑似作者 | 高 | 2026-06-13 | 2026-06-23 |
 | [linxule/kimi-plugin-cc](https://github.com/linxule/kimi-plugin-cc) | 28 | TypeScript | @LinXule | 疑似作者 | 高 | 2026-04-15 | 2026-08-01 |
 | [xaixapi/xai](https://github.com/xaixapi/xai) | 26 | — | @xaixagent | 疑似作者 | 高 | 2025-06-29 | 2026-01-10 |
+| [Bronc-X/Lotus](https://github.com/Bronc-X/Lotus) | 23 | Shell | @laocoonreal | 未知 | 高 | 2026-04-14 | 2026-08-05 |
 | [147228/whitelabel-claude](https://github.com/147228/whitelabel-claude) | 22 | JavaScript | @BingnanX | 疑似作者 | 高 | 2026-04-01 | 2026-04-01 |
 | [cicialgo/rockycode](https://github.com/cicialgo/rockycode) | 21 | Python | @cicialgo | 疑似作者 | 高 | 2026-07-19 | 2026-08-03 |
 | [yuanlang12/Kite](https://github.com/yuanlang12/Kite) | 19 | TypeScript | @yuanlang01 | 未知 | 中 | 2026-03-21 | 2026-05-22 |
@@ -101,6 +104,7 @@
 | [tuxi/code-agent](https://github.com/tuxi/code-agent) | 2 | Go | @thebitcode | 疑似作者 | 高 | 2026-06-14 | 2026-08-02 |
 | [Lancetwang/friday](https://github.com/Lancetwang/friday) | 2 | Python | @zaizwk | 疑似作者 | 高 | 2026-06-25 | 2026-08-02 |
 | [xyanrch1024/Codis](https://github.com/xyanrch1024/Codis) | 1 | C++ | @cheng30324609 | 未知 | 高 | 2026-06-23 | 2026-06-30 |
+| [agentra-ai/agentra](https://github.com/agentra-ai/agentra) | 1 | Go | @DougZeng | 组织仓库 | 高 | 2026-04-03 | 2026-08-04 |
 | [Elohia/pi-evolve](https://github.com/Elohia/pi-evolve) | 1 | TypeScript | @ElohiaO_o | 未知 | 高 | 2026-08-03 | 2026-08-03 |
 | [llmrust/llmrust](https://github.com/llmrust/llmrust) | 1 | Rust | @gousenxs | 疑似作者 | 高 | 2026-06-01 | 2026-08-03 |
 | [billion-token-one-task/Codex_testing_bench](https://github.com/billion-token-one-task/Codex_testing_bench) | 1 | Rust | @JimSZ7 | 组织仓库提交者 | 高 | 2026-03-10 | 2026-08-03 |
@@ -116,6 +120,7 @@
 | [yysf1949/deepwhale](https://github.com/yysf1949/deepwhale) | 1 | TypeScript | @Study_Python | 疑似作者 | 高 | 2026-06-02 | 2026-06-15 |
 | [Viking602/azem](https://github.com/Viking602/azem) | 1 | Go | @Viking2333 | 未知 | 高 | 2026-07-18 | 2026-08-02 |
 | [VIONWILLIAMS/agent-os-harness](https://github.com/VIONWILLIAMS/agent-os-harness) | 1 | TypeScript | @vw_acc | 疑似作者 | 高 | 2026-08-01 | 2026-08-01 |
+| [wenjinnn/pi-mimo-voice](https://github.com/wenjinnn/pi-mimo-voice) | 1 | TypeScript | @wenwenwen121212 | 疑似作者 | 高 | 2026-05-31 | 2026-06-01 |
 | [zkwasm/concord-agent](https://github.com/zkwasm/concord-agent) | 0 | JavaScript | @agentemergence | 疑似作者 | 高 | 2026-06-28 | 2026-07-23 |
 | [249469326i-lang/api-monitor](https://github.com/249469326i-lang/api-monitor) | 0 | Python | @AOTEMAN921 | 疑似作者 | 中 | 2026-07-20 | 2026-08-01 |
 | [CisaSettle/bluffking](https://github.com/CisaSettle/bluffking) | 0 | Rust | @BluffKingAI | 疑似作者 | 中 | 2026-07-01 | 2026-08-01 |
@@ -125,6 +130,8 @@
 | [ishowshao/tinker](https://github.com/ishowshao/tinker) | 0 | TypeScript | @ByteNeon | 疑似作者 | 高 | 2026-07-06 | 2026-08-02 |
 | [Charleyli925/PageRoot](https://github.com/Charleyli925/PageRoot) | 0 | JavaScript | @Charley_lzx | 疑似作者 | 高 | 2026-07-20 | 2026-08-03 |
 | [naklitechie/ntkit](https://github.com/naklitechie/ntkit) | 0 | — | @chirag | 疑似作者 | 高 | 2026-06-22 | 2026-08-02 |
+| [Eileenes/pi-web](https://github.com/Eileenes/pi-web) | 0 | TypeScript | @Eileeness160708 | Fork | 高 | 2026-08-03 | 2026-08-04 |
+| [neeboo/ouroboros](https://github.com/neeboo/ouroboros) | 0 | TypeScript | @ghostcorn | 未知 | 高 | 2026-06-13 | 2026-08-04 |
 | [seek-hope/pi-ex](https://github.com/seek-hope/pi-ex) | 0 | TypeScript | @guangye73789 | Fork | 高 | 2026-07-27 | 2026-08-03 |
 | [bytonylee/solar-code](https://github.com/bytonylee/solar-code) | 0 | Python | @humantonylee | 未知 | 高 | 2026-07-31 | 2026-08-04 |
 | [JackWPP/fox-say](https://github.com/JackWPP/fox-say) | 0 | Python | @JackWan85570022 | 疑似作者 | 中 | 2026-05-10 | 2026-07-11 |

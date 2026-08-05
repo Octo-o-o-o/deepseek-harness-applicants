@@ -1,9 +1,10 @@
 # infrastructure
 
-共 **30** 个不重复仓库。
+共 **31** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 38642 | Python | @LSoulter20185 | 组织仓库 | 高 | 2022-12-08 | 2026-08-05 |
 | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | 21318 | TypeScript | @fanlvlgh | 组织仓库 | 高 | 2025-06-26 | 2026-07-29 |
 | [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) | 14469 | TypeScript | @codingzx | 组织仓库 | 高 | 2024-07-23 | 2026-08-03 |
 | [tbphp/gpt-load](https://github.com/tbphp/gpt-load) | 6260 | Go | @tangb7420 | 疑似作者 | 高 | 2025-06-06 | 2026-08-03 |

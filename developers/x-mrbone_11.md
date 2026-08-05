@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [senweiliang/DeepDive](https://github.com/senweiliang/DeepDive) | 1 | 2026-05-06 | 2026-08-03 | Rust | 未知 |  |
+| [senweiliang/DeepDive](https://github.com/senweiliang/DeepDive) | 1 | 2026-05-06 | 2026-08-03 | Rust | 未知 | **DeepSeek-native terminal coding agent** — an interactive AI assistant built on DeepSeek V4, runnin |
 
 ## 备注
 

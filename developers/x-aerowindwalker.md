@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [aeroxy/ast-bro](https://github.com/aeroxy/ast-bro) | 218 | 2026-04-25 | 2026-07-31 | Rust | 疑似作者 | A fast, AST-based code navigation toolkit that maps file shapes, public APIs, and call gra |
+| [aeroxy/ast-bro](https://github.com/aeroxy/ast-bro) | 218 | 2026-04-25 | 2026-07-31 | Rust | 疑似作者 | A fast, AST-based code navigation toolkit that maps file shapes, public APIs, and call graphs across |
 
 ## 备注
 

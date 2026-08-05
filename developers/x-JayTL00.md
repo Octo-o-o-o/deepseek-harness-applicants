@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) | 3469 | 2026-03-02 | 2026-07-14 | Rust | 未知 | A lightweight desktop app to manage, sync, and organize AI agent skills across 15+ coding |
+| [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) | 3469 | 2026-03-02 | 2026-07-14 | Rust | 未知 | A lightweight desktop app to manage, sync, and organize AI agent skills across 15+ coding tools — Cu |
 
 ## 备注
 

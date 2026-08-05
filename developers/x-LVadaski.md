@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Vadaski/va-auto-pilot](https://github.com/Vadaski/va-auto-pilot) | 4 | 2026-02-23 | 2026-07-27 | JavaScript | 未知 |  |
+| [Vadaski/va-auto-pilot](https://github.com/Vadaski/va-auto-pilot) | 4 | 2026-02-23 | 2026-07-27 | JavaScript | 未知 | **CLI-first autonomous multi-agent engineering loop — set a goal, the model finds the path.** |
 
 ## 备注
 

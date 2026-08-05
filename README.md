@@ -34,17 +34,17 @@
 
 项目是挂在开发者记录下的证据，**不是**主实体；仓库 owner 不会自动被视为报名者本人。
 
-## 数据规模（快照 `2026-08-03-manual`，含 2026-08-04 增量）
+## 数据规模（快照 `2026-08-03-manual`，含 2026-08-05 增量）
 
 | 层 | 来源 | 数量 |
 |----|------|-----:|
-| X 回复 | X API Recent Search（全量 + 增量续拉）+ 离线 `t.co` 展开 | **1328** |
-| 开发者 | 规范化后的报名者 | **942** |
-| 项目（行 / 不重复 URL） | 回复与报告中的链接 | **880 / 860** |
-| 显式 GitHub 账号 | 仅当正文明确写出 | **680** |
-| GitHub 指标 | `gh` REST 快照 | **870** 行正常 · **10** 行 404 |
+| X 回复 | X API Recent Search（全量 + 增量续拉）+ 离线 `t.co` 展开 | **1367** |
+| 开发者 | 规范化后的报名者 | **964** |
+| 项目（行 / 不重复 URL） | 回复与报告中的链接 | **897 / 877** |
+| 显式 GitHub 账号 | 仅当正文明确写出 | **694** |
+| GitHub 指标 | `gh` REST 快照 | **885** 行正常 · **12** 行 404 |
 
-**计数口径**：“项目行”指每条开发者→项目挂接记录（880）；“不重复 URL”指不同仓库（860）。指标按挂接行统计（870 行正常），等价于约 850 个有有效快照的不重复仓库。所有数字以 `data/applicants.json` → `dataset.normalized_counts` 为准，不要用文档里的文字数字做机器判断。
+**计数口径**：“项目行”指每条开发者→项目挂接记录（897）；“不重复 URL”指不同仓库（877）。指标按挂接行统计（885 行正常），等价于约 865 个有有效快照的不重复仓库。所有数字以 `data/applicants.json` → `dataset.normalized_counts` 为准，不要用文档里的文字数字做机器判断。
 
 ## 项目排行榜（快速入口）
 
@@ -67,8 +67,8 @@
 | 6 | [santifer/career-ops](https://github.com/santifer/career-ops) | 62573 | JavaScript | coding-agent | [@luochenkafei](https://x.com/luochenkafei) | 2026-04-04 | 2026-08-03 |
 | 7 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 46528 | Python | memory-context | [@marco_theorys](https://x.com/marco_theorys) | 2026-02-01 | 2026-08-03 |
 | 8 | [Hmbown/CodeWhale](https://github.com/Hmbown/CodeWhale) | 40383 | Rust | agent-harness | [@BELLOSHEHU14718](https://x.com/BELLOSHEHU14718) | 2026-01-19 | 2026-08-03 |
-| 9 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38498 | Python | memory-context | [@huang_zhiguo](https://x.com/huang_zhiguo) | 2023-03-31 | 2025-11-10 |
-| 10 | [stablyai/orca](https://github.com/stablyai/orca) | 36013 | TypeScript | agent-orchestration | [@JinjingLiang](https://x.com/JinjingLiang) | 2026-03-17 | 2026-08-03 |
+| 9 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 38642 | Python | infrastructure | [@LSoulter20185](https://x.com/LSoulter20185) | 2022-12-08 | 2026-08-05 |
+| 10 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38498 | Python | memory-context | [@huang_zhiguo](https://x.com/huang_zhiguo) | 2023-03-31 | 2025-11-10 |
 
 > 高星不等于高相关：个别项目与 Agent Harness 关联较弱（见[异常清单](docs/analysis/anomalies.md)）。Stars 是快照时点的数字，不代表实时状态。
 
@@ -96,7 +96,7 @@ npm run check            # 校验 + 测试
 
 也可以一条命令跑完：`npm run refresh`。当前快照下 GitHub 步骤有缓存保护，**不会产生任何 API 调用**。每个脚本的职责见 [scripts/README.md](scripts/README.md)。
 
-**注意**：X 回复抓取消耗 API 额度。本地已有档案时请用 **增量**：`node scripts/fetch-x-replies-api.mjs --incremental`（只拉 `max_id` 之后的新回复）。全量须显式 `--full`；裸跑会被拒绝以防误扣费。当前 Layer-0 共 **1328** 条回复在 `raw-data/x/replies.json`。
+**注意**：X 回复抓取消耗 API 额度。本地已有档案时请用 **增量**：`node scripts/fetch-x-replies-api.mjs --incremental`（只拉 `max_id` 之后的新回复）。全量须显式 `--full`；裸跑会被拒绝以防误扣费。当前 Layer-0 共 **1367** 条回复在 `raw-data/x/replies.json`（最近增量：2026-08-05）。
 
 ## 数据模型速览
 
@@ -111,10 +111,10 @@ npm run check            # 校验 + 测试
 
 ## 已知缺口（诚实保留）
 
-- **197** 位报名者有项目但没有显式 GitHub ID（见[待确认清单](docs/analysis/review-queues.md)；owner 提示仅供参考，不能当身份）；
-- **161** 位报名者没有代表项目（仅表态 / 仅主页 / 未贴链接）；
-- **10** 个仓库 404（可能私有或被删除）；**17** 个项目暂无法安全归类（宁可留空，不硬猜）；
-- **21** 个项目没有可用描述；Stars 等指标是快照值，不自动刷新；
+- **203** 位报名者有项目但没有显式 GitHub ID（见[待确认清单](docs/analysis/review-queues.md)；owner 提示仅供参考，不能当身份）；
+- **166** 位报名者没有代表项目（仅表态 / 仅主页 / 未贴链接）；
+- **12** 个仓库 404（可能私有或被删除）；**19** 个项目暂无法安全归类（宁可留空，不硬猜）；
+- **23** 个项目没有可用描述；Stars 等指标是快照值，不自动刷新；
 - X 回复覆盖率为尽力而为（Recent Search 7 天窗 + 分页），不保证与网页展示回复数逐条相等。
 
 ## 仓库结构

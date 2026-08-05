@@ -18,7 +18,7 @@
 |---|---:|---|---|---|---|---|
 | [aaravarr/openrouter-proxy](https://github.com/aaravarr/openrouter-proxy) | 68 | 2026-03-27 | 2026-07-30 | JavaScript | 疑似作者 | A zero-dependency proxy that unlocks free Xiaomi MiMo on OpenRouter for any client, and fixes SSE st |
 | [aaravarr/claudex](https://github.com/aaravarr/claudex) | 4 | 2026-05-07 | 2026-06-02 | TypeScript | 疑似作者 | Mobile-first remote control for Claude Code — drive your local claude CLI from your phone. Self-host |
-| [aaravarr/animapower](https://github.com/aaravarr/animapower) | 0 | 2026-06-02 | 2026-06-30 | Python | 疑似作者 |  |
+| [aaravarr/animapower](https://github.com/aaravarr/animapower) | 0 | 2026-06-02 | 2026-06-30 | Python | 疑似作者 | **animapower.ai** · *"A life that drives itself."* |
 
 ## 备注
 

@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Octo-o-o-o/deepseek-harness-applicants](https://github.com/Octo-o-o-o/deepseek-harness-applicants) | 23 | 2026-08-03 | 2026-08-03 | JavaScript | 未知 |  |
+| [Octo-o-o-o/deepseek-harness-applicants](https://github.com/Octo-o-o-o/deepseek-harness-applicants) | 23 | 2026-08-03 | 2026-08-03 | JavaScript | 未知 | **这是社区维护的非官方档案，与 DeepSeek 无关。** |
 
 ## 备注
 

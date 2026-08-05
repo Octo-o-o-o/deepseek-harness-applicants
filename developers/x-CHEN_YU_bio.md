@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Keith-CY/melix](https://github.com/Keith-CY/melix) | 6 | 2026-03-26 | 2026-08-03 | Swift | 疑似作者 | Local-first AI runtime for Apple Silicon with CLI and macOS operator workflows for LoRA tr |
+| [Keith-CY/melix](https://github.com/Keith-CY/melix) | 6 | 2026-03-26 | 2026-08-03 | Swift | 疑似作者 | Local-first AI runtime for Apple Silicon with CLI and macOS operator workflows for LoRA training, be |
 
 ## 备注
 

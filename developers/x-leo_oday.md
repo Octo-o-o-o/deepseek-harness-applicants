@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Leo-Ayh-Oday/orcana-runtime](https://github.com/Leo-Ayh-Oday/orcana-runtime) | 6 | 2026-06-18 | 2026-08-04 | TypeScript | 未知 |  |
+| [Leo-Ayh-Oday/orcana-runtime](https://github.com/Leo-Ayh-Oday/orcana-runtime) | 6 | 2026-06-18 | 2026-08-04 | TypeScript | 未知 | <p align="center"> <strong>Making coding-agent execution more controllable, and completion claims mo |
 
 ## 备注
 

@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [qing3a/md-agent](https://github.com/qing3a/md-agent) | 0 | 2026-08-02 | 2026-08-02 | Rust | 未知 | 本地 Agent Harness：MD 持久记忆 + 检索/图谱/网页/任务工具链 + 待审人 |
+| [qing3a/md-agent](https://github.com/qing3a/md-agent) | 0 | 2026-08-02 | 2026-08-02 | Rust | 未知 | 本地 Agent Harness：MD 持久记忆 + 检索/图谱/网页/任务工具链 + 待审人审闭环；Rust 托盘常驻 + 网页终端 + 无向量库纯本地检索；自组织：心跳自动同步 / 健康审计 /  |
 
 ## 备注
 

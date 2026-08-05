@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [YangKGcsdms/antlegion-platform](https://github.com/YangKGcsdms/antlegion-platform) | 13 | 2026-03-31 | 2026-07-22 | TypeScript | 未知 |  |
+| [YangKGcsdms/antlegion-platform](https://github.com/YangKGcsdms/antlegion-platform) | 13 | 2026-03-31 | 2026-07-22 | TypeScript | 未知 | <div align="center"> |
 
 ## 备注
 

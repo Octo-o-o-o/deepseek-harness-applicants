@@ -1,6 +1,6 @@
 # tooling-automation
 
-共 **46** 个不重复仓库。
+共 **49** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) | 4131 | TypeScript | @OomolShaun | 组织仓库 | 高 | 2026-06-29 | 2026-08-03 |
 | [BannyLon/DifyAIA](https://github.com/BannyLon/DifyAIA) | 2624 | HTML | @NpieAI | 疑似作者 | 高 | 2024-10-14 | 2026-07-13 |
 | [proma-ai/Proma](https://github.com/proma-ai/Proma) | 1881 | TypeScript | @ErlichLiu | 组织仓库 | 高 | 2026-01-31 | 2026-08-03 |
+| [compio-rs/compio](https://github.com/compio-rs/compio) | 1824 | Rust | @real_berrysoft | 组织仓库提交者 | 中 | 2023-08-28 | 2026-08-04 |
 | [tddworks/baguette](https://github.com/tddworks/baguette) | 1596 | Swift | @itshanrw | 疑似作者 | 高 | 2026-05-01 | 2026-08-01 |
 | [myshell-ai/AIlice](https://github.com/myshell-ai/AIlice) | 1413 | Python | @feynmion | 疑似作者 | 高 | 2023-10-16 | 2025-08-18 |
 | [xlang-ai/OpenCUA](https://github.com/xlang-ai/OpenCUA) | 808 | Python | @xywang626 | 疑似作者 | 高 | 2025-06-21 | 2026-05-25 |
@@ -43,8 +44,10 @@
 | [cjw19950315-lgtm/foreign-trade-lead-crm](https://github.com/cjw19950315-lgtm/foreign-trade-lead-crm) | 0 | Python | @chnjnwi1367938 | 疑似作者 | 不明 | 2026-08-02 | 2026-08-02 |
 | [conglinyizhi/better-edit-tools-mcp](https://github.com/conglinyizhi/better-edit-tools-mcp) | 0 | Go | @clyzhi | 疑似作者 | 高 | 2026-05-05 | 2026-07-29 |
 | [haifa-agent/haifa-agent](https://github.com/haifa-agent/haifa-agent) | 0 | Java | @CryptoAaron5 | 组织仓库 | 高 | 2026-07-21 | 2026-08-04 |
+| [effi0724/token-ledger](https://github.com/effi0724/token-ledger) | 0 | TypeScript | @effi0724 | 未知 | 高 | 2026-08-01 | 2026-08-01 |
 | [poluce/mcp-qt](https://github.com/poluce/mcp-qt) | 0 | C++ | @fishsummer11431 | 非作者链接 | 高 | 2026-06-25 | 2026-07-30 |
 | [quantumtool/Veridion](https://github.com/quantumtool/Veridion) | 0 | Python | @huangchenlin001 | 疑似作者 | 高 | 2026-07-11 | 2026-07-12 |
+| [mob19898848881-prog/3Dcaipiao](https://github.com/mob19898848881-prog/3Dcaipiao) | 0 | TypeScript | @lishengMCP | 未知 | 高 | 2026-08-04 | 2026-08-04 |
 | [pojoker/workflow-rehearsal](https://github.com/pojoker/workflow-rehearsal) | 0 | HTML | @Pojoker1 | 疑似作者 | 中 | 2026-07-24 | 2026-07-26 |
 | [jordan7ellis/OkfRagMcp](https://github.com/jordan7ellis/OkfRagMcp) | — | — | @savage2hook | 疑似作者 | 高 | — | — |
 | [JACKWang19559/trae-funasr-watch](https://github.com/JACKWang19559/trae-funasr-watch) | 0 | Python | @ShuaiWang50019 | 未知 | 高 | 2026-07-28 | 2026-07-29 |

@@ -1,12 +1,12 @@
 # DeepSeek-native 启发式列表
 
-共 **145** 个不重复仓库（名称/描述/topics/README 摘要命中关键词）。
+共 **148** 个不重复仓库（名称/描述/topics/README 摘要命中关键词）。
 
 | 项目 | Stars | 报名者 | 简介 |
 |---|---:|---|---|
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 88004 | @skyloevil | A high-throughput and memory-efficient inference and serving engine for LLMs |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 83268 | @JoyLi629 | 🎨 The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent bec |
-| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 81142 | @lobehub | 🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by |
+| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 81142 | @lobehub | 🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, sche |
 | [Hmbown/CodeWhale](https://github.com/Hmbown/CodeWhale) | 40383 | @BELLOSHEHU14718 | Open-source, community-driven agent harness |
 | [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 29298 | @qinhaoxian70186 | DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave  |
 | [browser-use/web-ui](https://github.com/browser-use/web-ui) | 16257 | @warmshao | 🖥️ Run AI Agent in your browser. |
@@ -30,8 +30,9 @@
 | [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) | 270 | @code_hiyouga | 🐧 Automated Agent Builder. Use DeepSeek, Gemini to Create Self-Evolving Agents in One Click |
 | [helixnow/deep-student](https://github.com/helixnow/deep-student) | 234 | @BA7MLV | An open-source, local-first AI learning workbench |
 | [chainreactors/aiscan](https://github.com/chainreactors/aiscan) | 221 | @M09Ic | AI-driven pi-like agent for cyber security --- single binary for pentest, red team, bug |
-| [DeepFundAI/ai-browser](https://github.com/DeepFundAI/ai-browser) | 161 | @deepfundai | 🤖 An AI-powered desktop automation agent built with Electron & Next.js - Control your |
-| [huiliyi37/Tianshu-Tui](https://github.com/huiliyi37/Tianshu-Tui) | 158 | @Misiak_yc | 天枢 (Tianshu) 是一个基于harness工程的终端编程智能体运行时（TUI）， |
+| [havingautism/Codemini-CLI](https://github.com/havingautism/Codemini-CLI) | 190 | @havingautism | Terminal-first AI workspace with coding agents, workflows and built-in web UI. |
+| [DeepFundAI/ai-browser](https://github.com/DeepFundAI/ai-browser) | 161 | @deepfundai | 🤖 An AI-powered desktop automation agent built with Electron &   Next.js - Control your computer li |
+| [huiliyi37/Tianshu-Tui](https://github.com/huiliyi37/Tianshu-Tui) | 158 | @Misiak_yc | 天枢 (Tianshu) 是一个基于harness工程的终端编程智能体运行时（TUI），针对DeepSeek V4 做了前缀缓存工程优化（长会话实测稳态命中率 95–99%）和深度适配。它跳出了传统  |
 | [citarreikee/visible_manus](https://github.com/citarreikee/visible_manus) | 111 | @citarreikee | A multi-agent AI orchestration system with real-time visualization. Watch AI agents plan, execute ta |
 | [thinkany-ai/dscode](https://github.com/thinkany-ai/dscode) | 110 | @idoubicc | Coding agent powered by DeepSeek. |
 | [Menfre01/waveloom](https://github.com/Menfre01/waveloom) | 105 | @menfrexu | 为 DeepSeek 前缀缓存定制的终端 Code Agent（纯 Go），缓存命中率 95-99%，输入成本降至 1/50。A terminal coding agent optimized for |
@@ -39,15 +40,15 @@
 | [dazuiba/handoff](https://github.com/dazuiba/handoff) | 79 | @dazuiba | Delegate tasks to DeepSeek right inside your Claude Code / Codex sessions. |
 | [lingcoder/crab-code](https://github.com/lingcoder/crab-code) | 74 | @lingcoder | 🦀 Open-source alternative to Claude Code, built from scratch in Rust. Agentic coding CLI — thinks,  |
 | [lloydzhou/bash-agent](https://github.com/lloydzhou/bash-agent) | 72 | @lloydzhou1210 | A minimal AI coding agent runtime. Pure bash + awk, zero runtime dependencies. |
-| [open-octo/octo-agent](https://github.com/open-octo/octo-agent) | 55 | @leihb1992 | Private, self-hosted AI agent --- your models and data stay on your machine. A feature-ric |
+| [open-octo/octo-agent](https://github.com/open-octo/octo-agent) | 55 | @leihb1992 | Private, self-hosted AI agent — your models and data stay on your machine. A feature-rich coding + a |
 | [ZacharyZhang-NY/Kigi-CLI](https://github.com/ZacharyZhang-NY/Kigi-CLI) | 54 | @Zachary_haha | Kigi — The world's first CLI with built-in Graph Engineering (Rust, based on Grok Build open source) |
-| [DarkNoah/aime-chat](https://github.com/DarkNoah/aime-chat) | 40 | @ya_nuo75191 | A cross-platform AI desktop chat cowork app supporting 10+ LLM providers, RAG knowledge ba |
+| [DarkNoah/aime-chat](https://github.com/DarkNoah/aime-chat) | 40 | @ya_nuo75191 | A cross-platform AI desktop chat cowork app supporting 10+ LLM providers, RAG knowledge base, and MC |
 | [CS-Faith/reasonix-portakit](https://github.com/CS-Faith/reasonix-portakit) | 29 | @chnshn47371448 | Reasonix 便携工具箱：PortaKit for 0.5X（路径重定向）+ PortaKit for 1.X（NTFS Junction），U盘/同步盘即插即用。搭配 migration-ass |
 | [vorojar/AgentClaw](https://github.com/vorojar/AgentClaw) | 29 | @ponyinhouse | 24/7 AI 指挥官 + Agent 托管平台（Hive）。理解意图、规划任务、调度工具、记住一切。支持 Telegram/WhatsApp/钉钉/飞书/QQ/企业微信 多渠道。TypeScript |
 | [yiakwy-xpu-ml-framework-team/flash-float-jit-kernels](https://github.com/yiakwy-xpu-ml-framework-team/flash-float-jit-kernels) | 25 | @yiakwy2023 | <div align="center"> <p align="center"> |
 | [FliPPeDround/deepseek-kit](https://github.com/FliPPeDround/deepseek-kit) | 24 | @FliPPeDround | The DeepSeek-native Agent Framework |
 | [Nanki-nn/axon](https://github.com/Nanki-nn/axon) | 23 | @jiangna37206302 | General AI agent |
-| [Octo-o-o-o/deepseek-harness-applicants](https://github.com/Octo-o-o-o/deepseek-harness-applicants) | 23 | @yyyyyyyyxi |  |
+| [Octo-o-o-o/deepseek-harness-applicants](https://github.com/Octo-o-o-o/deepseek-harness-applicants) | 23 | @yyyyyyyyxi | **这是社区维护的非官方档案，与 DeepSeek 无关。** |
 | [147228/whitelabel-claude](https://github.com/147228/whitelabel-claude) | 22 | @BingnanX | One-click whitelabel/rebrand tool for Claude Code — connect any Anthropic Messages API-compatible pr |
 | [beelovelife/spice](https://github.com/beelovelife/spice) | 21 | @bangbangta69293 |  |
 | [cicialgo/rockycode](https://github.com/cicialgo/rockycode) | 21 | @cicialgo | A coding agent you can talk to — and the harness science to prove it works. amaze amaze! |
@@ -62,8 +63,8 @@
 | [petrikuittinen/ainiux](https://github.com/petrikuittinen/ainiux) | 12 | @KuittinenPetri | Command line interface and interactive chat for OpenAI API compatible endpoints |
 | [taxueseek/kimix](https://github.com/taxueseek/kimix) | 12 | @TaXue2025 | 高性能，低门槛的通用终端 AI 代理工具 / General-purpose terminal AI agent |
 | [CS-Faith/llm-wiki-pipeline](https://github.com/CS-Faith/llm-wiki-pipeline) | 11 | @chnshn47371448 | LLM WIKI 知识工厂 — Reasonix Skill：端到端知识库构建流水线（查重清理→格式转换→LLM理解融合→Obsidian输出→持续维护） |
-| [linearuncle/xharness](https://github.com/linearuncle/xharness) | 8 | @LinearUncle | 🤝 装在你电脑上的 AI 编程搭档（macOS GUI + CLI）：把项目文件夹丢给 |
-| [MengShengbo/TurboFlux](https://github.com/MengShengbo/TurboFlux) | 7 | @BingHeZaiX |  |
+| [linearuncle/xharness](https://github.com/linearuncle/xharness) | 8 | @LinearUncle | 🤝 装在你电脑上的 AI 编程搭档（macOS GUI + CLI）：把项目文件夹丢给它，用聊天布置任务——自动读代码、改代码、跑命令验证，全程可见。支持 DeepSeek / Kimi / 任意  |
+| [MengShengbo/TurboFlux](https://github.com/MengShengbo/TurboFlux) | 7 | @BingHeZaiX | <p align="center"> </p> |
 | [irmia2026/irmia_devkit_mcp](https://github.com/irmia2026/irmia_devkit_mcp) | 7 | @Epybh7F44091741 | Irmia DevKit MCP — 弥亚开发工具箱的 MCP (Model Context Protocol) 版本 |
 | [koaks-ai/koaks](https://github.com/koaks-ai/koaks) | 7 | @gmjneko | Agentic AI framework for Kotlin Multiplatform. |
 | [hututuQQQ/sigma](https://github.com/hututuQQQ/sigma) | 6 | @962950733qqco | Open-source AI coding agent that survives interruptions, runs in a native sandbox, and pro |
@@ -75,7 +76,7 @@
 | [zhuangbiaowei/smart_agent](https://github.com/zhuangbiaowei/smart_agent) | 5 | @zhuangbiaowei | **An intelligent agent framework for Ruby with MCP support, tool calling, and multi-LLM integration* |
 | [luoziyan100/lumen](https://github.com/luoziyan100/lumen) | 5 | @Ziyan00001 | 独立研究者的 AI 研究工作台:读论文,把报告写进真实工作区 \| Local-first AI research workbench |
 | [Anon2Tokyo/MgCode](https://github.com/Anon2Tokyo/MgCode) | 4 | @anno2Tokyo | a java coding agent cli.... |
-| [desperateoicat/Xianyu-Reply-Bot](https://github.com/desperateoicat/Xianyu-Reply-Bot) | 4 | @desperateoicat |  |
+| [desperateoicat/Xianyu-Reply-Bot](https://github.com/desperateoicat/Xianyu-Reply-Bot) | 4 | @desperateoicat | 基于 `Playwright + DeepSeek API` 的闲鱼自动回复脚本。 |
 | [hxs996-beep/deepAct](https://github.com/hxs996-beep/deepAct) | 4 | @exchanghz | CLI coding agent that guards every action: ambiguity check,   design review, scope control. |
 | [gsh150801/miniagent_rust](https://github.com/gsh150801/miniagent_rust) | 4 | @Hans2b | 高性能 Rust AI Agent 框架，专为长程科研任务设计。 High-performance AI agent framework in Rust for long-running scient |
 | [xi-studio/Genesis_ds](https://github.com/xi-studio/Genesis_ds) | 4 | @Jacki5h | A self-evolving Digital Being powered by DeepSeek v4 Pro. |
@@ -87,8 +88,8 @@
 | [FriendsHL/skillforge](https://github.com/FriendsHL/skillforge) | 3 | @Huanglin5106 | 开源生产级 Java Agent Harness：Agent Loop、Tool/Skill/MCP、上下文与 Memory、 |
 | [arcana-core/arcana](https://github.com/arcana-core/arcana) | 3 | @james_zhang03 | Open-source AI agent harness. Build your AI systems with full observability. |
 | [codeAnqiang-ma/ocr-deepseek-proxy](https://github.com/codeAnqiang-ma/ocr-deepseek-proxy) | 3 | @mishitrxio | OpenAI-compatible local macOS OCR proxy powered by Apple Vision and Deepseek |
-| [ZNyyyyy-stack/design-canvas-agents](https://github.com/ZNyyyyy-stack/design-canvas-agents) | 3 | @Patrickitss | Agent-driven UI design workbench on an infinite canvas: local agent runtime with tool-call |
-| [trynhexagon/hermes-console](https://github.com/trynhexagon/hermes-console) | 3 | @tryncharles | Operator console UI for orchestrating multi-agent systems --- the control surface for a pe |
+| [ZNyyyyy-stack/design-canvas-agents](https://github.com/ZNyyyyy-stack/design-canvas-agents) | 3 | @Patrickitss | Agent-driven UI design workbench on an infinite canvas: local agent runtime with tool-call contracts |
+| [trynhexagon/hermes-console](https://github.com/trynhexagon/hermes-console) | 3 | @tryncharles | Operator console UI for orchestrating multi-agent systems — the control surface for a personal/enter |
 | [drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-100pct-Abliterated-Dual-DGX-Sparks](https://github.com/drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-100pct-Abliterated-Dual-DGX-Sparks) | 3 | @u1tra_instinct | Anemll + MiaAI-Lab dual DGX Spark DSV4F+DSpark on vLLM 0.25.2.dev0 — 100% abliterated weights, Spec- |
 | [longyijdos/kana](https://github.com/longyijdos/kana) | 3 | @zhngyng29072186 | Local-first terminal AI agent with a lean, in-house runtime, TUI, MCP/OAuth stack, provider streamin |
 | [abab996/AI_MIDI](https://github.com/abab996/AI_MIDI) | 2 | @baim0O | 基于 **Gradio + pywebview** 的桌面应用，把 **MIDI 文件**和 **兼容 OpenAI API 的 LLM**连接起来，用于 AI 辅助的乐理与编曲任务。 |
@@ -107,7 +108,7 @@
 | [DrDexter6000/talking-cli](https://github.com/DrDexter6000/talking-cli) | 1 | @DexterDr1999 | Make it embarrassing to ship a mute CLI. A linter that audits agent skills across four heuristics: d |
 | [Elohia/pi-mm-vision](https://github.com/Elohia/pi-mm-vision) | 1 | @ElohiaO_o | Synesthesia Encoder (通感编码器) — give any text-only LLM (DeepSeek, etc.) the ability to see images via  |
 | [gccyk-futur/voice-input](https://github.com/gccyk-futur/voice-input) | 1 | @gccyk2000 |  |
-| [gordonlu/zhongshu](https://github.com/gordonlu/zhongshu) | 1 | @gordonl75165499 | Desktop AI assistant overlay with DeepSeek-optimized reasoning, long-term memory, skill/eq |
+| [gordonlu/zhongshu](https://github.com/gordonlu/zhongshu) | 1 | @gordonl75165499 | Desktop AI assistant overlay with DeepSeek-optimized reasoning, long-term memory, skill/equipment se |
 | [boonguan/supa-agent](https://github.com/boonguan/supa-agent) | 1 | @KacoElvin | 一个轻量的 coding agent |
 | [wangkang1019/kk-agent](https://github.com/wangkang1019/kk-agent) | 1 | @kanggelaiyela | KK-Agent，一个运行在终端环境中的 AI 编程助手 |
 | [hanyo-ai/taus](https://github.com/hanyo-ai/taus) | 1 | @kartboop | Loop + Wiki agent framework — the wiki is the agent's mind. Identity, memory & capabilities live in  |
@@ -116,7 +117,7 @@
 | [shiyuanecho/Seegent](https://github.com/shiyuanecho/Seegent) | 1 | @MeXminder | 浏览器即桌面，本地即安全。带 AI Agent 的本地可视化工作台——文件管理、多模型对话、语义检索、内置工具，数据不出本机 |
 | [sherlockGH-coder/DCode](https://github.com/sherlockGH-coder/DCode) | 1 | @MingTian685474 | Open-source desktop coding agent (Electron + React) with plan/execute modes, MCP, skills, and a term |
 | [wolfprince12/DSonDT](https://github.com/wolfprince12/DSonDT) | 1 | @Mr7369476994681 | DSonDT：本地运行、自带长期记忆的 DeepSeek 桌面客户端。Tauri 2 构建， |
-| [senweiliang/DeepDive](https://github.com/senweiliang/DeepDive) | 1 | @mrbone_11 |  |
+| [senweiliang/DeepDive](https://github.com/senweiliang/DeepDive) | 1 | @mrbone_11 | **DeepSeek-native terminal coding agent** — an interactive AI assistant built on DeepSeek V4, runnin |
 | [zl827654-source/prism-agent](https://github.com/zl827654-source/prism-agent) | 1 | @o4bBxxWIJx30730 | 用九个结构性维度，透视任意行业 / 主题的权力、利益、成本、资金、风险、制度、信息差、时间与稳定性。 |
 | [PengJunchen/go-cli](https://github.com/PengJunchen/go-cli) | 1 | @pjcmice | A pluggable, lightweight, cross-platform agent framework that prioritizes speed and flexib |
 | [HaoyueQin/DeepSeek-Reasonix](https://github.com/HaoyueQin/DeepSeek-Reasonix) | 1 | @QiLan61064 | DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave  |
@@ -137,13 +138,15 @@
 | [haifa-agent/haifa-agent](https://github.com/haifa-agent/haifa-agent) | 0 | @CryptoAaron5 | The Java technology stack's intelligent agent ecosystem includes SDKs, personal assistants, dialogue |
 | [meixiaoxie/MingXu](https://github.com/meixiaoxie/MingXu) | 0 | @fggimage | 轻量agent |
 | [poluce/TmAgent_qt](https://github.com/poluce/TmAgent_qt) | 0 | @fishsummer11431 | 多智能体框架 |
-| [g023/g023code](https://github.com/g023/g023code) | 0 | @g023dev | Pure-Python AI coding agent powered by DeepSeek V4 - Subagent-First architecture · Contex |
+| [g023/g023code](https://github.com/g023/g023code) | 0 | @g023dev | Pure-Python AI coding agent powered by DeepSeek V4 - Subagent-First architecture · Context is Curren |
 | [feihu-lgtm/qucuo](https://github.com/feihu-lgtm/qucuo) | 0 | @haoer_li55262 | Qucuo Game Demo Developing |
 | [gray0128/Multi-agent-decision-making](https://github.com/gray0128/Multi-agent-decision-making) | 0 | @IfiflyL95010 | 本地、可审计、可恢复的多 Agent 审议工具。`mad` 通过用户已经安装并认证的 AI CLI 执行一次性非交互调用，支持结构化审议、自由讨论、透明档案和本地审议控制台。 |
 | [Jacky-li-li-li/Look](https://github.com/Jacky-li-li-li/Look) | 0 | @Jackyli05 | Look agent |
-| [ktappdev/contexting](https://github.com/ktappdev/contexting) | 0 | @ktappdev | A fast, deterministic codebase indexer that maps natural-language queries to project files |
+| [ktappdev/contexting](https://github.com/ktappdev/contexting) | 0 | @ktappdev | A fast, deterministic codebase indexer that maps natural-language queries to project files. Features |
+| [mob19898848881-prog/3Dcaipiao](https://github.com/mob19898848881-prog/3Dcaipiao) | 0 | @lishengMCP | Production-grade MCP server for Fucai 3D lottery analysis — 45 tools, 6 engines, zero-dep portable b |
 | [ErickPang/KairoPilot](https://github.com/ErickPang/KairoPilot) | 0 | @moxiangyijing | 一款会总结，会干活的智能体平台 |
 | [leosongwei/Trilobite](https://github.com/leosongwei/Trilobite) | 0 | @SaladTea | A coding agent with a web UI, powered by DeepSeek. |
+| [Sakjijdidji55/termclerk](https://github.com/Sakjijdidji55/termclerk) | 0 | @sheen2tn |  |
 | [ai-0516/lanyuan-base](https://github.com/ai-0516/lanyuan-base) | 0 | @snxly0111 | Base project of all lanyuan services |
 | [sealionking/divo-agent-pub](https://github.com/sealionking/divo-agent-pub) | 0 | @wangjuejudotcn | DiVo Agent Platform — Enterprise AI Agent Workspace Governance |
 | [PuddingAgent/PuddingAgent](https://github.com/PuddingAgent/PuddingAgent) | 0 | @XianqiangW88006 | A harness Agent system for DeepSeek. |

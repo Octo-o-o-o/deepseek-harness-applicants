@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [agentra-ai/agentra](https://github.com/agentra-ai/agentra) | 1 | 2026-04-03 | 2026-08-04 | Go | 组织仓库 |  |
+| [agentra-ai/agentra](https://github.com/agentra-ai/agentra) | 1 | 2026-04-03 | 2026-08-04 | Go | 组织仓库 | <div align="center"> |
 
 ## 备注
 

@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [ktappdev/contexting](https://github.com/ktappdev/contexting) | 0 | 2026-03-01 | 2026-07-13 | Go | 疑似作者 | A fast, deterministic codebase indexer that maps natural-language queries to project files |
+| [ktappdev/contexting](https://github.com/ktappdev/contexting) | 0 | 2026-03-01 | 2026-07-13 | Go | 疑似作者 | A fast, deterministic codebase indexer that maps natural-language queries to project files. Features |
 
 ## 备注
 

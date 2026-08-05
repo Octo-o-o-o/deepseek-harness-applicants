@@ -1,18 +1,18 @@
 {
-  "captured_at": "2026-08-04T15:46:04.769Z",
+  "captured_at": "2026-08-05T15:46:17.636Z",
   "source": "gh api users/{login}",
-  "applicants_with_github": 677,
+  "applicants_with_github": 690,
   "stats": {
-    "requested": 677,
-    "pending_this_run": 677,
-    "ok": 661,
+    "requested": 690,
+    "pending_this_run": 29,
+    "ok": 680,
     "not_found": 10,
-    "error": 6,
+    "error": 0,
     "run": {
-      "ok": 661,
+      "ok": 19,
       "not_found": 10,
-      "error": 6,
-      "captured_at": "2026-08-04T15:46:04.769Z"
+      "error": 0,
+      "captured_at": "2026-08-05T15:46:17.636Z"
     }
   },
   "users": {
@@ -58,31 +58,31 @@
       "status": "not_found",
       "login": "43716128",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "131690857": {
       "status": "not_found",
       "login": "131690857",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "218848114": {
       "status": "not_found",
       "login": "218848114",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "281189660": {
       "status": "not_found",
       "login": "281189660",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "305497851": {
       "status": "not_found",
       "login": "305497851",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "1480735780": {
       "status": "ok",
@@ -392,7 +392,7 @@
       "status": "not_found",
       "login": "agentdev88",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "ai2humanagent": {
       "status": "ok",
@@ -4350,7 +4350,7 @@
       "status": "not_found",
       "login": "hq2021124",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "huangduojia88": {
       "status": "ok",
@@ -5154,7 +5154,7 @@
       "status": "not_found",
       "login": "jordan7ellis",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "js110": {
       "status": "ok",
@@ -6490,7 +6490,7 @@
       "status": "not_found",
       "login": "lznuay",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "lwmxiaobei": {
       "status": "ok",
@@ -7044,16 +7044,42 @@
       "fetched_at": "2026-08-04T15:46:04.769Z"
     },
     "n0madsky": {
-      "status": "error",
+      "status": "ok",
       "login": "n0madsky",
-      "error": "Get \"https://api.github.com/users/n0madsky\": EOF\n",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "name": "F",
+      "bio": null,
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": "Sydney",
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7017717?v=4",
+      "html_url": "https://github.com/n0madsky",
+      "public_repos": 17,
+      "followers": 13,
+      "following": 14,
+      "created_at": "2014-03-21T01:51:31Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "naklitechie": {
-      "status": "error",
-      "login": "naklitechie",
-      "error": "Get \"https://api.github.com/users/naklitechie\": EOF\n",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "status": "ok",
+      "login": "NakliTechie",
+      "name": "Chirag Patnaik",
+      "bio": "I work at the intersection of marketing, communications, technology & politics. My experience over the last 2 decades has spanned  media and technology firms",
+      "blog": "http://www.chiragpatnaik.com",
+      "website": "http://www.chiragpatnaik.com/",
+      "company": null,
+      "location": "Bombay",
+      "twitter_username": "chirag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26148333?v=4",
+      "html_url": "https://github.com/NakliTechie",
+      "public_repos": 88,
+      "followers": 16,
+      "following": 3,
+      "created_at": "2017-03-02T18:51:59Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "movecloudroy": {
       "status": "ok",
@@ -7075,10 +7101,23 @@
       "fetched_at": "2026-08-04T15:46:04.769Z"
     },
     "nanki-nn": {
-      "status": "error",
+      "status": "ok",
       "login": "Nanki-nn",
-      "error": "Get \"https://api.github.com/users/Nanki-nn\": EOF\n",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "name": "nanki",
+      "bio": "all in ai",
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/69777322?v=4",
+      "html_url": "https://github.com/Nanki-nn",
+      "public_repos": 39,
+      "followers": 2,
+      "following": 9,
+      "created_at": "2020-08-17T02:02:38Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "mrg123": {
       "status": "ok",
@@ -8107,10 +8146,23 @@
       "fetched_at": "2026-08-04T15:46:04.769Z"
     },
     "psylearnerzenssion-svg": {
-      "status": "error",
+      "status": "ok",
       "login": "psylearnerzenssion-svg",
-      "error": "Get \"https://api.github.com/users/psylearnerzenssion-svg\": EOF\n",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "name": null,
+      "bio": null,
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/295017009?v=4",
+      "html_url": "https://github.com/psylearnerzenssion-svg",
+      "public_repos": 1,
+      "followers": 0,
+      "following": 0,
+      "created_at": "2026-06-19T05:00:14Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "polylens": {
       "status": "ok",
@@ -8667,7 +8719,7 @@
       "status": "not_found",
       "login": "rownxi101",
       "error": "not_found",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "rpg-fan": {
       "status": "ok",
@@ -9715,10 +9767,23 @@
       "fetched_at": "2026-08-04T15:46:04.769Z"
     },
     "talesofai": {
-      "status": "error",
+      "status": "ok",
       "login": "talesofai",
-      "error": "Get \"https://api.github.com/users/talesofai\": EOF\n",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "name": "Neta.art",
+      "bio": "fantasy fan fanatics",
+      "blog": "https://neta.art",
+      "website": "https://neta.art/",
+      "company": null,
+      "location": "Hong Kong",
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/120728204?v=4",
+      "html_url": "https://github.com/talesofai",
+      "public_repos": 38,
+      "followers": 66,
+      "following": 0,
+      "created_at": "2022-12-16T13:07:03Z",
+      "type": "Organization",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "stonega": {
       "status": "ok",
@@ -12153,10 +12218,23 @@
       "fetched_at": "2026-08-04T15:46:04.769Z"
     },
     "zghuang": {
-      "status": "error",
+      "status": "ok",
       "login": "zghuang",
-      "error": "Get \"https://api.github.com/users/zghuang\": EOF\n",
-      "fetched_at": "2026-08-04T15:46:04.769Z"
+      "name": "Z.G.Huang",
+      "bio": "hello world",
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": "Shanghai",
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/10396770?v=4",
+      "html_url": "https://github.com/zghuang",
+      "public_repos": 13,
+      "followers": 3,
+      "following": 2,
+      "created_at": "2015-01-05T06:13:35Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     },
     "z80dev": {
       "status": "ok",
@@ -12670,6 +12748,253 @@
       "created_at": "2025-08-26T02:48:53Z",
       "type": "User",
       "fetched_at": "2026-08-04T15:46:04.769Z"
+    },
+    "agjs": {
+      "status": "ok",
+      "login": "agjs",
+      "name": "Aleksandar Grbic",
+      "bio": "I’m drawn to people who are different from me, especially those who challenge my views and judgments. Beyond that, I'm about technology, music and philosophy.",
+      "blog": "https://programmer.network/aleksandar",
+      "website": "https://programmer.network/aleksandar",
+      "company": "@dreamdata-io ",
+      "location": "Copenhagen",
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/7226555?v=4",
+      "html_url": "https://github.com/agjs",
+      "public_repos": 121,
+      "followers": 433,
+      "following": 2,
+      "created_at": "2014-04-08T14:24:22Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "brigealong": {
+      "status": "ok",
+      "login": "brigealong",
+      "name": "baoyi_wang",
+      "bio": null,
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/225526018?v=4",
+      "html_url": "https://github.com/brigealong",
+      "public_repos": 7,
+      "followers": 0,
+      "following": 0,
+      "created_at": "2025-08-09T07:10:01Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "eileenes": {
+      "status": "ok",
+      "login": "Eileenes",
+      "name": "Duke",
+      "bio": "Empowering & Forward-Looking",
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/228040956?v=4",
+      "html_url": "https://github.com/Eileenes",
+      "public_repos": 15,
+      "followers": 3,
+      "following": 5,
+      "created_at": "2025-08-22T15:16:10Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "havingautism": {
+      "status": "ok",
+      "login": "havingautism",
+      "name": "havingautism",
+      "bio": null,
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/118975437?v=4",
+      "html_url": "https://github.com/havingautism",
+      "public_repos": 33,
+      "followers": 19,
+      "following": 25,
+      "created_at": "2022-11-24T10:32:56Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "ly-ccx": {
+      "status": "ok",
+      "login": "ly-ccx",
+      "name": "梁音",
+      "bio": null,
+      "blog": "https://juejin.im/user/58e328f1a22b9d00587a0dc1/posts",
+      "website": "https://juejin.im/user/58e328f1a22b9d00587a0dc1/posts",
+      "company": null,
+      "location": "浙江 杭州",
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/24502330?v=4",
+      "html_url": "https://github.com/ly-ccx",
+      "public_repos": 31,
+      "followers": 22,
+      "following": 1,
+      "created_at": "2016-12-11T04:42:22Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "looklukelu": {
+      "status": "ok",
+      "login": "looklukelu",
+      "name": "look",
+      "bio": "a stupid man",
+      "blog": null,
+      "website": null,
+      "company": "bytedance",
+      "location": "HangZhou China",
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/5101694?v=4",
+      "html_url": "https://github.com/looklukelu",
+      "public_repos": 4,
+      "followers": 16,
+      "following": 1,
+      "created_at": "2013-07-27T08:54:49Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "ny1024": {
+      "status": "ok",
+      "login": "NY1024",
+      "name": "Elwood Zonghao Ying",
+      "bio": "Research interest is on Trustwothy AI.",
+      "blog": "https://ny1024.github.io/",
+      "website": "https://ny1024.github.io/",
+      "company": "UCAS",
+      "location": "Beijing",
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/25688837?v=4",
+      "html_url": "https://github.com/NY1024",
+      "public_repos": 61,
+      "followers": 25,
+      "following": 1,
+      "created_at": "2017-02-10T14:14:16Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "qiyuechen0929": {
+      "status": "ok",
+      "login": "qiyuechen0929",
+      "name": null,
+      "bio": null,
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/309989214?v=4",
+      "html_url": "https://github.com/qiyuechen0929",
+      "public_repos": 6,
+      "followers": 0,
+      "following": 0,
+      "created_at": "2026-07-28T03:07:19Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "sakjijdidji55": {
+      "status": "ok",
+      "login": "Sakjijdidji55",
+      "name": "BlissForst",
+      "bio": null,
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/182387746?v=4",
+      "html_url": "https://github.com/Sakjijdidji55",
+      "public_repos": 32,
+      "followers": 3,
+      "following": 1,
+      "created_at": "2024-09-22T02:56:25Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "xuji755": {
+      "status": "ok",
+      "login": "xuji755",
+      "name": null,
+      "bio": null,
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/55684438?v=4",
+      "html_url": "https://github.com/xuji755",
+      "public_repos": 2,
+      "followers": 2,
+      "following": 1,
+      "created_at": "2019-09-23T07:01:42Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "xiongdi": {
+      "status": "ok",
+      "login": "xiongdi",
+      "name": "熊迪",
+      "bio": "知行合一",
+      "blog": "xifan.uno",
+      "website": "https://xifan.uno/",
+      "company": "稀饭科技",
+      "location": "WuHan",
+      "twitter_username": "xifan_uno",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1452550?v=4",
+      "html_url": "https://github.com/xiongdi",
+      "public_repos": 7,
+      "followers": 0,
+      "following": 0,
+      "created_at": "2012-02-20T02:32:51Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "zy445566": {
+      "status": "ok",
+      "login": "zy445566",
+      "name": "Zy",
+      "bio": "一只倔强的黑猫",
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": "Hangzhou, China",
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/14976489?v=4",
+      "html_url": "https://github.com/zy445566",
+      "public_repos": 90,
+      "followers": 167,
+      "following": 141,
+      "created_at": "2015-10-05T10:56:44Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
+    },
+    "yvyi666": {
+      "status": "ok",
+      "login": "YvYi666",
+      "name": null,
+      "bio": null,
+      "blog": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter_username": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/108977729?v=4",
+      "html_url": "https://github.com/YvYi666",
+      "public_repos": 10,
+      "followers": 0,
+      "following": 0,
+      "created_at": "2022-07-09T09:17:02Z",
+      "type": "User",
+      "fetched_at": "2026-08-05T15:46:17.636Z"
     }
   }
 }

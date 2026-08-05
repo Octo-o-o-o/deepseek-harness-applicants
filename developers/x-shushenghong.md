@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [seastart/aicoder-session-viewer](https://github.com/seastart/aicoder-session-viewer) | 8 | 2026-03-19 | 2026-06-25 | Rust | 疑似作者 | A unified desktop application for browsing session history / resume session/ export sessio |
+| [seastart/aicoder-session-viewer](https://github.com/seastart/aicoder-session-viewer) | 8 | 2026-03-19 | 2026-06-25 | Rust | 疑似作者 | A unified desktop application for browsing session history / resume session/ export session / new co |
 
 ## 备注
 

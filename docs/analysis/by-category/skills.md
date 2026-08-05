@@ -1,6 +1,6 @@
 # skills
 
-共 **105** 个不重复仓库。
+共 **120** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 8611 | HTML | @t20000622yy | 未知 | 高 | 2026-04-15 | 2026-08-03 |
 | [op7418/CodePilot](https://github.com/op7418/CodePilot) | 6325 | TypeScript | @kinpoe_ray | 非作者链接 | 高 | 2026-02-06 | 2026-08-02 |
 | [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 4557 | Rust | @kinpoe_ray | 组织仓库提交者 | 高 | 2026-02-17 | 2026-08-03 |
+| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 4395 | Python | @NeilYale82742 | 组织仓库提交者 | 高 | 2024-12-25 | 2026-08-05 |
 | [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) | 3469 | Rust | @JayTL00 | 未知 | 高 | 2026-03-02 | 2026-07-14 |
 | [jihe520/MathModelAgent](https://github.com/jihe520/MathModelAgent) | 3126 | Python | @EqbymCi | 未知 | 高 | 2025-01-30 | 2026-07-20 |
 | [amplifthq/opentag](https://github.com/amplifthq/opentag) | 1378 | TypeScript | @kangkona | 组织仓库 | 高 | 2026-06-24 | 2026-08-04 |
@@ -50,6 +51,7 @@
 | [Zane456/PCB-Agent-Teams](https://github.com/Zane456/PCB-Agent-Teams) | 27 | Python | @ZaneZaneZzZZ | 疑似作者 | 高 | 2026-06-27 | 2026-07-27 |
 | [cosmtrek/jeju](https://github.com/cosmtrek/jeju) | 26 | Go | @cosmtrek | 未知 | 高 | 2026-05-26 | 2026-07-31 |
 | [liyafly/epub-handbook](https://github.com/liyafly/epub-handbook) | 22 | Python | @Liyafly_ | 疑似作者 | 高 | 2026-05-18 | 2026-07-26 |
+| [beelovelife/spice](https://github.com/beelovelife/spice) | 21 | Python | @bangbangta69293 | 未知 | 高 | 2026-06-28 | 2026-08-03 |
 | [alexwwang/aristotle](https://github.com/alexwwang/aristotle) | 17 | TypeScript | @G0tfr13dL31bn1z | 疑似作者 | 高 | 2026-04-04 | 2026-07-02 |
 | [Moeblack/AnimaImagineSkill](https://github.com/Moeblack/AnimaImagineSkill) | 17 | Python | @Moebl4ck | 疑似作者 | 高 | 2026-04-16 | 2026-05-15 |
 | [xiaopu-ai/web-clone-prompt](https://github.com/xiaopu-ai/web-clone-prompt) | 16 | TypeScript | @Lollipop_top_ai | 疑似作者 | 高 | 2026-07-02 | 2026-07-02 |
@@ -62,6 +64,7 @@
 | [btspoony/mstar-harness](https://github.com/btspoony/mstar-harness) | 10 | TypeScript | @btspoony | 疑似作者 | 高 | 2026-03-06 | 2026-07-28 |
 | [LiKPO4/kimix](https://github.com/LiKPO4/kimix) | 10 | TypeScript | @lgg421542639434 | 未知 | 高 | 2026-05-08 | 2026-08-02 |
 | [nullskymc/Aurevoy](https://github.com/nullskymc/Aurevoy) | 9 | TypeScript | @skymc123 | 疑似作者 | 高 | 2026-06-07 | 2026-07-31 |
+| [MengShengbo/TurboFlux](https://github.com/MengShengbo/TurboFlux) | 7 | TypeScript | @BingHeZaiX | 未知 | 高 | 2026-06-17 | 2026-08-03 |
 | [koaks-ai/koaks](https://github.com/koaks-ai/koaks) | 7 | Kotlin | @gmjneko | 组织仓库 | 高 | 2025-07-15 | 2026-07-30 |
 | [deku0818/Lumi](https://github.com/deku0818/Lumi) | 6 | Python | @0818yohaaaa | 疑似作者 | 高 | 2026-02-28 | 2026-07-31 |
 | [mooqii/OpenPanels](https://github.com/mooqii/OpenPanels) | 6 | Rust | @mooqii | 疑似作者 | 高 | 2026-07-06 | 2026-07-31 |
@@ -79,6 +82,7 @@
 | [xi-studio/Genesis_ds](https://github.com/xi-studio/Genesis_ds) | 4 | Python | @Jacki5h | 疑似作者 | 高 | 2026-05-29 | 2026-07-10 |
 | [arishana1969/linger-skill](https://github.com/arishana1969/linger-skill) | 3 | TypeScript | @ARI_SHANA | 未知 | 高 | 2026-07-13 | 2026-07-14 |
 | [FriendsHL/skillforge](https://github.com/FriendsHL/skillforge) | 3 | Java | @Huanglin5106 | 疑似作者 | 高 | 2026-04-02 | 2026-08-03 |
+| [leo-liushuhong/qalore](https://github.com/leo-liushuhong/qalore) | 3 | Python | @IronEggLeo | 未知 | 高 | 2026-04-20 | 2026-07-23 |
 | [kakahu2015/linux-ops](https://github.com/kakahu2015/linux-ops) | 3 | Shell | @keytrans2025 | 疑似作者 | 高 | 2026-03-25 | 2026-07-16 |
 | [yandu-app/skills-fs](https://github.com/yandu-app/skills-fs) | 3 | Go | @sonnnnnnnnnnnna | 疑似作者 | 高 | 2026-05-13 | 2026-07-25 |
 | [linxuhao/SkillFlow](https://github.com/linxuhao/SkillFlow) | 3 | Python | @xhlink | 未知 | 高 | 2026-05-21 | 2026-07-29 |
@@ -87,11 +91,14 @@
 | [linxuhao/AItelier](https://github.com/linxuhao/AItelier) | 2 | Python | @xhlink | 未知 | 高 | 2026-04-04 | 2026-07-29 |
 | [mchenziyi/agent-builder-skill](https://github.com/mchenziyi/agent-builder-skill) | 1 | — | @ChenY99251 | 疑似作者 | 高 | 2026-06-26 | 2026-06-26 |
 | [DrDexter6000/talking-cli](https://github.com/DrDexter6000/talking-cli) | 1 | TypeScript | @DexterDr1999 | 疑似作者 | 高 | 2026-04-18 | 2026-05-03 |
+| [koriafarnworthlc635-dotcom/patent-disclosure-decomposer](https://github.com/koriafarnworthlc635-dotcom/patent-disclosure-decomposer) | 1 | — | @FarrerErieo9vh | 未知 | 高 | 2026-08-04 | 2026-08-04 |
 | [FoxRick/Collie](https://github.com/FoxRick/Collie) | 1 | Python | @FoxRick01 | 疑似作者 | 高 | 2026-08-01 | 2026-08-03 |
 | [gordonlu/zhongshu](https://github.com/gordonlu/zhongshu) | 1 | Rust | @gordonl75165499 | 疑似作者 | 高 | 2026-06-09 | 2026-07-27 |
+| [wangkang1019/kk-agent](https://github.com/wangkang1019/kk-agent) | 1 | TypeScript | @kanggelaiyela | 疑似作者 | 高 | 2026-06-18 | 2026-06-18 |
 | [Jindequan/AIBrain](https://github.com/Jindequan/AIBrain) | 1 | Elixir | @Liu__Zan | 疑似作者 | 高 | 2026-06-01 | 2026-06-01 |
 | [lxb12123/agent-plugin-kit](https://github.com/lxb12123/agent-plugin-kit) | 1 | JavaScript | @lxb12123 | 未知 | 高 | 2026-06-19 | 2026-06-24 |
 | [sherlockGH-coder/DCode](https://github.com/sherlockGH-coder/DCode) | 1 | TypeScript | @MingTian685474 | 疑似作者 | 高 | 2026-07-20 | 2026-08-01 |
+| [senweiliang/DeepDive](https://github.com/senweiliang/DeepDive) | 1 | Rust | @mrbone_11 | 未知 | 高 | 2026-05-06 | 2026-08-03 |
 | [Roarpeng/GraphFlow](https://github.com/Roarpeng/GraphFlow) | 1 | TypeScript | @PengRoar | 疑似作者 | 高 | 2026-05-27 | 2026-08-03 |
 | [YuYingRay/LaoYu-Professional-Screenwriter](https://github.com/YuYingRay/LaoYu-Professional-Screenwriter) | 1 | Python | @RayYuying | 未知 | 高 | 2026-07-11 | 2026-07-11 |
 | [qq1018408006/Hermes_Memos](https://github.com/qq1018408006/Hermes_Memos) | 1 | Python | @rigoushaonv | 疑似作者 | 高 | 2026-07-15 | 2026-07-27 |
@@ -100,12 +107,20 @@
 | [wxt2rr/Anima](https://github.com/wxt2rr/Anima) | 1 | Python | @wangxt0223 | 疑似作者 | 高 | 2026-01-22 | 2026-04-23 |
 | [zhuangbiaowei/smart_bot](https://github.com/zhuangbiaowei/smart_bot) | 1 | C | @zhuangbiaowei | 未知 | 高 | 2026-02-04 | 2026-02-24 |
 | [2045max/octclaw](https://github.com/2045max/octclaw) | 0 | Shell | @2045max | 疑似作者 | 高 | 2026-03-12 | 2026-04-01 |
+| [aaravarr/animapower](https://github.com/aaravarr/animapower) | 0 | Python | @aaravarr | 疑似作者 | 高 | 2026-06-02 | 2026-06-30 |
+| [brigealong/skills](https://github.com/brigealong/skills) | 0 | Python | @Bowie_Fengg | 疑似作者 | 高 | 2026-07-02 | 2026-07-31 |
 | [yuanc3816-wq/deepseek-vision](https://github.com/yuanc3816-wq/deepseek-vision) | 0 | JavaScript | @ChenY85816 | 疑似作者 | 高 | 2026-06-20 | 2026-06-20 |
 | [pakco77/mishu.skill](https://github.com/pakco77/mishu.skill) | 0 | Python | @CPakco33362 | 未知 | 高 | 2026-07-06 | 2026-07-31 |
 | [wangwu-30/AOS](https://github.com/wangwu-30/AOS) | 0 | Python | @henton64946609 | 未知 | 高 | 2026-03-12 | 2026-03-14 |
 | [WY-74/Walnut](https://github.com/WY-74/Walnut) | 0 | Python | @hFeZ5uhIY7Rmnar | 疑似作者 | 高 | 2026-05-20 | 2026-08-02 |
+| [HIMISGOOD/embodied-operation](https://github.com/HIMISGOOD/embodied-operation) | 0 | Swift | @Himi_LL | 未知 | 高 | 2026-07-24 | 2026-08-03 |
 | [XiaoWeiKIN/RepoFoundryAI](https://github.com/XiaoWeiKIN/RepoFoundryAI) | 0 | Python | @hisoks_a | 疑似作者 | 高 | 2026-07-28 | 2026-08-02 |
+| [Jacky-li-li-li/Look](https://github.com/Jacky-li-li-li/Look) | 0 | TypeScript | @Jackyli05 | 未知 | 高 | 2026-06-03 | 2026-08-03 |
 | [kangqiang1996-bot/picture-book-generator](https://github.com/kangqiang1996-bot/picture-book-generator) | 0 | — | @kenliiiiii | 非作者链接 | 高 | 2026-08-01 | 2026-08-01 |
 | [lawRossi/Broca](https://github.com/lawRossi/Broca) | 0 | Python | @lawluoxi | 疑似作者 | 高 | 2026-01-23 | 2026-08-01 |
+| [ErickPang/KairoPilot](https://github.com/ErickPang/KairoPilot) | 0 | TypeScript | @moxiangyijing | 未知 | 高 | 2026-03-16 | 2026-05-29 |
 | [mrkoi-is/koi_blueprint_python](https://github.com/mrkoi-is/koi_blueprint_python) | 0 | Python | @mrkoi_is | 疑似作者 | 高 | 2026-03-21 | 2026-06-07 |
+| [pjq/yodaai](https://github.com/pjq/yodaai) | 0 | Swift | @pengjianqing | 未知 | 高 | 2026-01-06 | 2026-07-27 |
+| [RedHuang-0622/seelex](https://github.com/RedHuang-0622/seelex) | 0 | Go | @Red1933432 | 疑似作者 | 高 | 2026-07-12 | 2026-08-04 |
 | [xiaoshuangLi/aibo](https://github.com/xiaoshuangLi/aibo) | 0 | TypeScript | @Xiaoshuang1993 | 疑似作者 | 高 | 2026-02-11 | 2026-07-17 |
+| [xiongdi/Claude-Code-Game-Studios](https://github.com/xiongdi/Claude-Code-Game-Studios) | 0 | Shell | @xifan_uno | Fork | 高 | 2026-04-26 | 2026-08-04 |

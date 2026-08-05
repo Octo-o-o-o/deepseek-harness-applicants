@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [CisaSettle/bluffking](https://github.com/CisaSettle/bluffking) | 0 | 2026-07-01 | 2026-08-01 | Rust | 疑似作者 | BluffKing --- open-source poker engine, Mental Poker verifiable dealing, and a free postfl |
+| [CisaSettle/bluffking](https://github.com/CisaSettle/bluffking) | 0 | 2026-07-01 | 2026-08-01 | Rust | 疑似作者 | BluffKing — open-source poker engine, Mental Poker verifiable dealing, and a free postflop CFR solve |
 
 ## 备注
 

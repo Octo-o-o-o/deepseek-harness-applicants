@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [levi-qiao/octopus-skill](https://github.com/levi-qiao/octopus-skill) | 42 | 2026-07-19 | 2026-08-02 | Shell | 疑似作者 | Long-horizon agent skill for Claude Code / Cursor / Codex / Grok --- multi-task ledger loo |
+| [levi-qiao/octopus-skill](https://github.com/levi-qiao/octopus-skill) | 42 | 2026-07-19 | 2026-08-02 | Shell | 疑似作者 | Long-horizon agent skill for Claude Code / Cursor / Codex / Grok — multi-task ledger loop (related o |
 
 ## 备注
 

@@ -16,8 +16,8 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [bex-co/beancount-io](https://github.com/bex-co/beancount-io) | 221 | 2020-10-02 | 2026-08-03 | TypeScript | 疑似作者 | 💰 Double-entry bookkeeping made easy --- plain-text accounting for humans and AI agents |
-| [bex-co/bex](https://github.com/bex-co/bex) | 414 | 2024-04-30 | 2026-08-03 | Go | 疑似作者 | The open-source Render alternative --- AI-native. Git push → build → deploy on your ow |
+| [bex-co/beancount-io](https://github.com/bex-co/beancount-io) | 221 | 2020-10-02 | 2026-08-03 | TypeScript | 疑似作者 | 💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS |
+| [bex-co/bex](https://github.com/bex-co/bex) | 414 | 2024-04-30 | 2026-08-03 | Go | 疑似作者 | The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure |
 
 ## 备注
 

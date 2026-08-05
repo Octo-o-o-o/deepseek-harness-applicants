@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [abcwyc/pi-agent-desktop](https://github.com/abcwyc/pi-agent-desktop) | 14 | 2026-07-22 | 2026-07-31 | TypeScript | 疑似作者 | Pi --- A cross-platform AI coding agent, bringing the Claude Code experience to your deskt |
+| [abcwyc/pi-agent-desktop](https://github.com/abcwyc/pi-agent-desktop) | 14 | 2026-07-22 | 2026-07-31 | TypeScript | 疑似作者 | Pi — A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No envir |
 
 ## 备注
 

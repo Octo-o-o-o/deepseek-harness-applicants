@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [TonyWang-hub/mcp-cn-commerce](https://github.com/TonyWang-hub/mcp-cn-commerce) | 18 | 2026-06-08 | 2026-07-27 | Python | 未知 | Chinese e-commerce MCP servers --- let AI agents read merchant business data (Ocean Engine |
+| [TonyWang-hub/mcp-cn-commerce](https://github.com/TonyWang-hub/mcp-cn-commerce) | 18 | 2026-06-08 | 2026-07-27 | Python | 未知 | Chinese e-commerce MCP servers — let AI agents read merchant business data (Ocean Engine, Douyin Sho |
 
 ## 备注
 

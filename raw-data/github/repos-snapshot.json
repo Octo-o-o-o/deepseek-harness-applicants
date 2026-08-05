@@ -1,12 +1,12 @@
 {
-  "captured_at": "2026-08-04T15:36:00.144Z",
+  "captured_at": "2026-08-05T15:45:48.995Z",
   "source": "GitHub REST API via gh cli",
-  "total_requested": 863,
+  "total_requested": 880,
   "stats": {
-    "ok": 850,
-    "not_found": 11,
+    "ok": 865,
+    "not_found": 13,
     "error": 0,
-    "deep_enriched_ok": 850
+    "deep_enriched_ok": 865
   },
   "repos": {
     "0fuk/openaccp": {
@@ -1430,6 +1430,65 @@
       "fetched_at": "2026-08-04T15:36:00.144Z",
       "deep_enriched_at": "2026-08-04T15:39:42.739Z"
     },
+    "ax1202/pi-feishu-lark": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-05-25T15:25:40Z",
+      "default_branch": "main",
+      "description": "飞书/lark 超快速机器人连接至pi agent 扩展！随时随地远程与 pi agent 对话。",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 10,
+      "full_name": "AX1202/pi-feishu-lark",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": null,
+      "html_url": "https://github.com/AX1202/pi-feishu-lark",
+      "is_template": false,
+      "language": "TypeScript",
+      "license": null,
+      "network_count": 10,
+      "open_issues_count": 5,
+      "owner_login": "AX1202",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-08-04T08:18:46Z",
+      "size": 106,
+      "source": null,
+      "stargazers_count": 19,
+      "subscribers_count": 0,
+      "topics": [],
+      "updated_at": "2026-08-05T13:30:48Z",
+      "visibility": "public",
+      "watchers_count": 19,
+      "languages_top": [
+        {
+          "language": "TypeScript",
+          "bytes": 157920,
+          "pct": 96.3
+        },
+        {
+          "language": "JavaScript",
+          "bytes": 6026,
+          "pct": 3.7
+        }
+      ],
+      "languages_total_bytes": 163946,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 11619,
+        "excerpt": "# pi-feishu-lark\n\n目前功能最强，最易用的 Pi 连接 飞书/Lark 的扩展包！！\n\n<p align=\"center\">\n  <a href=\"#zh\">中文</a> · <a href=\"#en\">English</a>\n</p>\n\n<a id=\"zh\"></a>\n\n## 中文\n\nPi Agent飞书交流反馈群：<https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=57dvecbb-95d3-4d01-b689-6ebc3d17c867>\n\n扩展有什么问题可以加群反馈。\n\n## 我的媒体平台 关注我第一时间了解最新AI工具\n\n全平台账号名称：AX阿煊\n\nB站：<https://space.bilibili.com/4489397>\n\n小红书号：269094344\n\n抖音号：191531443\n\n## 主要能力\n\n- 通过扫码快速创建飞书/Lark 机器人，减少手动配置\n- 支持私聊、群聊、群话题分别维护独立的 Pi 会话\n- 支持群聊策略：\n  - `open`：群里和话题里可直接回复，不需要 @，还需手动在飞书开发者后台开启机器人“**获取群组中所有消息”的权限**\n  - `mention`：只有 `@` 机器人时才回复\n- 支持图片、代码文件、文本文件等附件发送\n- 支持飞书内切换对话模型\n- 支持显示实时 Pi 任务执行状态\n- 支持渲染显示 Markdown 格式内容\n- Pi agent 关闭后，仍有后台常驻服务可以对话，pi agent无需前台运行。\n\n<br />\n\n***\n\n## 快速开始\n\n### 1. 安装\n\n```bash\npi install npm:pi-feishu-lark\n```\n\n也可以从 Git 安装：\n\n```bash\npi install git:github.com/AX1202/pi-feishu-lark\n```\n\n### 2. 初始化配置\n\n在 Pi 里运行：\n\n```bash\n/feishu setup\n```\n\n推荐选择“扫码自动创建飞书助手”，按提示扫描终端里的二维码即可。\n\n如果你已经有现成的飞书/Lark 应用，也可以选择手动填写 App ID 和 App Secret。\n\n### 3. 启动桥接\n\n```bash\n/feishu start\n```\n\n如果开启了自动启动，Pi 会话启动时会自动连上飞书/Lark。\n\n\n# Windows 上运行 Pi Agent 飞书插件配置方法\n\n## 解决方法\n\n### 1. 先安装 Git for Windows\n\n安装后一般会有这个文件：\n\n```text\nC:\\Program Files\\Git\\bin\\bash.exe\n```\n\n这个就是 Windows 上给 Pi 使用的 Bash 环境。\n\n---\n\n### 2. 配置 Pi 的 settings.json\n\n打开：\n\n```text\nC:\\Users\\你的用户名\\.pi\\agent\\settings.json\n```\n\n在大括号里加这一行：\n\n```json\n\"shellPath\": \"C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe\"\n```\n\n注意：如果你原来文件里还有其他配置，不要删掉，只加这一行即可。\n\n这个配置主要是告诉 **Pi 主程序** 使用哪个 Bash。\n\n---\n\n### 3. 把 Git Bash 加到 Windows PATH\n\n有些插件会直接调用：\n\n```text\nbash\n```\n\n它不一定读取 Pi 的 `shellPath` 配置，所以还需要把 Git Bash 加到系统 PATH。\n\n在 PowerShell 里执行：\n\n```powershell\n[Environment]::SetEnvironmentVariable(\n  \"Path\",\n  [Environment]::GetEnvironmentVariable(\"Path\", \"User\") + \";C:\\Program Files\\Git\\bin\",\n  \"User\"\n)\n```\n\n---\n\n### 4. 重启 PowerShell\n\n执行完上面的命令后，要关闭 PowerShell，再重新打开。\n\n然后验证：\n\n```powershell\nwhere.exe bash\n```\n\n如果输出：\n\n```text\nC:\\Program Files\\Git\\bin\\bash.exe\n```\n\n说明修复成功。\n\n---\n\n### 5. 再运行 Pi\n\n```powershell\npi\n```\n\n---\n\n## 总结\n\n最稳的配置是两个都做：\n…"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
+    },
     "allenreder/demiurge-agent": {
       "status": "ok",
       "allow_forking": true,
@@ -2383,6 +2442,120 @@
       "fetched_at": "2026-08-03T05:16:43.838Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     },
+    "astrbotdevs/astrbot": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2022-12-08T13:27:46Z",
+      "default_branch": "master",
+      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 2765,
+      "full_name": "AstrBotDevs/AstrBot",
+      "has_discussions": true,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": "https://astrbot.app",
+      "html_url": "https://github.com/AstrBotDevs/AstrBot",
+      "is_template": false,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "network_count": 2765,
+      "open_issues_count": 1359,
+      "owner_login": "AstrBotDevs",
+      "owner_type": "Organization",
+      "parent": null,
+      "pushed_at": "2026-08-05T03:20:04Z",
+      "size": 69652,
+      "source": null,
+      "stargazers_count": 38642,
+      "subscribers_count": 81,
+      "topics": [
+        "agent",
+        "ai",
+        "astrbot",
+        "chatbot",
+        "chatgpt",
+        "discord",
+        "docker",
+        "gemini",
+        "gpt",
+        "llama",
+        "llm",
+        "mcp",
+        "openai",
+        "python",
+        "qq",
+        "qqbot",
+        "telegram"
+      ],
+      "updated_at": "2026-08-05T15:31:45Z",
+      "visibility": "public",
+      "watchers_count": 38642,
+      "languages_top": [
+        {
+          "language": "Python",
+          "bytes": 6962842,
+          "pct": 70.8
+        },
+        {
+          "language": "Vue",
+          "bytes": 2091510,
+          "pct": 21.3
+        },
+        {
+          "language": "TypeScript",
+          "bytes": 526601,
+          "pct": 5.4
+        },
+        {
+          "language": "JavaScript",
+          "bytes": 168051,
+          "pct": 1.7
+        },
+        {
+          "language": "HTML",
+          "bytes": 27618,
+          "pct": 0.3
+        },
+        {
+          "language": "CSS",
+          "bytes": 26144,
+          "pct": 0.3
+        },
+        {
+          "language": "SCSS",
+          "bytes": 18783,
+          "pct": 0.2
+        },
+        {
+          "language": "Shell",
+          "bytes": 15779,
+          "pct": 0.2
+        }
+      ],
+      "languages_total_bytes": 9839950,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 14301,
+        "excerpt": "![AstrBot-Logo-Simplified](https://github.com/user-attachments/assets/36fb04e4-cc75-4454-bd8b-049d11aa86f9)\n\n\n<div align=\"center\">\n\n<a href=\"https://github.com/AstrBotDevs/AstrBot/blob/master/README_zh.md\">简体中文</a> ｜\n<a href=\"https://github.com/AstrBotDevs/AstrBot/blob/master/README_zh-TW.md\">繁體中文</a> ｜\n<a href=\"https://github.com/AstrBotDevs/AstrBot/blob/master/README_ja.md\">日本語</a> ｜\n<a href=\"https://github.com/AstrBotDevs/AstrBot/blob/master/README_fr.md\">Français</a> ｜\n<a href=\"https://github.com/AstrBotDevs/AstrBot/blob/master/README_es.md\">Español</a> ｜\n<a href=\"https://github.com/AstrBotDevs/AstrBot/blob/master/README_ru.md\">Русский</a> \n\n<br>\n\n<div>\n<a href=\"https://trendshift.io/repositories/21369\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/21369\" alt=\"AstrBotDevs%2FAstrBot | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://hellogithub.com/repository/AstrBotDevs/AstrBot\" target=\"_blank\"><img src=\"https://api.hellogithub.com/v1/widgets/recommend.svg?rid=d127d50cd5e54c5382328acc3bb25483&claim_uid=ZO9by7qCXgSd6Lp&t=2\" alt=\"Featured｜HelloGitHub\" style=\"width: 250px; height: 54px;\" width=\"250\" height=\"54\" /></a>\n</div>\n\n<br>\n\n<div>\n<img src=\"https://img.shields.io/github/v/release/AstrBotDevs/AstrBot?color=76bad9\" href=\"https://github.com/AstrBotDevs/AstrBot/releases/latest\">\n<img src=\"https://img.shields.io/badge/python-3.12+-blue.svg\" alt=\"python\">\n<img src=\"https://deepwiki.com/badge.svg\" href=\"https://deepwiki.com/AstrBotDevs/AstrBot\">\n<a href=\"https://zread.ai/AstrBotDevs/AstrBot\" target=\"_blank\"><img src=\"https://img.shields.io/badge/Ask_Zread-_.svg?style=flat&color=00b0aa&labelColor=000000&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTQuOTYxNTYgMS42MDAxSDIuMjQxNTZDMS44ODgxIDEuNjAwMSAxLjYwMTU2IDEuODg2NjQgMS42MDE1NiAyLjI0MDFWNC45NjAxQzEuNjAxNTYgNS4zM\n…"
+      },
+      "latest_release": {
+        "draft": false,
+        "html_url": "https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.27.2",
+        "name": "v4.27.2",
+        "prerelease": false,
+        "published_at": "2026-08-05T03:22:07Z",
+        "tag_name": "v4.27.2"
+      },
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
+    },
     "atmeplz/easymc-server-agent": {
       "status": "ok",
       "allow_forking": true,
@@ -3082,6 +3255,92 @@
       "latest_release": null,
       "fetched_at": "2026-08-03T03:52:04.546Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
+    },
+    "bronc-x/lotus": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-04-14T09:55:53Z",
+      "default_branch": "main",
+      "description": "Write your AI agent rules once, deploy to every IDE. Global protocol for Claude Code, Cursor, Windsurf, Antigravity, Codex & more.",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 1,
+      "full_name": "Bronc-X/Lotus",
+      "has_discussions": true,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": "",
+      "html_url": "https://github.com/Bronc-X/Lotus",
+      "is_template": false,
+      "language": "Shell",
+      "license": null,
+      "network_count": 1,
+      "open_issues_count": 0,
+      "owner_login": "Bronc-X",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-08-05T14:31:48Z",
+      "size": 28961,
+      "source": null,
+      "stargazers_count": 23,
+      "subscribers_count": 1,
+      "topics": [],
+      "updated_at": "2026-07-30T15:53:57Z",
+      "visibility": "public",
+      "watchers_count": 23,
+      "languages_top": [
+        {
+          "language": "Shell",
+          "bytes": 91796,
+          "pct": 30.1
+        },
+        {
+          "language": "Python",
+          "bytes": 66299,
+          "pct": 21.7
+        },
+        {
+          "language": "JavaScript",
+          "bytes": 64890,
+          "pct": 21.3
+        },
+        {
+          "language": "PowerShell",
+          "bytes": 47082,
+          "pct": 15.4
+        },
+        {
+          "language": "HTML",
+          "bytes": 18275,
+          "pct": 6
+        },
+        {
+          "language": "Swift",
+          "bytes": 16821,
+          "pct": 5.5
+        }
+      ],
+      "languages_total_bytes": 305163,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 16262,
+        "excerpt": "# Lotus\n\n## 让 AI 自己安装\n\n如果你不想亲自碰命令行，把这段交给 AI 编码助手：\n\n```text\n请在本机安装最新版 Lotus，并验证全局规则、顶层 skills 和 Lotus 插件组合已经对当前宿主生效。\n\n1. 记录当前目录的绝对路径。\n2. 将 https://github.com/Bronc-X/Lotus.git 克隆到一个长期保存目录。\n3. 判断当前操作系统。\n4. 运行全局安装：\n   - Windows PowerShell: install.ps1 -Global -Force\n   - macOS/Linux: bash install.sh --global --yes\n5. 验证全局规则和 skills 已写入：\n   - Codex: ~/.codex/AGENTS.md 和 ~/.codex/skills\n   - Claude Code: ~/.claude/CLAUDE.md 和 ~/.claude/skills\n6. 确认 Lotus 自带 skills 和默认 gstack 顶层 skills 存在，并确认 Lotus 隐藏清单中的 13 个低频 skills 不在顶层菜单。\n7. 如果当前宿主是 Codex，添加仓库根目录为 Lotus marketplace，并安装需要的插件：\n   - lotus-daloopa@lotus\n   - build-ios-apps@lotus（仅在需要 iOS 工作流时安装）\n8. 验证 Daloopa 只出现一个顶层入口 `daloopa`，其内部仍能路由九个金融分析工作流。\n9. 告诉我是否需要重启宿主或开启新会话。\n10. 如果失败，给出失败命令、错误原文、已写入的 fallback/bootstrap 入口和下一步修复建议。\n```\n\nLotus 是一套给 AI 编码助手安装规矩、技能和一点良心的全局工程协议。它不会让模型突然变成圣人，但会让它在动手前先说清目标，在 debug 时先找根因，在交付时拿证据说话。若一个 agent 声称“我大概懂了”，Lotus 会递给它一张契约，让它把“大概”兑换成可验证结果。\n\n它做三件事：\n\n1. 把 Lotus 全局规则写入 Claude Code 与 Codex 的全局规则文件。\n2. 安装 Lotus 自带 skills。\n3. 从官方 [garrytan/gstack](https://github.com/garrytan/gstack) 安装并同步默认顶层 gstack skills。\n\nLotus 仓库不内置 gstack 快照。凡是 gstack 能力，官方上游 `garrytan/gstack` 是唯一真源。Lotus 的工作是把这些能力安顿好，让它们在你每个新项目里都像准时的账房先生一样出现。\n\n## 为什么存在\n\nAI 编码最常见的坏习惯并不神秘：\n\n- 它会替你做沉默假设。\n- 它会把 50 行能解决的问题修成一座小城。\n- 它会顺手改旁边的代码，还说这是“改进”。\n- 它会说“修好了”，但不给复现、证据和回归验证。\n\nLotus 的口号很朴素：少猜，少改，少装腔；多定位，多契约，多验证。\n\n## Lotus 工作协议\n\nLotus 的全局规则真源在 [core/AGENTS.md](core/AGENTS.md)。全局安装会把它写入：\n\n| 宿主 | 全局安装命令 | Lotus 写入位置 | 说明 |\n|---|---|---|---|\n| Claude Code | `install.ps1 -Global` / `install.sh --global` | `~/.claude/CLAUDE.md`、`~/.claude/skills` | 受托管 |\n| Codex CLI / Codex App | `install.ps1 -Global` / `install.sh --global` | `~/.codex/AGENTS.md`、`~/.codex/skills` | 受托管 |\n\n其他宿主不由 Lotus 安装器自动写入全局路径。如果该宿主支持手动全局规则，请直接导入 [core/AGENTS.md](core/AGENTS.md)。\n\n### 四条护栏\n\n1. 先想清楚，再写代码：先确认目标、边界、关键假设和成功标准。\n2. 简单优先：只实现当前问题需要的最小方案，不提前抽象。\n3. 手术式修改：只改与目标直接相关的文件、函数和行。\n4. 目标驱动闭环：把任务变成可验证目标和明确契约，再实现并验证。\n\n### Debug 规则\n\nDebug 不许从“我猜这里坏了”开始。它从症状开始，一层层拆：\n\n1. 沿入口、调用链、数据形状、状态变\n…"
+      },
+      "latest_release": {
+        "draft": false,
+        "html_url": "https://github.com/Bronc-X/Lotus/releases/tag/v1.1.7",
+        "name": "v1.1.7",
+        "prerelease": false,
+        "published_at": "2026-04-22T04:40:18Z",
+        "tag_name": "v1.1.7"
+      },
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
     },
     "cjackhwang/sunamai": {
       "status": "ok",
@@ -6828,6 +7087,80 @@
       },
       "fetched_at": "2026-08-03T03:52:04.546Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
+    },
+    "eileenes/pi-web": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-08-03T07:41:05Z",
+      "default_branch": "main",
+      "description": "Web UI for the pi coding agent",
+      "disabled": false,
+      "fork": true,
+      "forks_count": 0,
+      "full_name": "Eileenes/pi-web",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": false,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": "",
+      "html_url": "https://github.com/Eileenes/pi-web",
+      "is_template": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "network_count": 509,
+      "open_issues_count": 0,
+      "owner_login": "Eileenes",
+      "owner_type": "User",
+      "parent": "agegr/pi-web",
+      "pushed_at": "2026-08-04T15:32:17Z",
+      "size": 4217,
+      "source": "agegr/pi-web",
+      "stargazers_count": 0,
+      "subscribers_count": 0,
+      "topics": [],
+      "updated_at": "2026-08-04T15:35:54Z",
+      "visibility": "public",
+      "watchers_count": 0,
+      "languages_top": [
+        {
+          "language": "TypeScript",
+          "bytes": 1457226,
+          "pct": 86.6
+        },
+        {
+          "language": "JavaScript",
+          "bytes": 179599,
+          "pct": 10.7
+        },
+        {
+          "language": "CSS",
+          "bytes": 29194,
+          "pct": 1.7
+        },
+        {
+          "language": "Rust",
+          "bytes": 15766,
+          "pct": 0.9
+        },
+        {
+          "language": "HTML",
+          "bytes": 1778,
+          "pct": 0.1
+        }
+      ],
+      "languages_total_bytes": 1683563,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 13638,
+        "excerpt": "# Pi Web\n\n[中文文档](./README.zh-CN.md) | [日本語](./README.ja.md) | [Русский](./README.ru.md)\n\nLocal web UI for the [pi coding agent](https://github.com/badlogic/pi-mono). Pi Web reads your local pi session files and gives you a browser workspace for session browsing, real-time chat, model configuration, skill management, and project file preview.\n\n![Pi Web shows the same pi session with structured Markdown, tool calls, and project navigation beside the CLI](https://raw.githubusercontent.com/agegr/pi-web/main/docs/screenshot2.png)\n\nThe same pi session in CLI and Pi Web: structured tool calls, readable Markdown, session browsing, and cleaner results.\n\n## Quick Start\n\nPi Web requires Node.js 22.19.0 or newer. Check your version with `node --version`.\n\n**Run without installing:**\n\n```bash\nnpx @agegr/pi-web@latest\n```\n\n**Or install globally:**\n\n```bash\nnpm install -g @agegr/pi-web\npi-web\n```\n\nThen open [http://127.0.0.1:30141](http://127.0.0.1:30141). The CLI will try to open the browser automatically after the server is ready. Pi Web listens on `127.0.0.1` by default.\n\n**Options:**\n\n```bash\npi-web --port 8080              # custom port\npi-web --hostname 0.0.0.0       # expose on a trusted network\npi-web -p 8080 -H 0.0.0.0       # combine options\npi-web --no-open                # do not open the browser automatically\n\nPORT=8080 pi-web                # environment variable is also supported\nPI_WEB_HOSTNAME=0.0.0.0 pi-web  # explicit network exposure\nPI_WEB_ALLOWED_HOSTS=pi-web.internal pi-web  # allow an exact proxy/custom hostname\nPI_WEB_PASSWORD='a-long-random-password' pi-web  # require Basic Auth (username: pi)\nPI_WEB_NO_OPEN=1 pi-web         # useful when running as a background service\n```\n\nSet `PI_WEB_PASSWORD` to protect the web interface and every API endpoint with HTTP Basic Auth. The username is always `pi`. Leaving the variable unset or empty disables authentication.\n\nPi Web can invoke a high-privilege agent. Basic Auth does not encrypt the password in transit, so \n…"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
     },
     "elohia/pi-evolve": {
       "status": "ok",
@@ -16776,6 +17109,88 @@
       "fetched_at": "2026-08-03T05:16:43.838Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     },
+    "pleaseprompto/ductor": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-02-08T08:10:23Z",
+      "default_branch": "main",
+      "description": "Control Claude Code, Codex CLI and Gemini CLI from Telegram. Live streaming, persistent memory, cron jobs, webhooks, Docker sandboxing.",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 81,
+      "full_name": "PleasePrompto/ductor",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": "https://ductor.dev",
+      "html_url": "https://github.com/PleasePrompto/ductor",
+      "is_template": false,
+      "language": "Python",
+      "license": "MIT",
+      "network_count": 81,
+      "open_issues_count": 20,
+      "owner_login": "PleasePrompto",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-07-23T07:44:52Z",
+      "size": 18850,
+      "source": null,
+      "stargazers_count": 445,
+      "subscribers_count": 1,
+      "topics": [
+        "ai-assistant",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "docker",
+        "gemini",
+        "gemini-cli",
+        "python",
+        "telegram"
+      ],
+      "updated_at": "2026-08-04T10:41:47Z",
+      "visibility": "public",
+      "watchers_count": 445,
+      "languages_top": [
+        {
+          "language": "Python",
+          "bytes": 3777256,
+          "pct": 99.9
+        },
+        {
+          "language": "Shell",
+          "bytes": 1151,
+          "pct": 0
+        },
+        {
+          "language": "Just",
+          "bytes": 1124,
+          "pct": 0
+        }
+      ],
+      "languages_total_bytes": 3779531,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 24395,
+        "excerpt": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/PleasePrompto/ductor/main/ductor_bot/messenger/telegram/ductor_images/logo_text.png\" alt=\"ductor\" width=\"100%\" />\n</p>\n\n<p align=\"center\">\n  <strong>Claude Code, Codex CLI, Gemini CLI, Antigravity CLI, and Grok Build as your coding assistant — on Telegram, Matrix, and Slack.</strong><br>\n  Uses only official CLIs. Nothing spoofed, nothing proxied. Multi-transport, automation, and sub-agents in one runtime.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://pypi.org/project/ductor/\"><img src=\"https://img.shields.io/pypi/v/ductor?color=blue\" alt=\"PyPI\" /></a>\n  <a href=\"https://pypi.org/project/ductor/\"><img src=\"https://img.shields.io/pypi/pyversions/ductor?v=1\" alt=\"Python\" /></a>\n  <a href=\"https://github.com/PleasePrompto/ductor/blob/main/LICENSE\"><img src=\"https://img.shields.io/github/license/PleasePrompto/ductor\" alt=\"License\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#quick-start\">Quick start</a> &middot;\n  <a href=\"#how-chats-work\">How chats work</a> &middot;\n  <a href=\"#commands\">Commands</a> &middot;\n  <a href=\"docs/README.md\">Docs</a> &middot;\n  <a href=\"#contributing\">Contributing</a>\n</p>\n\n---\n\nIf you want to control Claude Code, Google's Gemini CLI, OpenAI's Codex CLI, Antigravity CLI, or xAI Grok Build via Telegram, Matrix, or Slack, build automations, or manage multiple agents easily — ductor is the right tool for you. The messaging layer is modular: Telegram, Matrix, and Slack ship today, and new transports plug into the same transport-agnostic core.\n\nductor runs on your machine and sends simple console commands as if you were typing them yourself, so you can use your active subscriptions (Claude Max, Google AI Ultra, etc.) directly. No API proxying, no SDK patching, no spoofed headers. Just the official CLIs, executed as subprocesses, with all state kept in plain JSON and Markdown under `~/.ductor/`.\n\n<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/PleasePrompto/ductor/main/\n…"
+      },
+      "latest_release": {
+        "draft": false,
+        "html_url": "https://github.com/PleasePrompto/ductor/releases/tag/v0.20.1",
+        "name": "ductor v0.20.1",
+        "prerelease": false,
+        "published_at": "2026-07-23T07:45:09Z",
+        "tag_name": "v0.20.1"
+      },
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
+    },
     "pretend-to/mio-chat-backend": {
       "status": "ok",
       "allow_forking": true,
@@ -18389,6 +18804,85 @@
       "fetched_at": "2026-08-03T05:16:43.838Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     },
+    "sakjijdidji55/termclerk": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-07-25T11:55:14Z",
+      "default_branch": "main",
+      "description": null,
+      "disabled": false,
+      "fork": false,
+      "forks_count": 0,
+      "full_name": "Sakjijdidji55/termclerk",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": null,
+      "html_url": "https://github.com/Sakjijdidji55/termclerk",
+      "is_template": false,
+      "language": "C++",
+      "license": "MulanPSL-2.0",
+      "network_count": 0,
+      "open_issues_count": 0,
+      "owner_login": "Sakjijdidji55",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-07-25T13:49:37Z",
+      "size": 19827,
+      "source": null,
+      "stargazers_count": 0,
+      "subscribers_count": 0,
+      "topics": [],
+      "updated_at": "2026-07-25T13:49:49Z",
+      "visibility": "public",
+      "watchers_count": 0,
+      "languages_top": [
+        {
+          "language": "C++",
+          "bytes": 505034,
+          "pct": 93.8
+        },
+        {
+          "language": "PowerShell",
+          "bytes": 22652,
+          "pct": 4.2
+        },
+        {
+          "language": "Inno Setup",
+          "bytes": 4644,
+          "pct": 0.9
+        },
+        {
+          "language": "CMake",
+          "bytes": 3721,
+          "pct": 0.7
+        },
+        {
+          "language": "Batchfile",
+          "bytes": 1728,
+          "pct": 0.3
+        },
+        {
+          "language": "Shell",
+          "bytes": 537,
+          "pct": 0.1
+        }
+      ],
+      "languages_total_bytes": 538316,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 1743,
+        "excerpt": "# TermClerk\n\n终端 Coding Agent（Cpp）。默认 DeepSeek（含 thinking），兼容 OpenAI API。\n\n```\n╭────────────╮\n│ > TermClerk │\n╰────────────╯\n```\n\n## 快速开始（Windows）\n\n### 分发安装包（推荐）\n\n本机打一次包：\n\n```bat\nscripts\\pack_installer.bat\n```\n\n产出（发给用户的就是这一个文件）：\n\n- `dist\\TermClerk-1.0.4-Setup.exe` — Inno 安装向导（可选加入 PATH、开始菜单、卸载）\n- `dist\\TermClerk-1.0.4-win64.zip` — 便携包（备用）\n\n用户双击 **Setup.exe** → 选目录 → 勾选「加入用户 PATH」与「桌面快捷方式」→ 新开终端运行 `termclerk`。\n\n桌面快捷方式使用 Logo 图标，点开后会打开终端（优先 Windows Terminal）并启动 TermClerk。运行中可用：\n\n```\n/cd                 查看当前工作区\n/cd D:\\my\\project   切换工作区根路径\n/workspace ~\\code   同上（~ = 用户主目录）\n```\n\n需已安装 [Inno Setup 6+](https://jrsoftware.org/isinfo.php)（`winget install JRSoftware.InnoSetup`）。脚本会自动从常见路径/注册表找 `ISCC.exe`。\n\n### 开发者本机构建\n\n```bat\nscripts\\build_install.bat\nset DEEPSEEK_API_KEY=sk-...\ncd your\\project\ntermclerk\n```\n\n或在 REPL 内 `/settings` 配置。\n\n## 命令\n\n见 `/help`：`/new` `/chats` `/goal` `/compact` `/stop` `/settings` `/delete` `/restore` …\n\n## 测评\n\n```bat\ntermclerk --eval \"写一个 hello.cpp 并编译运行\"\ntermclerk --eval-long \"实现一个小 HTTP server\"\n```\n\n评测题见 `eval/`。\n\n## 文档\n\n- [架构](docs/ARCHITECTURE.md)\n- [API](docs/API.md)\n- [Tools](docs/TOOLS.md)\n- [Memory](docs/MEMORY.md)\n- [Settings](docs/SETTINGS.md)\n- [Build](docs/BUILD.md)\n"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
+    },
     "sakura520222/sakura-ai-reviewer": {
       "status": "ok",
       "allow_forking": true,
@@ -19190,6 +19684,95 @@
       "error": "gh: Not Found (HTTP 404)\n",
       "fetched_at": "2026-08-03T04:19:08.933Z"
     },
+    "swallowjoe/pistachio": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-04-19T05:44:41Z",
+      "default_branch": "main",
+      "description": "Agent Framework",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 0,
+      "full_name": "SwallowJoe/Pistachio",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": false,
+      "homepage": "",
+      "html_url": "https://github.com/SwallowJoe/Pistachio",
+      "is_template": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "network_count": 0,
+      "open_issues_count": 0,
+      "owner_login": "SwallowJoe",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-07-24T07:57:37Z",
+      "size": 11081,
+      "source": null,
+      "stargazers_count": 0,
+      "subscribers_count": 0,
+      "topics": [],
+      "updated_at": "2026-07-24T07:56:38Z",
+      "visibility": "public",
+      "watchers_count": 0,
+      "languages_top": [
+        {
+          "language": "TypeScript",
+          "bytes": 4234974,
+          "pct": 97.6
+        },
+        {
+          "language": "Python",
+          "bytes": 38522,
+          "pct": 0.9
+        },
+        {
+          "language": "JavaScript",
+          "bytes": 31813,
+          "pct": 0.7
+        },
+        {
+          "language": "CSS",
+          "bytes": 14021,
+          "pct": 0.3
+        },
+        {
+          "language": "Shell",
+          "bytes": 7087,
+          "pct": 0.2
+        },
+        {
+          "language": "PowerShell",
+          "bytes": 5338,
+          "pct": 0.1
+        },
+        {
+          "language": "HTML",
+          "bytes": 4896,
+          "pct": 0.1
+        },
+        {
+          "language": "Batchfile",
+          "bytes": 1398,
+          "pct": 0
+        }
+      ],
+      "languages_total_bytes": 4338049,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 8238,
+        "excerpt": "# Pistachio\n\n**可扩展的 AI Agent 运行时框架** —— 用 TypeScript + Bun 实现核心引擎，提供从 LLM 路由、Prompt 组装、工具调用到多 Agent 编排的完整链路。默认以**个人助理**形态运行，通过本地 Web UI 交互。\n\n## 功能概览\n\n### 核心引擎\n\n| 能力 | 说明 |\n|------|------|\n| **Agent 运行时** | 完整的 agentic loop：规划 → 执行 → 审查 → 表述（Plan-React） |\n| **任务编排** | TaskDAG 有向无环图调度 + SubagentRuntime 并发执行 |\n| **多 Agent 协作** | CoTeam 多角色团队编排、Coordinator + Member 审查循环 |\n| **LLM 路由** | 多 Provider 配置，按 TaskKind 路由（planner/narrator/tool-exec 等） |\n| **工具系统** | 文件读写、Shell、Web 搜索/抓取、子 Agent 调用等内置工具 |\n| **Prompt 组装** | 11 步 Pipeline 组装、PromptBlock 优先级系统、Token 预算裁剪 |\n| **沙盒安全** | 4 层 Gate（Capability / Resource / FsNamespace / Network）权限管控 |\n| **插件架构** | manifest.json 声明式注册、拓扑排序加载、生命周期钩子、热重载 |\n\n### 扩展能力\n\n| 扩展 | 说明 |\n|------|------|\n| **记忆系统** | 双引擎可选：Markdown 长短期记忆 / 仿脑科学多层记忆（salience + 联想 + 巩固） |\n| **知识库** | Wiki 式主题组织、全文检索、从主动服务自动沉淀 |\n| **信息检索** | 关键词爬取 + 搜索引擎自动发现 + LLM 过滤 + 知识沉淀 |\n| **主动服务** | 后台自动采集、分析并推送相关信息给用户 |\n| **定时任务** | Agent 驱动的 cron 调度，支持定时自动执行 |\n| **技能运行时** | SKILL.md 格式的技能包：发现、安装、沙盒执行 |\n| **角色人设** | YAML/JSON 驱动的 Persona 与工具策略 |\n| **AI 圆桌** | 多 AI 参与者会议讨论，自定义 Persona 与 LLM Provider |\n| **RPG 引擎** | 脚本驱动的多 Agent RPG：叙事推理、社交推演 |\n| **飞书通道** | Feishu/Lark 消息通道适配，支持 Bot Webhook 收发 |\n\n### Web 客户端\n\n对话优先的本地 Web UI（`clients/webux/`）：\n\n- React 18 + Zustand + Tailwind CSS\n- 多主题（Dark / Light / High Contrast）\n- 中英双语 (zh-CN / en-US)\n- Sidebar 导航：对话、知识库、信息检索、圆桌、通知、设置\n- 实时 WebSocket 通信 + 断线重连\n\n## 快速开始\n\n### 前置要求\n\n- [Bun](https://bun.sh/) >= 1.3\n- 支持 Windows / macOS / Linux\n\n### 一键启动（推荐）\n\n```bash\n# Windows\nstart.bat\n\n# macOS / Linux\n./start.sh\n```\n\n脚本会自动安装依赖、启动引擎 + 前端开发服务器，并在浏览器中打开。\n\n### 手动启动\n\n**1. 安装依赖**\n\n```bash\nbun install\ncd clients/webux && bun install && cd ../..\n```\n\n**2. 开发模式（两个终端）**\n\n```bash\n# 终端 1 — 引擎（监听 127.0.0.1:17777）\nbun run dev\n\n# 终端 2 — 前端热更新（http://localhost:5174）\ncd clients/webux && bun run dev\n```\n\n**3. 生产模式**\n\n```bash\nbun run build   # 构建引擎 + Web 客户端\nbun run start   # 启动，自动打开浏览器\n```\n\n### 配置 LLM\n\n首次启动后在 Web UI 的 **AI Settings** 页面配置，或直接编辑 `~/.pistachio/config.\n…"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
+    },
     "swayingleaves/novanova-studio": {
       "status": "ok",
       "allow_forking": true,
@@ -19745,6 +20328,122 @@
       "latest_release": null,
       "fetched_at": "2026-08-03T03:52:04.546Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
+    },
+    "tencent/ai-infra-guard": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2024-12-25T06:39:30Z",
+      "default_branch": "main",
+      "description": "A full-stack AI Red Teaming platform securing AI ecosystems via OpenClaw Security Scan, Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 428,
+      "full_name": "Tencent/AI-Infra-Guard",
+      "has_discussions": true,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": true,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": "https://tencent.github.io/AI-Infra-Guard/",
+      "html_url": "https://github.com/Tencent/AI-Infra-Guard",
+      "is_template": false,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "network_count": 428,
+      "open_issues_count": 16,
+      "owner_login": "Tencent",
+      "owner_type": "Organization",
+      "parent": null,
+      "pushed_at": "2026-08-05T03:25:11Z",
+      "size": 161377,
+      "source": null,
+      "stargazers_count": 4395,
+      "subscribers_count": 36,
+      "topics": [
+        "agent",
+        "agent-security",
+        "ai-infra",
+        "ai-red-teaming",
+        "ai-security",
+        "llm",
+        "llm-evaluation",
+        "llm-jailbreak",
+        "llm-security",
+        "mcp-scan",
+        "openclaw-security",
+        "prompt-injection",
+        "prompt-security",
+        "scanner",
+        "security",
+        "security-tools",
+        "skill-scanner",
+        "skills-security",
+        "vulnerability"
+      ],
+      "updated_at": "2026-08-05T13:28:43Z",
+      "visibility": "public",
+      "watchers_count": 4395,
+      "languages_top": [
+        {
+          "language": "Python",
+          "bytes": 2993495,
+          "pct": 62.2
+        },
+        {
+          "language": "TypeScript",
+          "bytes": 1044439,
+          "pct": 21.7
+        },
+        {
+          "language": "Go",
+          "bytes": 734176,
+          "pct": 15.2
+        },
+        {
+          "language": "HTML",
+          "bytes": 19444,
+          "pct": 0.4
+        },
+        {
+          "language": "Shell",
+          "bytes": 10565,
+          "pct": 0.2
+        },
+        {
+          "language": "CSS",
+          "bytes": 6394,
+          "pct": 0.1
+        },
+        {
+          "language": "Dockerfile",
+          "bytes": 3955,
+          "pct": 0.1
+        },
+        {
+          "language": "JavaScript",
+          "bytes": 3221,
+          "pct": 0.1
+        }
+      ],
+      "languages_total_bytes": 4815689,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 34972,
+        "excerpt": "<p align=\"center\">\n    <h1 align=\"center\"><img vertical-align=\"middle\" width=\"400px\" src=\"img/logo-full-new.png\" alt=\"A.I.G\"/></h1>\n</p>\n<p align=\"center\">\n  <a href=\"https://tencent.github.io/AI-Infra-Guard/\">📖 Documentation</a> &nbsp;|&nbsp;\n  🌐 <a href=\"./readme/README_ZH.md\">🇨🇳 中文</a> · <a href=\"./readme/README_JA.md\">🇯🇵 日本語</a> · <a href=\"./readme/README_ES.md\">🇪🇸 Español</a> · <a href=\"./readme/README_DE.md\">🇩🇪 Deutsch</a> · <a href=\"./readme/README_FR.md\">🇫🇷 Français</a> · <a href=\"./readme/README_KR.md\">🇰🇷 한국어</a> · <a href=\"./readme/README_PT.md\">🇧🇷 Português</a> · <a href=\"./readme/README_RU.md\">🇷🇺 Русский</a>\n</p>\n<p align=\"center\">\n    <a href=\"https://github.com/tencent/AI-Infra-Guard/stargazers\">\n      <img src=\"https://img.shields.io/github/stars/tencent/AI-Infra-Guard?style=social\" alt=\"GitHub stars\">\n    </a>\n    <a href=\"https://github.com/Tencent/AI-Infra-Guard\">\n        <img alt=\"GitHub downloads\" src=\"https://img.shields.io/github/downloads/Tencent/AI-Infra-Guard/total\">\n    </a>\n    <a href=\"https://github.com/Tencent/AI-Infra-Guard\">\n        <img alt=\"docker pulls\" src=\"https://img.shields.io/docker/pulls/zhuquelab/aig-server.svg?color=gold\">\n    </a>\n    <a href=\"https://github.com/Tencent/AI-Infra-Guard\">\n        <img alt=\"Release\" src=\"https://img.shields.io/github/v/release/Tencent/AI-Infra-Guard?color=green\">\n    </a>\n    <a href=\"https://deepwiki.com/Tencent/AI-Infra-Guard\">\n       <img src=\"https://deepwiki.com/badge.svg\" alt=\"Ask DeepWiki\">\n    </a>\n</p>\n<p align=\"center\">\n    <a href=\"https://clawhub.ai/aigsec/edgeone-clawscan\" target=\"_blank\">\n       <img src=\"https://img.shields.io/badge/ClawHub-EdgeOne%20ClawScan-a870dc\" alt=\"EdgeOne ClawScan\">\n    </a>\n    <a href=\"https://clawhub.ai/aigsec/edgeone-skill-scanner\" target=\"_blank\">\n       <img src=\"https://img.shields.io/badge/ClawHub-EdgeOne%20Skill%20Scanner-2ea44f\" alt=\"EdgeOne Skill Scanner\">\n    </a>\n    <a href=\"https://clawhub.ai/aigsec/aig-scanner\" target=\"\n…"
+      },
+      "latest_release": {
+        "draft": false,
+        "html_url": "https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.5.1",
+        "name": "AI-Infra-Guard v4.5.1",
+        "prerelease": false,
+        "published_at": "2026-07-30T07:48:52Z",
+        "tag_name": "v4.5.1"
+      },
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
     },
     "themindexpansionnetwork/mindbot-framework": {
       "status": "ok",
@@ -22558,6 +23257,12 @@
       "fetched_at": "2026-08-03T05:16:43.838Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     },
+    "yvyi666/llstack": {
+      "status": "not_found",
+      "full_name": "YvYi666/llstack",
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "error": "404"
+    },
     "zju-real/hugagentos": {
       "status": "ok",
       "allow_forking": true,
@@ -25152,6 +25857,12 @@
       "fetched_at": "2026-08-03T03:52:04.546Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     },
+    "alibaba/mobileperfour": {
+      "status": "not_found",
+      "full_name": "alibaba/mobileperfOur",
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "error": "404"
+    },
     "allendred/parallel-codex-tui": {
       "status": "ok",
       "allow_forking": true,
@@ -27200,6 +27911,60 @@
       "latest_release": null,
       "fetched_at": "2026-08-03T03:52:04.546Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
+    },
+    "brigealong/skills": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-07-02T04:56:59Z",
+      "default_branch": "main",
+      "description": null,
+      "disabled": false,
+      "fork": false,
+      "forks_count": 0,
+      "full_name": "brigealong/skills",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": null,
+      "html_url": "https://github.com/brigealong/skills",
+      "is_template": false,
+      "language": "Python",
+      "license": "MIT",
+      "network_count": 0,
+      "open_issues_count": 0,
+      "owner_login": "brigealong",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-07-31T03:23:01Z",
+      "size": 93,
+      "source": null,
+      "stargazers_count": 0,
+      "subscribers_count": 0,
+      "topics": [],
+      "updated_at": "2026-07-31T03:23:13Z",
+      "visibility": "public",
+      "watchers_count": 0,
+      "languages_top": [
+        {
+          "language": "Python",
+          "bytes": 23381,
+          "pct": 100
+        }
+      ],
+      "languages_total_bytes": 23381,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 4932,
+        "excerpt": "# Agent Workflow Skills\n\n**Your agent can build the wrong thing — correctly.**\n\nIt follows the plan, passes its own checks, and still misses what you\nactually wanted. Brainstorming skills sharpen the idea and planning skills\nsequence the work, but nothing in between pins down *what \"done\" means*.\nThat's the gap these skills close.\n\n## The flagship: `making-contract`\n\nBefore any plan is written or any work is dispatched, `making-contract`\nturns intent into a one-page contract with five sections:\n\n| Section | The question it answers |\n|---|---|\n| **Intent** | Why does this task exist? (purpose, never solution) |\n| **Scope** | What's in — and what adjacent work is explicitly *out*? |\n| **Acceptance** | What Must hold, checkable by command, human, or LLM judge? |\n| **Examples** | At least one good and one bad sample — the anchor that draws the decision boundary |\n| **Evaluation** | How each Must is checked, with three result states: PASS / CONDITIONAL PASS / FAIL |\n\nA two-layer readiness gate catches the classic trap — a contract with all\nfive sections filled in that is still semantically empty — and every run\nends in an explicit state: **READY**, **READY WITH ACCEPTED RISKS**, or\n**BLOCKED**. Never a vague \"looks good\".\n\nTDD tests your code. A contract tests your intent. And once \"done\" is\nverifiable, it becomes safe to hand execution to a cheaper model or an\nunattended agent — the contract is what makes delegation cheap.\n\nIt slots into skill chains you may already run:\n\n```text\nbrainstorming / grilling  →  making-contract  →  writing-plans / orchestration\n      (explore)                 (pin down)              (execute)\n```\n\n## The same task, twice\n\n**The task:** *\"Our API client keeps failing on flaky network calls. Make it\nresilient.\"*\n\n### Without a contract\n\nThe agent does exactly what was asked:\n\n> Added retry with exponential backoff to all 12 endpoints in\n> `api/client.ts`. Wrote 14 unit tests covering backoff timing and\n> max-attempt limits. All tests pass. ✅\n\n…"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
     },
     "browser-use/web-ui": {
       "status": "ok",
@@ -36875,6 +37640,78 @@
       "fetched_at": "2026-08-03T03:52:04.546Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     },
+    "havingautism/codemini-cli": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-03-27T16:44:26Z",
+      "default_branch": "main",
+      "description": "Terminal-first AI workspace with coding agents, workflows and built-in web UI.",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 18,
+      "full_name": "havingautism/Codemini-CLI",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": "",
+      "html_url": "https://github.com/havingautism/Codemini-CLI",
+      "is_template": false,
+      "language": "JavaScript",
+      "license": "MIT",
+      "network_count": 18,
+      "open_issues_count": 0,
+      "owner_login": "havingautism",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-08-04T15:06:37Z",
+      "size": 8776,
+      "source": null,
+      "stargazers_count": 190,
+      "subscribers_count": 4,
+      "topics": [
+        "ai-agents",
+        "coding-agent",
+        "coding-cli",
+        "deepseek",
+        "harness-engineering",
+        "terminal-ai",
+        "webui"
+      ],
+      "updated_at": "2026-07-20T19:41:17Z",
+      "visibility": "public",
+      "watchers_count": 190,
+      "languages_top": [
+        {
+          "language": "JavaScript",
+          "bytes": 2591643,
+          "pct": 96.3
+        },
+        {
+          "language": "CSS",
+          "bytes": 82172,
+          "pct": 3.1
+        },
+        {
+          "language": "HTML",
+          "bytes": 17229,
+          "pct": 0.6
+        }
+      ],
+      "languages_total_bytes": 2691044,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 31021,
+        "excerpt": "<p align=\"center\">\n  <img src=\"./codemini-web/codemini_logo.png\" alt=\"Codemini logo\" width=\"132\" height=\"132\" />\n</p>\n\n<h1 align=\"center\">Codemini CLI</h1>\n\n<p align=\"center\">\n  <b>An extremely restrained coding + tasks CLI.</b><br />\n  Every platform. Every terminal. Minimal by design.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/codemini-cli\"><img alt=\"npm version\" height=\"24\" src=\"https://img.shields.io/npm/v/codemini-cli?style=flat&logo=npm&logoColor=white&label=npm&labelColor=0f172a&color=cb3837\"></a>\n  <a href=\"https://nodejs.org\"><img alt=\"node version\" height=\"24\" src=\"https://img.shields.io/badge/node-%3E%3D22-339933?style=flat&logo=nodedotjs&logoColor=white&labelColor=0f172a\"></a>\n  <a href=\"./LICENSE\"><img alt=\"license\" height=\"24\" src=\"https://img.shields.io/badge/license-MIT-2563eb?style=flat&labelColor=0f172a\"></a>\n  <a href=\"#web-ui\"><img alt=\"web ui included\" height=\"24\" src=\"https://img.shields.io/badge/Web%20UI-included-7c3aed?style=flat&logo=googlechrome&logoColor=white&labelColor=0f172a\"></a>\n  <a href=\"#quick-start\"><img alt=\"quick start\" height=\"24\" src=\"https://img.shields.io/badge/quick%20start-3%20commands-f97316?style=flat&logo=rocket&logoColor=white&labelColor=0f172a\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#english\">English</a>\n  ·\n  <a href=\"#简体中文\">简体中文</a>\n  ·\n  <a href=\"#web-ui\">Web UI</a>\n  ·\n  <a href=\"./OPERATIONS.md\">Operator Guide</a>\n  ·\n  <a href=\"./deployment.md\">Deployment</a>\n</p>\n\n---\n\n<a id=\"english\"></a>\n\n## English\n\n### What is Codemini?\n\nCodemini is a **coding + tasks CLI** built for a simple premise: agentic help should work everywhere, scale from small models to frontier ones, and never waste your context budget.\n\nIt is equally at home refactoring a TypeScript codebase, automating a Git workflow, running a multi-step DevOps pipeline, or bulk-processing data files. **It is not limited to writing code** — it is a general-purpose task agent that happens to be very good at code.\n\nIt runs on Windows, m\n…"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
+    },
     "hawkingrei/agenthub": {
       "status": "ok",
       "allow_forking": true,
@@ -44772,6 +45609,92 @@
       "fetched_at": "2026-08-04T15:36:00.144Z",
       "deep_enriched_at": "2026-08-04T15:39:42.739Z"
     },
+    "ly-ccx/peer-agent": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-06-22T15:22:01Z",
+      "default_branch": "main",
+      "description": "Local hands for your AI, keys in your pocket — a desktop agent where every capability is authorized, executed locally, and backed by Evidence.",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 1,
+      "full_name": "ly-ccx/Peer-Agent",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": true,
+      "has_projects": true,
+      "has_wiki": false,
+      "homepage": "https://ly-ccx.github.io/Peer-Agent/",
+      "html_url": "https://github.com/ly-ccx/Peer-Agent",
+      "is_template": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "network_count": 1,
+      "open_issues_count": 0,
+      "owner_login": "ly-ccx",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-08-04T09:13:16Z",
+      "size": 24133,
+      "source": null,
+      "stargazers_count": 29,
+      "subscribers_count": 3,
+      "topics": [],
+      "updated_at": "2026-08-05T12:16:07Z",
+      "visibility": "public",
+      "watchers_count": 29,
+      "languages_top": [
+        {
+          "language": "TypeScript",
+          "bytes": 3939748,
+          "pct": 47.5
+        },
+        {
+          "language": "JavaScript",
+          "bytes": 3759762,
+          "pct": 45.3
+        },
+        {
+          "language": "CSS",
+          "bytes": 528261,
+          "pct": 6.4
+        },
+        {
+          "language": "HTML",
+          "bytes": 34645,
+          "pct": 0.4
+        },
+        {
+          "language": "Rust",
+          "bytes": 27517,
+          "pct": 0.3
+        },
+        {
+          "language": "Shell",
+          "bytes": 5573,
+          "pct": 0.1
+        }
+      ],
+      "languages_total_bytes": 8295506,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 11422,
+        "excerpt": "# Peer Agent\n\n**The AI agent that lives on your machine, not in someone's cloud.**\n\nLocal-first. Permission-gated. Evidence-backed.\n\n> Most AI assistants run their \"tools\" on a server you can't see, with access you can't audit. Peer Agent flips that: every capability runs locally, every action asks for your authorization, and every result leaves a verifiable trace. Your AI gets hands — you keep the keys.\n\nPeer Agent is a privacy-first local agent platform with three first-class shells — **Desktop**, **TUI**, and **CLI** — on one shared capability runtime. An agent can read files, run commands, drive a browser, call MCP tools, and automate work **on your computer**, under explicit, auditable control.\n\n> [!NOTE]\n> Current series: **`0.0.1`** (stable / latest). The capability runtime, Desktop shell, TUI/CLI, Agent/Plan workflows, and MCP path are usable today. On-device LLM inference (Local Agent Runtime) is still in progress — see [Roadmap](#-roadmap).\n\n---\n\n## ✨ Why Peer Agent\n\n- 🔒 **Privacy-first by architecture** — Capabilities execute on your machine. Files, commands, and local state are not shipped to a third-party tool server.\n- ✅ **Permission-gated execution** — No tool runs without a `PermissionGrant`. Authorization is enforced by the runtime, not by a polite prompt.\n- 🧾 **Evidence-backed accountability** — Every capability call returns structured Evidence (artifacts, logs, metadata) you can inspect after the fact.\n- 🧩 **One runtime for every capability** — Shell, files, web/browser, MCP, plugins, and skills all flow through a single governed chain. No hidden side doors.\n- 🖥️ **Multi-surface product** — Desktop GUI, terminal TUI, and installable `peer` CLI share the same local runtime and data under `~/.peer-agent`.\n- 🎯 **Modes that match how you work** — **Agent** for self-driven execution, **Plan** for review-first planning, plus Goal runner / Quick Chat for longer or lighter tasks.\n\n---\n\n## 🧠 Design Philosophy\n\nPeer Agent is built on the **Capability \n…"
+      },
+      "latest_release": {
+        "draft": false,
+        "html_url": "https://github.com/ly-ccx/Peer-Agent/releases/tag/v0.0.1",
+        "name": "0.0.1",
+        "prerelease": false,
+        "published_at": "2026-08-04T04:42:22Z",
+        "tag_name": "v0.0.1"
+      },
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
+    },
     "lyu0805/openbrowser": {
       "status": "ok",
       "allow_forking": true,
@@ -47094,6 +48017,60 @@
       },
       "fetched_at": "2026-08-03T05:16:43.838Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
+    },
+    "mob19898848881-prog/3dcaipiao": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-08-04T17:14:59Z",
+      "default_branch": "main",
+      "description": "Production-grade MCP server for Fucai 3D lottery analysis — 45 tools, 6 engines, zero-dep portable bundle",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 0,
+      "full_name": "mob19898848881-prog/3Dcaipiao",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": null,
+      "html_url": "https://github.com/mob19898848881-prog/3Dcaipiao",
+      "is_template": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "network_count": 0,
+      "open_issues_count": 0,
+      "owner_login": "mob19898848881-prog",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-08-04T17:58:43Z",
+      "size": 301,
+      "source": null,
+      "stargazers_count": 0,
+      "subscribers_count": 0,
+      "topics": [],
+      "updated_at": "2026-08-04T17:59:47Z",
+      "visibility": "public",
+      "watchers_count": 0,
+      "languages_top": [
+        {
+          "language": "TypeScript",
+          "bytes": 321881,
+          "pct": 100
+        }
+      ],
+      "languages_total_bytes": 321881,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 11447,
+        "excerpt": "# 福彩3D 分析 MCP Server · 一个生产级 Agent 工具协议实践\n\n> 把「福彩3D 开奖分析」做成一套 **干净、可验证、可复盘** 的 MCP（Model Context Protocol）工具服务器。\n> 它不是「预测神器」，而是一个用来展示 **Agent 工具协议工程能力** 的真实项目：长任务闭环执行、状态/记忆管理、评测与安全边界。\n\n[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)\n[![MCP](https://img.shields.io/badge/protocol-Model%20Context%20Protocol-blue.svg)](https://modelcontextprotocol.io)\n[![Tools](https://img.shields.io/badge/tools-45%20%2B-brightgreen.svg)](src)\n\n---\n\n## ⚠️ 诚实声明（请先读）\n\n- **福彩3D 是独立均匀随机序列**。在足够样本下，任何数字、和值、形态的出现频率都收敛到理论均匀分布；**没有任何选号方法能提高中奖概率**。\n- 本系统的全部工具都**不预测开奖号码**。它们做的是：数据导入、统计检验、覆盖效率优化、资金风控、以及把结构化信号用你自己的大模型「翻译」成自然语言。\n- 单注期望回报恒约为 **−48%**（返奖率约 52%）。长期参与的数学期望为负。**理性投注，量力而行，切勿把它当作投资。**\n- 项目价值在于 **工程实践**，不在于「中奖」。下面的「三大工程支柱」才是它被设计出来的真正理由。\n\n---\n\n## 为什么做这个项目（以及为什么适合作为 Agent 基础设施样本）\n\n2026-08-04 DeepSeek 发布 Harness 内测招募，一场招募帖演变成 Agent 开源生态大摸底：**769 位开发者、712 个开源仓库、合计 120 万 Stars**，评论区秒变「开源 Agent 路演」。文章点名了 Agent 走向工程化需要持续升级的三张能力版图：\n\n1. **长任务执行能力** —— Agent 能否稳定、持续地完成多步骤、多工具协作的真实任务；\n2. **上下文与记忆管理** —— 长周期任务中如何保存状态、理解历史、正确调用已有信息；\n3. **评测与安全** —— 工具调用是否可验证、是否有边界、能否被放心部署。\n\n本项目恰好是这三张版图的**具体落地样本**：\n\n| Agent 工程方向（文章点名） | 本项目对应设计 |\n|---|---|\n| 长任务执行 | `import_draws → engine_sync_signal → spin_log → spin_settle → spin_experiment_report` 是一条**严格前瞻（forward-test）闭环**，Agent 先锁指纹、隔期才结算，杜绝「用未来数据回测当下」的数据泄露 |\n| 状态/记忆 | 台账（`combo_ledger.json`）、前瞻日志（`spin_forward_log.json` / `qcrm_forward_log.json`）、演化状态全部落盘为确定性 JSON；指纹锁保证实验可复现 |\n| 评测/安全 | 所有「信号」都对照**随机基线**做统计检验（KS / 卡方 / SPRT / Wilson 区间）；Bonferroni 校正防多次检验作弊；命中即 `ACCEPT_H0` 诚实地「未发现优于随机」；`kelly_guard` 强制预算红线 |\n\n> 把「预测」从系统里拿掉，反而让它能通过工程审查——这正是成熟 Agent 工具该有的样子。\n\n---\n\n## 架构\n\n```mermaid\nflowchart LR\n  LLM[你的 LLM 客户端<br/>Cherry Studio / Claude Desktop / 任意 MCP 客户端] -- MCP stdio --> S[3dcaipiao-mcp]\n  subgraph 阳核[阳核 · 纯本地数学引擎（零网络）]\n    S --> B[base-tools · 3D 查询/统计/回测]\n    S --> P[pascal · Pascal 数论特征]\n    S --> Q[qcrm · 量子混沌 / RMT 信号]\n    S --> SP[spin_drive · 自旋驱动层]\n    S --> SE[sum_engine · 和值函数方程]\n    S --> C[combination · 胆拖/覆盖优化/风控台账]\n \n…"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
     },
     "modelscope/ms-agent": {
       "status": "ok",
@@ -53277,6 +54254,87 @@
       "fetched_at": "2026-08-03T03:52:04.546Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     },
+    "qiyuechen0929/devflow-fullstack": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-08-05T09:03:15Z",
+      "default_branch": "main",
+      "description": "devflow-fullstack",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 0,
+      "full_name": "qiyuechen0929/devflow-fullstack",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": null,
+      "html_url": "https://github.com/qiyuechen0929/devflow-fullstack",
+      "is_template": false,
+      "language": "Python",
+      "license": "MIT",
+      "network_count": 0,
+      "open_issues_count": 0,
+      "owner_login": "qiyuechen0929",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-08-05T09:28:18Z",
+      "size": 214,
+      "source": null,
+      "stargazers_count": 1,
+      "subscribers_count": 0,
+      "topics": [],
+      "updated_at": "2026-08-05T14:56:34Z",
+      "visibility": "public",
+      "watchers_count": 1,
+      "languages_top": [
+        {
+          "language": "Python",
+          "bytes": 505074,
+          "pct": 96.8
+        },
+        {
+          "language": "TypeScript",
+          "bytes": 12191,
+          "pct": 2.3
+        },
+        {
+          "language": "Shell",
+          "bytes": 2651,
+          "pct": 0.5
+        },
+        {
+          "language": "Batchfile",
+          "bytes": 1274,
+          "pct": 0.2
+        },
+        {
+          "language": "Dockerfile",
+          "bytes": 819,
+          "pct": 0.2
+        }
+      ],
+      "languages_total_bytes": 522009,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 10249,
+        "excerpt": "# DevFlow Fullstack\n\n<div align=\"center\">\n\n**一站式全链路开发辅助工具，一条命令接入所有 AI 编程平台。**\n\n覆盖 **编码 → 调试 → 重构 → 部署 → 复盘** 全流程，58 个零依赖 Python 脚本。\n\n[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://python.org)\n[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)\n[![Scripts](https://img.shields.io/badge/CLI_Scripts-58-orange)](scripts/)\n[![Tests](https://img.shields.io/badge/SelfTest-52%20passed-brightgreen)](scripts/selftest.py)\n[![Platforms](https://img.shields.io/badge/AI_Platforms-7-blueviolet)](#-多平台一键接入)\n[![Zero Dep](https://img.shields.io/badge/Dependencies-0-red)](pyproject.toml)\n\n</div>\n\n---\n\n## ✨ 项目简介\n\nDevFlow Fullstack 是一个开箱即用的全链路开发辅助工具包：\n\n- **58 个 Python CLI 脚本** — 覆盖代码审查、Bug 扫描、测试生成、文档生成、CI 集成等\n- **AST 驱动的代码分析** — `review.py` / `smell.py` / `testgen.py` 用 Python AST 解析，误报率远低于正则\n- **零第三方依赖** — 只需 Python 3.10+，`git clone` 即可用\n- **多平台一键接入** — Claude Code、Codex、opencode、Cursor、Windsurf、Trae、GitHub Copilot\n- **五阶段工作流引擎** — init → plan → code → verify → review，带质量关卡与状态持久化\n- **多角色协作** — 8 个专业角色，可串行/并行执行，可选 LLM 汇总\n- **可选增强** — 自动调用 Bandit/Ruff/pytest（已安装时），可选接入 LLM 做语义分析\n- **CI/CD 开箱即用** — GitHub Actions / GitLab CI 配置文件\n\n---\n\n## 🚀 快速开始\n\n### 方式一：一条命令接入你的项目（推荐）\n\n在你的项目根目录执行：\n\n```bash\n# 全部平台接入（Claude Code / Codex / opencode / Cursor / Windsurf / Trae / Copilot）\npython setup.py install\n\n# 只接入指定平台\npython setup.py install --platform claude,codex,opencode\n\n# 全局安装（Claude 全局命令、Codex skill 到 HOME）\npython setup.py install --global --platform codex,claude\n```\n\n安装后验证：\n\n```bash\npython scripts/selftest.py\n```\n\n### 方式二：使用 DevFlow 本体做代码分析\n\n```bash\ngit clone https://github.com/qiyuechen0929/devflow-fullstack.git\ncd devflow-fullstack\n\n# 运行自测\npython scripts/selftest.py\n\n# 安全扫描\npython scripts/review.py --mode security --dir .\n\n# 代码结构分析\npython scripts/explain.py --file main.py\n\n# 生成测试\npython scripts/testgen.py --file calculator.py --framework pytest\n```\n\n### 方式三：pip 安装（统一命令入口）\n\n```bash\npip install .\n# 之后可用 devflow 命令\ndevflow --help\ndevflow review --mode securit\n…"
+      },
+      "latest_release": {
+        "draft": false,
+        "html_url": "https://github.com/qiyuechen0929/devflow-fullstack/releases/tag/v1.0.0",
+        "name": "v1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-05T09:09:39Z",
+        "tag_name": "v1.0.0"
+      },
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
+    },
     "qq1018408006/hermes_memos": {
       "status": "ok",
       "allow_forking": true,
@@ -56693,6 +57751,90 @@
       },
       "fetched_at": "2026-08-03T05:16:43.838Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
+    },
+    "sixdog06/meguri": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-08-03T10:05:12Z",
+      "default_branch": "main",
+      "description": "圣地巡礼行程规划 Agent — 对话式 Web 应用（FastAPI + Vue3 + OpenTripPlanner + pgvector）",
+      "disabled": false,
+      "fork": false,
+      "forks_count": 0,
+      "full_name": "sixdog06/meguri",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": null,
+      "html_url": "https://github.com/sixdog06/meguri",
+      "is_template": false,
+      "language": "Python",
+      "license": null,
+      "network_count": 0,
+      "open_issues_count": 1,
+      "owner_login": "sixdog06",
+      "owner_type": "User",
+      "parent": null,
+      "pushed_at": "2026-08-05T05:23:58Z",
+      "size": 6389,
+      "source": null,
+      "stargazers_count": 1,
+      "subscribers_count": 0,
+      "topics": [],
+      "updated_at": "2026-08-05T06:40:14Z",
+      "visibility": "public",
+      "watchers_count": 1,
+      "languages_top": [
+        {
+          "language": "Python",
+          "bytes": 267247,
+          "pct": 85.2
+        },
+        {
+          "language": "Vue",
+          "bytes": 35844,
+          "pct": 11.4
+        },
+        {
+          "language": "Shell",
+          "bytes": 4380,
+          "pct": 1.4
+        },
+        {
+          "language": "TypeScript",
+          "bytes": 4339,
+          "pct": 1.4
+        },
+        {
+          "language": "CSS",
+          "bytes": 778,
+          "pct": 0.2
+        },
+        {
+          "language": "HTML",
+          "bytes": 619,
+          "pct": 0.2
+        },
+        {
+          "language": "Dockerfile",
+          "bytes": 462,
+          "pct": 0.1
+        }
+      ],
+      "languages_total_bytes": 313669,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 6591,
+        "excerpt": "# Meguri\n\n圣地巡礼行程规划 Agent（对话式 Web 应用）。领域术语见 `CONTEXT.md`，架构决策见 `docs/adr/`，产品 spec 见 GitHub issue #1。\n\n## 一键启动（Docker）\n\n```bash\n./start.sh\n```\n\n启动后访问 http://localhost:8080 （web = nginx 静态前端 + `/api` 反代到后端）。\n\n## 本地开发\n\nLLM 配置（真实模型）：把 key 写进仓库根的 `.env.local`（已 gitignore，勿提交）：\n\n```bash\nMEGURI_OPENAI_API_KEY=...\nMEGURI_OPENAI_BASE_URL=https://api.kimi.com/coding/v1\nMEGURI_OPENAI_MODEL=kimi-for-coding\n```\n\n`adapter_mode`：`live` 经 LangChain 适配层调真实模型（对话理解/工具调用/生成式讲解），缺 key 会明确报错；`fake` 用 FakeLLMGateway（测试专用，离线）。`dev.sh` 默认 live。\n\n后端（Python 3.11+）：\n\n```bash\npython3.11 -m venv .venv\n.venv/bin/pip install -r backend/requirements-dev.txt\ncd backend && ../.venv/bin/python -m pytest   # 行为测试经 FastAPI TestClient（HTTP 缝）\n.venv/bin/uvicorn app.main:app --reload --app-dir backend\n```\n\n注意：圣地数据源默认 `seichi_mode=live`，裸跑 dev 会访问外部网络（api.anitabi.cn）；要完全离线可设 `MEGURI_SEICHI_MODE=fake`（测试已默认 fake）。\n\n**数据层架构（用户拍板，最终版）**：\n- **本地 JSON 的唯一职责是 ID↔名字映射**：`python -m app.ingest_bangumi` 用 Bangumi v0 API（自定义 UA、限速 ≤2 req/s、按年 checkpoint 断点续传）拉 1990 年后全部动画 → `data/works/anime-1990plus.json`（`{id, name, name_cn, air_date}`，summary 保留供 RAG 语料）。运行流程：用户 prompt →（LLM）解析出作品名 → 查本地映射拿 subjectID → **实时**调 anitabi `/bangumi/{id}/lite` 拿圣地数据。\n- **两种显式结果**：anitabi 调用失败（权限/网络/403/超时/非 JSON 间隙页）→ `SeichiSourceUnavailable` → **503 + \"圣地数据服务暂时不可用\"**（不降级本地数据包）；anitabi 成功但无数据 → 结构化 `notice` + 回复如实转述 **\"这部作品没有圣地巡礼数据\"**（非错误，也区别于\"还在加载\"）。前端两种情形分别有 toast 提示。\n\n交通与开放时间（#6）：`dev.sh` 默认 `MEGURI_TRANSIT_MODE=live` / `MEGURI_HOURS_MODE=live`，走本地 OTP 与 Overpass；OTP 未启动时 Navigator 自动降级为估算段（leg 带\"降级\"标记），不会报错。注意 `hours_mode=live` 会访问外部网络（overpass-api.de，查 OSM opening_hours）；离线可设 `MEGURI_HOURS_MODE=fake`（测试已默认 fake）。\n\n## OTP 交通图（宇治/京都）\n\n一次性构建 routing graph（幂等，可重复执行）：\n\n```bash\notp/download.sh   # 下载 kansai OSM → osmium 裁剪京都/宇治 → otp/data/Kyoto.osm.pbf\notp/build.sh      # docker 构建 graph.obj 并校验（吃内存，docker VM 建议 ≥ 6GB）\ndocker compose up -d otp   # 起 OTP 服务（:8081）\n```\n\nGTFS（公共交通换乘/时刻表）：京都市営バス/地下鉄的 GTFS-JP 只发布在公共交通オープンデータセンター（ODPT），需免费注册拿\n…"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
     },
     "sjtutim/ai_writing_master": {
       "status": "ok",
@@ -64486,6 +65628,60 @@
       "fetched_at": "2026-08-03T03:52:04.546Z",
       "deep_enriched_at": "2026-08-03T05:39:06.927Z"
     },
+    "xiongdi/claude-code-game-studios": {
+      "status": "ok",
+      "allow_forking": true,
+      "archived": false,
+      "created_at": "2026-04-26T11:22:16Z",
+      "default_branch": "main",
+      "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+      "disabled": false,
+      "fork": true,
+      "forks_count": 0,
+      "full_name": "xiongdi/Claude-Code-Game-Studios",
+      "has_discussions": false,
+      "has_downloads": false,
+      "has_issues": false,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": false,
+      "homepage": "",
+      "html_url": "https://github.com/xiongdi/Claude-Code-Game-Studios",
+      "is_template": true,
+      "language": "Shell",
+      "license": "MIT",
+      "network_count": 3383,
+      "open_issues_count": 0,
+      "owner_login": "xiongdi",
+      "owner_type": "User",
+      "parent": "Donchitos/Claude-Code-Game-Studios",
+      "pushed_at": "2026-08-04T15:56:30Z",
+      "size": 2944,
+      "source": "Donchitos/Claude-Code-Game-Studios",
+      "stargazers_count": 0,
+      "subscribers_count": 0,
+      "topics": [],
+      "updated_at": "2026-08-04T15:56:53Z",
+      "visibility": "public",
+      "watchers_count": 0,
+      "languages_top": [
+        {
+          "language": "Shell",
+          "bytes": 29612,
+          "pct": 100
+        }
+      ],
+      "languages_total_bytes": 29612,
+      "readme": {
+        "name": "README.md",
+        "path": "README.md",
+        "size": 15265,
+        "excerpt": "<p align=\"center\">\n  <h1 align=\"center\">Claude Code Game Studios</h1>\n  <p align=\"center\">\n    将一个 Claude Code 会话转变为完整的游戏开发工作室。\n    <br />\n    49 个 Agent。73 项技能。一个协调的 AI 团队。\n  </p>\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue.svg\" alt=\"MIT License\"></a>\n  <a href=\".claude/agents\"><img src=\"https://img.shields.io/badge/agents-49-blueviolet\" alt=\"49 Agents\"></a>\n  <a href=\".claude/skills\"><img src=\"https://img.shields.io/badge/skills-73-green\" alt=\"73 Skills\"></a>\n  <a href=\".claude/hooks\"><img src=\"https://img.shields.io/badge/hooks-12-orange\" alt=\"12 Hooks\"></a>\n  <a href=\".claude/rules\"><img src=\"https://img.shields.io/badge/rules-11-red\" alt=\"11 Rules\"></a>\n  <a href=\"https://docs.anthropic.com/en/docs/claude-code\"><img src=\"https://img.shields.io/badge/built%20for-Claude%20Code-f5f5f5?logo=anthropic\" alt=\"Built for Claude Code\"></a>\n  <a href=\"https://www.buymeacoffee.com/donchitos3\"><img src=\"https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20this%20project-FFDD00?logo=buymeacoffee&logoColor=black\" alt=\"Buy Me a Coffee\"></a>\n  <a href=\"https://github.com/sponsors/Donchitos\"><img src=\"https://img.shields.io/badge/GitHub%20Sponsors-Support%20this%20project-ea4aaa?logo=githubsponsors&logoColor=white\" alt=\"GitHub Sponsors\"></a>\n</p>\n\n---\n\n## 为什么存在这个项目\n\n用 AI 单独开发游戏很强大——但单一聊天会话没有结构。没有人阻止你硬编码魔法数字、跳过设计文档或写出意大利面条代码。没有 QA 审查，没有设计评审，没有人问\"这真的符合游戏愿景吗？\"\n\n**Claude Code Game Studios** 通过给你的 AI 会话一个真实工作室的结构来解决这个问题。不是单一通用助手，而是 49 个专业 Agent，按照工作室层级组织——守护愿景的导演、负责各自领域的主管、以及进行实际工作的专家。每个 Agent 都有明确的职责、升级路径和质量门控。\n\n结果是：你仍然做每个决定，但现在你有一个团队来提出正确的问题、尽早发现错误，并在从第一次头脑风暴到发布的整个过程中保持项目有序。\n\n---\n\n## 目录\n\n- [包含内容](#包含内容)\n- [工作室层级](#工作室层级)\n- [Slash Commands](#slash-commands)\n- [开始使用](#开始使用)\n- [升级](#升级)\n- [项目结构](#项目结构)\n- [工作原理](#工作原理)\n- [设计理念](#设计理念)\n- [自定义](#自定义)\n- [平台支持](#平台支持)\n- [社区](#社区)\n- [支持这个项目](#支持这个项目)\n- [许可证](#许可证)\n\n---\n\n## 包含内容\n\n| 类别 | 数量 | 描述 |\n|----------|-------|-------------|\n| **Agents** | 49 | 跨越设计、编程、美术、音频、叙事、QA 和制作的专职子\n…"
+      },
+      "latest_release": null,
+      "fetched_at": "2026-08-05T15:45:48.995Z",
+      "deep_enriched_at": "2026-08-05T15:46:12.622Z"
+    },
     "xiongotom/vue2dojo": {
       "status": "ok",
       "allow_forking": true,
@@ -69033,5 +70229,5 @@
       "deep_enriched_at": "2026-08-04T15:39:42.739Z"
     }
   },
-  "deep_captured_at": "2026-08-04T15:39:42.739Z"
+  "deep_captured_at": "2026-08-05T15:46:12.622Z"
 }

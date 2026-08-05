@@ -16,8 +16,8 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [trynhexagon/hermes-console](https://github.com/trynhexagon/hermes-console) | 3 | 2026-05-13 | 2026-07-11 | JavaScript | 疑似作者 | Operator console UI for orchestrating multi-agent systems --- the control surface for a pe |
-| [trynhexagon/tide](https://github.com/trynhexagon/tide) | 5 | 2026-06-01 | 2026-07-20 | JavaScript | 疑似作者 | 潮汐 · Tide --- a local-first second brain for Lark/Feishu: chat archives → daily bri |
+| [trynhexagon/hermes-console](https://github.com/trynhexagon/hermes-console) | 3 | 2026-05-13 | 2026-07-11 | JavaScript | 疑似作者 | Operator console UI for orchestrating multi-agent systems — the control surface for a personal/enter |
+| [trynhexagon/tide](https://github.com/trynhexagon/tide) | 5 | 2026-06-01 | 2026-07-20 | JavaScript | 疑似作者 | 潮汐 · Tide — a local-first second brain for Lark/Feishu: chat archives → daily briefs, tasks, topic r |
 
 ## 备注
 

@@ -1,6 +1,6 @@
 # developer-tools
 
-共 **19** 个不重复仓库。
+共 **21** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -17,9 +17,11 @@
 | [CNife/pi-extensions](https://github.com/CNife/pi-extensions) | 6 | TypeScript | @ArrayDeque | 疑似作者 | 高 | 2026-05-15 | 2026-08-02 |
 | [Xnmk029/Xnmk_Prompt_Library_1.0](https://github.com/Xnmk029/Xnmk_Prompt_Library_1.0) | 6 | HTML | @xiaoming470595 | 疑似作者 | 高 | 2026-07-26 | 2026-08-01 |
 | [sii-system/agent-opik-plugin](https://github.com/sii-system/agent-opik-plugin) | 5 | Python | @sgwhat1997 | 疑似作者 | 高 | 2026-04-26 | 2026-07-23 |
+| [yzdz666/QQbot](https://github.com/yzdz666/QQbot) | 3 | PHP | @yxdz666 | 未知 | 中 | 2026-06-18 | 2026-08-04 |
 | [shuwenhe/s](https://github.com/shuwenhe/s) | 2 | Assembly | @shuwen2024 | 疑似作者 | 中 | 2022-02-05 | 2026-08-02 |
 | [zhuimeng1233/ink-Z-decompiler](https://github.com/zhuimeng1233/ink-Z-decompiler) | 1 | Python | @bigsmall1123 | 疑似作者 | 不明 | 2026-08-01 | 2026-08-01 |
 | [Elohia/pi-mm-vision](https://github.com/Elohia/pi-mm-vision) | 1 | TypeScript | @ElohiaO_o | 未知 | 高 | 2026-08-03 | 2026-08-03 |
 | [xfx-studio/claworld-hermes-plugin](https://github.com/xfx-studio/claworld-hermes-plugin) | 1 | Python | @SShikang | 组织仓库 | 高 | 2026-06-22 | 2026-08-03 |
 | [iceout/aidd-plugin](https://github.com/iceout/aidd-plugin) | 0 | Python | @ice404out | 疑似作者 | 高 | 2026-02-12 | 2026-03-09 |
 | [yztaoj/zigmupdf](https://github.com/yztaoj/zigmupdf) | 0 | C | @majun62986010 | 未知 | 不明 | 2026-08-02 | 2026-08-02 |
+| [xupengli406-del/ridesafe](https://github.com/xupengli406-del/ridesafe) | 0 | Python | @peng_li63503 | 未知 | 中 | 2026-05-02 | 2026-05-02 |

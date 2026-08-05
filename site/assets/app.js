@@ -5,7 +5,7 @@
 "use strict";
 
 /* ---------- 展示用档案更新日期（数据再更新时同步修改） ---------- */
-const DISPLAY_UPDATED_AT = "2026-08-04 23:50";
+const DISPLAY_UPDATED_AT = "2026-08-05 23:46";
 const DISPLAY_UPDATED_TZ = "北京时间";
 
 /* ---------- 元数据 ---------- */

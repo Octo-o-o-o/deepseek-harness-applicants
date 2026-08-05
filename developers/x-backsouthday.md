@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [UniversePeak/Supervisor.skill](https://github.com/UniversePeak/Supervisor.skill) | 41 | 2026-04-04 | 2026-04-05 | Python | 疑似作者 | 导师skill，让导师再次伟大！Make Supervisor Great Again！Inspired by colleague- |
+| [UniversePeak/Supervisor.skill](https://github.com/UniversePeak/Supervisor.skill) | 41 | 2026-04-04 | 2026-04-05 | Python | 疑似作者 | 导师skill，让导师再次伟大！Make Supervisor Great Again！Inspired by colleague-skill（同事skill）and ex-skill (前任skil |
 
 ## 备注
 

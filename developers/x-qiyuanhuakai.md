@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [qiyuanhuakai/opencode-visualizer-cn](https://github.com/qiyuanhuakai/opencode-visualizer-cn) | 13 | 2026-04-04 | 2026-08-01 | TypeScript | 疑似作者 | OpenCode Visualizer.An enhanced Chinese-localized third-party webui/desktop GUI for OpenCo |
+| [qiyuanhuakai/opencode-visualizer-cn](https://github.com/qiyuanhuakai/opencode-visualizer-cn) | 13 | 2026-04-04 | 2026-08-01 | TypeScript | 疑似作者 | OpenCode Visualizer.An enhanced Chinese-localized third-party webui/desktop GUI for OpenCode, based  |
 
 ## 备注
 

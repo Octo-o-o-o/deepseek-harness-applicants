@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [wjt0321/s-black-harness-engineering](https://github.com/wjt0321/s-black-harness-engineering) | 1 | 2026-07-02 | 2026-07-29 | Python | 疑似作者 | Lightweight Agent Runtime / Harness Orchestrator for policy guardrails, task ledgers, agen |
+| [wjt0321/s-black-harness-engineering](https://github.com/wjt0321/s-black-harness-engineering) | 1 | 2026-07-02 | 2026-07-29 | Python | 疑似作者 | Lightweight Agent Runtime / Harness Orchestrator for policy guardrails, task ledgers, agent registri |
 
 ## 备注
 

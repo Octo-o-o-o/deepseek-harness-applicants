@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [effi0724/token-ledger](https://github.com/effi0724/token-ledger) | 0 | 2026-08-01 | 2026-08-01 | TypeScript | 未知 |  |
+| [effi0724/token-ledger](https://github.com/effi0724/token-ledger) | 0 | 2026-08-01 | 2026-08-01 | TypeScript | 未知 | 私有、本地优先的 AI 编程工具 Token 用量总账。Token Ledger 通过 ccusage 读取本机或 SSH 主机上的按日聚合 Token 数据，写入本地 SQLite，再用带来源与生效 |
 
 ## 备注
 

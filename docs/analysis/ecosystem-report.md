@@ -7,16 +7,16 @@
 
 | 指标 | 数量 |
 |------|-----:|
-| 原始 X 回复入库 | 1328 |
-| 开发者记录 | **942** |
-| 有代表作的开发者 | **781** |
-| 无代表作（表态/仅 ID/灌水等） | **161** |
-| 项目挂接记录 | **880** |
-| 不重复仓库 URL | **860** |
-| 显式 GitHub 账号 | **680** (72.2%) |
-| DeepSeek-native 启发式命中 | **145** |
-| 有 metrics 的仓库 stars 合计 | **1,321,133** |
-| 有 metrics 仓库数 | **850** |
+| 原始 X 回复入库 | 1367 |
+| 开发者记录 | **964** |
+| 有代表作的开发者 | **798** |
+| 无代表作（表态/仅 ID/灌水等） | **166** |
+| 项目挂接记录 | **897** |
+| 不重复仓库 URL | **877** |
+| 显式 GitHub 账号 | **694** (72.0%) |
+| DeepSeek-native 启发式命中 | **148** |
+| 有 metrics 的仓库 stars 合计 | **1,364,878** |
+| 有 metrics 仓库数 | **865** |
 
 去重修复：本轮合并了 **0** 条重复项目行（0 位开发者）。
 
@@ -24,20 +24,20 @@
 
 | 类别 | 仓库数 |
 |------|-----:|
-| agent-harness | 139 |
-| coding-agent | 139 |
-| skills | 102 |
-| memory-context | 71 |
-| agent-orchestration | 68 |
-| unclassified | 57 |
-| agent-workspace | 51 |
-| tooling-automation | 45 |
+| coding-agent | 146 |
+| agent-harness | 141 |
+| skills | 117 |
+| memory-context | 77 |
+| agent-orchestration | 72 |
+| agent-workspace | 58 |
+| tooling-automation | 48 |
 | agent-client | 36 |
-| infrastructure | 30 |
-| creative-tools | 29 |
+| infrastructure | 31 |
+| creative-tools | 30 |
+| research-evaluation | 27 |
 | security-governance | 26 |
-| research-evaluation | 24 |
-| developer-tools | 19 |
+| unclassified | 23 |
+| developer-tools | 21 |
 | research-tools | 11 |
 | education | 7 |
 | other | 3 |
@@ -53,17 +53,17 @@
 
 | 语言 | 仓库数 |
 |------|-----:|
-| TypeScript | 259 |
-| Python | 237 |
+| TypeScript | 264 |
+| Python | 243 |
 | Rust | 86 |
-| JavaScript | 66 |
+| JavaScript | 67 |
 | Go | 63 |
 | Swift | 23 |
 | (none) | 21 |
 | HTML | 16 |
 | Java | 14 |
-| C++ | 12 |
-| Shell | 9 |
+| C++ | 13 |
+| Shell | 11 |
 | C | 6 |
 | C# | 5 |
 | Kotlin | 5 |
@@ -73,17 +73,17 @@
 
 | 层 | 定义 | 数量 |
 |----|------|-----:|
-| S | ≥ 10,000★ | 30 |
-| A | 1,000–9,999★ | 72 |
-| B | 100–999★ | 132 |
-| C | 1–99★ | 477 |
-| Z | 0★ 或无 metrics | 149 |
+| S | ≥ 10,000★ | 31 |
+| A | 1,000–9,999★ | 73 |
+| B | 100–999★ | 134 |
+| C | 1–99★ | 482 |
+| Z | 0★ 或无 metrics | 157 |
 
 总榜与分赛道榜见 [leaderboards.md](./leaderboards.md)。
 
 ## 5. DeepSeek-native 信号
 
-启发式关键词（名称/描述/topics 含 deepseek、reasonix、dscode 等）命中 **145** 个不重复仓库。  
+启发式关键词（名称/描述/topics 含 deepseek、reasonix、dscode 等）命中 **148** 个不重复仓库。  
 这不代表官方背书，只说明社区已出现一批「围绕 DeepSeek 模型适配」的自建工具链。
 
 Top 命中见 leaderboards 专节。
@@ -114,11 +114,11 @@ Top 命中见 leaderboards 专节。
 
 | 缺口 | 数量 | 说明 |
 |------|-----:|------|
-| 有项目但无显式 GitHub 账号 | 197 | 见 `exports/review-missing-github-id.csv`；**不**用 owner 冒充 |
-| 无项目记录 | 161 | 见 `exports/review-no-project.csv` |
-| 仓库 404 | 10 | 见 `exports/review-github-404.csv` |
-| 无 GitHub 描述 | 45 | 上游为空 |
-| unclassified | 57 | 宁可空着不硬猜 |
+| 有项目但无显式 GitHub 账号 | 203 | 见 `exports/review-missing-github-id.csv`；**不**用 owner 冒充 |
+| 无项目记录 | 166 | 见 `exports/review-no-project.csv` |
+| 仓库 404 | 12 | 见 `exports/review-github-404.csv` |
+| 无 GitHub 描述 | 25 | 上游为空 |
+| unclassified | 23 | 宁可空着不硬猜 |
 
 ## 8. 使用建议
 

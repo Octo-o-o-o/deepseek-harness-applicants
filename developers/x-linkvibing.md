@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [ghoshadow/llm-context-viz](https://github.com/ghoshadow/llm-context-viz) | 40 | 2026-06-16 | 2026-07-14 | TypeScript | 未知 |  |
+| [ghoshadow/llm-context-viz](https://github.com/ghoshadow/llm-context-viz) | 40 | 2026-06-16 | 2026-07-14 | TypeScript | 未知 | LLM 对话上下文可视化工具——扫描本地 Claude Code / Codex / OpenCode / Pi / OpenClaw 会话记录，以交互式 UI 展示 token 分布、turn 结构 |
 
 ## 备注
 

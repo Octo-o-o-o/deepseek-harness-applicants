@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [wibus-wee/cradle-app](https://github.com/wibus-wee/cradle-app) | 51 | 2026-05-29 | 2026-08-02 | TypeScript | 疑似作者 | 🔧 One layer above your AI tools. Your AI coding tools are brilliant. Managing them is a |
+| [wibus-wee/cradle-app](https://github.com/wibus-wee/cradle-app) | 51 | 2026-05-29 | 2026-08-02 | TypeScript | 疑似作者 | 🔧 One layer above your AI tools. Your AI coding tools are brilliant. Managing them is a mess. :elec |
 
 ## 备注
 

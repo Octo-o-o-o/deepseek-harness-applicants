@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [cat0825/research-hub](https://github.com/cat0825/research-hub) | 4 | 2026-04-23 | 2026-05-27 | TypeScript | 疑似作者 |  |
+| [cat0825/research-hub](https://github.com/cat0825/research-hub) | 4 | 2026-04-23 | 2026-05-27 | TypeScript | 疑似作者 | Research Hub is a Next.js 16 + Supabase application for publishing and browsing research resources.  |
 
 ## 备注
 

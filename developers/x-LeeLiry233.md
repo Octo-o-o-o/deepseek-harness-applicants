@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [2722550596/pi-rp](https://github.com/2722550596/pi-rp) | 17 | 2026-07-20 | 2026-08-03 | TypeScript | 未知 |  |
+| [2722550596/pi-rp](https://github.com/2722550596/pi-rp) | 17 | 2026-07-20 | 2026-08-03 | TypeScript | 未知 | <p align="center"> <a href="https://pi.dev"> |
 
 ## 备注
 

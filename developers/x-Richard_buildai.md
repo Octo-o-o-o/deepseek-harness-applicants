@@ -1,4 +1,4 @@
-# Richard_buildAI
+# AI2Human moved to AI2Human Network
 
 ## 档案
 

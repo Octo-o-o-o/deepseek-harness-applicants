@@ -17,7 +17,7 @@
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
 | [yologdev/yoagent](https://github.com/yologdev/yoagent) | 172 | 2026-02-16 | 2026-07-29 | Rust | 未知 | The agent loop for Rust --- stream from 7 LLM protocols, run tools, loop until done. |
-| [yologdev/yoyo-evolve](https://github.com/yologdev/yoyo-evolve) | 1851 | 2026-03-01 | 2026-08-03 | Rust | 未知 | A coding agent that evolves its own source, in public --- 200 lines of Rust on day one, ev |
+| [yologdev/yoyo-evolve](https://github.com/yologdev/yoyo-evolve) | 1851 | 2026-03-01 | 2026-08-03 | Rust | 未知 | A coding agent that evolves its own source, in public — 200 lines of Rust on day one, every commit s |
 
 ## 备注
 

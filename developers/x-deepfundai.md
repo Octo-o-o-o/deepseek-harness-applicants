@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [DeepFundAI/ai-browser](https://github.com/DeepFundAI/ai-browser) | 161 | 2025-10-18 | 2026-04-03 | TypeScript | 疑似作者 | 🤖 An AI-powered desktop automation agent built with Electron & Next.js - Control your |
+| [DeepFundAI/ai-browser](https://github.com/DeepFundAI/ai-browser) | 161 | 2025-10-18 | 2026-04-03 | TypeScript | 疑似作者 | 🤖 An AI-powered desktop automation agent built with Electron &   Next.js - Control your computer li |
 
 ## 备注
 

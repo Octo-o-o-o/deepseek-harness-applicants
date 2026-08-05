@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 77233 | 2026-03-15 | 2026-07-30 | TypeScript | 组织仓库 | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph |
+| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 77233 | 2026-03-15 | 2026-07-30 | TypeScript | 组织仓库 | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can e |
 
 ## 备注
 

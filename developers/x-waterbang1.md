@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [ChesterRa/cccc](https://github.com/ChesterRa/cccc) | 1065 | 2025-08-15 | 2026-08-03 | Python | 疑似作者 | Coordinate your coding agents like a group chat --- read receipts, delivery tracking, and |
+| [ChesterRa/cccc](https://github.com/ChesterRa/cccc) | 1065 | 2025-08-15 | 2026-08-03 | Python | 疑似作者 | Coordinate your coding agents like a group chat — read receipts, delivery tracking, and remote ops f |
 
 ## 备注
 

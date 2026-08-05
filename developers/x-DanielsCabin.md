@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [xz1220/open-dynamic-workflows](https://github.com/xz1220/open-dynamic-workflows) | 93 | 2026-05-22 | 2026-07-16 | TypeScript | 疑似作者 | Open Dynamic Workflows: TypeScript CLI runtime for Claude Code-style dynamic workflows acr |
+| [xz1220/open-dynamic-workflows](https://github.com/xz1220/open-dynamic-workflows) | 93 | 2026-05-22 | 2026-07-16 | TypeScript | 疑似作者 | Open Dynamic Workflows: TypeScript CLI runtime for Claude Code-style dynamic workflows across Codex, |
 
 ## 备注
 

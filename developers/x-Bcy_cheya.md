@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [Bcy2020/agent-chronos-arch](https://github.com/Bcy2020/agent-chronos-arch) | 2 | 2026-04-04 | 2026-06-07 | Python | 疑似作者 | An experimental tree-decomposition architecture that uses LLMs to automatically break down |
+| [Bcy2020/agent-chronos-arch](https://github.com/Bcy2020/agent-chronos-arch) | 2 | 2026-04-04 | 2026-06-07 | Python | 疑似作者 | An experimental tree-decomposition architecture that uses LLMs to automatically break down a PRD int |
 
 ## 备注
 

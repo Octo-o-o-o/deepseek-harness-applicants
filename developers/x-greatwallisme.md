@@ -17,7 +17,7 @@
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
 | [greatwallisme/juncture](https://github.com/greatwallisme/juncture) | 23 | 2026-06-02 | 2026-07-30 | Rust | 非作者链接 | A Rust implementation of LangGraph's state machine framework for building LLM agent applic |
-| [greatwallisme/rustnmap](https://github.com/greatwallisme/rustnmap) | 7 | 2026-04-19 | 2026-04-20 | Rust | 非作者链接 | RustNmap is a modern, high-performance network scanning tool written in Rust, trying to pr |
+| [greatwallisme/rustnmap](https://github.com/greatwallisme/rustnmap) | 7 | 2026-04-19 | 2026-04-20 | Rust | 非作者链接 | RustNmap is a modern, high-performance network scanning tool written in Rust, trying to provide 100% |
 
 ## 备注
 

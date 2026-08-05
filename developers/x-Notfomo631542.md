@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | 766 | 2026-07-15 | 2026-08-02 | TypeScript | 疑似作者 | Open-source, local-first conversational AI video editor with a professional multi-track ti |
+| [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | 766 | 2026-07-15 | 2026-08-02 | TypeScript | 疑似作者 | Open-source, local-first conversational AI video editor with a professional multi-track timeline, Ag |
 
 ## 备注
 
