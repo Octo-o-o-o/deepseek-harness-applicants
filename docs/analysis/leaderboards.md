@@ -125,7 +125,7 @@
 | 9 | [compio-rs/compio](https://github.com/compio-rs/compio) | 1824 | Rust | @real_berrysoft | 2023-08-28 | 2026-08-04 |
 | 10 | [tddworks/baguette](https://github.com/tddworks/baguette) | 1596 | Swift | @itshanrw | 2026-05-01 | 2026-08-01 |
 
-### skills（117 个项目）
+### skills（118 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -170,7 +170,7 @@
 | 9 | [crafter-station/petdex](https://github.com/crafter-station/petdex) | 3687 | TypeScript | @henryisbusynow | 2026-05-02 | 2026-08-04 |
 | 10 | [oiov/wr.do](https://github.com/oiov/wr.do) | 2271 | TypeScript | @yesmoree | 2024-07-26 | 2026-06-04 |
 
-### memory-context（77 个项目）
+### memory-context（80 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -215,7 +215,7 @@
 | 9 | [1parado/grok-build-switch](https://github.com/1parado/grok-build-switch) | 135 | Go | @paperwang213490 | 2026-07-11 | 2026-07-25 |
 | 10 | [e01-ai/starfall](https://github.com/e01-ai/starfall) | 60 | TypeScript | @mikeluan123 | 2026-07-28 | 2026-07-28 |
 
-### agent-workspace（58 个项目）
+### agent-workspace（59 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -230,7 +230,7 @@
 | 9 | [GoDiao/dreamcoder](https://github.com/GoDiao/dreamcoder) | 481 | TypeScript | @GoDiao2002 | 2026-05-26 | 2026-07-14 |
 | 10 | [RongleCat/grok-app](https://github.com/RongleCat/grok-app) | 466 | TypeScript | @cgnot996 | 2026-07-23 | 2026-08-03 |
 
-### agent-client（36 个项目）
+### agent-client（37 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
@@ -275,20 +275,20 @@
 | 9 | [cat0825/research-hub](https://github.com/cat0825/research-hub) | 4 | TypeScript | @MeowTsutaki1 | 2026-04-23 | 2026-05-27 |
 | 10 | [IanFrog/Senate-Investment](https://github.com/IanFrog/Senate-Investment) | 1 | Python | @IanWangFrog | 2026-07-23 | 2026-07-24 |
 
-### unclassified（23 个项目）
+### unclassified（22 个项目）
 
 | # | 项目 | Stars | 语言 | 报名者 | 上线时间 | 最后更新 |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1 | [yejiming/MuseAI](https://github.com/yejiming/MuseAI) | 472 | TypeScript | @Crypto_419F4 | 2026-04-03 | 2026-08-02 |
-| 2 | [xlight/chatlog-session](https://github.com/xlight/chatlog-session) | 121 | TypeScript | @xlight | 2025-11-19 | 2026-07-20 |
-| 3 | [MBearo/qmcdump](https://github.com/MBearo/qmcdump) | 111 | HTML | @MBearo_0 | 2019-11-12 | 2024-04-10 |
-| 4 | [AX1202/pi-feishu-lark](https://github.com/AX1202/pi-feishu-lark) | 19 | TypeScript | @axlee26 | 2026-05-25 | 2026-08-04 |
-| 5 | [Sakura520222/Sakura-AI-Reviewer](https://github.com/Sakura520222/Sakura-AI-Reviewer) | 18 | Python | @CherrySakura520 | 2026-03-02 | 2026-08-03 |
-| 6 | [desperateoicat/Xianyu-Reply-Bot](https://github.com/desperateoicat/Xianyu-Reply-Bot) | 4 | JavaScript | @desperateoicat | 2026-06-27 | 2026-07-18 |
-| 7 | [his1devil/x-relay](https://github.com/his1devil/x-relay) | 3 | Swift | @evilat1 | 2026-06-25 | 2026-07-09 |
-| 8 | [ale-160/web-text](https://github.com/ale-160/web-text) | 1 | TypeScript | @aleyibailiu | 2026-05-31 | 2026-08-03 |
-| 9 | [qiyuechen0929/devflow-fullstack](https://github.com/qiyuechen0929/devflow-fullstack) | 1 | Python | @chenqiyueapgm | 2026-08-05 | 2026-08-05 |
-| 10 | [sixdog06/meguri](https://github.com/sixdog06/meguri) | 1 | Python | @sixdog06 | 2026-08-03 | 2026-08-05 |
+| 1 | [shabake/GHDropMenuDemo](https://github.com/shabake/GHDropMenuDemo) | 658 | Objective-C | @caiwang27998256 | 2018-12-15 | 2026-05-09 |
+| 2 | [yejiming/MuseAI](https://github.com/yejiming/MuseAI) | 472 | TypeScript | @Crypto_419F4 | 2026-04-03 | 2026-08-02 |
+| 3 | [zhaozhaozhiyi/XIAOCHUANGx](https://github.com/zhaozhaozhiyi/XIAOCHUANGx) | 223 | TypeScript | @l7D23WlfBD74800 | 2026-06-26 | 2026-07-31 |
+| 4 | [xlight/chatlog-session](https://github.com/xlight/chatlog-session) | 121 | TypeScript | @xlight | 2025-11-19 | 2026-07-20 |
+| 5 | [MBearo/qmcdump](https://github.com/MBearo/qmcdump) | 111 | HTML | @MBearo_0 | 2019-11-12 | 2024-04-10 |
+| 6 | [Sakura520222/Sakura-AI-Reviewer](https://github.com/Sakura520222/Sakura-AI-Reviewer) | 18 | Python | @CherrySakura520 | 2026-03-02 | 2026-08-03 |
+| 7 | [desperateoicat/Xianyu-Reply-Bot](https://github.com/desperateoicat/Xianyu-Reply-Bot) | 4 | JavaScript | @desperateoicat | 2026-06-27 | 2026-07-18 |
+| 8 | [his1devil/x-relay](https://github.com/his1devil/x-relay) | 3 | Swift | @evilat1 | 2026-06-25 | 2026-07-09 |
+| 9 | [buzhonger/baijia-agora](https://github.com/buzhonger/baijia-agora) | 2 | JavaScript | @bu_dui46180 | 2026-08-02 | 2026-08-16 |
+| 10 | [ale-160/web-text](https://github.com/ale-160/web-text) | 1 | TypeScript | @aleyibailiu | 2026-05-31 | 2026-08-03 |
 
 ### developer-tools（21 个项目）
 

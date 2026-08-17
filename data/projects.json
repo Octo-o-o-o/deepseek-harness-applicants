@@ -4,11 +4,11 @@
     "id": "deepseek-harness-project-index",
     "description": "Auxiliary project index. Developer records in applicants.json are canonical.",
     "snapshot_id": "2026-08-03-manual",
-    "captured_at": "2026-08-05",
+    "captured_at": "2026-08-17",
     "source_origin": "DeepSeek Harness Early Access X post",
     "source_url": "https://x.com/tianyi/status/2083519855203078320",
     "github_metrics_snapshot": {
-      "captured_at": "2026-08-05T15:45:48.995Z",
+      "captured_at": "2026-08-17T12:37:15.311Z",
       "source": "GitHub REST API via gh cli",
       "stats": {
         "ok": 865,
@@ -17,14 +17,14 @@
       }
     },
     "normalized_counts": {
-      "project_records": 897,
-      "unique_project_urls": 877,
+      "project_records": 902,
+      "unique_project_urls": 882,
       "unlinked_project_mentions": 11
     },
-    "offline_completed_at": "2026-08-05T15:46:22.880Z",
-    "enhanced_at": "2026-08-05T15:46:23.036Z",
-    "finalized_at": "2026-08-05T15:46:23.199Z",
-    "showcase_prepared_at": "2026-08-05T15:46:23.472Z"
+    "offline_completed_at": "2026-08-17T13:36:06.274Z",
+    "enhanced_at": "2026-08-17T13:36:06.455Z",
+    "finalized_at": "2026-08-17T13:36:06.618Z",
+    "showcase_prepared_at": "2026-08-17T13:36:35.479Z"
   },
   "projects": [
     {
@@ -5024,7 +5024,7 @@
       "description": "飞书/lark 超快速机器人连接至pi agent 扩展！随时随地远程与 pi agent 对话。",
       "description_source": "github_description",
       "homepage": "https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=57dvecbb-95d3-4d01-b689-6ebc3d17c867",
-      "homepage_source": "readme_url",
+      "homepage_source": "github_field",
       "docs_url": null,
       "demo_urls": null,
       "extra_links": null,
@@ -8276,7 +8276,7 @@
       "github_username": "brigealong",
       "github": "https://github.com/brigealong/skills",
       "description": "**Your agent can build the wrong thing — correctly.**",
-      "description_source": "readme_paragraph",
+      "description_source": "source_or_existing",
       "homepage": null,
       "homepage_source": null,
       "docs_url": null,
@@ -8694,6 +8694,91 @@
       "repo_owner_hint": "btspoony"
     },
     {
+      "project_name": "buzhonger/baijia-agora",
+      "author": "x:bu_dui46180",
+      "developer_id": "x:bu_dui46180",
+      "x_username": "bu_dui46180",
+      "github_username": "buzhonger",
+      "github": "https://github.com/buzhonger/baijia-agora",
+      "description": "百家 · Agora — 让来自不同公司的多个 AI 同台协作、辩论、博弈的本地工具，可自定义api",
+      "description_source": "readme_paragraph",
+      "homepage": "https://nodejs.org/",
+      "homepage_source": "readme_url",
+      "docs_url": null,
+      "demo_urls": null,
+      "extra_links": null,
+      "category": "coding-agent",
+      "category_confidence": "source_keyword",
+      "project_role": "likely_owner",
+      "project_role_confidence": "high",
+      "harness_relevance": "medium",
+      "deepseek_native": true,
+      "source": {
+        "document": "raw-data/x/replies.json",
+        "section": "live replies",
+        "reply_id": "2089079390743498856"
+      },
+      "github_metrics": {
+        "status": "ok",
+        "captured_at": "2026-08-17T13:35:35.312Z",
+        "full_name": "buzhonger/baijia-agora",
+        "html_url": "https://github.com/buzhonger/baijia-agora",
+        "description": "百家 · Agora — 让来自不同公司的多个 AI 同台协作、辩论、博弈的本地工具，可自定义api",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "watchers_count": 2,
+        "open_issues_count": 0,
+        "created_at": "2026-08-02T17:42:03Z",
+        "pushed_at": "2026-08-16T15:53:31Z",
+        "updated_at": "2026-08-16T15:53:46Z",
+        "language": "JavaScript",
+        "languages_top": [
+          {
+            "language": "JavaScript",
+            "bytes": 226754,
+            "pct": 94.9
+          },
+          {
+            "language": "CSS",
+            "bytes": 11958,
+            "pct": 5
+          },
+          {
+            "language": "HTML",
+            "bytes": 308,
+            "pct": 0.1
+          }
+        ],
+        "languages_total_bytes": 239020,
+        "archived": false,
+        "default_branch": "main",
+        "owner_login": "buzhonger",
+        "owner_type": "User",
+        "size_kb": 1126,
+        "fork": false,
+        "is_template": false,
+        "parent": null,
+        "homepage": "https://nodejs.org/",
+        "topics": [],
+        "license": "MIT",
+        "has_discussions": false,
+        "visibility": "public",
+        "latest_release": {
+          "draft": false,
+          "html_url": "https://github.com/buzhonger/baijia-agora/releases/tag/v0.2.1",
+          "name": "百家 · Agora v0.2.1",
+          "prerelease": false,
+          "published_at": "2026-08-09T22:38:36Z",
+          "tag_name": "v0.2.1"
+        },
+        "readme_excerpt": "# 百家 · Agora\n\n让来自不同公司的多个 AI（DeepSeek、Kimi、通义千问、智谱 GLM、Claude、OpenAI 等）在**同一个聊天群**里同台协作、讨论、博弈。\n\n你发一条消息，所有 AI 都能看到并回复；也能 @ 点名某个 AI，或 @所有人 让全体依次发言；还能和某个 AI 单独私聊，交代只有它知道的任务。它们之间能互相 @ 接力，形成真正的多 AI 协作，而不是各答各的。\n\n> ⚠️ 本项目处于早期测试阶段，欢迎反馈体验和建议。\n\n## ✨ 主要功能\n\n- **共享对话流**：多个 AI 和你共用一条消息线，AI 能看到彼此发言、互相回应、接力协作。\n- **@点名 / @所有人**：点名单个 AI 回复，或让全体按顺序依次回应；AI 之间也能互相 @ 接力。\n- **私聊**：点 AI 头像可单独私聊，其他 AI 看不到；私聊里的约定 AI 会在主聊天中记得并履行；可选择把某段私聊\"公开\"给全体。\n- **本地操作**：AI 能像 Claude Code 一样读写文件、执行命令（限定在工作区目录内，危险操作需你确认）。\n- **AI 玩法 · 狼人杀**：多个 AI 扮演狼人/预言家/女巫等，你当法官（看 AI 内心、@提问、私聊逼供）或当玩家同台竞技。\n- **省 token 控制**：每人每轮发言次数、单次回复长度、全场发言总上限，均可调；可一键禁止 AI 自行接龙。\n- **其他**：成员自定义头像/角色、模型版本随时切换、Markdown 代码高亮、对话收藏/删除/导出、中英双语。\n\n## 🖼️ 界面预览\n\n**主界面**\n\n![主界面](docs/screenshots/01-main.png)\n\n**多 AI 同场讨论**\n\n![多 AI 讨论](docs/screenshots/02-chat.png)\n\n**AI 狼人杀**\n\n![AI 狼人杀](docs/screenshots/03-werewolf.png)\n\n## 🚀 快速开始\n\n需要 [Node.js](https://nodejs.org/) 18 或更高版本（已在 v24 测试）。\n\n```bash\n# 1. 进入项目目录，安装依赖（首次较慢）\nnpm run install:all\n\n# 2. 启动（同时开后端和前端）\nnpm run dev\n```\n\n然后浏览器打开 **http://localhost:5173**\n\n> 退出：回到终端按 `Ctrl+C` 即可停止后端。关浏览器页面不会停止后端进程。\n> 绿色版（exe）用户直接关窗口就行，无需额外操作。\n\n## 🔑 配置 API（都在界面「⚙ 设置」里，无需改代码）\n\n1. **API 供应商**：选一个厂商（内置 DeepSeek / 智谱GLM / Kimi / 通义 / Claude / OpenAI，地址已预填），粘贴你自己的 API Key。\n   - 没有 key？**智谱 GLM 的 `glm-4-flash` 免费**，注册即用，适合先体验：https://open.bigmodel.cn/\n2. **AI 成员**：添加成员，绑定供应商+模型，起名字、选头像、设角色。不同成员可用不同厂商的 AI。\n3. 关闭设置，点左侧「+ 新建协作」，选参与的 AI，即可开聊。\n\n> 🔒 你的 API Key 只保存在本地 `data/config.json`，不会上传到任何服务器。\n\n## 🔒 安全与隐私\n\n- **密钥仅存本地**：API Key 保存在你电脑的 `data/config.json`，不上传、不外发。\n- **文件操作限沙盒**：AI 读写文件被限制在工作区目录内，路径越界会被拒绝。\n- **危险操作需确认**：AI 执行命令等操作时，界面会弹窗让你确认后才运行。\n- 建议：先用免费/便宜的模型体验，确认行为符合预期后再放开更多权限。\n\n## 🖥️ 桌面版（可选）\n\n```bash\nnpm run desktop        # 以桌面窗口运行\nnpm run desktop:pack   # 打包成安装包（Win / macOS / Linux）\n```\n\n> ⚠️ 若运行 `npm run desktop` 报错 `Electron failed to install correctly`，\n> 说明 Electron 的二进制没装全（国内网络常见）。修复：\n> ```bash\n> rm -rf node_modules/electron          # Windows: rmdir /s /q node_modules\\electron\n> npm install electron --electron_m\n…",
+        "readme_name": "README.md",
+        "docs_url": null,
+        "demo_urls": null
+      },
+      "repo_owner_hint": "buzhonger"
+    },
+    {
       "project_name": "IT-Bill/what-the-health",
       "author": "x:BystAnd3rs",
       "developer_id": "x:BystAnd3rs",
@@ -8923,6 +9008,83 @@
         "demo_urls": null
       },
       "repo_owner_hint": "ishowshao"
+    },
+    {
+      "project_name": "shabake/GHDropMenuDemo",
+      "author": "x:caiwang27998256",
+      "developer_id": "x:caiwang27998256",
+      "x_username": "caiwang27998256",
+      "github_username": "shabake",
+      "github": "https://github.com/shabake/GHDropMenuDemo",
+      "description": ":sunny::sunny: 仿京东/美团电商筛选菜单 电商筛选菜单 电商通用筛选菜单:tennis::tennis: Imitation Jingdong / Meituan e-commerce screening menu E-commerce screening menu E-commerce general screening menu",
+      "description_source": "github_description",
+      "homepage": null,
+      "homepage_source": null,
+      "docs_url": null,
+      "demo_urls": null,
+      "extra_links": null,
+      "category": "unclassified",
+      "category_confidence": "unclassified",
+      "project_role": "likely_owner",
+      "project_role_confidence": "high",
+      "harness_relevance": "medium",
+      "deepseek_native": false,
+      "source": {
+        "document": "raw-data/x/replies.json",
+        "section": "live replies",
+        "reply_id": "2088177025232297991"
+      },
+      "github_metrics": {
+        "status": "ok",
+        "captured_at": "2026-08-17T13:35:35.312Z",
+        "full_name": "shabake/GHDropMenuDemo",
+        "html_url": "https://github.com/shabake/GHDropMenuDemo",
+        "description": ":sunny::sunny: 仿京东/美团电商筛选菜单 电商筛选菜单 电商通用筛选菜单:tennis::tennis: Imitation Jingdong / Meituan e-commerce screening menu E-commerce screening menu E-commerce general screening menu",
+        "stargazers_count": 658,
+        "forks_count": 88,
+        "watchers_count": 658,
+        "open_issues_count": 16,
+        "created_at": "2018-12-15T09:30:25Z",
+        "pushed_at": "2026-05-09T08:09:10Z",
+        "updated_at": "2026-06-27T15:11:09Z",
+        "language": "Objective-C",
+        "languages_top": [
+          {
+            "language": "Objective-C",
+            "bytes": 175620,
+            "pct": 94.1
+          },
+          {
+            "language": "Swift",
+            "bytes": 11072,
+            "pct": 5.9
+          }
+        ],
+        "languages_total_bytes": 186692,
+        "archived": false,
+        "default_branch": "master",
+        "owner_login": "shabake",
+        "owner_type": "User",
+        "size_kb": 7297,
+        "fork": false,
+        "is_template": false,
+        "parent": null,
+        "homepage": "https://github.com/shabake/GHDropMenuDemo",
+        "topics": [
+          "dropmenu",
+          "ghdropmenu",
+          "ios"
+        ],
+        "license": "MIT",
+        "has_discussions": false,
+        "visibility": "public",
+        "latest_release": null,
+        "readme_excerpt": "# GHDropMenu\n\niOS 筛选菜单（下拉、侧滑、标签等）。**拖文件夹进工程就能用**，演示工程在仓库里可直接运行。\n\n[![platform iOS](https://img.shields.io/badge/platform-iOS-red.svg)](.) [![license MIT](https://img.shields.io/badge/license-MIT-brightgreen.svg)](.)\n\n- [Flutter 版](https://github.com/shabake/GHDropMenuDemo_flutter)\n- [English README](https://github.com/shabake/GHDropMenuDemo/blob/master/README-English.md)\n\n---\n\n## 一、仓库里三样东西（先看懂这个）\n\n| 名字 | 是什么 |\n|------|--------|\n| **`GHDropMenu/`** | **组件本体**：菜单控件、Cell、模型等。你要集成的是这个文件夹。 |\n| **`GHDropMenuDemo/`** | **演示 App**：能跑起来的示例工程（含 Swift 示例）。 |\n| **`GHDropMenuDemo/Example/`** | 演示里按场景分的**示例页面代码**，对照下面表格找文件。 |\n\n---\n\n## 二、怎么运行演示\n\n1. 用 Xcode 打开 **`GHDropMenuDemo.xcodeproj`**。  \n2. 选中 Target **GHDropMenuDemo**，选一台模拟器，点 Run。  \n3. 顶部 **Scheme**（可选）：  \n   - **GHDropMenuDemo**：双 Tab（OC 列表 + Swift 列表）。  \n   - **GHDropMenuDemo-ObjC** / **GHDropMenuDemo-Swift**：只进对应语言列表。  \n   （通过环境变量 `GH_ROOT_DEMO` 切换，详见 Scheme → Run → Environment Variables。）\n\n首页每一行都有**副标题**，说明这个示例是干什么的、该抄哪个文件。\n\n---\n\n## 三、示例对照表（点进 App 里也能看到同样说明）\n\n| 你在列表里点的 | 主要参考代码 |\n|----------------|--------------|\n| 复杂筛选菜单 | `Example/复杂筛选菜单/GHComplexMenuViewController` · Swift：`Swift/SwiftComplexMenuViewController.swift` |\n| 侧滑筛选菜单 | `Example/侧滑筛选菜单/GHSlipMenuViewController` · Swift：`Swift/SwiftSlipMenuViewController.swift` |\n| 普通筛选菜单 | `Example/普通筛选菜单/GHNormalMenuViewController` · Swift：`Swift/SwiftNormalMenuViewController.swift` |\n| 悬浮筛选（TableView） | `Example/吸附筛选菜单/GHSuspendViewController` |\n| 瀑布流 / 美团样式 | `Example/美团外卖筛选菜单/Controller/GHMeituanFoodViewController` |\n\n---\n\n## 四、复制到自己工程：最少三步\n\n1. **把整个 `GHDropMenu` 文件夹**拖进你的 Xcode 工程，勾选 **Copy items**、勾上你的 Target。  \n2. 在要用菜单的页面 **`#import \"GHDropMenu.h\"`**（Swift 用 **Bridging Header** 导入该头文件）。  \n3. **照着上表里某一个示例 `.m` / `.swift` 抄**：创建 `GHDropMenu` 或 `GHDropMenuModel`，`addSubview`，需要时调用 `show`。\n\n不需要改你原来的架构；菜单就是一个 `UIView`。\n\n---\n\n## 五、两种用法（别混了）\n\n### A. 普通顶部筛选（带标题栏、下拉）\n\n```objc\nGHDropMenu *menu = [GHDropMenu creatDropMenuWithConfiguration:model\n                                 \n…",
+        "readme_name": "README.md",
+        "docs_url": null,
+        "demo_urls": null
+      },
+      "repo_owner_hint": "shabake"
     },
     {
       "project_name": "Caxson/swiftagentx",
@@ -9353,6 +9515,89 @@
         "demo_urls": null
       },
       "repo_owner_hint": "RongleCat"
+    },
+    {
+      "project_name": "Ayou-Claw/flowctx",
+      "author": "x:chang_quanyou",
+      "developer_id": "x:chang_quanyou",
+      "x_username": "chang_quanyou",
+      "github_username": null,
+      "github": "https://github.com/Ayou-Claw/flowctx",
+      "description": "A context engine for OpenClaw — reversible, token-budgeted compression of the live context window.",
+      "description_source": "github_description",
+      "homepage": null,
+      "homepage_source": null,
+      "docs_url": null,
+      "demo_urls": null,
+      "extra_links": null,
+      "category": "memory-context",
+      "category_confidence": "source_keyword",
+      "project_role": "org_repo",
+      "project_role_confidence": "medium",
+      "harness_relevance": "high",
+      "deepseek_native": false,
+      "source": {
+        "document": "raw-data/x/replies.json",
+        "section": "live replies",
+        "reply_id": "2087892461792395502"
+      },
+      "github_metrics": {
+        "status": "ok",
+        "captured_at": "2026-08-17T13:35:35.312Z",
+        "full_name": "Ayou-Claw/flowctx",
+        "html_url": "https://github.com/Ayou-Claw/flowctx",
+        "description": "A context engine for OpenClaw — reversible, token-budgeted compression of the live context window.",
+        "stargazers_count": 13,
+        "forks_count": 1,
+        "watchers_count": 13,
+        "open_issues_count": 0,
+        "created_at": "2026-07-12T13:36:57Z",
+        "pushed_at": "2026-08-13T12:49:37Z",
+        "updated_at": "2026-08-17T09:56:41Z",
+        "language": "TypeScript",
+        "languages_top": [
+          {
+            "language": "TypeScript",
+            "bytes": 368452,
+            "pct": 81
+          },
+          {
+            "language": "HTML",
+            "bytes": 65323,
+            "pct": 14.4
+          },
+          {
+            "language": "Shell",
+            "bytes": 12129,
+            "pct": 2.7
+          },
+          {
+            "language": "JavaScript",
+            "bytes": 9172,
+            "pct": 2
+          }
+        ],
+        "languages_total_bytes": 455076,
+        "archived": false,
+        "default_branch": "main",
+        "owner_login": "Ayou-Claw",
+        "owner_type": "Organization",
+        "size_kb": 5266,
+        "fork": false,
+        "is_template": false,
+        "parent": null,
+        "homepage": null,
+        "topics": [],
+        "license": "MIT",
+        "has_discussions": false,
+        "visibility": "public",
+        "latest_release": null,
+        "readme_excerpt": "# flowctx\n\n> A **context engine** for OpenClaw: makes the live context window ever cheaper to\n> carry, while staying losslessly reversible.\n>\n> 中文文档:见 [`README.zh.md`](README.zh.md)\n\n`flowctx` is an OpenClaw `ContextEngine` plugin. Its premise is simple: **memory\nshould fade with distance, not snap off**. Context isn't a \"fill-then-truncate\" buffer —\nit's **memory with depth**: sharper up close, more distilled far away, yet never truly\nforgotten. The common move on overflow is to **hard-truncate** earlier turns, throwing\naway their working knowledge and escape routes; flowctx makes a different trade-off:\n**fidelity by distance to the current task** — the farther away, the harder it's\ncompressed; the closer, the more it's kept intact; whatever you're working on right now\nstays untouched.\n\nThree tiers, three compression strengths:\n\n| Tier                        | Treatment                                                  | Notes                                                                                            |\n| --------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |\n| **Older history**     | Summary compression (LLM · background · threshold-gated) | Folded into a layered handoff note that preserves failed approaches and key identifiers verbatim |\n| **Recent past turns** | Structured compression (zero LLM · deterministic)         | Content-type-aware, reversible byte-exact by hash                                                |\n| **Current turn**      | Zero semantic loss                                         | Raw content into the model as-is: no compression, no summary                                     |\n\nThis layer is **bounded, reversible, and token-budgeted**, and happens only in the\nread-time `assemble()` **projection** — the host session on disk is always the\nuncompressed source of truth, and every lossy view round\n…",
+        "readme_name": "README.md",
+        "docs_url": null,
+        "demo_urls": null
+      },
+      "repo_owner_hint": "Ayou-Claw"
     },
     {
       "project_name": "peisp/catdb",
@@ -10409,7 +10654,7 @@
       "description": "devflow-fullstack",
       "description_source": "readme_paragraph",
       "homepage": "https://python.org/",
-      "homepage_source": "readme_url",
+      "homepage_source": "github_field",
       "docs_url": null,
       "demo_urls": null,
       "extra_links": null,
@@ -26261,7 +26506,7 @@
       "description": "Terminal-first AI workspace with coding agents, workflows and built-in web UI.",
       "description_source": "github_description",
       "homepage": "https://nodejs.org/",
-      "homepage_source": "readme_url",
+      "homepage_source": "github_field",
       "docs_url": null,
       "demo_urls": null,
       "extra_links": null,
@@ -36464,6 +36709,106 @@
       "repo_owner_hint": "jenningsloy318"
     },
     {
+      "project_name": "zhaozhaozhiyi/XIAOCHUANGx",
+      "author": "x:l7D23WlfBD74800",
+      "developer_id": "x:l7D23WlfBD74800",
+      "x_username": "l7D23WlfBD74800",
+      "github_username": null,
+      "github": "https://github.com/zhaozhaozhiyi/XIAOCHUANGx",
+      "description": "链接一切智能体的工作台",
+      "description_source": "github_description",
+      "homepage": null,
+      "homepage_source": null,
+      "docs_url": null,
+      "demo_urls": null,
+      "extra_links": null,
+      "category": "coding-agent",
+      "category_confidence": "source_keyword",
+      "project_role": "unknown",
+      "project_role_confidence": "low",
+      "harness_relevance": "high",
+      "deepseek_native": false,
+      "source": {
+        "document": "raw-data/x/replies.json",
+        "section": "live replies",
+        "reply_id": "2087941531898642942"
+      },
+      "github_metrics": {
+        "status": "ok",
+        "captured_at": "2026-08-17T13:35:35.312Z",
+        "full_name": "zhaozhaozhiyi/XIAOCHUANGx",
+        "html_url": "https://github.com/zhaozhaozhiyi/XIAOCHUANGx",
+        "description": "链接一切智能体的工作台",
+        "stargazers_count": 223,
+        "forks_count": 14,
+        "watchers_count": 223,
+        "open_issues_count": 2,
+        "created_at": "2026-06-26T13:39:28Z",
+        "pushed_at": "2026-07-31T02:38:16Z",
+        "updated_at": "2026-08-17T09:13:56Z",
+        "language": "TypeScript",
+        "languages_top": [
+          {
+            "language": "TypeScript",
+            "bytes": 3398982,
+            "pct": 58.2
+          },
+          {
+            "language": "JavaScript",
+            "bytes": 1540393,
+            "pct": 26.4
+          },
+          {
+            "language": "HTML",
+            "bytes": 495769,
+            "pct": 8.5
+          },
+          {
+            "language": "CSS",
+            "bytes": 365047,
+            "pct": 6.2
+          },
+          {
+            "language": "Shell",
+            "bytes": 33228,
+            "pct": 0.6
+          },
+          {
+            "language": "Python",
+            "bytes": 10028,
+            "pct": 0.2
+          }
+        ],
+        "languages_total_bytes": 5843447,
+        "archived": false,
+        "default_branch": "main",
+        "owner_login": "zhaozhaozhiyi",
+        "owner_type": "User",
+        "size_kb": 37289,
+        "fork": false,
+        "is_template": false,
+        "parent": null,
+        "homepage": null,
+        "topics": [],
+        "license": "MIT",
+        "has_discussions": false,
+        "visibility": "public",
+        "latest_release": {
+          "draft": false,
+          "html_url": "https://github.com/zhaozhaozhiyi/XIAOCHUANGx/releases/tag/v0.1.7",
+          "name": "小窗 XIAOCHUANGx v0.1.7",
+          "prerelease": false,
+          "published_at": "2026-07-27T06:39:32Z",
+          "tag_name": "v0.1.7"
+        },
+        "readme_excerpt": "<p align=\"center\">\n  <img src=\"apps/desktop/build/icon@256.png\" alt=\"小窗XIAOCHUANGx Logo\" width=\"112\" />\n</p>\n\n<h1 align=\"center\">小窗XIAOCHUANGx</h1>\n\n<p align=\"center\">\n  研究、写作、演示、制图、推演，一个工作台搞定。\n</p>\n\n<p align=\"center\">\n  <a href=\"#产品定位\">产品定位</a> ·\n  <a href=\"#首页视频\">首页视频</a> ·\n  <a href=\"#一个故事讲清楚小窗\">故事主线</a> ·\n  <a href=\"#典型界面\">典型界面</a> ·\n  <a href=\"#核心架构\">核心架构</a> ·\n  <a href=\"#交流与共建\">交流与共建</a>\n</p>\n\n## 产品定位\n\n小窗不是要重新实现 Hermes、Codex、Claude Code 或 OpenCode 这类底层 Agent Runtime，而是站在它们之上，做面向企业业务场景的 Agent 工作台。\n\n一句话说：\n\n> 小窗是面向企业业务场景的 Agent 工作台：统一接入多种 Agent Runtime，围绕工作区、业务流程、交付物和治理体系，把 Agent 的执行能力转化为稳定的业务生产力。\n\n## 首页视频\n\n下面就是小窗首页宣传片，可以直接在 README 里看。\n\n<p align=\"center\">\n  <video src=\"https://raw.githubusercontent.com/zhaozhaozhiyi/XIAOCHUANGx/main/web/public/login-video.mp4\" poster=\"web/public/readme/video-cover.png\" controls muted playsinline width=\"100%\"></video>\n</p>\n\n如果当前客户端没有展示播放器，也可以直接打开：[`web/public/login-video.mp4`](./web/public/login-video.mp4)\n\n## 一个故事讲清楚小窗\n\n很多知识工作，表面上看是在“写点东西”“做个汇报”“画个图”，但真正麻烦的，从来不是某一个动作本身，而是这一整条链路太碎了。\n\n查资料在一个地方，记结论在一个地方，写文稿在一个地方，做 PPT 又去另一个地方。等到真正要交付时，内容、素材、结构、结论，已经散在一堆窗口和文件夹里。人不是在做工作，人是在找工作。\n\n小窗想做的，就是把这条链路重新收回来。\n\n### 从一句话开始\n\n你只需要说一句话。\n\n比如：\n\n> `2026 年上半年中国成品油市场复盘`\n\n小窗就从这里开始，把研究工作真正接起来。\n\n### 先做研究\n\n对话不是终点，而是入口。\n\n你提出问题之后，小窗会把信息整理成更清晰的结论、摘要和结构。不是让你在一长串聊天记录里自己翻重点，而是帮你先把问题收敛下来。\n\n一句话概括这一步：\n\n> 说一句话，小窗就开始帮你研究。\n\n### 需要成稿，就进入写作\n\n研究完，很多时候下一步不是“继续聊”，而是“把它写出来”。\n\n于是同一条工作链自然进入写作：确认需求，整理结构，生成大纲，继续写成稿件。你可以确认，也可以改；你可以让它先给框架，也可以直接推进正文。\n\n这一步最重要的不是“会写”，而是：\n\n> 研究的结论，不再丢在聊天里，而是继续长成真正的文稿。\n\n### 需要汇报，就继续做 PPT\n\n当文稿已经成型，下一步往往是演示和汇报。\n\n小窗会继续把内容转成页纲、结构、页面表达。路演、汇报、复盘、介绍，不需要把前面的工作重做一遍，而是顺着同一条线继续往前走。\n\n这一步想表达的是：\n\n> 从内容到表达，不需要换脑子，也不需要换工作台。\n\n### 需要画图，就进入 3D 绘图\n\n有些工作不是写和讲，而是要画出来、建出来、导出来。\n\n这时你依然可以从一句需求开始，把对象变成参数化模型，再继续调整，再继续导出成工程文件。不是把制图变成孤岛，而是让它也回到同一个工作过程里。\n\n这一步想解决的是：\n\n> 制图不该脱离上下文，工程文件也应该属于同一个交付链路。\n\n### 遇到复杂问题，就进入推演\n\n还有一些问题，既不是简单回答，也不是直接写稿，而是要拆结构、看变量、走路径、做判断。\n\n这时，小窗会把复杂问题拆开，把影响关系展开，把不同路径并排放出来，让人不是只看到一个答案，而是看到一组更可判断的方向。\n\n这一段的重点是：\n\n> 把复杂问题，变成可以继续推下去的结构。\n\n### 最后，所有结果回到工作区\n\n研究、写作、演示、制图、推演，最\n…",
+        "readme_name": "README.md",
+        "docs_url": null,
+        "demo_urls": null
+      },
+      "repo_owner_hint": "zhaozhaozhiyi"
+    },
+    {
       "project_name": "La-fe/vercel-claude-code",
       "author": "x:Lafe8088",
       "developer_id": "x:Lafe8088",
@@ -40311,7 +40656,7 @@
       "description": "Production-grade MCP server for Fucai 3D lottery analysis — 45 tools, 6 engines, zero-dep portable bundle",
       "description_source": "github_description",
       "homepage": "https://modelcontextprotocol.io/",
-      "homepage_source": "readme_url",
+      "homepage_source": "github_field",
       "docs_url": null,
       "demo_urls": null,
       "extra_links": null,
@@ -50434,6 +50779,84 @@
       "repo_owner_hint": "NimaChu"
     },
     {
+      "project_name": "william202404/contextos",
+      "author": "x:NingLi953315",
+      "developer_id": "x:NingLi953315",
+      "x_username": "NingLi953315",
+      "github_username": null,
+      "github": "https://github.com/william202404/contextos",
+      "description": "ContextOS — AI-powered project workspace with persistent cross-session context",
+      "description_source": "github_description",
+      "homepage": null,
+      "homepage_source": null,
+      "docs_url": null,
+      "demo_urls": null,
+      "extra_links": null,
+      "category": "agent-workspace",
+      "category_confidence": "source_keyword",
+      "project_role": "unknown",
+      "project_role_confidence": "low",
+      "harness_relevance": "high",
+      "deepseek_native": false,
+      "source": {
+        "document": "raw-data/x/replies.json",
+        "section": "live replies",
+        "reply_id": "2087905081169740082"
+      },
+      "github_metrics": {
+        "status": "ok",
+        "captured_at": "2026-08-17T13:35:35.312Z",
+        "full_name": "william202404/contextos",
+        "html_url": "https://github.com/william202404/contextos",
+        "description": "ContextOS — AI-powered project workspace with persistent cross-session context",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "watchers_count": 1,
+        "open_issues_count": 4,
+        "created_at": "2026-06-26T15:05:28Z",
+        "pushed_at": "2026-08-14T03:41:45Z",
+        "updated_at": "2026-08-14T03:40:53Z",
+        "language": "JavaScript",
+        "languages_top": [
+          {
+            "language": "JavaScript",
+            "bytes": 435865,
+            "pct": 97.7
+          },
+          {
+            "language": "CSS",
+            "bytes": 10026,
+            "pct": 2.2
+          },
+          {
+            "language": "HTML",
+            "bytes": 364,
+            "pct": 0.1
+          }
+        ],
+        "languages_total_bytes": 446255,
+        "archived": false,
+        "default_branch": "main",
+        "owner_login": "william202404",
+        "owner_type": "User",
+        "size_kb": 7882,
+        "fork": false,
+        "is_template": false,
+        "parent": null,
+        "homepage": null,
+        "topics": [],
+        "license": "MIT",
+        "has_discussions": false,
+        "visibility": "public",
+        "latest_release": null,
+        "readme_excerpt": "# ContextOS\n\n**以项目为中心的 AI 对话工作台。** AI 对话产生的知识，能被下一次对话继承——你不再需要每次重新解释背景。\n\n> 其他 AI 工具（ChatGPT、Claude Projects）做不到跨会话的上下文积累。ContextOS 的护城河就在这里。\n\n![ContextOS Overview](./docs/screenshots/overview.png)\n\n---\n\n## 为什么需要 ContextOS\n\n你用 AI 处理同一个项目时，每次打开新对话都要重新解释：「我在做什么、目前进展到哪、之前定了什么结论」。这不是偶发痛点，是每天都在发生的摩擦。\n\nContextOS 的解法：\n\n- **项目上下文自动载入** — 打开项目，AI 已经知道你在做什么\n- **分层记忆** — 「当前状态」随会话更新，「知识库」只追加不覆盖，结论永远留存\n- **意图感知** — 追问上次结论 vs 开新话题 vs 做决策，AI 按意图注入不同上下文，不乱\n- **本地优先** — 所有数据存本地 IndexedDB，API Key 不经过服务器\n\n---\n\n## 核心功能\n\n### 🧠 分层记忆\n\n项目记忆分两层：\n\n| 层级 | 字段 | 行为 | 用途 |\n|------|------|------|------|\n| 当前状态 | `status` | 每次会话后覆盖更新 | AI 快速定位你现在在哪 |\n| 知识库 | `knowledge` | 只追加，带日期戳 | 结论、方法论、决策，永久保留 |\n\n会话结束时（≥ 4 条 AI 回复），系统自动提炼本次对话的新知识追加到知识库。\n\n### 🎯 意图感知上下文载入\n\n发消息前，系统先判断你的意图：\n\n- **继续话题** — 注入当前状态\n- **查询历史** — 检索知识库相关条目注入\n- **做决策** — 状态 + 知识库一起注入\n- **新话题** — 跳过历史上下文，避免污染\n\n### ✦ 技能库\n\n14 个面向知识工作者的内置技能，可绑定到项目或单次对话：\n\n**工作类**：产品经理助手、竞品分析师、决策框架师、项目复盘、向上沟通、会议引导师\n\n**研究类**：用户调研向导、文献提炼师、市场调研\n\n**输出类**：演讲叙事师、反驳模拟器、技术方案评审\n\n**ContextOS 专属**：知识提炼师、上下文整理师\n\n技能与项目上下文合并注入 system prompt，把「角色能力」和「项目记忆」结合。\n\n### ⚡ 一键拆解目标\n\n输入大目标，AI 自动拆分为 3-6 个可独立执行的子项目，一键批量创建。\n\n### 🔄 语义触发建项目\n\n除了对话轮次触发，系统还能语义判断：当 AI 回复产生了高价值可复用内容（明确结论、可复用方法、关键决策），自动提示将当前对话升级为项目。\n\n### ⬡ MCP 工具集成\n\n连接外部 MCP 服务（Brave Search、GitHub 等），让 AI 在对话中直接调用工具。内置 Agent 模板：AI 研究员、代码助手。\n\n### 📁 文件支持\n\n上传文件，AI 自动提取内容并纳入对话上下文，支持：PDF、Word (.docx)、CSV / 纯文本。Excel 文件当前会提示先另存为 CSV 或纯文本后上传。\n\n### 📊 图表渲染\n\nAI 输出 Mermaid 语法，自动渲染流程图；输出 Markdown 大纲，自动渲染思维导图（markmap）。\n\n---\n\n## 界面截图\n\n| 概览页 | 项目对话页 |\n|--------|-----------|\n| ![Overview](./docs/screenshots/overview.png) | ![Chat](./docs/screenshots/chat.png) |\n\n| 技能库 | MCP 工具页 |\n|--------|-----------|\n| ![Skills](./docs/screenshots/skills.png) | ![MCP](./docs/screenshots/mcp.png) |\n\n---\n\n## 快速开始\n\n### 环境要求\n\n- Node.js 18+\n- macOS（Electron 版本）/ 现代浏览器（网页版）\n\n### 安装\n\n```bash\ngit clone https://github.com/william202404/contextos.git\ncd contextos\nnpm install\n```\n\n### 开发\n\n```bash\n# 网页版\nnpm run dev\n\n# Mac 客户端\nnpm run dev:electron\n```\n\n### 构建 Mac App\n…",
+        "readme_name": "README.md",
+        "docs_url": null,
+        "demo_urls": null
+      },
+      "repo_owner_hint": "william202404"
+    },
+    {
       "project_name": "wcq-glhf/prex-quant",
       "author": "x:No_tariff3",
       "developer_id": "x:No_tariff3",
@@ -60379,9 +60802,9 @@
       "github_username": "Sakjijdidji55",
       "github": "https://github.com/Sakjijdidji55/termclerk",
       "description": "终端 Coding Agent（Cpp）。默认 DeepSeek（含 thinking），兼容 OpenAI API。",
-      "description_source": "readme_paragraph",
+      "description_source": "source_or_existing",
       "homepage": "https://jrsoftware.org/isinfo.php",
-      "homepage_source": "readme_url",
+      "homepage_source": "github_field",
       "docs_url": null,
       "demo_urls": null,
       "extra_links": null,
@@ -61619,7 +62042,7 @@
       "description": "圣地巡礼行程规划 Agent — 对话式 Web 应用（FastAPI + Vue3 + OpenTripPlanner + pgvector）",
       "description_source": "readme_paragraph",
       "homepage": "https://api.kimi.com/coding/v1",
-      "homepage_source": "readme_url",
+      "homepage_source": "github_field",
       "docs_url": null,
       "demo_urls": null,
       "extra_links": null,
@@ -64393,7 +64816,7 @@
       "description": "Agent Framework",
       "description_source": "readme_paragraph",
       "homepage": "https://bun.sh/",
-      "homepage_source": "readme_url",
+      "homepage_source": "github_field",
       "docs_url": null,
       "demo_urls": null,
       "extra_links": null,
@@ -85105,7 +85528,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "Orkas-AI/Orkas",
         "html_url": "https://github.com/Orkas-AI/Orkas",
         "description": "Open-source multi-agent AI desktop client — build and command your AI agent team through conversation. A commander LLM dispatches sub-agents in parallel or in series; agents self-evolve via reflection and skill crystallization. Local-first, BYO LLM keys (Claude · OpenAI · Gemini · DeepSeek · Kimi · GLM · Qwen). macOS / Windows / Linux.",
@@ -85155,7 +85578,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "CreminiAI/skillpack",
         "html_url": "https://github.com/CreminiAI/skillpack",
         "description": "Pack and deploy local AI agents for your team in minutes",
@@ -85191,7 +85614,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "DerekYRC/mini-spring",
         "html_url": "https://github.com/DerekYRC/mini-spring",
         "description": "mini-spring is a simplified version of the Spring framework that helps you quickly familiarize yourself with Spring source code and master Spring's core principles. It extracts Spring's core logic with extremely simplified code while preserving Spring's core functionality.",
@@ -85228,7 +85651,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "Dimon94/dverity",
         "html_url": "https://github.com/Dimon94/dverity",
         "description": "🚀 One-command requirement development flow for Claude Code - Complete workflow system with sub-agents, quality gates, and intelligent automation",
@@ -85257,7 +85680,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "EverMind-AI/Raven",
         "html_url": "https://github.com/EverMind-AI/Raven",
         "description": "The memory-first, self-improving agent harness built on EverOS, with MiroThinker-powered deep research and reasoning.",
@@ -85304,7 +85727,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "RongleCat/grok-app",
         "html_url": "https://github.com/RongleCat/grok-app",
         "description": "Desktop workbench for Grok Build CLI — sessions, projects, media, automations (Tauri 2 · unofficial)",
@@ -85333,7 +85756,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "addsumtech/slides_maker",
         "html_url": "https://github.com/addsumtech/slides_maker",
         "description": "Turn papers, code, and docs into presentation-ready, natively editable PPTX in Codex / Claude Code. Native charts and equations, speaker notes, click-build animations, and an independent critic review before delivery.",
@@ -85377,7 +85800,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "gupsammy/Claudest",
         "html_url": "https://github.com/gupsammy/Claudest",
         "description": "A highly opinionated plugin marketplace for augmenting your Claude Code.  Battle-tested skills and tools that actually work.",
@@ -85406,7 +85829,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "Caxson/swiftagentx",
         "html_url": "https://github.com/Caxson/swiftagentx",
         "description": "Enterprise-grade fast-response Agent framework.",
@@ -85435,7 +85858,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "huangruiteng/loopx",
         "html_url": "https://github.com/huangruiteng/loopx",
         "description": "Lightweight loop engineering state kernel for long-running AI agent teams. Agent-loop agnostic across Codex, Claude Code, and other coding agents, with durable goals, quota-aware auto-wake, executable todos, evidence logs, and verifiable handoffs.",
@@ -85473,7 +85896,7 @@
       },
       "github_metrics": {
         "status": "ok",
-        "captured_at": "2026-08-05T15:45:48.995Z",
+        "captured_at": "2026-08-17T12:37:15.311Z",
         "full_name": "op7418/CodePilot",
         "html_url": "https://github.com/op7418/CodePilot",
         "description": "A multi-model AI agent desktop client — connect any AI provider, extend with MCP & skills, control from your phone. Built with Electron + Next.js.",

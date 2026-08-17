@@ -1,6 +1,6 @@
 # DeepSeek-native 启发式列表
 
-共 **148** 个不重复仓库（名称/描述/topics/README 摘要命中关键词）。
+共 **149** 个不重复仓库（名称/描述/topics/README 摘要命中关键词）。
 
 | 项目 | Stars | 报名者 | 简介 |
 |---|---:|---|---|
@@ -94,6 +94,7 @@
 | [longyijdos/kana](https://github.com/longyijdos/kana) | 3 | @zhngyng29072186 | Local-first terminal AI agent with a lean, in-house runtime, TUI, MCP/OAuth stack, provider streamin |
 | [abab996/AI_MIDI](https://github.com/abab996/AI_MIDI) | 2 | @baim0O | 基于 **Gradio + pywebview** 的桌面应用，把 **MIDI 文件**和 **兼容 OpenAI API 的 LLM**连接起来，用于 AI 辅助的乐理与编曲任务。 |
 | [yuanchenglu/oh-my-deepseek-harness](https://github.com/yuanchenglu/oh-my-deepseek-harness) | 2 | @bluth111 | 适用于Hermes，针对 DeepSeek深度优化的插件 |
+| [buzhonger/baijia-agora](https://github.com/buzhonger/baijia-agora) | 2 | @bu_dui46180 | 百家 · Agora — 让来自不同公司的多个 AI 同台协作、辩论、博弈的本地工具，可自定义api |
 | [mchenziyi/QiuQiuPro](https://github.com/mchenziyi/QiuQiuPro) | 2 | @ChenY99251 | **从零手写 Agent 系统的实战产物。不是框架，不是 SDK，是一个你能完全读懂的 Agent。** |
 | [Gelly52/Fitmate-agent](https://github.com/Gelly52/Fitmate-agent) | 2 | @HuihaoL14242 | <div align="center"> |
 | [KtKID/kongming-agent](https://github.com/KtKID/kongming-agent) | 2 | @KID1287062 | A general agent that proactively observes the workspace, ships built-in workflows, and coordinates m |
@@ -146,7 +147,7 @@
 | [mob19898848881-prog/3Dcaipiao](https://github.com/mob19898848881-prog/3Dcaipiao) | 0 | @lishengMCP | Production-grade MCP server for Fucai 3D lottery analysis — 45 tools, 6 engines, zero-dep portable b |
 | [ErickPang/KairoPilot](https://github.com/ErickPang/KairoPilot) | 0 | @moxiangyijing | 一款会总结，会干活的智能体平台 |
 | [leosongwei/Trilobite](https://github.com/leosongwei/Trilobite) | 0 | @SaladTea | A coding agent with a web UI, powered by DeepSeek. |
-| [Sakjijdidji55/termclerk](https://github.com/Sakjijdidji55/termclerk) | 0 | @sheen2tn |  |
+| [Sakjijdidji55/termclerk](https://github.com/Sakjijdidji55/termclerk) | 0 | @sheen2tn | 终端 Coding Agent（Cpp）。默认 DeepSeek（含 thinking），兼容 OpenAI API。 |
 | [ai-0516/lanyuan-base](https://github.com/ai-0516/lanyuan-base) | 0 | @snxly0111 | Base project of all lanyuan services |
 | [sealionking/divo-agent-pub](https://github.com/sealionking/divo-agent-pub) | 0 | @wangjuejudotcn | DiVo Agent Platform — Enterprise AI Agent Workspace Governance |
 | [PuddingAgent/PuddingAgent](https://github.com/PuddingAgent/PuddingAgent) | 0 | @XianqiangW88006 | A harness Agent system for DeepSeek. |

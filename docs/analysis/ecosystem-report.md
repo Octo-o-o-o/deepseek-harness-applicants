@@ -1,22 +1,22 @@
 # Agent Harness 报名生态分析（离线 snapshot）
 
-> Snapshot: `2026-08-03-manual` · 数据层: `data/applicants.json`  
+> Snapshot: `2026-08-03-manual` · 终局封存 2026-08-17 21:36（北京时间）· 数据层: `data/applicants.json`  
 > **非官方、非录取名单**。星标为历史 snapshot，非实时。
 
 ## 1. 规模
 
 | 指标 | 数量 |
 |------|-----:|
-| 原始 X 回复入库 | 1367 |
-| 开发者记录 | **964** |
-| 有代表作的开发者 | **798** |
-| 无代表作（表态/仅 ID/灌水等） | **166** |
-| 项目挂接记录 | **897** |
-| 不重复仓库 URL | **877** |
-| 显式 GitHub 账号 | **694** (72.0%) |
-| DeepSeek-native 启发式命中 | **148** |
-| 有 metrics 的仓库 stars 合计 | **1,364,878** |
-| 有 metrics 仓库数 | **865** |
+| 原始 X 回复入库 | 1376 |
+| 开发者记录 | **972** |
+| 有代表作的开发者 | **803** |
+| 无代表作（表态/仅 ID/灌水等） | **169** |
+| 项目挂接记录 | **902** |
+| 不重复仓库 URL | **882** |
+| 显式 GitHub 账号 | **698** (71.8%) |
+| DeepSeek-native 启发式命中 | **149** |
+| 有 metrics 的仓库 stars 合计 | **1,365,775** |
+| 有 metrics 仓库数 | **870** |
 
 去重修复：本轮合并了 **0** 条重复项目行（0 位开发者）。
 
@@ -26,17 +26,17 @@
 |------|-----:|
 | coding-agent | 146 |
 | agent-harness | 141 |
-| skills | 117 |
-| memory-context | 77 |
+| skills | 118 |
+| memory-context | 80 |
 | agent-orchestration | 72 |
-| agent-workspace | 58 |
+| agent-workspace | 59 |
 | tooling-automation | 48 |
-| agent-client | 36 |
+| agent-client | 37 |
 | infrastructure | 31 |
 | creative-tools | 30 |
 | research-evaluation | 27 |
 | security-governance | 26 |
-| unclassified | 23 |
+| unclassified | 22 |
 | developer-tools | 21 |
 | research-tools | 11 |
 | education | 7 |
@@ -53,10 +53,10 @@
 
 | 语言 | 仓库数 |
 |------|-----:|
-| TypeScript | 264 |
+| TypeScript | 266 |
 | Python | 243 |
 | Rust | 86 |
-| JavaScript | 67 |
+| JavaScript | 69 |
 | Go | 63 |
 | Swift | 23 |
 | (none) | 21 |
@@ -75,15 +75,15 @@
 |----|------|-----:|
 | S | ≥ 10,000★ | 31 |
 | A | 1,000–9,999★ | 73 |
-| B | 100–999★ | 134 |
-| C | 1–99★ | 482 |
+| B | 100–999★ | 136 |
+| C | 1–99★ | 485 |
 | Z | 0★ 或无 metrics | 157 |
 
 总榜与分赛道榜见 [leaderboards.md](./leaderboards.md)。
 
 ## 5. DeepSeek-native 信号
 
-启发式关键词（名称/描述/topics 含 deepseek、reasonix、dscode 等）命中 **148** 个不重复仓库。  
+启发式关键词（名称/描述/topics 含 deepseek、reasonix、dscode 等）命中 **149** 个不重复仓库。  
 这不代表官方背书，只说明社区已出现一批「围绕 DeepSeek 模型适配」的自建工具链。
 
 Top 命中见 leaderboards 专节。
@@ -114,11 +114,11 @@ Top 命中见 leaderboards 专节。
 
 | 缺口 | 数量 | 说明 |
 |------|-----:|------|
-| 有项目但无显式 GitHub 账号 | 203 | 见 `exports/review-missing-github-id.csv`；**不**用 owner 冒充 |
-| 无项目记录 | 166 | 见 `exports/review-no-project.csv` |
+| 有项目但无显式 GitHub 账号 | 206 | 见 `exports/review-missing-github-id.csv`；**不**用 owner 冒充 |
+| 无项目记录 | 169 | 见 `exports/review-no-project.csv` |
 | 仓库 404 | 12 | 见 `exports/review-github-404.csv` |
-| 无 GitHub 描述 | 25 | 上游为空 |
-| unclassified | 23 | 宁可空着不硬猜 |
+| 无 GitHub 描述 | 23 | 上游为空 |
+| unclassified | 22 | 宁可空着不硬猜 |
 
 ## 8. 使用建议
 

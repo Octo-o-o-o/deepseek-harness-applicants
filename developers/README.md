@@ -1,6 +1,6 @@
 # 开发者档案
 
-共 **964** 位开发者 · 快照 `2026-08-03-manual` · schema 1.3.0
+共 **972** 位开发者 · 快照 `2026-08-03-manual` · schema 1.3.0
 
 权威数据: [data/applicants.json](../data/applicants.json)
 
@@ -105,9 +105,11 @@
 | [EchoYue](x-BoyceYue28085.md) | @BoyceYue28085 | [Echo-lp](https://github.com/Echo-lp) | 强报名 | 2 |
 | [lixianyun.apt](x-BruceLe47647639.md) | @BruceLe47647639 | [CryptoOrange-team](https://github.com/CryptoOrange-team) | 强报名 | 1 |
 | [BT.Wood 🤖](x-btspoony.md) | @btspoony | [btspoony](https://github.com/btspoony) | 强报名 | 1 |
+| [绝对不中二](x-bu_dui46180.md) | @bu_dui46180 | [buzhonger](https://github.com/buzhonger) | 强报名 | 1 |
 | [飞翔的企鹅x](x-BystAnd3rs.md) | @BystAnd3rs | [Caho1](https://github.com/Caho1) | 强报名 | 1 |
 | [Prax Lannister | SDE-2 in Progress 🚀 ⏳ ✄┈┈┈┈](x-ByteByByteSrSDE.md) | @ByteByByteSrSDE | [praxstack](https://github.com/praxstack) | 强报名 | 1 |
 | [NeonByte](x-ByteNeon.md) | @ByteNeon | [ishowshao](https://github.com/ishowshao) | 强报名 | 1 |
+| [GHome](x-caiwang27998256.md) | @caiwang27998256 | [shabake](https://github.com/shabake) | 强报名 | 1 |
 | [Myth Camus](x-CamusMyth.md) | @CamusMyth | [Caxson](https://github.com/Caxson) | 强报名 | 1 |
 | [苍何](x-canghe.md) | @canghe | [freestylefly](https://github.com/freestylefly) | 仅主页 | 0 |
 | [zec](x-CaoyangLi32683.md) | @CaoyangLi32683 | — | 强报名 | 1 |
@@ -115,6 +117,7 @@
 | [ZBBB](x-carmanchou.md) | @carmanchou | — | 强报名 | 1 |
 | [محمد موسى (سيزر)](x-ceazeryt67.md) | @ceazeryt67 | [cezaryt5](https://github.com/cezaryt5) | 强报名 | 1 |
 | [铁柱AGI](x-cgnot996.md) | @cgnot996 | — | 强报名 | 1 |
+| [常全有](x-chang_quanyou.md) | @chang_quanyou | — | 强报名 | 1 |
 | [大西嘎🍉](x-Changfeng21.md) | @Changfeng21 | — | 强报名 | 1 |
 | [Chao Li](x-ChaoL23553.md) | @ChaoL23553 | [chnlich](https://github.com/chnlich) | 强报名 | 1 |
 | [ZexuanCL](x-Charley_lzx.md) | @Charley_lzx | [Charleyli925](https://github.com/Charleyli925) | 强报名 | 1 |
@@ -135,7 +138,7 @@
 | [车厘子小樱](x-CherrySakura520.md) | @CherrySakura520 | [Sakura520222](https://github.com/Sakura520222) | 强报名 | 1 |
 | [Guantik](x-chiangguantik.md) | @chiangguantik | [xiaohei-info](https://github.com/xiaohei-info) | 强报名 | 1 |
 | [Loki](x-chillgates_.md) | @chillgates_ | — | 未知 | 0 |
-| [Chirag](x-chirag.md) | @chirag | [naklitechie](https://github.com/naklitechie) | 强报名 | 1 |
+| [Chirag Patnaik](x-chirag.md) | @chirag | [naklitechie](https://github.com/naklitechie) | 强报名 | 1 |
 | [Yorha](x-ChiwenHu24260.md) | @ChiwenHu24260 | [Yorha9e](https://github.com/Yorha9e) | 强报名 | 1 |
 | [用Ai搞钱的外贸小陈](x-chnjnwi1367938.md) | @chnjnwi1367938 | [cjw19950315-lgtm](https://github.com/cjw19950315-lgtm) | 强报名 | 2 |
 | [CS-Faith](x-chnshn47371448.md) | @chnshn47371448 | [CS-Faith](https://github.com/CS-Faith) | 强报名 | 2 |
@@ -296,6 +299,7 @@
 | [Guan ZY](x-GuanZY2.md) | @GuanZY2 | [NASLXTO](https://github.com/NASLXTO) | 强报名 | 1 |
 | [顾斯比](x-gusibix.md) | @gusibix | — | 强报名 | 1 |
 | [故雨](x-guyu23223.md) | @guyu23223 | [guyu233](https://github.com/guyu233) | 仅主页 | 0 |
+| [gxcsoccer](x-gxcsoccer.md) | @gxcsoccer | [gxcsoccer](https://github.com/gxcsoccer) | 仅主页 | 0 |
 | [Zekai](x-gzhzk6218.md) | @gzhzk6218 | [gzhzk](https://github.com/gzhzk) | 强报名 | 1 |
 | [Shixin 士心](x-gzponline.md) | @gzponline | [shixin-guo](https://github.com/shixin-guo) | 强报名 | 1 |
 | [hahayo](x-hahayo666.md) | @hahayo666 | [Yhx888](https://github.com/Yhx888) | 强报名 | 1 |
@@ -427,6 +431,7 @@
 | [Petri Kuittinen](x-KuittinenPetri.md) | @KuittinenPetri | [petrikuittinen](https://github.com/petrikuittinen) | 强报名 | 1 |
 | [阿七](x-kxj0206.md) | @kxj0206 | — | 仅兴趣 | 0 |
 | [Jennings Liu](x-KyleLBY.md) | @KyleLBY | [jenningsloy318](https://github.com/jenningsloy318) | 强报名 | 2 |
+| [程小颖](x-l7D23WlfBD74800.md) | @l7D23WlfBD74800 | — | 强报名 | 1 |
 | [Lafe](x-Lafe8088.md) | @Lafe8088 | — | 强报名 | 2 |
 | [Lakshman Patel](x-Lakshman2302.md) | @Lakshman2302 | [Patel230](https://github.com/Patel230) | 强报名 | 1 |
 | [lamb](x-lambxft.md) | @lambxft | [lamb](https://github.com/lamb) | 仅主页 | 0 |
@@ -575,6 +580,7 @@
 | [nieao](x-nieao1.md) | @nieao1 | [nieao](https://github.com/nieao) | 强报名 | 1 |
 | [J](x-nightt5879.md) | @nightt5879 | [nightt5879](https://github.com/nightt5879) | 强报名 | 2 |
 | [Nima Chu](x-NimaChu666.md) | @NimaChu666 | [NimaChu](https://github.com/NimaChu) | 强报名 | 1 |
+| [Ning Li](x-NingLi953315.md) | @NingLi953315 | — | 强报名 | 1 |
 | [恐龙博士🦖🦖🦖](x-No_tariff3.md) | @No_tariff3 | — | 强报名 | 1 |
 | [Noah](x-Noah21729466.md) | @Noah21729466 | [JiangZhihao123](https://github.com/JiangZhihao123) | 强报名 | 1 |
 | [Monk Zero](x-NoCommas.md) | @NoCommas | [AntigmaLabs](https://github.com/AntigmaLabs) | 强报名 | 2 |
@@ -684,6 +690,7 @@
 | [凉拌茶叶](x-SaladTea.md) | @SaladTea | — | 强报名 | 1 |
 | [sa li](x-sali1296259.md) | @sali1296259 | [alsolisa](https://github.com/alsolisa) | 强报名 | 1 |
 | [Sam Xu](x-sam_commonly.md) | @sam_commonly | — | 强报名 | 1 |
+| [SamanthaDr79930](x-SamanthaDr79930.md) | @SamanthaDr79930 | [diverHansun](https://github.com/diverHansun) | 仅主页 | 0 |
 | [Sammy](x-samarthg1911.md) | @samarthg1911 | [gupsammy](https://github.com/gupsammy) | 强报名 | 1 |
 | [Samitha Jayaweera](x-samithaj.md) | @samithaj | [samithaj](https://github.com/samithaj) | 仅主页 | 0 |
 | [Vincent ⚪⚫](x-savage2hook.md) | @savage2hook | [jordan7ellis](https://github.com/jordan7ellis) | 强报名 | 2 |
@@ -791,6 +798,7 @@
 | [Loocor](x-umatedotai.md) | @umatedotai | — | 强报名 | 2 |
 | [Unbug Lee](x-unbug.md) | @unbug | [unbug](https://github.com/unbug) | 仅主页 | 0 |
 | [UNGETSU](x-ungetsucaspian.md) | @ungetsucaspian | [YunyueLi](https://github.com/YunyueLi) | 仅主页 | 0 |
+| [UNGETSU](x-ungetsuli.md) | @ungetsuli | — | 仅兴趣 | 0 |
 | [Carlos Carpio](x-uset82.md) | @uset82 | [uset82](https://github.com/uset82) | 强报名 | 1 |
 | [wyt vaint](x-vaintwyt.md) | @vaintwyt | [Orkas-AI](https://github.com/Orkas-AI) | 强报名 | 1 |
 | [Pz.M](x-VanLaw1661942.md) | @VanLaw1661942 | [PzMNo1](https://github.com/PzMNo1) | 强报名 | 1 |

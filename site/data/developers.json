@@ -1,6 +1,6 @@
 {
   "snapshot_id": "2026-08-03-manual",
-  "count": 964,
+  "count": 972,
   "developers": [
     {
       "id": "x:_kowyo_",
@@ -3374,6 +3374,41 @@
       ]
     },
     {
+      "id": "x:bu_dui46180",
+      "x": "bu_dui46180",
+      "name": "绝对不中二",
+      "github": "buzhonger",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi 您好！ GitHub ID: buzhonger 项目地址: https://github.com/buzhonger/baijia-agora 百家·Agora 是一个多 AI 协作编排平台（orchestrator），让来自不同模型的多个 AI 在同一个聊天群里协作、辩论、博弈。核心的 orchestrator 逻辑是独立的协作编排引擎 期待能参与 Harness 内测，探索多 AI 编排在新平台的可能性",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/bu_dui46180",
+      "github_url": "https://github.com/buzhonger",
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "buzhonger/baijia-agora",
+          "url": "https://github.com/buzhonger/baijia-agora",
+          "stars": 2,
+          "language": "JavaScript",
+          "category": "coding-agent",
+          "role": "likely_owner",
+          "relevance": "medium",
+          "description": "百家 · Agora — 让来自不同公司的多个 AI 同台协作、辩论、博弈的本地工具，可自定义api",
+          "homepage": "https://nodejs.org/",
+          "docs_url": null,
+          "deepseek_native": true
+        }
+      ]
+    },
+    {
       "id": "x:BystAnd3rs",
       "x": "BystAnd3rs",
       "name": "飞翔的企鹅x",
@@ -3473,6 +3508,41 @@
           "relevance": "high",
           "description": "A personal coding agent with an interactive TUI, durable sessions, and an Infinite Context architecture.",
           "homepage": "https://bun.sh/",
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
+      "id": "x:caiwang27998256",
+      "x": "caiwang27998256",
+      "name": "GHome",
+      "github": "shabake",
+      "intent": "strong_application",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi 希望 参加内测 我的github https://github.com/shabake 我的作品 https://github.com/shabake/GHDropMenuDemo",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/caiwang27998256",
+      "github_url": "https://github.com/shabake",
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "shabake/GHDropMenuDemo",
+          "url": "https://github.com/shabake/GHDropMenuDemo",
+          "stars": 658,
+          "language": "Objective-C",
+          "category": "unclassified",
+          "role": "likely_owner",
+          "relevance": "medium",
+          "description": ":sunny::sunny: 仿京东/美团电商筛选菜单 电商筛选菜单 电商通用筛选菜单:tennis::tennis: Imitation Jingdong / Meituan e-commerce screening menu E-commerce screening menu E-commerce general screening menu",
+          "homepage": null,
           "docs_url": null,
           "deepseek_native": false
         }
@@ -3690,6 +3760,41 @@
           "relevance": "high",
           "description": "Desktop workbench for Grok Build CLI — sessions, projects, media, automations (Tauri 2 · unofficial)",
           "homepage": "https://x.ai/",
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
+      "id": "x:chang_quanyou",
+      "x": "chang_quanyou",
+      "name": "常全有",
+      "github": null,
+      "intent": "strong_application",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi https://github.com/Ayou-Claw/flowctx",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/chang_quanyou",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "Ayou-Claw/flowctx",
+          "url": "https://github.com/Ayou-Claw/flowctx",
+          "stars": 13,
+          "language": "TypeScript",
+          "category": "memory-context",
+          "role": "org_repo",
+          "relevance": "high",
+          "description": "A context engine for OpenClaw — reversible, token-budgeted compression of the live context window.",
+          "homepage": null,
           "docs_url": null,
           "deepseek_native": false
         }
@@ -9813,6 +9918,27 @@
       "projects": []
     },
     {
+      "id": "x:gxcsoccer",
+      "x": "gxcsoccer",
+      "name": "gxcsoccer",
+      "github": "gxcsoccer",
+      "intent": "profile_only",
+      "identity_confidence": "explicit",
+      "excerpt": "@tianyi https://github.com/gxcsoccer egg.js",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/gxcsoccer",
+      "github_url": "https://github.com/gxcsoccer",
+      "public_repos": null,
+      "followers": null,
+      "project_count": 0,
+      "projects": []
+    },
+    {
       "id": "x:gzhzk6218",
       "x": "gzhzk6218",
       "name": "Zekai",
@@ -14212,6 +14338,41 @@
           "role": "likely_owner",
           "relevance": "high",
           "description": "Self-contained, modular development pipeline for the Pi coding agent (requirements → BDD → research → spec → TDD implementation → review → merge). Composable control-flow node algebra; no external workflow engine.",
+          "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
+      "id": "x:l7D23WlfBD74800",
+      "x": "l7D23WlfBD74800",
+      "name": "程小颖",
+      "github": null,
+      "intent": "strong_application",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi XIAOCHUANGx：一个 agent平台，支持任意CLI或API，未来会内嵌agent，个人认为对话可以是入口，但作为一切任务的起点不是最好的，最好的起点是明确的方向入口，比如画CAD、推演、3D模型等。 https://github.com/zhaozhaozhiyi/XIAOCHUANGx https://x.com/l7D23WlfBD74800/status/2087941531898642942/photo/1",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/l7D23WlfBD74800",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "zhaozhaozhiyi/XIAOCHUANGx",
+          "url": "https://github.com/zhaozhaozhiyi/XIAOCHUANGx",
+          "stars": 223,
+          "language": "TypeScript",
+          "category": "coding-agent",
+          "role": "unknown",
+          "relevance": "high",
+          "description": "链接一切智能体的工作台",
           "homepage": null,
           "docs_url": null,
           "deepseek_native": false
@@ -19298,6 +19459,41 @@
       ]
     },
     {
+      "id": "x:NingLi953315",
+      "x": "NingLi953315",
+      "name": "Ning Li",
+      "github": null,
+      "intent": "strong_application",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "@tianyi https://github.com/william202404/contextos 报名！！！",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/NingLi953315",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
+      "project_count": 1,
+      "projects": [
+        {
+          "name": "william202404/contextos",
+          "url": "https://github.com/william202404/contextos",
+          "stars": 1,
+          "language": "JavaScript",
+          "category": "agent-workspace",
+          "role": "unknown",
+          "relevance": "high",
+          "description": "ContextOS — AI-powered project workspace with persistent cross-session context",
+          "homepage": null,
+          "docs_url": null,
+          "deepseek_native": false
+        }
+      ]
+    },
+    {
       "id": "x:No_tariff3",
       "x": "No_tariff3",
       "name": "恐龙博士🦖🦖🦖",
@@ -22940,6 +23136,27 @@
       ]
     },
     {
+      "id": "x:SamanthaDr79930",
+      "x": "SamanthaDr79930",
+      "name": "SamanthaDr79930",
+      "github": "diverHansun",
+      "intent": "profile_only",
+      "identity_confidence": "explicit",
+      "excerpt": "您好，我是newbee-notebook 新蜂AI阅读器的作者，希望参加deepseek harness的内测 GitHub id:diverHansun GitHub repository:",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/SamanthaDr79930",
+      "github_url": "https://github.com/diverHansun",
+      "public_repos": null,
+      "followers": null,
+      "project_count": 0,
+      "projects": []
+    },
+    {
       "id": "x:samarthg1911",
       "x": "samarthg1911",
       "name": "Sammy",
@@ -26499,6 +26716,27 @@
       "github_url": "https://github.com/YunyueLi",
       "public_repos": 19,
       "followers": 33,
+      "project_count": 0,
+      "projects": []
+    },
+    {
+      "id": "x:ungetsuli",
+      "x": "ungetsuli",
+      "name": "UNGETSU",
+      "github": null,
+      "intent": "interest_only",
+      "identity_confidence": "unconfirmed",
+      "excerpt": "天翼老师好，申请内测。我的 GitHub 是：YunyueLi 代表作是三款 Agent 产品： Telos：目标→图谱→诊断→教学 Greenroom：研究→故事库→模拟面试→复盘 LoreGraph：8-pass 多模型抽取＋证据验证 代码： https:// github.com/YunyueLi 产品： https:// ungetsu.net/projects/ 希望从真实产品场景参与测试。",
+      "bio": null,
+      "website": null,
+      "company": null,
+      "location": null,
+      "twitter": null,
+      "avatar_url": null,
+      "x_url": "https://x.com/ungetsuli",
+      "github_url": null,
+      "public_repos": null,
+      "followers": null,
       "project_count": 0,
       "projects": []
     },

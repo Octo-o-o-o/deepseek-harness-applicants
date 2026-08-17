@@ -1,6 +1,6 @@
 # agent-workspace
 
-共 **60** 个不重复仓库。
+共 **61** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -55,6 +55,7 @@
 | [kevinforge/orbit](https://github.com/kevinforge/orbit) | 1 | TypeScript | @kevinkarq7 | 疑似作者 | 中 | 2026-05-21 | 2026-07-10 |
 | [ltoddy/aries](https://github.com/ltoddy/aries) | 1 | Rust | @ltoddygen | 未知 | 高 | 2026-04-10 | 2026-08-04 |
 | [wolfprince12/squirrel-Panel](https://github.com/wolfprince12/squirrel-Panel) | 1 | Swift | @Mr7369476994681 | 未知 | 高 | 2026-07-31 | 2026-08-02 |
+| [william202404/contextos](https://github.com/william202404/contextos) | 1 | JavaScript | @NingLi953315 | 未知 | 高 | 2026-06-26 | 2026-08-14 |
 | [sambazhu/agentseek-enterprise](https://github.com/sambazhu/agentseek-enterprise) | 1 | Python | @piewei193403 | 疑似作者 | 高 | 2026-06-24 | 2026-07-23 |
 | [oliverzhu823/vizruna](https://github.com/oliverzhu823/vizruna) | 1 | TypeScript | @XichengAI | 未知 | 高 | 2026-07-28 | 2026-08-03 |
 | [acosmi/CrabCode-TUI](https://github.com/acosmi/CrabCode-TUI) | 0 | Rust | @Acoami_AI | 疑似作者 | 高 | 2026-07-27 | 2026-08-03 |

@@ -1,6 +1,6 @@
 # agent-client
 
-共 **36** 个不重复仓库。
+共 **37** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -22,6 +22,7 @@
 | [storyweaver/argus-automation](https://github.com/storyweaver/argus-automation) | 36 | TypeScript | @storyweaver48 | 疑似作者 | 高 | 2026-03-31 | 2026-04-25 |
 | [knqiufan/Misaka](https://github.com/knqiufan/Misaka) | 28 | Python | @knqiufan | 未知 | 高 | 2026-02-25 | 2026-06-12 |
 | [blueberrycongee/wuu](https://github.com/blueberrycongee/wuu) | 24 | Go | @blueberrycongee | 未知 | 高 | 2026-04-06 | 2026-08-02 |
+| [AX1202/pi-feishu-lark](https://github.com/AX1202/pi-feishu-lark) | 19 | TypeScript | @axlee26 | 未知 | 高 | 2026-05-25 | 2026-08-04 |
 | [abcwyc/pi-agent-desktop](https://github.com/abcwyc/pi-agent-desktop) | 14 | TypeScript | @wycai | 疑似作者 | 高 | 2026-07-22 | 2026-07-31 |
 | [qiyuanhuakai/opencode-visualizer-cn](https://github.com/qiyuanhuakai/opencode-visualizer-cn) | 13 | TypeScript | @qiyuanhuakai | 疑似作者 | 高 | 2026-04-04 | 2026-08-01 |
 | [linearuncle/xharness](https://github.com/linearuncle/xharness) | 8 | TypeScript | @LinearUncle | 疑似作者 | 高 | 2026-08-01 | 2026-08-03 |

@@ -1,6 +1,6 @@
 # skills
 
-共 **120** 个不重复仓库。
+共 **121** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -89,6 +89,7 @@
 | [Alyosha28/AnalystCollective](https://github.com/Alyosha28/AnalystCollective) | 2 | Python | @finalwhit76 | 疑似作者 | 高 | 2026-06-27 | 2026-07-21 |
 | [ZzjNoMercy/PuddingClaw](https://github.com/ZzjNoMercy/PuddingClaw) | 2 | Python | @PuddingZYN | 非作者链接 | 高 | 2026-06-16 | 2026-08-02 |
 | [linxuhao/AItelier](https://github.com/linxuhao/AItelier) | 2 | Python | @xhlink | 未知 | 高 | 2026-04-04 | 2026-07-29 |
+| [qiyuechen0929/devflow-fullstack](https://github.com/qiyuechen0929/devflow-fullstack) | 1 | Python | @chenqiyueapgm | 疑似作者 | 高 | 2026-08-05 | 2026-08-05 |
 | [mchenziyi/agent-builder-skill](https://github.com/mchenziyi/agent-builder-skill) | 1 | — | @ChenY99251 | 疑似作者 | 高 | 2026-06-26 | 2026-06-26 |
 | [DrDexter6000/talking-cli](https://github.com/DrDexter6000/talking-cli) | 1 | TypeScript | @DexterDr1999 | 疑似作者 | 高 | 2026-04-18 | 2026-05-03 |
 | [koriafarnworthlc635-dotcom/patent-disclosure-decomposer](https://github.com/koriafarnworthlc635-dotcom/patent-disclosure-decomposer) | 1 | — | @FarrerErieo9vh | 未知 | 高 | 2026-08-04 | 2026-08-04 |

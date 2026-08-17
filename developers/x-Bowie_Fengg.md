@@ -16,7 +16,7 @@
 
 | 项目 | Stars | 上线 | 最后更新 | 语言 | 角色 | 简介 |
 |---|---:|---|---|---|---|---|
-| [brigealong/skills](https://github.com/brigealong/skills) | 0 | 2026-07-02 | 2026-07-31 | Python | 疑似作者 |  |
+| [brigealong/skills](https://github.com/brigealong/skills) | 0 | 2026-07-02 | 2026-07-31 | Python | 疑似作者 | **Your agent can build the wrong thing — correctly.** |
 
 ## 备注
 

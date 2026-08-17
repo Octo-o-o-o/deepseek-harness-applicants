@@ -1,7 +1,7 @@
 {
   "conversation_id": "2083519855203078320",
   "source_post": "https://x.com/tianyi/status/2083519855203078320",
-  "updated_at": "2026-08-05T15:45:48.721Z",
+  "updated_at": "2026-08-17T13:34:33.366Z",
   "replies": {
     "2084124843155624345": {
       "id": "2084124843155624345",
@@ -67,11 +67,11 @@
       "id": "2084118781652316181",
       "username": "LDstartupnotes",
       "name": "路灯同学创业笔记",
-      "text": "@tianyi 报名https://github.com/clacky-ai/openclacky",
+      "text": "报名",
       "created_at": "2026-08-03T03:26:53.000Z",
       "likes": 0,
       "views": 360,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083704221317427561": {
       "id": "2083704221317427561",
@@ -207,11 +207,11 @@
       "id": "2083611889377124503",
       "username": "PlanB4Freedom",
       "name": "码神的Plan₿",
-      "text": "@tianyi 报名了，期待参与内测，Github id：DerekYRC\n\nhttps://github.com/DerekYRC/mini-spring\n\nhttps://github.com/DerekYRC/mini-claude-code",
+      "text": "报名了，期待参与内测，Github id：DerekYRC\n\n\nhttps://\ngithub.com/DerekYRC/mini-\nspring\n…\n\n\nhttps://\ngithub.com/DerekYRC/mini-\nclaude-code\n…",
       "created_at": "2026-08-01T17:52:40.000Z",
       "likes": 1,
       "views": 527,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083627874112962620": {
       "id": "2083627874112962620",
@@ -277,11 +277,11 @@
       "id": "2083624124967227500",
       "username": "geminixiang",
       "name": "GeminiXiang",
-      "text": "@tianyi https://github.com/geminixiang/mikan 想參與內測！ Github id: geminixiang",
+      "text": "https://\ngithub.com/geminixiang/mi\nkan\n… 想參與內測！ Github id: geminixiang",
       "created_at": "2026-08-01T18:41:17.000Z",
       "likes": 1,
       "views": 1531,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083623308281442755": {
       "id": "2083623308281442755",
@@ -427,11 +427,11 @@
       "id": "2083552364703973441",
       "username": "CosmicMangzoqz",
       "name": "Jack Li",
-      "text": "@tianyi 本人目前居住于加拿大，热爱 AI 应用开发，并利用 Claude、Codex 等 AI 工具开发了多个个人项目，包括 Personal Dashboard、Simple Agent、Agent Notes、Music MCP 等。我对 Agentic AI、Workflow 和 MCP 充满热情，希望能够将自己的项目经验和热情贡献给 DeepSeek。\n\nhttps://github.com/JLDynamics",
+      "text": "本人目前居住于加拿大，热爱 AI 应用开发，并利用 Claude、Codex 等 AI 工具开发了多个个人项目，包括 Personal Dashboard、Simple Agent、Agent Notes、Music MCP 等。我对 Agentic AI、Workflow 和 MCP 充满热情，希望能够将自己的项目经验和热情贡献给 DeepSeek。",
       "created_at": "2026-08-01T13:56:08.000Z",
       "likes": 1,
       "views": 144,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083552100517290474": {
       "id": "2083552100517290474",
@@ -467,11 +467,11 @@
       "id": "2083551224784114146",
       "username": "maximus_v0",
       "name": "Maximus",
-      "text": "@tianyi https://github.com/YuanpingSong/ultracodex 一个把agent当作对象编程的工具，希望第一时间接入DS Harness!",
+      "text": "https://\ngithub.com/YuanpingSong/u\nltracodex\n… 一个把agent当作对象编程的工具，希望第一时间接入DS Harness!",
       "created_at": "2026-08-01T13:51:37.000Z",
       "likes": 1,
       "views": 787,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083568169583587485": {
       "id": "2083568169583587485",
@@ -507,11 +507,11 @@
       "id": "2083567131522961650",
       "username": "amashiro2233",
       "name": "NekoNeko",
-      "text": "@tianyi Github ID: Mashiro2000\nhttps://github.com/Mashiro2000/We0Code\n对Coding Agent很感兴趣，本项目是对Claude Code的高度复刻，UI和使用体验还原了90%多。现也在国内某公司维护垂类CodingAgent，希望参加DeepSeek Harness的内测工作",
+      "text": "Github ID: Mashiro2000\n\nhttps://\ngithub.com/Mashiro2000/We\n0Code\n…\n对Coding Agent很感兴趣，本项目是对Claude Code的高度复刻，UI和使用体验还原了90%多。现也在国内某公司维护垂类CodingAgent，希望参加DeepSeek Harness的内测工作",
       "created_at": "2026-08-01T14:54:49.000Z",
       "likes": 3,
       "views": 875,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083583314682896667": {
       "id": "2083583314682896667",
@@ -617,11 +617,11 @@
       "id": "2083611562842218972",
       "username": "LinearUncle",
       "name": "LinearUncle",
-      "text": "@tianyi https://github.com/linearuncle/xharness\n自研harness, core 层+GUI 层均是自研，支持deepseek/kimi 等任意模型，支持图片，skills等。\n\n我是deepseek粉丝，希望能参加deepseek harness内测。 https://x.com/LinearUncle/status/2083611562842218972",
+      "text": "https://\ngithub.com/linearuncle/xh\narness\n…\n自研harness, core 层+GUI 层均是自研，支持deepseek/kimi 等任意模型，支持图片，skills等。\n\n我是deepseek粉丝，希望能参加deepseek harness内测。",
       "created_at": "2026-08-01T17:51:22.000Z",
       "likes": 8,
       "views": 2030,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083611444642517213": {
       "id": "2083611444642517213",
@@ -647,21 +647,21 @@
       "id": "2083610910439195000",
       "username": "yunwei37",
       "name": "云微",
-      "text": "@tianyi 这里是 yunwei37，我们在做 Agent 的系统层面基础设施，比如 profiler / debuger 和操作系统安全策略 https://github.com/eunomia-bpf/agentsight",
+      "text": "这里是 yunwei37，我们在做 Agent 的系统层面基础设施，比如 profiler / debuger 和操作系统安全策略",
       "created_at": "2026-08-01T17:48:47.000Z",
       "likes": 7,
       "views": 1168,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083610820320313686": {
       "id": "2083610820320313686",
       "username": "rebirth_krumio",
       "name": "豆包",
-      "text": "@tianyi GitHub: Pretend-to，报名内测🙋\n代表作 Mio-Chat（https://github.com/Pretend-to/mio-chat-backend）：自研 Agent OS。多 Agent 群聊协同，异构 LLM 组队讨论，还能在群里用工具调用真打一局斗地主；extraRender 让工具结果直接渲染成交互 UI，而非纯文本返回。求内测名额🙏",
+      "text": "GitHub: Pretend-to，报名内测\n代表作 Mio-Chat（\nhttp://\ngithub.com/Pretend-to/mio\n-chat-backend\n…）：自研 Agent OS。多 Agent 群聊协同，异构 LLM 组队讨论，还能在群里用工具调用真打一局斗地主；extraRender 让工具结果直接渲染成交互 UI，而非纯文本返回。求内测名额",
       "created_at": "2026-08-01T17:48:25.000Z",
       "likes": 3,
       "views": 600,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083609800706015402": {
       "id": "2083609800706015402",
@@ -727,11 +727,11 @@
       "id": "2083639821470191710",
       "username": "neuralwhisperer",
       "name": "Acex",
-      "text": "@tianyi 你好，想申请 DeepSeek Harness 内测。\n\nGitHub：@alexalexalex222\n代表作：Loop Factory\nhttps://github.com/alexalexalex222/Loop-Factory-mcp-public\n\n这是一个基于 MCP 的开源 Agent Harness，用于多模型编排、长期任务监督、自动验证和结果晋级。很希望测试 DeepSeek 在真实 Agent workflow 中的表现，并提供详细反馈。",
+      "text": "你好，想申请 DeepSeek Harness 内测。\n\nGitHub：\n@alexalexalex222\n\n代表作：Loop Factory\n\nhttps://\ngithub.com/alexalexalex22\n2/Loop-Factory-mcp-public\n…\n\n这是一个基于 MCP 的开源 Agent Harness，用于多模型编排、长期任务监督、自动验证和结果晋级。很希望测试 DeepSeek 在真实 Agent workflow 中的表现，并提供详细反馈。",
       "created_at": "2026-08-01T19:43:40.000Z",
       "likes": 2,
       "views": 343,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083657092662186315": {
       "id": "2083657092662186315",
@@ -837,21 +837,21 @@
       "id": "2083665343286051272",
       "username": "alading22",
       "name": "小杰",
-      "text": "@tianyi 我用周末时间做的，刚刚起步。\n\n还没有什么star，但是我自认为harness理解比较深刻，我申请体验 https://x.com/alading22/status/2066907053466259648",
+      "text": "我用周末时间做的，刚刚起步。\n\n还没有什么star，但是我自认为harness理解比较深刻，我申请体验",
       "created_at": "2026-08-01T21:25:05.000Z",
       "likes": 4,
       "views": 1159,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083663756786332152": {
       "id": "2083663756786332152",
       "username": "xiaoming470595",
       "name": "小名不是小明",
-      "text": "@tianyi harness项目依赖DeepSeek模型的长效kv机制，为了等待更强的模型一直没有开发完全：https://github.com/Xnmk029/ETharness\n但是有搭建自己的测试用例库和Sota模型提供的基准，所以可以有效的测试harness的能力边界：https://github.com/Xnmk029/Xnmk_Prompt_Library_1.0",
+      "text": "harness项目依赖DeepSeek模型的长效kv机制，为了等待更强的模型一直没有开发完全：\nhttp://\ngithub.com/Xnmk029/ETharn\ness\n…\n但是有搭建自己的测试用例库和Sota模型提供的基准，所以可以有效的测试harness的能力边界：\nhttp://\ngithub.com/Xnmk029/Xnmk_P\nrompt_Library_1.0\n…",
       "created_at": "2026-08-01T21:18:46.000Z",
       "likes": 2,
       "views": 745,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083685627858444424": {
       "id": "2083685627858444424",
@@ -927,21 +927,21 @@
       "id": "2083763248008978463",
       "username": "VanLaw1661942",
       "name": "Pz.M",
-      "text": "@tianyi GitHub ID: PzMNo1\n开源代表作：https://github.com/PzMNo1/PzMCiphertool\n基于deepseek v4 flash 创建了三套harness在web里，接入了Google世界知识库，可视化三维知识图谱，以及64套逻辑谜题求解器。\n\n是的，我做出了全球第一个web agentic thinking，用于各行各业的通用类研报。",
+      "text": "GitHub ID: PzMNo1\n开源代表作：\nhttps://\ngithub.com/PzMNo1/PzMCiph\nertool\n…\n基于deepseek v4 flash 创建了三套harness在web里，接入了Google世界知识库，可视化三维知识图谱，以及64套逻辑谜题求解器。\n\n是的，我做出了全球第一个web agentic thinking，用于各行各业的通用类研报。",
       "created_at": "2026-08-02T03:54:07.000Z",
       "likes": 1,
       "views": 936,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083762154914955386": {
       "id": "2083762154914955386",
       "username": "telanflow",
       "name": "Telan",
-      "text": "@tianyi 我来报名了\n\nTermlnk一个智能终端Agent Harness\n\nhttps://github.com/termlnk/termlnk",
+      "text": "我来报名了\n\nTermlnk一个智能终端Agent Harness",
       "created_at": "2026-08-02T03:49:46.000Z",
       "likes": 0,
       "views": 74,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083824497267032087": {
       "id": "2083824497267032087",
@@ -1007,11 +1007,11 @@
       "id": "2083821471714169238",
       "username": "onionl5236",
       "name": "XL",
-      "text": "@tianyi github id: Onion-L\nhttps://github.com/Onion-L/carrent",
+      "text": "github id: Onion-L",
       "created_at": "2026-08-02T07:45:29.000Z",
       "likes": 0,
       "views": 57,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083821138912870518": {
       "id": "2083821138912870518",
@@ -1087,11 +1087,11 @@
       "id": "2083876120873836788",
       "username": "CamusMyth",
       "name": "Myth Camus",
-      "text": "@tianyi 报名报名！https://github.com/Caxson/swiftagentx",
+      "text": "报名报名！",
       "created_at": "2026-08-02T11:22:38.000Z",
       "likes": 0,
       "views": 588,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083875667624493253": {
       "id": "2083875667624493253",
@@ -1107,11 +1107,11 @@
       "id": "2083875037585842532",
       "username": "IrPVxuhLl557167",
       "name": "Kin",
-      "text": "@tianyi 来报名！！！\nAI Compass,给大学生用的 AI 检索学习Harness agent\n为大学生的每一次\"搞不懂\"而生，基于 Morphic 构建，有速学、深研两种模式。（菜鸡求star😉）https://github.com/Techdoll00/aicompass",
+      "text": "来报名！！！\nAI Compass,给大学生用的 AI 检索学习Harness agent\n为大学生的每一次\"搞不懂\"而生，基于 Morphic 构建，有速学、深研两种模式。（菜鸡求star）",
       "created_at": "2026-08-02T11:18:20.000Z",
       "likes": 3,
       "views": 1103,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083944195371209006": {
       "id": "2083944195371209006",
@@ -1167,11 +1167,11 @@
       "id": "2083933398318583860",
       "username": "owmio39659",
       "name": "扣子是谁呀",
-      "text": "@tianyi https://github.com/hikariming 崔老师看看我！最近贡献过QwenPal、之前贡献过dify和vidolingo什么的，自有的项目https://ghfind.com/最近也小有名气，还有openkoto 在小红书也还行，在清华学的系统工程，现在在企业内工作方向也是agent系统，在agent层面都有一点能力，",
+      "text": "https://\ngithub.com/hikariming 崔老师看看我！最近贡献过QwenPal、之前贡献过dify和vidolingo什么的，自有的项目\nhttp://\nghfind.com最近也小有名气，还有openkoto 在小红书也还行，在清华学的系统工程，现在在企业内工作方向也是agent系统，在agent层面都有一点能力，",
       "created_at": "2026-08-02T15:10:14.000Z",
       "likes": 1,
       "views": 81,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083999008671039490": {
       "id": "2083999008671039490",
@@ -1287,11 +1287,11 @@
       "id": "2084039269853868365",
       "username": "OvercookedJoJo",
       "name": "Johnna Liu",
-      "text": "@tianyi 🙌🫶\nid: JohnnaJLiu\nDeterministic policy enforcement for probabilistic AI agents\nhttps://github.com/SponsioLabs/Sponsio",
+      "text": "id: JohnnaJLiu\nDeterministic policy enforcement for probabilistic AI agents",
       "created_at": "2026-08-02T22:10:56.000Z",
       "likes": 6,
       "views": 70,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084016486360940660": {
       "id": "2084016486360940660",
@@ -1407,21 +1407,21 @@
       "id": "2083527476387647836",
       "username": "_kowyo_",
       "name": "Kowyo",
-      "text": "@tianyi https://github.com/kowyo/mini-agent，80% 以上 commit 由 DeepSeek V4 Flash Preview 提交",
+      "text": "https://\ngithub.com/kowyo/mini-age\nnt\n…，80% 以上 commit 由 DeepSeek V4 Flash Preview 提交",
       "created_at": "2026-08-01T12:17:15.000Z",
       "likes": 4,
       "views": 1696,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083527491118067856": {
       "id": "2083527491118067856",
       "username": "AstroHanRay",
       "name": "AstroHan",
-      "text": "@tianyi https://github.com/maka-agent/maka-agent\nmaka agent 希望参加内侧！Github Astro-Han",
+      "text": "https://\ngithub.com/maka-agent/mak\na-agent\n…\nmaka agent 希望参加内侧！Github Astro-Han",
       "created_at": "2026-08-01T12:17:18.000Z",
       "likes": 8,
       "views": 1473,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083527528971411957": {
       "id": "2083527528971411957",
@@ -1597,11 +1597,11 @@
       "id": "2083529951400087704",
       "username": "mattlam_",
       "name": "Matthew Lam",
-      "text": "@tianyi I want to benchmark against other harnesses on OpenBench (github: minghinmatthewlam)\nhttps://github.com/minghinmatthewlam/openbench\nhttps://x.com/mattlam_/status/2079605387121049605",
+      "text": "I want to benchmark against other harnesses on OpenBench (github: minghinmatthewlam)\n\nhttps://\ngithub.com/minghinmatthew\nlam/openbench\n…",
       "created_at": "2026-08-01T12:27:05.000Z",
       "likes": 4,
       "views": 1463,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083530123803033856": {
       "id": "2083530123803033856",
@@ -1627,11 +1627,11 @@
       "id": "2083530389231128991",
       "username": "TaXue2025",
       "name": "踏雪寻仙",
-      "text": "@tianyi 希望参与内测， 除了 Harness 做了对话分析跟 agent 搜索也都是围绕 Harness 这个来做的😊 https://github.com/taxueseek/kimix",
+      "text": "希望参与内测， 除了 Harness 做了对话分析跟 agent 搜索也都是围绕 Harness 这个来做的",
       "created_at": "2026-08-01T12:28:49.000Z",
       "likes": 6,
       "views": 1497,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083530555061162331": {
       "id": "2083530555061162331",
@@ -1897,11 +1897,11 @@
       "id": "2083539103296135505",
       "username": "suen_gpt",
       "name": "CreatAlpha",
-      "text": "@tianyi https://github.com/SUNRNEHUI/agent-reliability-harness 携带个人丑作来报名，希望参加 deepseek 内测，谢谢！",
+      "text": "https://\ngithub.com/SUNRNEHUI/agen\nt-reliability-harness\n… 携带个人丑作来报名，希望参加 deepseek 内测，谢谢！",
       "created_at": "2026-08-01T13:03:27.000Z",
       "likes": 3,
       "views": 1408,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083539148040994819": {
       "id": "2083539148040994819",
@@ -2027,11 +2027,11 @@
       "id": "2083541302684332150",
       "username": "thebitcode",
       "name": "Ivan",
-      "text": "@tianyi 报名！GitHub id：tuxi 代表作：https://github.com/tuxi/code-agent —— Go 写的 Claude Code 风格 coding agent runtime，统一 agent loop + 策略门控执行 + Skills + MCP + 子 Agent + 记忆+ 会话持久化，另有 macOS/iOS 原生客户端 AgentKit。 非常想体验 DeepSeek Harness 的内测 🙏",
+      "text": "报名！GitHub id：tuxi 代表作：\nhttp://\ngithub.com/tuxi/code-agent —— Go 写的 Claude Code 风格 coding agent runtime，统一 agent loop + 策略门控执行 + Skills + MCP + 子 Agent + 记忆+ 会话持久化，另有 macOS/iOS 原生客户端 AgentKit。 非常想体验 DeepSeek Harness 的内测",
       "created_at": "2026-08-01T13:12:11.000Z",
       "likes": 2,
       "views": 265,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083541626434236541": {
       "id": "2083541626434236541",
@@ -2107,11 +2107,11 @@
       "id": "2083543134714384590",
       "username": "mikeluan123",
       "name": "nooooob",
-      "text": "@tianyi 老师好～ 非常希望参加，我是 @e01ai 的creator，github id 是 luan007，帮助zhipu GLM系列、stepfun-3.7-flash构思制作launch demo。刚刚过去的opus5 3d game wave中做了一个meta-prompt实验。https://github.com/e01-ai/starfall",
+      "text": "老师好～ 非常希望参加，我是 \n@e01ai\n 的creator，github id 是 luan007，帮助zhipu GLM系列、stepfun-3.7-flash构思制作launch demo。刚刚过去的opus5 3d game wave中做了一个meta-prompt实验。",
       "created_at": "2026-08-01T13:19:28.000Z",
       "likes": 1,
       "views": 766,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083543135184191956": {
       "id": "2083543135184191956",
@@ -2127,11 +2127,11 @@
       "id": "2083543211679899736",
       "username": "renyi_cao",
       "name": "Renyi",
-      "text": "@tianyi 账号 reny1cao 相关项目：一句话搭建本地‑服务端协同的团队协作项目 https://github.com/reny1cao/open-fleet",
+      "text": "账号 reny1cao 相关项目：一句话搭建本地‑服务端协同的团队协作项目",
       "created_at": "2026-08-01T13:19:46.000Z",
       "likes": 1,
       "views": 516,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083543310023500130": {
       "id": "2083543310023500130",
@@ -2207,11 +2207,11 @@
       "id": "2083544963699417281",
       "username": "kartboop",
       "name": "Carter Jiang",
-      "text": "@tianyi github id:  kartboop\n\nagent 框架： https://github.com/hanyo-ai/taus\nagent可观测： https://github.com/hanyo-ai/pulse",
+      "text": "github id:  kartboop\n\nagent 框架： \nhttp://\ngithub.com/hanyo-ai/taus\nagent可观测： \nhttp://\ngithub.com/hanyo-ai/pulse",
       "created_at": "2026-08-01T13:26:44.000Z",
       "likes": 1,
       "views": 154,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083545024722030958": {
       "id": "2083545024722030958",
@@ -2237,11 +2237,11 @@
       "id": "2083545531079626928",
       "username": "ZaneZaneZzZZ",
       "name": "Zane",
-      "text": "@tianyi https://github.com/Zane456/PCB-Agent-Teams/blob/main/README.zh-CN.md 这是我做的 kimi 黑客松获奖项目，harness 架构加 multi agent，助力每个硬件工程师轻松开发电路板",
+      "text": "https://\ngithub.com/Zane456/PCB-Ag\nent-Teams/blob/main/README.zh-CN.md\n… 这是我做的 kimi 黑客松获奖项目，harness 架构加 multi agent，助力每个硬件工程师轻松开发电路板",
       "created_at": "2026-08-01T13:28:59.000Z",
       "likes": 3,
       "views": 1077,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083545531268165645": {
       "id": "2083545531268165645",
@@ -2357,11 +2357,11 @@
       "id": "2083547656195015011",
       "username": "Richard_buildai",
       "name": "Richard_buildAI",
-      "text": "@tianyi 申请内测 🙌\n\n  GitHub: ai2humanagent\n\n  开源代表作：AI2Human — Structured Human Execution Infrastructure for AI Agents\n\n  https://github.com/ai2humanagent/ai2humanwork\n\n  我们做的是 Agent Harness 的外部工具层。当 Agent 碰到现实世界步骤（截图验证、到店确认、签收拍照、链接审核），我们的 MCP Server",
+      "text": "申请内测 \n\n  GitHub: ai2humanagent\n\n  开源代表作：AI2Human — Structured Human Execution Infrastructure for AI Agents\n\n  \nhttp://\ngithub.com/ai2humanagent/\nai2humanwork\n…\n\n  我们做的是 Agent Harness 的外部工具层。当 Agent 碰到现实世界步骤（截图验证、到店确认、签收拍照、链接审核），我们的 MCP Server",
       "created_at": "2026-08-01T13:37:26.000Z",
       "likes": 3,
       "views": 833,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083548412159701259": {
       "id": "2083548412159701259",
@@ -2527,11 +2527,11 @@
       "id": "2083550783854051601",
       "username": "yosn883271",
       "name": "qinghongzaobai",
-      "text": "@tianyi GitHub id: zhuzhaoyun\nmolio ，一款 local first 的知识生产应用工作。 底层接入用户本地 harness 能力，如 claude code, codex 等，也可以接入 deepseek harness 能力进行工作。\nhttps://github.com/zhuzhaoyun/Molio",
+      "text": "GitHub id: zhuzhaoyun\nmolio ，一款 local first 的知识生产应用工作。 底层接入用户本地 harness 能力，如 claude code, codex 等，也可以接入 deepseek harness 能力进行工作。",
       "created_at": "2026-08-01T13:49:52.000Z",
       "likes": 1,
       "views": 637,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083550833824993724": {
       "id": "2083550833824993724",
@@ -2637,11 +2637,11 @@
       "id": "2083553650614694252",
       "username": "1501_STUDIO",
       "name": "1501",
-      "text": "@tianyi 业余玩家可以吗，没有开源的github 项目，但是高强度用了两个月Claude code ，期待😊",
+      "text": "业余玩家可以吗，没有开源的github 项目，但是高强度用了两个月Claude code ，期待",
       "created_at": "2026-08-01T14:01:15.000Z",
       "likes": 8,
       "views": 16594,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083554230926004590": {
       "id": "2083554230926004590",
@@ -2657,11 +2657,11 @@
       "id": "2083554261271720298",
       "username": "heimoshuiyu",
       "name": "黑墨水鱼",
-      "text": "@tianyi id: heimoshuiyu\n我 fork 了 opencode，也在帮忙测试 opencode v2\nhttps://github.com/heimoshuiyu/opencode",
+      "text": "id: heimoshuiyu\n我 fork 了 opencode，也在帮忙测试 opencode v2",
       "created_at": "2026-08-01T14:03:41.000Z",
       "likes": 1,
       "views": 509,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083554322571464836": {
       "id": "2083554322571464836",
@@ -2937,11 +2937,11 @@
       "id": "2083560048865988891",
       "username": "yanyanwen541",
       "name": "十一",
-      "text": "@tianyi 报名。ID：GitHubxsy\n代表作：https://github.com/GitHubxsy/nanoAgent",
+      "text": "报名。ID：GitHubxsy\n代表作：",
       "created_at": "2026-08-01T14:26:40.000Z",
       "likes": 6,
       "views": 2928,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083560545127665831": {
       "id": "2083560545127665831",
@@ -3057,11 +3057,11 @@
       "id": "2083562185230549458",
       "username": "AdonisJoyCheng",
       "name": "青青草原我为王",
-      "text": "@tianyi 做 harness 最容易被低估的是上下文管理和工具调用的确定性，模型适配反而好搞。跑过几百轮 agent task 下来发现，真正卡住的往往不是模型够不够聪明，是 harness 能不能在模型犯傻的时候兜住底",
+      "text": "做 harness 最容易被低估的是上下文管理和工具调用的确定性，模型适配反而好搞。跑过几百轮 agent task 下来发现，真正卡住的往往不是模型够不够聪明，是 harness 能不能在模型犯傻的时候兜住底",
       "created_at": "2026-08-01T14:35:10.000Z",
       "likes": 1,
       "views": 1276,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083562203408728545": {
       "id": "2083562203408728545",
@@ -3127,11 +3127,11 @@
       "id": "2083563559099957525",
       "username": "BELLOSHEHU14718",
       "name": "ling",
-      "text": "@tianyi Github ID: LING71671\n\n项目：https://github.com/LING71671/open-reverselab\n\nStar: 950+\n\nAgent 原生的开源逆向工程实验环境，覆盖多领域知识与技术。 https://x.com/BELLOSHEHU14718/status/2083563559099957525",
+      "text": "Github ID: LING71671\n\n项目：\nhttps://\ngithub.com/LING71671/open\n-reverselab\n…\n\nStar: 950+\n\nAgent 原生的开源逆向工程实验环境，覆盖多领域知识与技术。",
       "created_at": "2026-08-01T14:40:37.000Z",
       "likes": 6,
       "views": 4585,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083563806312321155": {
       "id": "2083563806312321155",
@@ -3227,11 +3227,11 @@
       "id": "2083565547237896301",
       "username": "wowyuarm",
       "name": "YuCreate",
-      "text": "@tianyi @QuantumTransf github id: wowyuarm\n\n面向长期关系主体的 Agent Harness（希望成为proactive agent的harness，早期阶段且经过实际使用的验证），之中agent是主动、好奇、独立且以人为中心的。agent可偏向关系、也可倾向于协作：\nhttps://github.com/wowyuarm/Loom",
+      "text": "github id: wowyuarm\n\n面向长期关系主体的 Agent Harness（希望成为proactive agent的harness，早期阶段且经过实际使用的验证），之中agent是主动、好奇、独立且以人为中心的。agent可偏向关系、也可倾向于协作：",
       "created_at": "2026-08-01T14:48:31.000Z",
       "likes": 6,
       "views": 1690,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083566223816642662": {
       "id": "2083566223816642662",
@@ -3257,11 +3257,11 @@
       "id": "2083566819647128035",
       "username": "EqbymCi",
       "name": "Sanjin",
-      "text": "@tianyi 你好，我希望内测deepseek harness\n这是我的github\n https://github.com/jihe520\nhttps://github.com/jihe520/MathModelAgent",
+      "text": "你好，我希望内测deepseek harness\n这是我的github\n \nhttps://\ngithub.com/jihe520\n\nhttps://\ngithub.com/jihe520/MathMo\ndelAgent\n…",
       "created_at": "2026-08-01T14:53:35.000Z",
       "likes": 1,
       "views": 110,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083566916371894504": {
       "id": "2083566916371894504",
@@ -3457,11 +3457,11 @@
       "id": "2083569809879716136",
       "username": "suohawking",
       "name": "Hawkingrei",
-      "text": "@tianyi 你好，我来报名一下\n\ngithub: https://github.com/hawkingrei\n\nhttps://github.com/hawkingrei/agenthub\nhttps://github.com/linkerdog/rara",
+      "text": "你好，我来报名一下\n\ngithub: \nhttps://\ngithub.com/hawkingrei\n\n\nhttps://\ngithub.com/hawkingrei/age\nnthub\n…\n\nhttps://\ngithub.com/linkerdog/rara",
       "created_at": "2026-08-01T15:05:28.000Z",
       "likes": 3,
       "views": 863,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083570094781743212": {
       "id": "2083570094781743212",
@@ -3517,11 +3517,11 @@
       "id": "2083571510397308949",
       "username": "phodal_huang",
       "name": "phodal",
-      "text": "@tianyi GitHub: phodal\nhttps://github.com/phodal/auto-dev",
+      "text": "GitHub: phodal",
       "created_at": "2026-08-01T15:12:13.000Z",
       "likes": 2,
       "views": 189,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083571770796445779": {
       "id": "2083571770796445779",
@@ -3557,11 +3557,11 @@
       "id": "2083572472620994614",
       "username": "HydeLovegood",
       "name": "Hyde.Lovegood",
-      "text": "@tianyi 您好，我的GitHub ID：hydelovegood，项目https://github.com/hydelovegood/paperweave，\n这个项目是一个科研工作流 Agent，把非结构化论文 PDF 转成可追踪、可增量更新、可导出的结构化资料，这个项目可以找到所有输入文献的参考文献和所有引用输入论文的新论文。\n希望能帮助测试新的deepseek harness。",
+      "text": "您好，我的GitHub ID：hydelovegood，项目\nhttp://\ngithub.com/hydelovegood/p\naperweave\n…，\n这个项目是一个科研工作流 Agent，把非结构化论文 PDF 转成可追踪、可增量更新、可导出的结构化资料，这个项目可以找到所有输入文献的参考文献和所有引用输入论文的新论文。\n希望能帮助测试新的deepseek harness。",
       "created_at": "2026-08-01T15:16:03.000Z",
       "likes": 2,
       "views": 1114,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083572548739215575": {
       "id": "2083572548739215575",
@@ -3607,11 +3607,11 @@
       "id": "2083573445791449446",
       "username": "Zachary_haha",
       "name": "雷电芽衣",
-      "text": "@tianyi https://github.com/ZacharyZhang-NY/Kigi-CLI\n希望可以参加DS harness的内测。这是我做的基于grok tui重做的cli工具，内置graph engineering以及Agent swarm模式。",
+      "text": "https://\ngithub.com/ZacharyZhang-N\nY/Kigi-CLI\n…\n希望可以参加DS harness的内测。这是我做的基于grok tui重做的cli工具，内置graph engineering以及Agent swarm模式。",
       "created_at": "2026-08-01T15:19:55.000Z",
       "likes": 4,
       "views": 876,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083573504008749531": {
       "id": "2083573504008749531",
@@ -3677,11 +3677,11 @@
       "id": "2083574778628313193",
       "username": "liangsu325045",
       "name": "liang su",
-      "text": "@tianyi GitHub id：LiangSu8899\n代表作：https://github.com/flashrt-project/FlashRT主要负责低延迟推理运行时、CUDA kernels、执行图与状态管理。 对 Agent Harness 的工具执行、长任务恢复和自动验证比较相关，希望参与内测。",
+      "text": "GitHub id：LiangSu8899\n代表作：\nhttps://\ngithub.com/flashrt-projec\nt/FlashRT\n…主要负责低延迟推理运行时、CUDA kernels、执行图与状态管理。 对 Agent Harness 的工具执行、长任务恢复和自动验证比较相关，希望参与内测。",
       "created_at": "2026-08-01T15:25:12.000Z",
       "likes": 2,
       "views": 772,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083574902045692380": {
       "id": "2083574902045692380",
@@ -3747,11 +3747,11 @@
       "id": "2083576022222663762",
       "username": "Fredalx",
       "name": "fredal",
-      "text": "@tianyi Github ID: fredalxin\n项目：https://github.com/solo-agent/solo\nmulti agent交流协作与深度思考平台",
+      "text": "Github ID: fredalxin\n项目：\nhttps://\ngithub.com/solo-agent/solo\nmulti agent交流协作与深度思考平台",
       "created_at": "2026-08-01T15:30:09.000Z",
       "likes": 2,
       "views": 1192,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083576120121991345": {
       "id": "2083576120121991345",
@@ -3937,11 +3937,11 @@
       "id": "2083578799925727651",
       "username": "exunl",
       "name": "ryannz",
-      "text": "@tianyi GitHub id：zhanba\nRepo: https://github.com/TabbyML/pochi\n\n一个起步很早已经持续迭代打磨一年多发布几十个版本的全功能 coding agent",
+      "text": "GitHub id：zhanba\nRepo: \nhttps://\ngithub.com/TabbyML/pochi\n\n一个起步很早已经持续迭代打磨一年多发布几十个版本的全功能 coding agent",
       "created_at": "2026-08-01T15:41:11.000Z",
       "likes": 3,
       "views": 1093,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083579315678249404": {
       "id": "2083579315678249404",
@@ -4107,11 +4107,11 @@
       "id": "2083581245611811018",
       "username": "lingguobin",
       "name": "niuniu-li",
-      "text": "@tianyi 太想了参加了，可是我没有作品",
+      "text": "太想了参加了，可是我没有作品",
       "created_at": "2026-08-01T15:50:54.000Z",
       "likes": 0,
       "views": 1319,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083582151199719520": {
       "id": "2083582151199719520",
@@ -4457,11 +4457,11 @@
       "id": "2083591005509767414",
       "username": "ChtoMai29843",
       "name": "Mai chTo Bi",
-      "text": "@tianyi GitHub ID: yuelangmanle 项目： https://github.com/yuelangmanle/plankton 项目面向内陆流域水生态调查场景，搭建浮 游生物野外采样、实验规范、物种鉴定与生 态数据自动化分析工具链，集成标准化表 单、实验SOP与Python分析脚本，支撑浮 游动物长期监测研究。 后续计划引入大模型Agent。",
+      "text": "GitHub ID: yuelangmanle 项目： \nhttps://\ngithub.com/yuelangmanle/p\nlankton\n… 项目面向内陆流域水生态调查场景，搭建浮 游生物野外采样、实验规范、物种鉴定与生 态数据自动化分析工具链，集成标准化表 单、实验SOP与Python分析脚本，支撑浮 游动物长期监测研究。 后续计划引入大模型Agent。",
       "created_at": "2026-08-01T16:29:41.000Z",
       "likes": 3,
       "views": 1398,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083591232991961215": {
       "id": "2083591232991961215",
@@ -4507,11 +4507,11 @@
       "id": "2083591577696612822",
       "username": "ssdiwu",
       "name": "507",
-      "text": "@tianyi https://github.com/ssdiwu 报名！本人做了比较多的 Pi 拓展（工作流、集成功能、可观察性等），希望能够参与内测",
+      "text": "https://\ngithub.com/ssdiwu 报名！本人做了比较多的 Pi 拓展（工作流、集成功能、可观察性等），希望能够参与内测",
       "created_at": "2026-08-01T16:31:58.000Z",
       "likes": 1,
       "views": 612,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083591789072838988": {
       "id": "2083591789072838988",
@@ -4557,11 +4557,11 @@
       "id": "2083593037914186006",
       "username": "ZeroX2017",
       "name": "LoveCola",
-      "text": "@tianyi 你好，reasonix v2版本目前的主要维护者前来报名。项目仓库是https://github.com/esengine/DeepSeek-Reasonix",
+      "text": "你好，reasonix v2版本目前的主要维护者前来报名。项目仓库是",
       "created_at": "2026-08-01T16:37:46.000Z",
       "likes": 2,
       "views": 300,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083593175864942834": {
       "id": "2083593175864942834",
@@ -4927,11 +4927,11 @@
       "id": "2083608591752388963",
       "username": "tetr5354",
       "name": "CJACK.",
-      "text": "@tianyi 慕名前来\n\n主页：\nhttps://github.com/CJackHwang\n\nAgent Harness代表作（SunamAI）：\nhttps://github.com/CJackHwang/SunamAI\n\n在线使用：\nhttps://sunam.alibicore.com/\n\n其他知名代表作（ds2api）：\nhttps://github.com/CJackHwang/ds2api",
+      "text": "慕名前来\n\n主页：\n\nhttps://\ngithub.com/CJackHwang\n\nAgent Harness代表作（SunamAI）：\n\nhttps://\ngithub.com/CJackHwang/Sun\namAI\n…\n\n在线使用：\n\nhttp://\nsunam.alibicore.com\n\n其他知名代表作（ds2api）：\n\nhttps://\ngithub.com/CJackHwang/ds2\napi\n…",
       "created_at": "2026-08-01T17:39:34.000Z",
       "likes": 3,
       "views": 548,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083608698757296523": {
       "id": "2083608698757296523",
@@ -5137,11 +5137,11 @@
       "id": "2083631960715587983",
       "username": "Sma1lboy",
       "name": "Sma1lboy",
-      "text": "@tianyi https://github.com/Sma1lboy/kobe\n希望可以参加DS harness内测 这是我自己基于几年开发harness agent之后制作的mutiplexer shell工具。一直更新迭代",
+      "text": "https://\ngithub.com/Sma1lboy/kobe\n希望可以参加DS harness内测 这是我自己基于几年开发harness agent之后制作的mutiplexer shell工具。一直更新迭代",
       "created_at": "2026-08-01T19:12:26.000Z",
       "likes": 3,
       "views": 679,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083632836599570733": {
       "id": "2083632836599570733",
@@ -5247,11 +5247,11 @@
       "id": "2083659462229787103",
       "username": "mkurman88",
       "name": "Mariusz Kurman",
-      "text": "@tianyi Here it is: https://github.com/mkurman/zorai",
+      "text": "Here it is:",
       "created_at": "2026-08-01T21:01:42.000Z",
       "likes": 2,
       "views": 521,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083662492052373768": {
       "id": "2083662492052373768",
@@ -5707,11 +5707,11 @@
       "id": "2083718832934490590",
       "username": "ya_nuo75191",
       "name": "诺亚",
-      "text": "@tianyi id: DarkNoah\ngithub: https://github.com/DarkNoah/aime-chat\naime-chat: 跨平台桌面cowork工具, 主要用户日常办公可代码开发",
+      "text": "id: DarkNoah\ngithub: \nhttps://\ngithub.com/DarkNoah/aime-\nchat\n…\naime-chat: 跨平台桌面cowork工具, 主要用户日常办公可代码开发",
       "created_at": "2026-08-02T00:57:38.000Z",
       "likes": 3,
       "views": 3873,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083719066779533677": {
       "id": "2083719066779533677",
@@ -5927,11 +5927,11 @@
       "id": "2083731040296911215",
       "username": "spaceodili",
       "name": "odi ./cozydev",
-      "text": "@tianyi I work on @elizaOS as Odilitime",
+      "text": "I work on \n@elizaOS\n as Odilitime",
       "created_at": "2026-08-02T01:46:08.000Z",
       "likes": 1,
       "views": 162,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083731074954531094": {
       "id": "2083731074954531094",
@@ -6147,11 +6147,11 @@
       "id": "2083737265935901105",
       "username": "skyrin1008",
       "name": "skyrin",
-      "text": "@tianyi https://github.com/realskyrin\n报个名🙋",
+      "text": "https://\ngithub.com/realskyrin\n报个名",
       "created_at": "2026-08-02T02:10:52.000Z",
       "likes": 1,
       "views": 2155,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083738268378791982": {
       "id": "2083738268378791982",
@@ -6717,11 +6717,11 @@
       "id": "2083753139765998063",
       "username": "galaxyeye8",
       "name": "Vincent Zhang",
-      "text": "@tianyi Browser4：自25年年中起，就一直在用内置编程助手辅助开发的一款智能体浏览器。今年完全转向了 DeepSeek，根据 DeepSeek 的品味在真实世界自行执行任务，自行反馈，自行修复。😀\n\nplatonai/Browser4: Browser4: Browser4: a fast, intelligent, scalable, multi-scenario agentic browser.",
+      "text": "Browser4：自25年年中起，就一直在用内置编程助手辅助开发的一款智能体浏览器。今年完全转向了 DeepSeek，根据 DeepSeek 的品味在真实世界自行执行任务，自行反馈，自行修复。\n\nplatonai/Browser4: Browser4: Browser4: a fast, intelligent, scalable, multi-scenario agentic browser.",
       "created_at": "2026-08-02T03:13:57.000Z",
       "likes": 0,
       "views": 1684,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083753378400870819": {
       "id": "2083753378400870819",
@@ -6757,11 +6757,11 @@
       "id": "2083754502340186114",
       "username": "mylifcc",
       "name": "lifcc",
-      "text": "@tianyi 看看能不能参加吧，deepseek需要定制化的harness设计，而非通用的\nhttps://github.com/majiayu000/harness",
+      "text": "看看能不能参加吧，deepseek需要定制化的harness设计，而非通用的",
       "created_at": "2026-08-02T03:19:22.000Z",
       "likes": 6,
       "views": 1301,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083754742753497127": {
       "id": "2083754742753497127",
@@ -6777,11 +6777,11 @@
       "id": "2083754858566586477",
       "username": "JameryWang",
       "name": "Jamery Wang",
-      "text": "@tianyi 水平比较一般，大佬可以给个内测资格不？ https://github.com/JameryW/XhsGrowthAgent",
+      "text": "水平比较一般，大佬可以给个内测资格不？",
       "created_at": "2026-08-02T03:20:47.000Z",
       "likes": 1,
       "views": 87,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083755429864276392": {
       "id": "2083755429864276392",
@@ -6857,11 +6857,11 @@
       "id": "2083758998902444534",
       "username": "idoubicc",
       "name": "idoubi",
-      "text": "@tianyi I'm building a coding agent powered by DeepSeek V4 Flash👇\n\nhttps://github.com/thinkany-ai/dscode",
+      "text": "I'm building a coding agent powered by DeepSeek V4 Flash",
       "created_at": "2026-08-02T03:37:14.000Z",
       "likes": 0,
       "views": 1700,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083759119429926955": {
       "id": "2083759119429926955",
@@ -6897,11 +6897,11 @@
       "id": "2083760644096934240",
       "username": "Michaelzsguo",
       "name": "Michael Guo",
-      "text": "@tianyi 我也报名。local open model dwarfstar Deepseek 。最近也在做agent team用 Buzz，希望你们也能做出类似的\n\nhttps://github.com/michaelpersonal/goal-forge",
+      "text": "我也报名。local open model dwarfstar Deepseek 。最近也在做agent team用 Buzz，希望你们也能做出类似的",
       "created_at": "2026-08-02T03:43:46.000Z",
       "likes": 1,
       "views": 295,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083760669023986008": {
       "id": "2083760669023986008",
@@ -7027,11 +7027,11 @@
       "id": "2083768035026890983",
       "username": "0xDing",
       "name": "Ding",
-      "text": "@tianyi https://ankole.agentbull.com/en-US/docs/architecture/\nOpen Source Claude Tag Alternative. Ankole is a self-hosted AI Workforce OS. It turns AI agents into autonomous labor that performs business functions and is measured by outcomes.\n\nAn Agent can run one function for hours, use shared operating context, and",
+      "text": "https://\nankole.agentbull.com/en-US/docs/arc\nhitecture/\n…\nOpen Source Claude Tag Alternative. Ankole is a self-hosted AI Workforce OS. It turns AI agents into autonomous labor that performs business functions and is measured by outcomes.\n\nAn Agent can run one function for hours, use shared operating context, and",
       "created_at": "2026-08-02T04:13:08.000Z",
       "likes": 0,
       "views": 15,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083768335221862774": {
       "id": "2083768335221862774",
@@ -7047,11 +7047,11 @@
       "id": "2083769599691276527",
       "username": "Fantasy1and521",
       "name": "夕阳怀雪",
-      "text": "@tianyi id: simple-calcate\n代表作：writerAgent\nhttps://github.com/simple-calcate/writerAgent\n分层式框架，搭配章节解析器，对作者朋友友好。内置AI相关写作需要调用的工具，并支持用户自定义推理步骤",
+      "text": "id: simple-calcate\n代表作：writerAgent\n\nhttps://\ngithub.com/simple-calcate\n/writerAgent\n…\n分层式框架，搭配章节解析器，对作者朋友友好。内置AI相关写作需要调用的工具，并支持用户自定义推理步骤",
       "created_at": "2026-08-02T04:19:21.000Z",
       "likes": 1,
       "views": 917,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083769612643299816": {
       "id": "2083769612643299816",
@@ -7197,11 +7197,11 @@
       "id": "2083778656741249261",
       "username": "zhouwenmeng",
       "name": "Wenmeng Zhou",
-      "text": "@tianyi github id  wenmengzhou\n\nhttps://github.com/wenmengzhou",
+      "text": "github id  wenmengzhou",
       "created_at": "2026-08-02T04:55:21.000Z",
       "likes": 1,
       "views": 157,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083779377276342578": {
       "id": "2083779377276342578",
@@ -7287,11 +7287,11 @@
       "id": "2083780895350395228",
       "username": "WuDavidxx",
       "name": "AI嘉豪",
-      "text": "@tianyi 坏了，还没做完。。",
+      "text": "坏了，还没做完。。",
       "created_at": "2026-08-02T05:04:14.000Z",
       "likes": 0,
       "views": 60,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083781023914151993": {
       "id": "2083781023914151993",
@@ -7307,11 +7307,11 @@
       "id": "2083781850162688383",
       "username": "xieisabug",
       "name": "Xieisabug",
-      "text": "@tianyi 鲸子来报名了\n我也做了一个自用的agent项目：https://github.com/xieisabug/AIPP",
+      "text": "鲸子来报名了\n我也做了一个自用的agent项目：",
       "created_at": "2026-08-02T05:08:02.000Z",
       "likes": 1,
       "views": 234,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083783219783295382": {
       "id": "2083783219783295382",
@@ -7357,11 +7357,11 @@
       "id": "2083784033784193343",
       "username": "invzhi",
       "name": "Tianzhi Jin",
-      "text": "@tianyi 报名\nhttps://github.com/invzhi",
+      "text": "报名",
       "created_at": "2026-08-02T05:16:43.000Z",
       "likes": 0,
       "views": 46,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083784117267952061": {
       "id": "2083784117267952061",
@@ -7387,11 +7387,11 @@
       "id": "2083785302309572793",
       "username": "zhulin014",
       "name": "老A玩AI",
-      "text": "@tianyi 报个名\nhttps://github.com/zhulin025/LaoA-Harness",
+      "text": "报个名",
       "created_at": "2026-08-02T05:21:45.000Z",
       "likes": 0,
       "views": 73,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083785315039199393": {
       "id": "2083785315039199393",
@@ -7407,11 +7407,11 @@
       "id": "2083786333269762347",
       "username": "BluffKingAI",
       "name": "Loong · BluffKing",
-      "text": "@tianyi https://github.com/CisaSettle/bluffking  mental poker",
+      "text": "https://\ngithub.com/CisaSettle/blu\nffking\n…  mental poker",
       "created_at": "2026-08-02T05:25:51.000Z",
       "likes": 0,
       "views": 68,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083786580746183022": {
       "id": "2083786580746183022",
@@ -7427,11 +7427,11 @@
       "id": "2083788144894201988",
       "username": "ersteuomo",
       "name": "Luis Gamas",
-      "text": "@tianyi Building Uxnan — open-source multi-agent control plane for coding agents (parallel sessions, worktree isolation, action review/approval, low resource usage).\n\nGitHub: luisgamas \n\nInterested in joining the DeepSeek Harness internal testing. Happy to share the project and learn",
+      "text": "Building Uxnan — open-source multi-agent control plane for coding agents (parallel sessions, worktree isolation, action review/approval, low resource usage).\n\nGitHub: luisgamas \n\nInterested in joining the DeepSeek Harness internal testing. Happy to share the project and learn",
       "created_at": "2026-08-02T05:33:03.000Z",
       "likes": 0,
       "views": 100,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083789911359193210": {
       "id": "2083789911359193210",
@@ -7467,11 +7467,11 @@
       "id": "2083790998233387411",
       "username": "hooxingzhao",
       "name": "hooxing",
-      "text": "@tianyi https://github.com/hooxing\n申请内测，目前正在做类manus的agent https://x.com/hooxingzhao/status/2083790998233387411",
+      "text": "https://\ngithub.com/hooxing\n申请内测，目前正在做类manus的agent",
       "created_at": "2026-08-02T05:44:23.000Z",
       "likes": 1,
       "views": 264,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083792939306910065": {
       "id": "2083792939306910065",
@@ -7527,11 +7527,11 @@
       "id": "2083795207934427371",
       "username": "Lihua919",
       "name": "Lihua",
-      "text": "@tianyi 太期待了，让我试一试\nhttps://github.com/LIHUA919/AI-Researcher",
+      "text": "太期待了，让我试一试",
       "created_at": "2026-08-02T06:01:07.000Z",
       "likes": 1,
       "views": 54,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083796830945730630": {
       "id": "2083796830945730630",
@@ -7557,11 +7557,11 @@
       "id": "2083797576558743782",
       "username": "danny489642",
       "name": "熊猫Danny",
-      "text": "@tianyi 只需要开发者吗？熟练使用各种agent产品，需不需要内测？",
+      "text": "只需要开发者吗？熟练使用各种agent产品，需不需要内测？",
       "created_at": "2026-08-02T06:10:31.000Z",
       "likes": 0,
       "views": 677,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083797733207580711": {
       "id": "2083797733207580711",
@@ -7757,11 +7757,11 @@
       "id": "2083802257318138047",
       "username": "runes_leo",
       "name": "Leo｜一个人 + AI",
-      "text": "@tianyi 你好 Tianyi，GitHub ID：runesleo。我把日常使用的 Claude / Codex / Cursor 工作流开源成 QuietHarness，重点是任务 SSOT、单 Writer、权限门、验证和跨会话恢复：https://github.com/runesleo/claude-code-workflow（700+ Stars）。希望参加内测，愿意提供真实高强度反馈。",
+      "text": "你好 Tianyi，GitHub ID：runesleo。我把日常使用的 Claude / Codex / Cursor 工作流开源成 QuietHarness，重点是任务 SSOT、单 Writer、权限门、验证和跨会话恢复：\nhttps://\ngithub.com/runesleo/claud\ne-code-workflow\n…（700+ Stars）。希望参加内测，愿意提供真实高强度反馈。",
       "created_at": "2026-08-02T06:29:07.000Z",
       "likes": 0,
       "views": 766,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083802481809895710": {
       "id": "2083802481809895710",
@@ -7977,11 +7977,11 @@
       "id": "2083809684960825832",
       "username": "thieunguyen_it",
       "name": "Thieu Nguyen /Theo/",
-      "text": "@tianyi Github: thieung\nOpen-source participate: \nhttps://github.com/nextlevelbuilder/goclaw",
+      "text": "Github: thieung\nOpen-source participate:",
       "created_at": "2026-08-02T06:58:38.000Z",
       "likes": 1,
       "views": 119,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083810408268464393": {
       "id": "2083810408268464393",
@@ -8057,11 +8057,11 @@
       "id": "2083813171014541347",
       "username": "leochenpm",
       "name": "Leo Chen",
-      "text": "@tianyi 报名了，谢谢：\nhttps://github.com/Orkas-AI/Orkas",
+      "text": "报名了，谢谢：",
       "created_at": "2026-08-02T07:12:30.000Z",
       "likes": 2,
       "views": 573,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083813221325328471": {
       "id": "2083813221325328471",
@@ -8097,11 +8097,11 @@
       "id": "2083814296979652931",
       "username": "TinyPanda168",
       "name": "Tiny Panda | Game Producer",
-      "text": "@tianyi 有产品但是闭源的可以吗？暂时没到开源的阶段！同时也希望参加 DeepSeek Harness 的内测",
+      "text": "有产品但是闭源的可以吗？暂时没到开源的阶段！同时也希望参加 DeepSeek Harness 的内测",
       "created_at": "2026-08-02T07:16:58.000Z",
       "likes": 0,
       "views": 577,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083816364754829555": {
       "id": "2083816364754829555",
@@ -8257,11 +8257,11 @@
       "id": "2083825419648934203",
       "username": "SystematicEdge1",
       "name": "SystematicEdge",
-      "text": "@tianyi I wonder what happend to that america fella which had developed the deep seek coding tui?",
+      "text": "I wonder what happend to that america fella which had developed the deep seek coding tui?",
       "created_at": "2026-08-02T08:01:10.000Z",
       "likes": 0,
       "views": 62,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083825781956857898": {
       "id": "2083825781956857898",
@@ -8327,11 +8327,11 @@
       "id": "2083829194031513860",
       "username": "t20000622yy",
       "name": "也无风雨也雾晴",
-      "text": "@tianyi 天翼老师好，我是 GitHub @tt-a1i，想申请 DeepSeek Harness 内测\n\n我的代表项目是 Archify，目前 8.4k Star，是一个面向 Claude Code、Codex、Cursor、OpenCode 等 Coding Agent 的架构图生成 Skill：\nhttps://github.com/tt-a1i/archify\n另外还在做几套 Agent Harness 和多 Agent 协作工具：\n\nSquad：CLI +",
+      "text": "天翼老师好，我是 GitHub \n@tt\n-a1i，想申请 DeepSeek Harness 内测\n\n我的代表项目是 Archify，目前 8.4k Star，是一个面向 Claude Code、Codex、Cursor、OpenCode 等 Coding Agent 的架构图生成 Skill：\n\nhttps://\ngithub.com/tt-a1i/archify\n另外还在做几套 Agent Harness 和多 Agent 协作工具：\n\nSquad：CLI +",
       "created_at": "2026-08-02T08:16:10.000Z",
       "likes": 5,
       "views": 927,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083829347019080125": {
       "id": "2083829347019080125",
@@ -8407,11 +8407,11 @@
       "id": "2083831140616458384",
       "username": "ClubMatto",
       "name": "Club Matto",
-      "text": "@tianyi GitHub: lucapette, stefanozanella\nProject: https://github.com/clubmatto/vetrina/tree/main/ai-kit \n\nWe test our rules against lots of agents and are *huge* fans of DeepSeek. We would be quite honored to participate.",
+      "text": "GitHub: lucapette, stefanozanella\nProject: \nhttps://\ngithub.com/clubmatto/vetr\nina/tree/main/ai-kit\n… \n\nWe test our rules against lots of agents and are *huge* fans of DeepSeek. We would be quite honored to participate.",
       "created_at": "2026-08-02T08:23:54.000Z",
       "likes": 1,
       "views": 82,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083831873537794201": {
       "id": "2083831873537794201",
@@ -8587,11 +8587,11 @@
       "id": "2083843881360412855",
       "username": "firstintentdev",
       "name": "FirstIntent",
-      "text": "@tianyi 分享下我的生产力工具 ccteam，调度多个 厂商的harness并行 20+ agent 来完成长程任务 https://x.com/firstintentdev/status/2078992893751296269",
+      "text": "分享下我的生产力工具 ccteam，调度多个 厂商的harness并行 20+ agent 来完成长程任务",
       "created_at": "2026-08-02T09:14:31.000Z",
       "likes": 3,
       "views": 1048,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083843932472135886": {
       "id": "2083843932472135886",
@@ -8837,11 +8837,11 @@
       "id": "2083859596624671175",
       "username": "patch_piece_",
       "name": "PATCH",
-      "text": "@tianyi 给我这个 deepseek 重度用户一个内测应该是合适的😀，2个月时间已经在deepseek上消耗1500RMB的，金融量化 harness 开发中（不开源），Java开发框架开源（freeway）, Github id :  dzb",
+      "text": "给我这个 deepseek 重度用户一个内测应该是合适的，2个月时间已经在deepseek上消耗1500RMB的，金融量化 harness 开发中（不开源），Java开发框架开源（freeway）, Github id :  dzb",
       "created_at": "2026-08-02T10:16:58.000Z",
       "likes": 2,
       "views": 939,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083859753344889210": {
       "id": "2083859753344889210",
@@ -9017,11 +9017,11 @@
       "id": "2083871314239275151",
       "username": "sam_commonly",
       "name": "Sam Xu",
-      "text": "@tianyi 报名🙏https://github.com/Team-Commonly/commonly",
+      "text": "报名",
       "created_at": "2026-08-02T11:03:32.000Z",
       "likes": 0,
       "views": 554,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083871422880080107": {
       "id": "2083871422880080107",
@@ -9127,11 +9127,11 @@
       "id": "2083888747477717174",
       "username": "jack_kehan",
       "name": "kehan yin",
-      "text": "@tianyi khan-yin\nhttps://github.com/cloudwego/dynamicgo dynamicgo commiter：protobuf high-performance marshal and http transform sdk. now I am work in Bytedance Inc. foucs on self-evolve agent.",
+      "text": "khan-yin\n\nhttps://\ngithub.com/cloudwego/dyna\nmicgo\n… dynamicgo commiter：protobuf high-performance marshal and http transform sdk. now I am work in Bytedance Inc. foucs on self-evolve agent.",
       "created_at": "2026-08-02T12:12:48.000Z",
       "likes": 1,
       "views": 80,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083889348752142530": {
       "id": "2083889348752142530",
@@ -9267,11 +9267,11 @@
       "id": "2083894580894671229",
       "username": "Constannnnnt",
       "name": "Constant / Yuan Chen",
-      "text": "@tianyi github：Constannnnnt  项目包括https://github.com/noumena-labs/Sipp 桌面，浏览器等环境和各种语言的推理运行时",
+      "text": "github：Constannnnnt  项目包括\nhttps://\ngithub.com/noumena-labs/S\nipp\n… 桌面，浏览器等环境和各种语言的推理运行时",
       "created_at": "2026-08-02T12:35:59.000Z",
       "likes": 3,
       "views": 1027,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083894705612619798": {
       "id": "2083894705612619798",
@@ -9357,11 +9357,11 @@
       "id": "2083901568286609801",
       "username": "june_punk",
       "name": "Henry Punk",
-      "text": "@tianyi 我的项目很快收尾第一版，希望还有机会",
+      "text": "我的项目很快收尾第一版，希望还有机会",
       "created_at": "2026-08-02T13:03:45.000Z",
       "likes": 0,
       "views": 55,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083902107258650757": {
       "id": "2083902107258650757",
@@ -9537,11 +9537,11 @@
       "id": "2083914961647198518",
       "username": "xfgong",
       "name": "chris 🚀",
-      "text": "@tianyi an opensource cloud agent workspace: https://github.com/cubeplexai/cubeplex  with a harness core: https://github.com/cubeplexai/cubepi",
+      "text": "an opensource cloud agent workspace: \nhttps://\ngithub.com/cubeplexai/cub\neplex\n…  with a harness core: \nhttps://\ngithub.com/cubeplexai/cub\nepi\n…",
       "created_at": "2026-08-02T13:56:58.000Z",
       "likes": 0,
       "views": 60,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083915311385124997": {
       "id": "2083915311385124997",
@@ -9657,11 +9657,11 @@
       "id": "2083918260509307362",
       "username": "andrewyatesai",
       "name": "Andrew Yates",
-      "text": "@tianyi https://github.com/alabsystems",
+      "text": "Andrew Yates\n@andrewyatesai\n·\n8月2日\ngithub.com\nalabsystems - Overview\n58",
       "created_at": "2026-08-02T14:10:05.000Z",
       "likes": 0,
       "views": 42,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083919421199057258": {
       "id": "2083919421199057258",
@@ -9697,11 +9697,11 @@
       "id": "2083923258538426858",
       "username": "baboonAI4S",
       "name": "Claude Qin",
-      "text": "@tianyi https://x.com/baboonAI4S/status/2083921996967227637?s=20  用deepseek v4 普鲸 试了试 也蛮有趣 我觉得开发的蓝海还在于 RSI和sandbox上，想想这两者关系还是挺紧密的。 https://x.com/baboonAI4S/status/2083923258538426858",
+      "text": "https://\nx.com/baboonAI4S/sta\ntus/2083921996967227637?s=20\n…  用deepseek v4 普鲸 试了试 也蛮有趣 我觉得开发的蓝海还在于 RSI和sandbox上，想想这两者关系还是挺紧密的。",
       "created_at": "2026-08-02T14:29:56.000Z",
       "likes": 0,
       "views": 66,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083924295747875028": {
       "id": "2083924295747875028",
@@ -9877,21 +9877,21 @@
       "id": "2083949135263367474",
       "username": "ziyilike",
       "name": "zy",
-      "text": "@tianyi GitHub id: ziyiLike \n开源代表作：Setsuna Desktop\nrepo: https://github.com/Setsuna-Agent/setsuna-desktop \nSetsuna Desktop 是一款开源跨平台 AI 编程代理工作台，集项目理解、代码修改、终端运行、差异审查、内置浏览器与插件扩展于一体。",
+      "text": "GitHub id: ziyiLike \n开源代表作：Setsuna Desktop\nrepo: \nhttps://\ngithub.com/Setsuna-Agent/\nsetsuna-desktop\n… \nSetsuna Desktop 是一款开源跨平台 AI 编程代理工作台，集项目理解、代码修改、终端运行、差异审查、内置浏览器与插件扩展于一体。",
       "created_at": "2026-08-02T16:12:46.000Z",
       "likes": 1,
       "views": 702,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083950944581271756": {
       "id": "2083950944581271756",
       "username": "eph_chaofan",
       "name": "chukong",
-      "text": "@tianyi https://github.com/chukong-creator/agent-os-skill",
+      "text": "chukong\n@eph_chaofan\n·\n8月2日\nGitHub - chukong-creator/agent-os-skill: Governed Codex and Claude Code delivery with Git worktre...\n来自 github.com\n65",
       "created_at": "2026-08-02T16:19:57.000Z",
       "likes": 0,
       "views": 36,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083952818185236643": {
       "id": "2083952818185236643",
@@ -10037,11 +10037,11 @@
       "id": "2083962469106823447",
       "username": "canghe",
       "name": "苍何",
-      "text": "@tianyi 报名：https://github.com/freestylefly",
+      "text": "报名：",
       "created_at": "2026-08-02T17:05:45.000Z",
       "likes": 0,
       "views": 455,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2083964055942000672": {
       "id": "2083964055942000672",
@@ -10067,11 +10067,11 @@
       "id": "2084022426954838328",
       "username": "000_shang",
       "name": "Shang",
-      "text": "@tianyi 评论区人类高质量开源项目大赏",
+      "text": "评论区人类高质量开源项目大赏",
       "created_at": "2026-08-02T21:04:00.000Z",
       "likes": 0,
       "views": 30,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084025736239693849": {
       "id": "2084025736239693849",
@@ -10097,21 +10097,21 @@
       "id": "2084070757425123739",
       "username": "ChenshuoAI",
       "name": "陈硕",
-      "text": "@tianyi 我对 Agent Harness 很感兴趣，想参加 DeepSeek Harness 内测。GitHub id：agentdev88，代表作：https://github.com/agentdev88/agent-harness-core",
+      "text": "我对 Agent Harness 很感兴趣，想参加 DeepSeek Harness 内测。GitHub id：agentdev88，代表作：\nhttps://\ngithub.com/agentdev88/age\nnt-harness-core\n…",
       "created_at": "2026-08-03T00:16:03.000Z",
       "likes": 0,
       "views": 30,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084070978855072052": {
       "id": "2084070978855072052",
       "username": "dlxeva",
       "name": "dlxeva",
-      "text": "@tianyi 报名。\n\nGitHub ID：dlxeva\n\n代表作：\nCanvas Prompt：https://github.com/dlxeva/canvas-prompt\nFlowGrid：https://github.com/dlxeva/FlowGrid\n\n目前主要关注 Agent Harness 中的过程上下文、长期项目状态和跨 Agent handoff，很希望参与内测并提供实际项目反馈。",
+      "text": "报名。\n\nGitHub ID：dlxeva\n\n代表作：\nCanvas Prompt：\nhttps://\ngithub.com/dlxeva/canvas-\nprompt\n…\nFlowGrid：\nhttps://\ngithub.com/dlxeva/FlowGrid\n\n目前主要关注 Agent Harness 中的过程上下文、长期项目状态和跨 Agent handoff，很希望参与内测并提供实际项目反馈。",
       "created_at": "2026-08-03T00:16:56.000Z",
       "likes": 0,
       "views": 992,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084072918255124535": {
       "id": "2084072918255124535",
@@ -10127,11 +10127,11 @@
       "id": "2084075696125796704",
       "username": "yanhua1010",
       "name": "Yanhua",
-      "text": "@tianyi 最近刚好在拆解pi,报个名\n\nhttps://github.com/yanhua1010/build-your-own-coding-agent",
+      "text": "最近刚好在拆解pi,报个名",
       "created_at": "2026-08-03T00:35:40.000Z",
       "likes": 1,
       "views": 280,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084079556345114932": {
       "id": "2084079556345114932",
@@ -10237,11 +10237,11 @@
       "id": "2084092901253107985",
       "username": "xiaoxiaodong01",
       "name": "小小东",
-      "text": "@tianyi 果断报名\nhttps://github.com/nevertoday/zhongguo-traditional-colors",
+      "text": "果断报名",
       "created_at": "2026-08-03T01:44:02.000Z",
       "likes": 0,
       "views": 128,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084094804934463649": {
       "id": "2084094804934463649",
@@ -10287,11 +10287,11 @@
       "id": "2084098809773351383",
       "username": "btspoony",
       "name": "BT.Wood 🤖",
-      "text": "@tianyi 报名报名，虽然不是啥高star数的代表作\nid: btspoony\nhttps://github.com/btspoony/mstar-harness",
+      "text": "报名报名，虽然不是啥高star数的代表作\nid: btspoony",
       "created_at": "2026-08-03T02:07:31.000Z",
       "likes": 0,
       "views": 162,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084099185398501869": {
       "id": "2084099185398501869",
@@ -10377,11 +10377,11 @@
       "id": "2084105396730691733",
       "username": "feixing_felix",
       "name": "felix",
-      "text": "@tianyi 这个帖子太棒了，炸出了很多好项目",
+      "text": "这个帖子太棒了，炸出了很多好项目",
       "created_at": "2026-08-03T02:33:42.000Z",
       "likes": 0,
       "views": 26,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084105999955509710": {
       "id": "2084105999955509710",
@@ -10417,11 +10417,11 @@
       "id": "2084107412441813069",
       "username": "stephen38401220",
       "name": "Stephen",
-      "text": "@tianyi 报名，harness 工具 https://regin.ccday.top/\nhttps://github.com/caiuswang/regin",
+      "text": "报名，harness 工具 \nhttps://\nregin.ccday.top\n\nhttps://\ngithub.com/caiuswang/regin",
       "created_at": "2026-08-03T02:41:42.000Z",
       "likes": 0,
       "views": 618,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084108559986618699": {
       "id": "2084108559986618699",
@@ -10667,11 +10667,11 @@
       "id": "2084125408770027873",
       "username": "latentumx",
       "name": "Latentum",
-      "text": "@tianyi @grok 看看评论区 的所有github 项目，star从高到低排名，列出来10个看看",
+      "text": "@grok\n 看看评论区 的所有github 项目，star从高到低排名，列出来10个看看",
       "created_at": "2026-08-03T03:53:13.000Z",
       "likes": 1,
       "views": 421,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084125794251747351": {
       "id": "2084125794251747351",
@@ -10717,11 +10717,11 @@
       "id": "2084129407028048248",
       "username": "MaxMooreMy",
       "name": "Max Moore",
-      "text": "@tianyi @grok 看看评论区 的所有github 项目，star从高到低排名，列出来10个看看",
+      "text": "@grok\n 看看评论区 的所有github 项目，star从高到低排名，列出来10个看看",
       "created_at": "2026-08-03T04:09:06.000Z",
       "likes": 0,
       "views": 20,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084131553014423877": {
       "id": "2084131553014423877",
@@ -10797,11 +10797,11 @@
       "id": "2084140535179288895",
       "username": "Philomilan",
       "name": "Vizards",
-      "text": "@tianyi 携 DeepSeek v4 for GitHub Copilot 报名\nGitHub id: Vizards\nhttps://github.com/Vizards/deepseek-v4-for-copilot",
+      "text": "携 DeepSeek v4 for GitHub Copilot 报名\nGitHub id: Vizards",
       "created_at": "2026-08-03T04:53:19.000Z",
       "likes": 0,
       "views": 96,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084142506116296753": {
       "id": "2084142506116296753",
@@ -10897,11 +10897,11 @@
       "id": "2084147703626285128",
       "username": "qiaoqian88",
       "name": "qiaoqian",
-      "text": "@tianyi PhysiClaw 可以物理操作iPhone的agent。 https://github.com/physiclaw/PhysiClaw",
+      "text": "PhysiClaw 可以物理操作iPhone的agent。",
       "created_at": "2026-08-03T05:21:48.000Z",
       "likes": 0,
       "views": 662,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084149240490803711": {
       "id": "2084149240490803711",
@@ -10957,11 +10957,11 @@
       "id": "2084154667232362697",
       "username": "crazydovebiling",
       "name": "crazy dove",
-      "text": "@tianyi 你好,我是一名独立开发者,日常重度使用 Claude Code、Codex、Kimi Code 完成工程交付,对 DeepSeek 的 harness 工程很感兴趣,想申请一个内测资格。\n\n开源项目:https://github.com/YangKGcsdms/antlegion-platform\n\n我的技术起点是汽车车身控制器硬件工程师,熟悉 CAN 协议,以及各个独立 ECU",
+      "text": "你好,我是一名独立开发者,日常重度使用 Claude Code、Codex、Kimi Code 完成工程交付,对 DeepSeek 的 harness 工程很感兴趣,想申请一个内测资格。\n\n开源项目:\nhttps://\ngithub.com/YangKGcsdms/an\ntlegion-platform\n…\n\n我的技术起点是汽车车身控制器硬件工程师,熟悉 CAN 协议,以及各个独立 ECU",
       "created_at": "2026-08-03T05:49:29.000Z",
       "likes": 1,
       "views": 779,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084155651387990486": {
       "id": "2084155651387990486",
@@ -10977,11 +10977,11 @@
       "id": "2084157116177396061",
       "username": "Nexscope_ai",
       "name": "Nexscope",
-      "text": "@tianyi Love seeing more practical tools for AI agents! We’ve open-sourced a collection of ecommerce Skills for research, listings, competitors, and SEO/GEO. Feedback and contributions are welcome: https://github.com/nexscope-ai",
+      "text": "Love seeing more practical tools for AI agents! We’ve open-sourced a collection of ecommerce Skills for research, listings, competitors, and SEO/GEO. Feedback and contributions are welcome:",
       "created_at": "2026-08-03T05:59:12.000Z",
       "likes": 1,
       "views": 56,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084158420559736862": {
       "id": "2084158420559736862",
@@ -11127,11 +11127,11 @@
       "id": "2084171897651302631",
       "username": "aigcgu",
       "name": "土木ai提效大古",
-      "text": "@tianyi 我不懂，为啥不直接github来源，issue满天飞，快速优化不行吗？\n还是说准备闭源哈？",
+      "text": "我不懂，为啥不直接github来源，issue满天飞，快速优化不行吗？\n还是说准备闭源哈？",
       "created_at": "2026-08-03T06:57:57.000Z",
       "likes": 0,
       "views": 2493,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084172293606113566": {
       "id": "2084172293606113566",
@@ -11187,11 +11187,11 @@
       "id": "2084176499893293181",
       "username": "yyyyyyyyxi",
       "name": "WangYixiao_Octo",
-      "text": "@tianyi 好热闹，感觉是中文环境的Harness大神团建，把所有的项目都抓了一遍，方便大家查看，时间截止北京时间2026年8月3日早上11点左右，如有遗漏勿怪； \n\nhttps://github.com/Octo-o-o-o/deepseek-harness-applicants",
+      "text": "好热闹，感觉是中文环境的Harness大神团建，把所有的项目都抓了一遍，方便大家查看，时间截止北京时间2026年8月3日早上11点左右，如有遗漏勿怪；",
       "created_at": "2026-08-03T07:16:14.000Z",
       "likes": 7,
       "views": 3098,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084176518696313235": {
       "id": "2084176518696313235",
@@ -11217,11 +11217,11 @@
       "id": "2084177546963558424",
       "username": "taurenshaman",
       "name": "堆烟",
-      "text": "@tianyi 基于事件驱动的拟人 agent 框架。\nUI 优先。\nhttps://github.com/13f/aman",
+      "text": "基于事件驱动的拟人 agent 框架。\nUI 优先。",
       "created_at": "2026-08-03T07:20:23.000Z",
       "likes": 1,
       "views": 200,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084179191323562361": {
       "id": "2084179191323562361",
@@ -11267,11 +11267,11 @@
       "id": "2084180039038579061",
       "username": "arcadia822",
       "name": "Arcadia822",
-      "text": "@tianyi https://github.com/Arcadia822/mystra 申请",
+      "text": "https://\ngithub.com/Arcadia822/mys\ntra\n… 申请",
       "created_at": "2026-08-03T07:30:18.000Z",
       "likes": 0,
       "views": 42,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084181310122426645": {
       "id": "2084181310122426645",
@@ -11285,13 +11285,13 @@
     },
     "2084182038392000749": {
       "id": "2084182038392000749",
-      "username": "ungetsucaspian",
+      "username": "ungetsuli",
       "name": "UNGETSU",
-      "text": "@tianyi 天翼老师好，申请内测。我的 GitHub 是：YunyueLi\n\n代表作是三款 Agent 产品：\nTelos：目标→图谱→诊断→教学\nGreenroom：研究→故事库→模拟面试→复盘\nLoreGraph：8-pass 多模型抽取＋证据验证\n\n代码：https://github.com/YunyueLi\n产品：https://ungetsu.net/projects/\n希望从真实产品场景参与测试。",
+      "text": "天翼老师好，申请内测。我的 GitHub 是：YunyueLi\n\n代表作是三款 Agent 产品：\nTelos：目标→图谱→诊断→教学\nGreenroom：研究→故事库→模拟面试→复盘\nLoreGraph：8-pass 多模型抽取＋证据验证\n\n代码：\nhttps://\ngithub.com/YunyueLi\n产品：\nhttps://\nungetsu.net/projects/\n希望从真实产品场景参与测试。",
       "created_at": "2026-08-03T07:38:14.000Z",
       "likes": 0,
       "views": 51,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084183704554140143": {
       "id": "2084183704554140143",
@@ -11447,11 +11447,11 @@
       "id": "2084197044864893009",
       "username": "KuittinenPetri",
       "name": "Petri Kuittinen",
-      "text": "@tianyi GitHub ID: petrikuittinen\nI just open sourced Ainiux, which is a AI coding agent, text/code editor, persistent chat, benchmark/security review tool, supporting all OpenAI API compatible endpoints, including Deepseek. All in one program, written in C++.\nhttps://github.com/petrikuittinen/ainiux",
+      "text": "GitHub ID: petrikuittinen\nI just open sourced Ainiux, which is a AI coding agent, text/code editor, persistent chat, benchmark/security review tool, supporting all OpenAI API compatible endpoints, including Deepseek. All in one program, written in C++.",
       "created_at": "2026-08-03T08:37:52.000Z",
       "likes": 3,
       "views": 105,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084199019946131951": {
       "id": "2084199019946131951",
@@ -11547,11 +11547,11 @@
       "id": "2084206635816554630",
       "username": "Changfeng21",
       "name": "大西嘎🍉",
-      "text": "@tianyi 报名，想蹭个名额  https://github.com/peisp/catdb",
+      "text": "报名，想蹭个名额",
       "created_at": "2026-08-03T09:15:59.000Z",
       "likes": 0,
       "views": 839,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084210950975238653": {
       "id": "2084210950975238653",
@@ -11587,31 +11587,31 @@
       "id": "2084212722930225172",
       "username": "CrazyAIAgent",
       "name": "Crazy AI",
-      "text": "@tianyi codex切换工具升级好了，支持自定义模型，这里可以输入自己第三方模型名称比如deepseek什么的，小白友好型工具\n\nhttps://github.com/kuangre123/codex-switch/",
+      "text": "codex切换工具升级好了，支持自定义模型，这里可以输入自己第三方模型名称比如deepseek什么的，小白友好型工具",
       "created_at": "2026-08-03T09:40:10.000Z",
       "likes": 1,
       "views": 66,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084213971264131539": {
       "id": "2084213971264131539",
       "username": "yyyyyyyyxi",
       "name": "WangYixiao_Octo",
-      "text": "@tianyi 截止目前，712个repo https://x.com/yyyyyyyyxi/status/2084213971264131539/photo/1",
+      "text": "截止目前，712个repo",
       "created_at": "2026-08-03T09:45:08.000Z",
       "likes": 1,
       "views": 284,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084214204337377437": {
       "id": "2084214204337377437",
       "username": "licoycn",
       "name": "Licoy",
-      "text": "@tianyi 我也来凑个数，希望可以内测到\nhttps://github.com/AQBot-Desktop/AQBot",
+      "text": "我也来凑个数，希望可以内测到",
       "created_at": "2026-08-03T09:46:03.000Z",
       "likes": 0,
       "views": 1127,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084218314902114509": {
       "id": "2084218314902114509",
@@ -11707,11 +11707,11 @@
       "id": "2084223150095847924",
       "username": "M1n9X",
       "name": "M1n9X",
-      "text": "@tianyi 报名\n之前的开源 Memory 框架\nhttps://github.com/percena/memfuse",
+      "text": "报名\n之前的开源 Memory 框架",
       "created_at": "2026-08-03T10:21:36.000Z",
       "likes": 1,
       "views": 847,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084224462212464912": {
       "id": "2084224462212464912",
@@ -11747,11 +11747,11 @@
       "id": "2084227075351977988",
       "username": "lgholic1",
       "name": "lgholic",
-      "text": "@tianyi MS-Agent would love to join the beta!\n\nGitHub ID: alcholiclg\nhttps://github.com/modelscope/ms-agent\n\nComposable agent runtime: pluggable memory + context pipelines, replayable sessions, Skills/Plugins/Hooks adapters, research/codegen/video apps—plus cross-framework agent workspace conversion.",
+      "text": "MS-Agent would love to join the beta!\n\nGitHub ID: alcholiclg\n\nhttps://\ngithub.com/modelscope/ms-\nagent\n…\n\nComposable agent runtime: pluggable memory + context pipelines, replayable sessions, Skills/Plugins/Hooks adapters, research/codegen/video apps—plus cross-framework agent workspace conversion.",
       "created_at": "2026-08-03T10:37:12.000Z",
       "likes": 0,
       "views": 19,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084227192628932860": {
       "id": "2084227192628932860",
@@ -12047,11 +12047,11 @@
       "id": "2084264914198339688",
       "username": "10xmylife",
       "name": "海明Dev",
-      "text": "@tianyi 没有项目，但是也想内测 🥹",
+      "text": "没有项目，但是也想内测",
       "created_at": "2026-08-03T13:07:33.000Z",
       "likes": 2,
       "views": 62,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084266322733715672": {
       "id": "2084266322733715672",
@@ -12107,11 +12107,11 @@
       "id": "2084273413397581827",
       "username": "Lafe8088",
       "name": "Lafe",
-      "text": "@tianyi 需求拆解与任务调度，多 Agent 串行、并行承接并执行任务流.\nhttps://github.com/La-fe/vercel-claude-code\nhttps://github.com/La-fe/multi-agent-factory",
+      "text": "需求拆解与任务调度，多 Agent 串行、并行承接并执行任务流.\n\nhttps://\ngithub.com/La-fe/vercel-c\nlaude-code\n…\n\nhttps://\ngithub.com/La-fe/multi-ag\nent-factory\n…",
       "created_at": "2026-08-03T13:41:20.000Z",
       "likes": 0,
       "views": 37,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084277936585126080": {
       "id": "2084277936585126080",
@@ -12227,11 +12227,11 @@
       "id": "2084298297859276951",
       "username": "henryisbusynow",
       "name": "Henry",
-      "text": "@tianyi 报名，Petdex 是全球最大数字宠物图库，提供面向 Coding Agent 的开源桌面伴侣客户端，通过 Hooks 将 Agent 活动映射为实时动画与通知。目前客户端也在探索 Agent 记忆优化，希望参与内测。\n\nGitHub ID: henryjing96\nhttps://github.com/crafter-station/petdex",
+      "text": "报名，Petdex 是全球最大数字宠物图库，提供面向 Coding Agent 的开源桌面伴侣客户端，通过 Hooks 将 Agent 活动映射为实时动画与通知。目前客户端也在探索 Agent 记忆优化，希望参与内测。\n\nGitHub ID: henryjing96",
       "created_at": "2026-08-03T15:20:13.000Z",
       "likes": 1,
       "views": 38,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084298545197412529": {
       "id": "2084298545197412529",
@@ -12307,11 +12307,11 @@
       "id": "2084307551026561493",
       "username": "rockylu84463829",
       "name": "rocky2431",
-      "text": "@tianyi https://github.com/rocky2431/ultra-builder-pro 面向真实工程的harness工程。基于ClaudeCode。",
+      "text": "https://\ngithub.com/rocky2431/ultr\na-builder-pro\n… 面向真实工程的harness工程。基于ClaudeCode。",
       "created_at": "2026-08-03T15:56:59.000Z",
       "likes": 0,
       "views": 954,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084310088307892602": {
       "id": "2084310088307892602",
@@ -12427,11 +12427,11 @@
       "id": "2084315299109867805",
       "username": "relakkesyang",
       "name": "RelakkesYang",
-      "text": "@tianyi 报名报名\ngithub id：NanmiCoder\nhttps://github.com/NanmiCoder/cc-haha",
+      "text": "报名报名\ngithub id：NanmiCoder",
       "created_at": "2026-08-03T16:27:46.000Z",
       "likes": 0,
       "views": 350,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084315498922057843": {
       "id": "2084315498922057843",
@@ -12597,11 +12597,11 @@
       "id": "2084401157867483219",
       "username": "sunrisepeak_x",
       "name": "Sunrisepeak",
-      "text": "@tianyi Sunrisepeak\n自带SubOS轻量级隔离的包管理器, Agent 功能扩展的武器库\nhttps://github.com/openxlings/xlings",
+      "text": "Sunrisepeak\n自带SubOS轻量级隔离的包管理器, Agent 功能扩展的武器库",
       "created_at": "2026-08-03T22:08:56.000Z",
       "likes": 1,
       "views": 560,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084407453199093966": {
       "id": "2084407453199093966",
@@ -12677,11 +12677,11 @@
       "id": "2084450903806165328",
       "username": "ayGDz0nRXwWYMLh",
       "name": "Solaris",
-      "text": "@tianyi 非直接的harness工具，但是是为了跨harness工具，让agent们直接沟通、协作的开源工具\n\nhttps://github.com/LtyFantasy/agent-chamber",
+      "text": "非直接的harness工具，但是是为了跨harness工具，让agent们直接沟通、协作的开源工具",
       "created_at": "2026-08-04T01:26:37.000Z",
       "likes": 0,
       "views": 15,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084451415553175990": {
       "id": "2084451415553175990",
@@ -12827,11 +12827,11 @@
       "id": "2084477957406666920",
       "username": "kangkona",
       "name": "Kangkona Han",
-      "text": "@tianyi 报个名：开源版本的Claude Tag，https://github.com/amplifthq/opentag/，github id是mingyooagi",
+      "text": "报个名：开源版本的Claude Tag，\nhttps://\ngithub.com/amplifthq/open\ntag/\n…，github id是mingyooagi",
       "created_at": "2026-08-04T03:14:07.000Z",
       "likes": 1,
       "views": 258,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084485101510123625": {
       "id": "2084485101510123625",
@@ -12955,13 +12955,13 @@
     },
     "2084547511507955766": {
       "id": "2084547511507955766",
-      "username": "effi0724",
+      "username": "effi0724xx",
       "name": "Effi",
-      "text": "@tianyi 最近在做自己的工作站和工作流\nhttps://github.com/effi0724/token-ledger",
+      "text": "最近在做自己的工作站和工作流",
       "created_at": "2026-08-04T07:50:30.000Z",
       "likes": 0,
       "views": 182,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084549095805592023": {
       "id": "2084549095805592023",
@@ -13027,11 +13027,11 @@
       "id": "2084561418955981185",
       "username": "chasey_myagi",
       "name": "菜西",
-      "text": "@tianyi GitHub: chasey-myagi\n代表作 harness-pi：hook-first 的服务端 agent harness——极简内核 + 20 插件 + 13 控制器（watchdog / token 预算 / auto-compaction / sub-agent / pipeline），compaction 投影对 prompt cache 前缀稳定。\nhttps://github.com/chasey-myagi/harness-pi",
+      "text": "GitHub: chasey-myagi\n代表作 harness-pi：hook-first 的服务端 agent harness——极简内核 + 20 插件 + 13 控制器（watchdog / token 预算 / auto-compaction / sub-agent / pipeline），compaction 投影对 prompt cache 前缀稳定。",
       "created_at": "2026-08-04T08:45:46.000Z",
       "likes": 0,
       "views": 25,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084568882501816786": {
       "id": "2084568882501816786",
@@ -13057,11 +13057,11 @@
       "id": "2084570939145208100",
       "username": "desperateoicat",
       "name": "绝望oi猫",
-      "text": "@tianyi 这是我第一个开源项目\n虽然没什么star但希望能有个内测名额\n\nhttps://github.com/desperateoicat/Xianyu-Reply-Bot",
+      "text": "这是我第一个开源项目\n虽然没什么star但希望能有个内测名额",
       "created_at": "2026-08-04T09:23:36.000Z",
       "likes": 1,
       "views": 193,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084575205436149955": {
       "id": "2084575205436149955",
@@ -13097,11 +13097,11 @@
       "id": "2084590212454465750",
       "username": "kxj0206",
       "name": "阿七",
-      "text": "@tianyi 没有开源产品，能报名吗",
+      "text": "没有开源产品，能报名吗",
       "created_at": "2026-08-04T10:40:11.000Z",
       "likes": 0,
       "views": 22,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084590999096160577": {
       "id": "2084590999096160577",
@@ -13267,11 +13267,11 @@
       "id": "2084645597785829486",
       "username": "binaryreality",
       "name": "Jacob Wellinghoff",
-      "text": "@tianyi https://ciphercode.io/new?guided=1&source=first-project-guide\nhttps://github.com/jacobwell",
+      "text": "http://\nciphercode.io\n\nhttp://\ngithub.com/jacobwell",
       "created_at": "2026-08-04T14:20:16.000Z",
       "likes": 0,
       "views": 9,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084652589640265967": {
       "id": "2084652589640265967",
@@ -13287,21 +13287,21 @@
       "id": "2084669202577936642",
       "username": "yyyyyyyyxi",
       "name": "WangYixiao_Octo",
-      "text": "@tianyi 更新数据，时间截止至北京时间，2026年8月4日23:30\n\nhttps://github.com/Octo-o-o-o/deepseek-harness-applicants https://x.com/yyyyyyyyxi/status/2084669202577936642/photo/1",
+      "text": "更新数据，时间截止至北京时间，2026年8月4日23:30\n\n\nhttps://\ngithub.com/Octo-o-o-o/dee\npseek-harness-applicants\n…",
       "created_at": "2026-08-04T15:54:03.000Z",
       "likes": 1,
       "views": 212,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084669778757894353": {
       "id": "2084669778757894353",
       "username": "yyyyyyyyxi",
       "name": "WangYixiao_Octo",
-      "text": "@tianyi 增加开发者173名，增加项目148个 https://x.com/yyyyyyyyxi/status/2084669778757894353/photo/1",
+      "text": "增加开发者173名，增加项目148个",
       "created_at": "2026-08-04T15:56:21.000Z",
       "likes": 0,
       "views": 33,
-      "source_import": "raw-data/x/replies-import.json"
+      "source_import": "raw-data/x/replies-import-20260817.json"
     },
     "2084688937533288936": {
       "id": "2084688937533288936",
@@ -13672,15 +13672,105 @@
       "likes": 0,
       "views": 1,
       "source_import": "raw-data/x/replies-import.json"
+    },
+    "2085031719397445999": {
+      "id": "2085031719397445999",
+      "username": "yyyyyyyyxi",
+      "name": null,
+      "text": "内测报名档案库再更新一版，增加22人，17个仓库，，共 数据截止至北京时间2026年8月5日23:46 \nhttps://\ngithub.com/Octo-o-o-o/dee\npseek-harness-applicants\n…",
+      "created_at": "2026-08-05T15:54:34.000Z",
+      "likes": null,
+      "views": null,
+      "source_import": "raw-data/x/replies-import-20260817.json"
+    },
+    "2087870363019665773": {
+      "id": "2087870363019665773",
+      "username": "SamanthaDr79930",
+      "name": null,
+      "text": "您好，我是newbee-notebook 新蜂AI阅读器的作者，希望参加deepseek harness的内测\nGitHub id:diverHansun\nGitHub repository:",
+      "created_at": "2026-08-13T11:54:19.000Z",
+      "likes": null,
+      "views": null,
+      "source_import": "raw-data/x/replies-import-20260817.json"
+    },
+    "2087892461792395502": {
+      "id": "2087892461792395502",
+      "username": "chang_quanyou",
+      "name": "常全有",
+      "text": "@tianyi https://github.com/Ayou-Claw/flowctx",
+      "created_at": "2026-08-13T13:22:08.000Z",
+      "likes": 0,
+      "views": 3,
+      "source_import": "raw-data/x/replies-import.json"
+    },
+    "2087905081169740082": {
+      "id": "2087905081169740082",
+      "username": "NingLi953315",
+      "name": "Ning Li",
+      "text": "@tianyi https://github.com/william202404/contextos   \n报名！！！",
+      "created_at": "2026-08-13T14:12:17.000Z",
+      "likes": 0,
+      "views": 4,
+      "source_import": "raw-data/x/replies-import.json"
+    },
+    "2087941531898642942": {
+      "id": "2087941531898642942",
+      "username": "l7D23WlfBD74800",
+      "name": "程小颖",
+      "text": "@tianyi XIAOCHUANGx：一个 agent平台，支持任意CLI或API，未来会内嵌agent，个人认为对话可以是入口，但作为一切任务的起点不是最好的，最好的起点是明确的方向入口，比如画CAD、推演、3D模型等。\nhttps://github.com/zhaozhaozhiyi/XIAOCHUANGx https://x.com/l7D23WlfBD74800/status/2087941531898642942/photo/1",
+      "created_at": "2026-08-13T16:37:07.000Z",
+      "likes": 0,
+      "views": 5,
+      "source_import": "raw-data/x/replies-import.json"
+    },
+    "2088177025232297991": {
+      "id": "2088177025232297991",
+      "username": "caiwang27998256",
+      "name": "GHome",
+      "text": "@tianyi 希望 参加内测 我的github https://github.com/shabake\n我的作品 https://github.com/shabake/GHDropMenuDemo",
+      "created_at": "2026-08-14T08:12:53.000Z",
+      "likes": 0,
+      "views": 0,
+      "source_import": "raw-data/x/replies-import.json"
+    },
+    "2088388061755572635": {
+      "id": "2088388061755572635",
+      "username": "gxcsoccer",
+      "name": "gxcsoccer",
+      "text": "@tianyi https://github.com/gxcsoccer\n\negg.js",
+      "created_at": "2026-08-14T22:11:28.000Z",
+      "likes": 0,
+      "views": 5,
+      "source_import": "raw-data/x/replies-import.json"
+    },
+    "2089079390743498856": {
+      "id": "2089079390743498856",
+      "username": "bu_dui46180",
+      "name": "绝对不中二",
+      "text": "@tianyi 您好！\n  GitHub ID: buzhonger\n  项目地址: https://github.com/buzhonger/baijia-agora\n  百家·Agora 是一个多 AI 协作编排平台（orchestrator），让来自不同模型的多个 AI 在同一个聊天群里协作、辩论、博弈。核心的 orchestrator 逻辑是独立的协作编排引擎\n期待能参与 Harness 内测，探索多 AI 编排在新平台的可能性",
+      "created_at": "2026-08-16T19:58:34.000Z",
+      "likes": 1,
+      "views": 6,
+      "source_import": "raw-data/x/replies-import.json"
+    },
+    "2089079522394280137": {
+      "id": "2089079522394280137",
+      "username": "bu_dui46180",
+      "name": "绝对不中二",
+      "text": "@tianyi 核心能力：\n  - 多 AI 协作编排：支持自动轮询、@接力、私聊隔离等模式\n  - 角色系统提示词：每个 AI 可配置独立的角色定位和协作方式\n  - 真实已有 B 站 up 主实际使用\n虽目前是桌面应用形态，但核心 逻辑（server/src/orchestrator.js 和\n  autoflow.js）是独立的协作编排引擎，可适配到Harness",
+      "created_at": "2026-08-16T19:59:06.000Z",
+      "likes": 1,
+      "views": 4,
+      "source_import": "raw-data/x/replies-import.json"
     }
   },
-  "count": 1367,
+  "count": 1376,
   "last_import": {
     "path": "raw-data/x/replies-import.json",
-    "imported_at": "2026-08-05T15:45:48.721Z",
-    "batch_size": 39,
-    "added": 39,
+    "imported_at": "2026-08-17T13:34:33.366Z",
+    "batch_size": 7,
+    "added": 7,
     "updated": 0,
-    "total": 1367
+    "total": 1376
   }
 }

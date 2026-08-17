@@ -1,6 +1,6 @@
 # memory-context
 
-共 **77** 个不重复仓库。
+共 **80** 个不重复仓库。
 
 | 项目 | Stars | 语言 | 报名者 | 角色 | 相关性 | 上线时间 | 最后更新 |
 |---|---:|---|---|---|---|---|---|
@@ -42,6 +42,7 @@
 | [2722550596/pi-rp](https://github.com/2722550596/pi-rp) | 17 | TypeScript | @LeeLiry233 | 未知 | 高 | 2026-07-20 | 2026-08-03 |
 | [qyiun666/MemHop](https://github.com/qyiun666/MemHop) | 16 | Go | @X1ao_Qx | 未知 | 高 | 2026-05-19 | 2026-07-27 |
 | [sjtutim/ai_writing_master](https://github.com/sjtutim/ai_writing_master) | 16 | Vue | @xuhuayong | 未知 | 中 | 2026-01-02 | 2026-01-07 |
+| [Ayou-Claw/flowctx](https://github.com/Ayou-Claw/flowctx) | 13 | TypeScript | @chang_quanyou | 组织仓库 | 高 | 2026-07-12 | 2026-08-13 |
 | [wyc-dev/MATS](https://github.com/wyc-dev/MATS) | 11 | TypeScript | @yc_msg | 疑似作者 | 高 | 2026-06-15 | 2026-07-31 |
 | [balaenis/pi-x-ide](https://github.com/balaenis/pi-x-ide) | 10 | TypeScript | @ilihziac | 组织仓库提交者 | 高 | 2026-06-09 | 2026-08-02 |
 | [winterfx/lossless-memory](https://github.com/winterfx/lossless-memory) | 10 | Go | @wenhuiwang10 | 疑似作者 | 中 | 2026-04-12 | 2026-04-15 |
@@ -64,6 +65,7 @@
 | [lora-sys/ai-engineering-harness](https://github.com/lora-sys/ai-engineering-harness) | 1 | Shell | @lorasys_ | 疑似作者 | 高 | 2026-07-11 | 2026-08-02 |
 | [maijiaosu/kizuna](https://github.com/maijiaosu/kizuna) | 1 | Python | @Maijiaoliusu | 疑似作者 | 高 | 2026-06-25 | 2026-06-25 |
 | [MMMarcinho/aizo](https://github.com/MMMarcinho/aizo) | 1 | Rust | @MarcoFang11 | 疑似作者 | 高 | 2026-05-03 | 2026-06-29 |
+| [sixdog06/meguri](https://github.com/sixdog06/meguri) | 1 | Python | @sixdog06 | 未知 | 高 | 2026-08-03 | 2026-08-05 |
 | [wowyuarm/Loom](https://github.com/wowyuarm/Loom) | 1 | TypeScript | @wowyuarm | 疑似作者 | 高 | 2026-07-19 | 2026-08-02 |
 | [User-XU/agentport](https://github.com/User-XU/agentport) | 1 | Python | @xuxiangyang05 | 疑似作者 | 高 | 2026-05-24 | 2026-05-24 |
 | [yangliangyl/project-handoff-memory](https://github.com/yangliangyl/project-handoff-memory) | 1 | Python | @yanglia01183455 | 疑似作者 | 高 | 2026-07-06 | 2026-07-13 |
@@ -77,6 +79,7 @@
 | [NeoCh3n/Mu](https://github.com/NeoCh3n/Mu) | 0 | Swift | @N3o_Chan | 疑似作者 | 高 | 2026-07-29 | 2026-08-02 |
 | [novvoo/mastery](https://github.com/novvoo/mastery) | 0 | JavaScript | @Nupvss | 疑似作者 | 高 | 2026-05-28 | 2026-07-24 |
 | [Rand01ph/issue-loop](https://github.com/Rand01ph/issue-loop) | 0 | Python | @Rand01ph | 未知 | 高 | 2026-07-01 | 2026-07-06 |
+| [Sakjijdidji55/termclerk](https://github.com/Sakjijdidji55/termclerk) | 0 | C++ | @sheen2tn | 疑似作者 | 高 | 2026-07-25 | 2026-07-25 |
 | [ohtokaah-sys/knowledge-base](https://github.com/ohtokaah-sys/knowledge-base) | 0 | Python | @yang5944 | 疑似作者 | 高 | 2026-07-15 | 2026-08-01 |
 | [chinazc688/mobius-ring-agents](https://github.com/chinazc688/mobius-ring-agents) | 0 | Python | @zhangchi8058 | 未知 | 高 | 2026-06-16 | 2026-06-16 |
 | [zhuangbiaowei/smart_brain](https://github.com/zhuangbiaowei/smart_brain) | 0 | Ruby | @zhuangbiaowei | 未知 | 高 | 2026-02-22 | 2026-03-08 |

@@ -2,7 +2,7 @@
 
 Snapshot: `2026-08-03-manual`
 
-## A. 有项目但无显式 GitHub 账号（203）
+## A. 有项目但无显式 GitHub 账号（206）
 
 规则：正文未出现可解析的 GitHub ID；`repo_owner_hint` **仅供参考，不能直接当身份**。
 
@@ -31,6 +31,7 @@ Snapshot: `2026-08-03-manual`
 | @CaoyangLi32683 | zedrev/ltp-track-a-agent | zedrev |
 | @carmanchou | ciao-zbbb/pitch-signal | ciao-zbbb |
 | @cgnot996 | RongleCat/grok-app | RongleCat |
+| @chang_quanyou | Ayou-Claw/flowctx | Ayou-Claw |
 | @Changfeng21 | peisp/catdb | peisp |
 | @chasen_liao | Chasen-Liao/SuperMew; Chasen-Liao/pi-agent-desktop | Chasen-Liao |
 | @cheng30324609 | xyanrch1024/Codis | xyanrch1024 |
@@ -51,9 +52,8 @@ Snapshot: `2026-08-03-manual`
 | @ElohiaO_o | Elohia/pi-mm-vision; Elohia/pi-evolve | Elohia |
 | @EnochForest | hahhforest/linka | hahhforest |
 | @Entsil110448 | Onebu/Helix | Onebu |
-| @EqbymCi | jihe520/MathModelAgent | jihe520 |
 
-## B. 无代表作记录（166）
+## B. 无代表作记录（169）
 
 含：仅表态、仅 GitHub 主页、灌水、未贴链接等。
 

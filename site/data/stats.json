@@ -1,34 +1,34 @@
 {
   "snapshot_id": "2026-08-03-manual",
-  "prepared_at": "2026-08-05T15:46:23.472Z",
+  "prepared_at": "2026-08-17T13:36:35.479Z",
   "disclaimer": "社区维护档案，与 DeepSeek 无关。指标为快照时点数据，非实时。项目主页/简介来自 GitHub 公开字段与 README 启发式抽取，非人工背书。",
   "totals": {
-    "replies_raw": 1367,
-    "developers": 964,
-    "strong_or_application": 798,
-    "with_projects": 798,
-    "project_rows": 897,
-    "unique_repos": 877,
-    "with_github_username": 694,
+    "replies_raw": 1376,
+    "developers": 972,
+    "strong_or_application": 803,
+    "with_projects": 803,
+    "project_rows": 902,
+    "unique_repos": 882,
+    "with_github_username": 698,
     "with_github_profile": 682,
-    "with_homepage": 509,
+    "with_homepage": 511,
     "with_docs_url": 78,
-    "deepseek_native": 148,
-    "metrics_ok": 865,
-    "stars_sum": 1364878
+    "deepseek_native": 149,
+    "metrics_ok": 870,
+    "stars_sum": 1365775
   },
   "intent_breakdown": {
-    "strong_application": 781,
-    "interest_only": 61,
-    "profile_only": 99,
+    "strong_application": 786,
+    "interest_only": 62,
+    "profile_only": 101,
     "application": 17,
     "unknown": 4,
     "bot": 1,
     "noise_or_comment": 1
   },
   "identity_breakdown": {
-    "explicit": 584,
-    "unconfirmed": 269,
+    "explicit": 588,
+    "unconfirmed": 273,
     "mapped": 110,
     "bot": 1
   },
@@ -54,12 +54,12 @@
       "stars": 82887
     },
     "coding-agent": {
-      "count": 146,
-      "stars": 290570
+      "count": 148,
+      "stars": 290795
     },
     "memory-context": {
-      "count": 78,
-      "stars": 205157
+      "count": 79,
+      "stars": 205170
     },
     "security-governance": {
       "count": 26,
@@ -70,8 +70,8 @@
       "stars": 40238
     },
     "agent-workspace": {
-      "count": 60,
-      "stars": 108065
+      "count": 61,
+      "stars": 108066
     },
     "agent-client": {
       "count": 37,
@@ -86,8 +86,8 @@
       "stars": 13003
     },
     "unclassified": {
-      "count": 19,
-      "stars": 731
+      "count": 20,
+      "stars": 1389
     },
     "education": {
       "count": 7,
@@ -110,16 +110,17 @@
     "Python": 243,
     "(none)": 33,
     "Rust": 86,
-    "TypeScript": 264,
+    "TypeScript": 266,
     "C#": 5,
     "Go": 63,
     "Elixir": 3,
     "Shell": 11,
-    "JavaScript": 67,
+    "JavaScript": 69,
     "Dart": 2,
     "Java": 14,
     "Swift": 23,
     "HTML": 16,
+    "Objective-C": 1,
     "C++": 13,
     "PowerShell": 2,
     "Haskell": 1,
@@ -142,28 +143,28 @@
   "star_tiers": {
     "S_10k": 31,
     "A_1k": 73,
-    "B_100": 134,
-    "C_1": 482,
+    "B_100": 136,
+    "C_1": 485,
     "Z_0": 157
   },
   "residual_gaps": {
-    "missing_explicit_github_id_with_project": 203,
-    "no_project": 166,
+    "missing_explicit_github_id_with_project": 206,
+    "no_project": 169,
     "github_404": 12,
     "empty_description": 23,
-    "unclassified": 19,
-    "no_homepage": 368
+    "unclassified": 20,
+    "no_homepage": 371
   },
   "prep_stats": {
     "desc_improved": 0,
-    "desc_from_readme": 2,
-    "cat_from_readme": 4,
+    "desc_from_readme": 0,
+    "cat_from_readme": 2,
     "name_filled": 0,
-    "metrics_reattached": 897,
-    "homepage_github": 483,
-    "homepage_from_readme": 29,
+    "metrics_reattached": 902,
+    "homepage_github": 490,
+    "homepage_from_readme": 23,
     "docs_found": 79,
     "user_profiles_attached": 682,
-    "bio_filled": 10
+    "bio_filled": 0
   }
 }

@@ -2,7 +2,7 @@
 
 > **这是社区维护的非官方档案，与 DeepSeek 无关。**
 
-**统计截止至北京时间 2026 年 8 月 5 日 23:46。** 文中开发者数、仓库数、Stars 等规模数字均以此为快照时点；之后如有新回复或指标变化，需重新抓取后才会更新。
+**统计截止至北京时间 2026 年 8 月 17 日 21:36。本档案已封存，不再滚动更新。完整收尾见 [封存说明](docs/analysis/closing.md)。** 文中开发者数、仓库数、Stars 等规模数字均以此为快照时点，不再滚动刷新。
 
 仓库地址：<https://github.com/Octo-o-o-o/deepseek-harness-applicants>
 
@@ -34,17 +34,17 @@
 
 项目是挂在开发者记录下的证据，**不是**主实体；仓库 owner 不会自动被视为报名者本人。
 
-## 数据规模（快照 `2026-08-03-manual`，含 2026-08-05 增量）
+## 数据规模（快照 `2026-08-03-manual`，含至 2026-08-17 的增量，已封存）
 
 | 层 | 来源 | 数量 |
 |----|------|-----:|
-| X 回复 | X API Recent Search（全量 + 增量续拉）+ 离线 `t.co` 展开 | **1367** |
-| 开发者 | 规范化后的报名者 | **964** |
-| 项目（行 / 不重复 URL） | 回复与报告中的链接 | **897 / 877** |
-| 显式 GitHub 账号 | 仅当正文明确写出 | **694** |
-| GitHub 指标 | `gh` REST 快照 | **885** 行正常 · **12** 行 404 |
+| X 回复 | X API Recent Search（全量 + 增量续拉）+ 离线 `t.co` 展开 | **1376** |
+| 开发者 | 规范化后的报名者 | **972** |
+| 项目（行 / 不重复 URL） | 回复与报告中的链接 | **902 / 882** |
+| 显式 GitHub 账号 | 仅当正文明确写出 | **698** |
+| GitHub 指标 | `gh` REST 快照 | **870** 行正常 · **12** 行 404 |
 
-**计数口径**：“项目行”指每条开发者→项目挂接记录（897）；“不重复 URL”指不同仓库（877）。指标按挂接行统计（885 行正常），等价于约 865 个有有效快照的不重复仓库。所有数字以 `data/applicants.json` → `dataset.normalized_counts` 为准，不要用文档里的文字数字做机器判断。
+**计数口径**：“项目行”指每条开发者→项目挂接记录（902）；“不重复 URL”指不同仓库（882）。指标按挂接行统计。所有数字以 `data/applicants.json` → `dataset.normalized_counts` 为准，不要用文档里的文字数字做机器判断。终局叙述见 [封存说明](docs/analysis/closing.md)。
 
 ## 项目排行榜（快速入口）
 
@@ -96,7 +96,7 @@ npm run check            # 校验 + 测试
 
 也可以一条命令跑完：`npm run refresh`。当前快照下 GitHub 步骤有缓存保护，**不会产生任何 API 调用**。每个脚本的职责见 [scripts/README.md](scripts/README.md)。
 
-**注意**：X 回复抓取消耗 API 额度。本地已有档案时请用 **增量**：`node scripts/fetch-x-replies-api.mjs --incremental`（只拉 `max_id` 之后的新回复）。全量须显式 `--full`；裸跑会被拒绝以防误扣费。当前 Layer-0 共 **1367** 条回复在 `raw-data/x/replies.json`（最近增量：2026-08-05）。
+**注意**：X 回复抓取消耗 API 额度。本地已有档案时请用 **增量**：`node scripts/fetch-x-replies-api.mjs --incremental`（只拉 `max_id` 之后的新回复）。全量须显式 `--full`；裸跑会被拒绝以防误扣费。当前 Layer-0 共 **1376** 条回复在 `raw-data/x/replies.json`（最后增量：2026-08-17，已封存）。
 
 ## 数据模型速览
 
@@ -111,11 +111,11 @@ npm run check            # 校验 + 测试
 
 ## 已知缺口（诚实保留）
 
-- **203** 位报名者有项目但没有显式 GitHub ID（见[待确认清单](docs/analysis/review-queues.md)；owner 提示仅供参考，不能当身份）；
-- **166** 位报名者没有代表项目（仅表态 / 仅主页 / 未贴链接）；
-- **12** 个仓库 404（可能私有或被删除）；**19** 个项目暂无法安全归类（宁可留空，不硬猜）；
+- **206** 位报名者有项目但没有显式 GitHub ID（见[待确认清单](docs/analysis/review-queues.md)；owner 提示仅供参考，不能当身份）；
+- **169** 位报名者没有代表项目（仅表态 / 仅主页 / 未贴链接）；
+- **12** 个仓库 404（可能私有或被删除）；约 **20** 个项目暂无法安全归类（宁可留空，不硬猜）；
 - **23** 个项目没有可用描述；Stars 等指标是快照值，不自动刷新；
-- X 回复覆盖率为尽力而为（Recent Search 7 天窗 + 分页），不保证与网页展示回复数逐条相等。
+- X 回复覆盖率为尽力而为（Recent Search 7 天窗 + 分页），不保证与网页展示回复数逐条相等。8 月 5 日至 10 日之间若有回复掉出窗口，档案里可能没有。
 
 ## 仓库结构
 
@@ -123,7 +123,7 @@ npm run check            # 校验 + 测试
 data/applicants.json       权威开发者档案
 data/projects.json         项目反查索引
 developers/                每位开发者一个页面
-docs/analysis/             生态报告、排行榜、待确认清单、赛道索引
+docs/analysis/             生态报告、排行榜、待确认清单、赛道索引、封存说明
 exports/                   表格 / BI 用 CSV（含 leaderboards.csv）
 raw-data/x/                冻结的 X 回复与抓取状态
 raw-data/github/           GitHub 指标快照
@@ -140,7 +140,7 @@ site/                      Cloudflare Pages 静态站（人类浏览）
 |----|------|
 | 本地预览 | `npx serve site -p 4173` |
 | 数据 | `site/data/*`（由 `npm run prep-showcase` 或 `npm run site:sync` 从 `showcase/data` 同步） |
-| 档案更新日期（页内展示） | **2026 年 8 月 5 日 23:46（北京时间）** |
+| 档案更新日期（页内展示） | **2026 年 8 月 17 日 21:36（北京时间），已封存** |
 | Cloudflare Pages | Build output directory = `site`；Build command 可留空。详见 [site/README.md](site/README.md) |
 
 AI / 研究用途仍以本仓库 `data/`、`docs/`、`exports/` 为准；网站只是展示层。

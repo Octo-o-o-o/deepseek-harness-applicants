@@ -18,6 +18,7 @@ bluth111,x:bluth111,yuanchenglu/deepcode; yuanchenglu/deepseek_runtime; yuanchen
 CaoyangLi32683,x:CaoyangLi32683,zedrev/ltp-track-a-agent,zedrev,@tianyi 你好，我是 ltp-track-a-agent 的开发者。项目是一个跑在真实竞赛环境里的 AI 量化交易 Agent。 Harness 层管理注意力：事件驱动唤醒，AI 不轮询市场。Context 分三层注入——系统框架、交易经验积累、实时快照。信号按 OI 周期分层，直接忽略短周期噪声。 https://github.com/zedrev/ltp-track-a-agent
 carmanchou,x:carmanchou,ciao-zbbb/pitch-signal,ciao-zbbb,@tianyi ciao-zbbb https://github.com/ciao-zbbb/pitch-signal
 cgnot996,x:cgnot996,RongleCat/grok-app,RongleCat,@tianyi 为 Grok 打造的桌面端，最新版本支持接入 DeepSeek，借助 Grok 模型拓展图片识别，搜索，图片生成等能力。 申请内测！ https://t.co/wC9UzjfMRd https://t.co/v8aAfG7sZb
+chang_quanyou,x:chang_quanyou,Ayou-Claw/flowctx,Ayou-Claw,@tianyi https://github.com/Ayou-Claw/flowctx
 Changfeng21,x:Changfeng21,peisp/catdb,peisp,@tianyi 报名，想蹭个名额 https://github.com/peisp/catdb
 chasen_liao,x:chasen_liao,Chasen-Liao/SuperMew; Chasen-Liao/pi-agent-desktop,Chasen-Liao,@tianyi 我很希望能参加 DeepSeek Harness 的内测： Agentic RAG 的助手 https://t.co/8T300d5S5y pi-agent-desktop https://t.co/GjLCGqN8EB 基于 pi 的一个原生桌面助手，集成了极简的harness设计
 cheng30324609,x:cheng30324609,xyanrch1024/Codis,xyanrch1024,@tianyi https://t.co/Ccz5v9CKPv GitHubid xyanrch1024
@@ -71,6 +72,7 @@ kangkona,x:kangkona,amplifthq/opentag,amplifthq,@tianyi 报个名：开源版本
 kcfg258,x:kcfg258,kachofugetsu09/akashic-agent,kachofugetsu09,@tianyi 报名一下 githubid kachofugetsu09 一个旨在强调主动性 以及自我热更新的个人agentharness 在v4flash0731high思考强度下 下terminalbench2.1 70.8% https://t.co/3sePW31XHh
 knqiufan,x:knqiufan,knqiufan/Misaka; knqiufan/MisakaX,knqiufan,@tianyi 报名～ GitHub：https://t.co/kVZnVLnhUE 开源项目： https://t.co/95t8KK5Mq4 基于 Flet 构建的 Claude Code 桌面客户端 https://t.co/euwctdpwGW 重做的新版，Tauri 2 的全新桌面 AI Agent，这个还在持续开发中
 KomorebiK52928,x:KomorebiK52928,KomorebiLabs/Klaude-Code,KomorebiLabs,
+l7D23WlfBD74800,x:l7D23WlfBD74800,zhaozhaozhiyi/XIAOCHUANGx,zhaozhaozhiyi,@tianyi XIAOCHUANGx：一个 agent平台，支持任意CLI或API，未来会内嵌agent，个人认为对话可以是入口，但作为一切任务的起点不是最好的，最好的起点是明确的方向入口，比如画CAD、推演、3D模型等。 https://github.com/zhaozhaozhiyi/XIAOCHUANGx https://x.com/l7D23WlfBD74800/status/20879
 Lafe8088,x:Lafe8088,La-fe/vercel-claude-code; La-fe/multi-agent-factory,La-fe,@tianyi 需求拆解与任务调度，多 Agent 串行、并行承接并执行任务流. https://github.com/La-fe/vercel-claude-code https://github.com/La-fe/multi-agent-factory
 lan78787,x:lan78787,wuxiang999/yuexia-qqbot,wuxiang999,@tianyi 凑个数 https://github.com/wuxiang999/yuexia-qqbot 一个 qq 机器人 PHP 框架 希望可以内测 harness 工具 继续开发
 lanyusea,x:lanyusea,lanyusea/screeps,lanyusea,@tianyi https://github.com/lanyusea/screeps hi~ a robotics developer and heavy codex/cc user here. We do have a lot of agents working inside the team and looking forward to see if the Deepseek Harness
@@ -114,6 +116,7 @@ Mouyase,x:Mouyase,lazy-opencode/lazy-opencode,lazy-opencode,@tianyi https://gith
 moxiangyijing,x:moxiangyijing,ErickPang/KairoPilot,ErickPang,@tianyi 报名，感谢： https://github.com/ErickPang/KairoPilot
 Mr7369476994681,x:Mr7369476994681,wolfprince12/DSonDT; wolfprince12/squirrel-Panel,wolfprince12,@tianyi 举爪报名！我有两个开源项目。 第一个：鼠须管输入法的图形化控制面板 https://t.co/wEjkUilnkB 第二个：带有记忆库的DeepSeek桌面端 https://t.co/Az9q781cAt
 mrbone_11,x:mrbone_11,senweiliang/DeepDive,senweiliang,@tianyi https://github.com/senweiliang/DeepDive。还在开发中的一个agent，目前唯一有特点的功能可能就是轮次压缩...多轮btw
+NingLi953315,x:NingLi953315,william202404/contextos,william202404,@tianyi https://github.com/william202404/contextos 报名！！！
 No_tariff3,x:No_tariff3,wcq-glhf/prex-quant,wcq-glhf,@tianyi 来报名了，https://t.co/GA0pqrhaVm 做ai agent trading https://t.co/78Wk0wmAXN
 notnotype,x:notnotype,notnotype/neuro-book,notnotype,@tianyi 报名试试 https://github.com/notnotype/neuro-book Agent 创意写作 IDE
 o4bBxxWIJx30730,x:o4bBxxWIJx30730,zl827654-source/prism-agent,zl827654-source,@tianyi https://t.co/9rsq9Ypq41 GitHubID名:zl827654-source 随便做做的，希望可以参加harness测试😊 https://t.co/K8lgEzI3tt
